@@ -5,7 +5,7 @@ import { useEffect, useRef, useState } from 'react'
 export type HanziMode = 'view' | 'animate' | 'guided' | 'quiz'
 
 const loader = (char: string, onLoad: (d: any) => void, onError: (e?: unknown) => void) => {
-  fetch(`/data/hanzi/${encodeURIComponent(char)}.json`)
+  fetch(`${import.meta.env.BASE_URL}data/hanzi/${encodeURIComponent(char)}.json`)
     .then((r) => {
       if (!r.ok) throw new Error('sin datos')
       return r.json()
@@ -111,7 +111,7 @@ const strokeCache = new Map<string, Promise<number>>()
 export function strokeCount(char: string): Promise<number> {
   let p = strokeCache.get(char)
   if (!p) {
-    p = fetch(`/data/hanzi/${encodeURIComponent(char)}.json`)
+    p = fetch(`${import.meta.env.BASE_URL}data/hanzi/${encodeURIComponent(char)}.json`)
       .then((r) => r.json())
       .then((d: { strokes: string[] }) => d.strokes.length)
       .catch(() => 0)

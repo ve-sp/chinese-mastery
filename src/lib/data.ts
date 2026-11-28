@@ -34,7 +34,7 @@ const resolved = new Map<DataName, unknown>()
 export function loadData<K extends DataName>(name: K): Promise<DataMap[K]> {
   let p = cache.get(name)
   if (!p) {
-    p = fetch(`/data/${name}.json`)
+    p = fetch(`${import.meta.env.BASE_URL}data/${name}.json`)
       .then((r) => {
         if (!r.ok) throw new Error(`No se pudo cargar ${name}.json (${r.status})`)
         return r.json()

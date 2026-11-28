@@ -5,6 +5,8 @@ import tailwindcss from '@tailwindcss/vite'
 import path from 'node:path'
 
 export default defineConfig({
+  // GitHub Pages serves the site at https://ve-sp.github.io/chinese-mastery/
+  base: '/chinese-mastery/',
   plugins: [react(), tailwindcss()],
   resolve: { alias: { '@': path.resolve(__dirname, 'src') } },
   build: {
