@@ -4,7 +4,6 @@ dist
 .env.local
 data/raw/
 data/build/
-public/data/
 .DS_Store
 *.log
 coverage
