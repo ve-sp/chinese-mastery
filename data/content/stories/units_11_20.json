@@ -1,0 +1,1543 @@
+[
+  {
+    "id": "s4-u11",
+    "level": "4",
+    "unit": 11,
+    "titleZh": "一本旧画本",
+    "titleEs": "Un viejo cuaderno de dibujo",
+    "summaryEs": "Lin Jing, una empleada de banco de treinta y cinco años, encuentra el cuaderno de dibujo de su época universitaria y decide recuperar el sueño al que había renunciado.",
+    "sentences": [
+      {
+        "zh": "林静今年三十五岁，在一家银行上班，工资不低，朋友们都很羡慕她。",
+        "es": "Lin Jing tiene treinta y cinco años, trabaja en un banco y gana un buen sueldo; sus amigos la envidian."
+      },
+      {
+        "zh": "可是她自己知道，这并不是她真正想要的人生。",
+        "es": "Pero ella sabe que esta no es la vida que realmente quiere."
+      },
+      {
+        "zh": "上大学的时候，她的梦想是当一名画家。",
+        "es": "Cuando estaba en la universidad, su sueño era ser pintora."
+      },
+      {
+        "zh": "那时她常常画到半夜，身体很累，心情却特别好。",
+        "es": "En aquella época a menudo pintaba hasta medianoche; el cuerpo acababa cansado, pero su ánimo era excelente."
+      },
+      {
+        "zh": "毕业以后，父母说画画赚不了钱，让她找一份普通的工作。",
+        "es": "Al graduarse, sus padres le dijeron que pintando no ganaría dinero y le pidieron que buscara un trabajo normal."
+      },
+      {
+        "zh": "尽管她心里很不满，但是最后还是放弃了自己的理想。",
+        "es": "Aunque por dentro no estaba de acuerdo, al final renunció a su ideal."
+      },
+      {
+        "zh": "从此，她再也没有拿起过画笔。",
+        "es": "Desde entonces no volvió a coger un pincel."
+      },
+      {
+        "zh": "上个月，她在家里整理旧东西，发现了一个本子，里面都是她大学时画的画。",
+        "es": "El mes pasado, ordenando cosas viejas en casa, encontró un cuaderno lleno de los dibujos que había hecho en la universidad."
+      },
+      {
+        "zh": "打开本子的那一刻，她非常激动，差点儿哭了出来。",
+        "es": "En el momento en que lo abrió se emocionó tanto que casi se echa a llorar."
+      },
+      {
+        "zh": "她问自己：“谁说三十五岁就不能重新开始？”",
+        "es": "Se preguntó: «¿Quién dice que a los treinta y cinco no se puede volver a empezar?»."
+      },
+      {
+        "zh": "第二天，她就报名参加了一个周末的画画班。",
+        "es": "Al día siguiente se apuntó a una clase de pintura de fin de semana."
+      },
+      {
+        "zh": "班里的同学大多是年轻人，一开始她有点儿怀疑自己能不能跟上。",
+        "es": "La mayoría de sus compañeros eran jóvenes y al principio dudaba de si podría seguir el ritmo."
+      },
+      {
+        "zh": "可是老师看了她的作品以后说，她对颜色的感觉非常好。",
+        "es": "Pero, tras ver sus trabajos, la profesora le dijo que tenía muy buen sentido del color."
+      },
+      {
+        "zh": "这句话使她重新有了信心。",
+        "es": "Esas palabras le devolvieron la confianza."
+      },
+      {
+        "zh": "现在她每个周末都去上课，虽然有点儿累，但是她觉得很幸福。",
+        "es": "Ahora va a clase todos los fines de semana; aunque se cansa un poco, se siente muy feliz."
+      },
+      {
+        "zh": "她的丈夫开始有些吃惊，后来也慢慢理解了她。",
+        "es": "Al principio su marido se sorprendió, pero poco a poco llegó a comprenderla."
+      },
+      {
+        "zh": "有一次，他还专门约她去公园约会，让她在河边给自己画一张像。",
+        "es": "Una vez incluso la invitó a una cita en el parque y le pidió que le hiciera un retrato junto al río."
+      },
+      {
+        "zh": "林静说，过去她总觉得可惜，后悔自己失去了太多时间。",
+        "es": "Lin Jing dice que antes siempre lo lamentaba y se arrepentía de haber perdido tanto tiempo."
+      },
+      {
+        "zh": "现在她明白了，只要愿意面对内心的声音，什么时候开始都不晚。",
+        "es": "Ahora entiende que, si uno está dispuesto a escuchar su voz interior, nunca es tarde para empezar."
+      },
+      {
+        "zh": "眼前的一切，都是可以改变的。",
+        "es": "Todo lo que uno tiene delante se puede cambiar."
+      }
+    ],
+    "vocab": [
+      "羡慕",
+      "真正",
+      "人生",
+      "梦想",
+      "心情",
+      "尽管",
+      "不满",
+      "放弃",
+      "理想",
+      "从此",
+      "激动",
+      "怀疑",
+      "信心",
+      "幸福",
+      "后悔"
+    ],
+    "grammar": [
+      "g4-011",
+      "g4-061",
+      "g4-053",
+      "g4-076"
+    ],
+    "questions": [
+      {
+        "type": "choice",
+        "q": "林静上大学时的梦想是什么？",
+        "options": [
+          "当一名画家",
+          "在银行工作",
+          "当一名老师",
+          "开一家公司"
+        ],
+        "answer": 0,
+        "explanation": "El texto dice: 上大学的时候，她的梦想是当一名画家。"
+      },
+      {
+        "type": "truefalse",
+        "q": "林静的丈夫一直不理解她去学画画。",
+        "answer": false,
+        "explanation": "Al principio se sorprendió (吃惊), pero luego la comprendió (后来也慢慢理解了她)."
+      },
+      {
+        "type": "ordering",
+        "q": "Ordena los acontecimientos",
+        "items": [
+          "林静放弃了当画家的理想。",
+          "她在家里发现了大学时的画本。",
+          "她报名参加了周末的画画班。",
+          "老师说她对颜色的感觉非常好。"
+        ],
+        "explanation": "Primero renuncia, luego encuentra el cuaderno, se apunta a la clase y la profesora la elogia."
+      },
+      {
+        "type": "blank",
+        "q": "这句话＿＿她重新有了信心。",
+        "answer": "使",
+        "accept": [
+          "让"
+        ],
+        "explanation": "Oración causativa: 主语 + 使 + persona + verbo (hacer que alguien…)."
+      },
+      {
+        "type": "short",
+        "q": "林静毕业以后为什么放弃了画画？",
+        "keywords": [
+          "父母",
+          "钱"
+        ],
+        "sample": "因为父母说画画赚不了钱，让她找一份普通的工作。",
+        "explanation": "毕业以后，父母说画画赚不了钱，让她找一份普通的工作。"
+      }
+    ]
+  },
+  {
+    "id": "s4-u12",
+    "level": "4",
+    "unit": 12,
+    "titleZh": "卡洛斯的学习方法",
+    "titleEs": "El método de estudio de Carlos",
+    "summaryEs": "Carlos, un estudiante español en Pekín, suspende su primer examen de chino; con los consejos de su profesora cambia su forma de estudiar y mejora mucho.",
+    "sentences": [
+      {
+        "zh": "卡洛斯来自西班牙，去年开始在北京的一所大学学习汉语。",
+        "es": "Carlos es de España y el año pasado empezó a estudiar chino en una universidad de Pekín."
+      },
+      {
+        "zh": "刚来的时候，他的口语还不错，但是在阅读和作文方面问题很多。",
+        "es": "Al llegar, su expresión oral no estaba mal, pero tenía muchos problemas en lectura y redacción."
+      },
+      {
+        "zh": "第一次考试，他的笔试只得了五十八分，没有合格。",
+        "es": "En el primer examen sacó solo cincuenta y ocho puntos en la prueba escrita y suspendió."
+      },
+      {
+        "zh": "他很紧张，就去找教他们汉语的王教授。",
+        "es": "Muy preocupado, fue a ver a la profesora Wang, que les daba clase de chino."
+      },
+      {
+        "zh": "王教授看了他的试题，笑着说：“你的基础不错，问题不在能力，而在方法，就是说，你得换一种学习方法。”",
+        "es": "La profesora Wang miró su examen y le dijo sonriendo: «Tienes buena base; el problema no es la capacidad, sino el método. Es decir, tienes que cambiar tu forma de estudiar»."
+      },
+      {
+        "zh": "她给他举了一个例子：很多学生只会背生词，却不知道一个词语在句子里应该怎么用。",
+        "es": "Le puso un ejemplo: muchos estudiantes solo memorizan palabras nuevas, pero no saben cómo se usan en una frase."
+      },
+      {
+        "zh": "“既然你已经认识这么多字，就应该多读文章，从中积累用法。”",
+        "es": "«Ya que conoces tantos caracteres, deberías leer más textos y acumular de ellos el uso de las palabras»."
+      },
+      {
+        "zh": "从那天起，卡洛斯每天下午都去图书馆自习两个小时。",
+        "es": "Desde aquel día, Carlos va cada tarde a la biblioteca a estudiar por su cuenta dos horas."
+      },
+      {
+        "zh": "上课以前，他先好好预习，把新课文仔细地读两遍。",
+        "es": "Antes de clase prepara bien la lección y lee el texto nuevo dos veces con atención."
+      },
+      {
+        "zh": "在课堂上，老师点名让他回答问题，他也不再害怕了。",
+        "es": "En clase, cuando la profesora lo nombra para responder, ya no tiene miedo."
+      },
+      {
+        "zh": "他还参加了一个学习小组，大家每个星期一起讨论语法的重点。",
+        "es": "También se unió a un grupo de estudio en el que cada semana discuten los puntos clave de gramática."
+      },
+      {
+        "zh": "有一次，讨论到“了”的用法，他怎么也解释不清楚。",
+        "es": "Una vez, hablando del uso de 了, por mucho que lo intentó no logró explicarlo con claridad."
+      },
+      {
+        "zh": "一个中国同学举例说明，他才真正明白了。",
+        "es": "Un compañero chino lo explicó con ejemplos y solo entonces lo entendió de verdad."
+      },
+      {
+        "zh": "写完作文以后，他总是把文章认真地改一遍，看看有没有错误。",
+        "es": "Después de escribir una redacción, siempre la corrige con cuidado para ver si tiene errores."
+      },
+      {
+        "zh": "慢慢地，他读文章越来越快，听力也有了很大的进步。",
+        "es": "Poco a poco lee cada vez más rápido y también ha mejorado mucho su comprensión auditiva."
+      },
+      {
+        "zh": "期末考试的时候，他基本上都能正确地回答，最后得了九十二分。",
+        "es": "En el examen final respondió correctamente casi todo y sacó noventa y dos puntos."
+      },
+      {
+        "zh": "王教授说：“学语言没有什么特别的办法，最重要的是一天也不放弃。”",
+        "es": "La profesora Wang dijo: «Para aprender un idioma no hay trucos; lo más importante es no rendirse ni un solo día»."
+      },
+      {
+        "zh": "卡洛斯说，他下个学期还要继续学习，希望能把普通话说得像中国人一样流利。",
+        "es": "Carlos dice que el próximo semestre seguirá estudiando y espera hablar mandarín con la fluidez de un chino."
+      }
+    ],
+    "vocab": [
+      "口语",
+      "阅读",
+      "作文",
+      "合格",
+      "基础",
+      "词语",
+      "积累",
+      "自习",
+      "预习",
+      "课堂",
+      "点名",
+      "讨论",
+      "语法",
+      "解释",
+      "流利"
+    ],
+    "grammar": [
+      "g4-033",
+      "g4-031",
+      "g4-037",
+      "g4-085",
+      "g4-057"
+    ],
+    "questions": [
+      {
+        "type": "choice",
+        "q": "王教授认为卡洛斯的问题主要在哪儿？",
+        "options": [
+          "学习方法",
+          "能力",
+          "口语",
+          "听力"
+        ],
+        "answer": 0,
+        "explanation": "问题不在能力，而在方法。"
+      },
+      {
+        "type": "truefalse",
+        "q": "卡洛斯参加了一个学习小组。",
+        "answer": true,
+        "explanation": "他还参加了一个学习小组。"
+      },
+      {
+        "type": "ordering",
+        "q": "Ordena los acontecimientos",
+        "items": [
+          "卡洛斯的笔试没有合格。",
+          "他去找王教授。",
+          "他开始每天去图书馆自习。",
+          "期末考试他得了九十二分。"
+        ],
+        "explanation": "Suspende, pide consejo, cambia de hábitos y finalmente aprueba con nota alta."
+      },
+      {
+        "type": "blank",
+        "q": "有一次，讨论到“了”的用法，他怎么也＿＿不清楚。",
+        "answer": "解释",
+        "accept": [],
+        "explanation": "怎么也 + 不/没 + verbo: por mucho que lo intente, no consigue…"
+      },
+      {
+        "type": "short",
+        "q": "王教授建议卡洛斯怎么积累词语的用法？",
+        "keywords": [
+          "读",
+          "文章"
+        ],
+        "sample": "她建议他多读文章，从中积累用法。",
+        "explanation": "既然你已经认识这么多字，就应该多读文章，从中积累用法。"
+      }
+    ]
+  },
+  {
+    "id": "s4-u13",
+    "level": "4",
+    "unit": 13,
+    "titleZh": "张阳的高考",
+    "titleEs": "El examen de acceso de Zhang Yang",
+    "summaryEs": "Zhang Yang vive bajo una enorme presión antes del gaokao; con la ayuda de su madre aprende a manejarla, entra en la universidad y descubre lo que quiere hacer en la vida.",
+    "sentences": [
+      {
+        "zh": "对于很多中国家庭来说，高考是孩子人生中最重要的一次考试。",
+        "es": "Para muchas familias chinas, el gaokao es el examen más importante en la vida de sus hijos."
+      },
+      {
+        "zh": "张阳今年高三，每天早上六点就到学校，晚上十点多才回家。",
+        "es": "Zhang Yang está en el último curso de secundaria; llega al instituto a las seis de la mañana y no vuelve a casa hasta pasadas las diez de la noche."
+      },
+      {
+        "zh": "学校对学生的要求非常严格，连周末都要上课，寒假更是只放了七天。",
+        "es": "El instituto es muy exigente: hay clase incluso los fines de semana, y las vacaciones de invierno duraron apenas siete días."
+      },
+      {
+        "zh": "他的父母也特别重视教育，不允许他晚上玩手机。",
+        "es": "Sus padres también dan mucha importancia a la educación y no le permiten usar el móvil por la noche."
+      },
+      {
+        "zh": "有一次，他上课时看手机，老师批评他不重视学习。",
+        "es": "Una vez miró el móvil en clase y el profesor le reprendió por no tomarse en serio los estudios."
+      },
+      {
+        "zh": "那段时间，他的压力很大，常常一个人在操场上跑步。",
+        "es": "En aquella época sentía mucha presión y a menudo corría solo en el patio."
+      },
+      {
+        "zh": "一天晚上，他跟妈妈说：“我真的不想考了。”",
+        "es": "Una noche le dijo a su madre: «De verdad, no quiero presentarme al examen»."
+      },
+      {
+        "zh": "妈妈笑着说：“考也得考，不考也得考，但是我们可以换一种方法来减轻压力。”",
+        "es": "Su madre le respondió sonriendo: «Quieras o no, tendrás que hacerlo; pero podemos buscar otra manera de aliviar la presión»."
+      },
+      {
+        "zh": "从那以后，妈妈每个周末都带他去公园走走，也不再拿他的分数跟别人比较了。",
+        "es": "Desde entonces, cada fin de semana su madre lo llevaba a pasear al parque y dejó de comparar sus notas con las de otros."
+      },
+      {
+        "zh": "张阳慢慢适应了紧张的生活，期中考试的成绩也提高了不少。",
+        "es": "Zhang Yang se fue adaptando a ese ritmo tan intenso, y sus notas del examen de mitad de curso mejoraron bastante."
+      },
+      {
+        "zh": "在家长会上，老师还表扬他进步很快。",
+        "es": "En la reunión de padres, el profesor incluso lo elogió por progresar tan rápido."
+      },
+      {
+        "zh": "报名的时候，他报考了北京一所大学的教育学院。",
+        "es": "Al inscribirse, solicitó plaza en la facultad de Educación de una universidad de Pekín."
+      },
+      {
+        "zh": "六月，他和几百万考生一起走进了考场。",
+        "es": "En junio entró en la sala de examen junto con millones de aspirantes."
+      },
+      {
+        "zh": "最后，他通过了高考，九月顺利入学。",
+        "es": "Finalmente aprobó el gaokao y en septiembre empezó la universidad sin contratiempos."
+      },
+      {
+        "zh": "大学的学费不低，可是因为他第一个学期表现优秀，还拿到了奖学金。",
+        "es": "La matrícula universitaria no es barata, pero como su rendimiento el primer semestre fue excelente, consiguió una beca."
+      },
+      {
+        "zh": "在学院的一次师生活动中，院长与新生聊天，问他将来打算做什么。",
+        "es": "En una actividad de profesores y alumnos de la facultad, el decano charló con los nuevos estudiantes y le preguntó qué pensaba hacer en el futuro."
+      },
+      {
+        "zh": "张阳说，他希望本科毕业以后继续读研究生，然后当一名老师。",
+        "es": "Zhang Yang dijo que, al terminar la carrera, quería hacer un posgrado y después ser profesor."
+      },
+      {
+        "zh": "“我想让以后的学生知道，学习不只是为了考试。”",
+        "es": "«Quiero que mis futuros alumnos sepan que estudiar no sirve solo para aprobar exámenes»."
+      }
+    ],
+    "vocab": [
+      "高考",
+      "严格",
+      "重视",
+      "允许",
+      "批评",
+      "压力",
+      "减轻",
+      "适应",
+      "表扬",
+      "报考",
+      "考生",
+      "通过",
+      "奖学金",
+      "院长",
+      "研究生"
+    ],
+    "grammar": [
+      "g4-017",
+      "g4-059",
+      "g4-074",
+      "g4-042"
+    ],
+    "questions": [
+      {
+        "type": "choice",
+        "q": "压力大的时候，张阳常常做什么？",
+        "options": [
+          "在操场上跑步",
+          "晚上玩手机",
+          "去食堂吃东西",
+          "在家睡觉"
+        ],
+        "answer": 0,
+        "explanation": "他的压力很大，常常一个人在操场上跑步。"
+      },
+      {
+        "type": "truefalse",
+        "q": "妈妈同意张阳不参加高考。",
+        "answer": false,
+        "explanation": "妈妈说：考也得考，不考也得考。"
+      },
+      {
+        "type": "ordering",
+        "q": "Ordena los acontecimientos",
+        "items": [
+          "老师批评张阳不重视学习。",
+          "妈妈开始每个周末带他去公园。",
+          "张阳通过了高考。",
+          "张阳拿到了奖学金。"
+        ],
+        "explanation": "Reprimenda, cambio de hábitos con su madre, aprobado del gaokao y beca en la universidad."
+      },
+      {
+        "type": "blank",
+        "q": "学校对学生的要求非常严格，＿＿周末都要上课。",
+        "answer": "连",
+        "accept": [],
+        "explanation": "连……都……: incluso…; aquí refuerza lo exigente que es el instituto."
+      },
+      {
+        "type": "short",
+        "q": "张阳本科毕业以后有什么打算？",
+        "keywords": [
+          "研究生",
+          "老师"
+        ],
+        "sample": "他希望继续读研究生，然后当一名老师。",
+        "explanation": "他希望本科毕业以后继续读研究生，然后当一名老师。"
+      }
+    ]
+  },
+  {
+    "id": "s4-u14",
+    "level": "4",
+    "unit": 14,
+    "titleZh": "第一次当负责人",
+    "titleEs": "La primera vez como responsable",
+    "summaryEs": "Xiao Chen, recién llegado a la empresa, debe organizar una presentación importante; entre averías, horas extra y cambios de fecha, aprende que la actitud es la clave.",
+    "sentences": [
+      {
+        "zh": "星期一早上，经理刚到办公室，就通知大家十点开会。",
+        "es": "El lunes por la mañana, nada más llegar a la oficina, la directora avisó a todos de que habría reunión a las diez."
+      },
+      {
+        "zh": "会上，经理说，公司年底将举办一次新手机的介绍会，这项任务由小陈负责。",
+        "es": "En la reunión anunció que a final de año la empresa celebraría la presentación de un nuevo móvil y que Xiao Chen se encargaría de ello."
+      },
+      {
+        "zh": "小陈来公司才半年，听说自己要当负责人，又高兴又紧张。",
+        "es": "Xiao Chen solo llevaba medio año en la empresa y, al saber que sería el responsable, se sintió contento y nervioso a la vez."
+      },
+      {
+        "zh": "经理对他说：“首先，你要在三天以内做好一份时间表；其次，要多跟各个部门商量。”",
+        "es": "La directora le dijo: «Primero, en un plazo de tres días tienes que preparar un calendario; segundo, debes consultar mucho con los distintos departamentos»."
+      },
+      {
+        "zh": "“要是遇到困难，就马上告诉我，否则问题会越来越多。”",
+        "es": "«Si te encuentras con dificultades, dímelo enseguida; de lo contrario, los problemas irán a más»."
+      },
+      {
+        "zh": "接着，小陈开始整理资料，准备各种文件。",
+        "es": "A continuación, Xiao Chen empezó a ordenar la información y preparar todo tipo de documentos."
+      },
+      {
+        "zh": "星期三下午，他要打印一份很长的计划，打印机却突然坏了。",
+        "es": "El miércoles por la tarde tenía que imprimir un plan muy largo, pero la impresora se estropeó de repente."
+      },
+      {
+        "zh": "楼下复印的地方人很多，他只好排队等了一个小时。",
+        "es": "En la copistería de abajo había mucha gente y no tuvo más remedio que esperar en la cola una hora."
+      },
+      {
+        "zh": "那个星期，他几乎每天都加班到很晚。",
+        "es": "Esa semana se quedó haciendo horas extra hasta tarde casi todos los días."
+      },
+      {
+        "zh": "同事老王看他太辛苦，就对他说：“事情是做不完的，能做一点是一点，别把身体累坏了。”",
+        "es": "Su compañero Lao Wang, al verlo tan agotado, le dijo: «El trabajo nunca se acaba; lo que puedas hacer, eso que llevas ganado, pero no te destroces la salud»."
+      },
+      {
+        "zh": "老王还给他提了几个建议，指出时间表里有两个地方安排得不太好。",
+        "es": "Lao Wang también le hizo varias sugerencias y le señaló dos puntos del calendario que no estaban bien organizados."
+      },
+      {
+        "zh": "小陈接受了他的意见，把整个计划又改了一遍。",
+        "es": "Xiao Chen aceptó su opinión y volvió a revisar todo el plan."
+      },
+      {
+        "zh": "可是到了十一月份，合作的公司突然提出要把介绍会推迟一个星期。",
+        "es": "Pero en noviembre la empresa colaboradora pidió de repente aplazar la presentación una semana."
+      },
+      {
+        "zh": "小陈没有着急，他提前通知了所有的人，又重新定了时间。",
+        "es": "Xiao Chen no perdió los nervios: avisó a todo el mundo con antelación y fijó una nueva fecha."
+      },
+      {
+        "zh": "介绍会那天，一切都很顺利，经理对他的表现非常满意。",
+        "es": "El día de la presentación todo salió bien y la directora quedó muy satisfecha con su trabajo."
+      },
+      {
+        "zh": "年底总结的时候，经理说：“工作能力当然重要，但是关键还是态度。”",
+        "es": "En el balance de fin de año, la directora dijo: «La capacidad profesional es importante, claro, pero la clave es la actitud»."
+      },
+      {
+        "zh": "“小陈积极负责，遇到问题不怕麻烦，这样的年轻人我们一定支持。”",
+        "es": "«Xiao Chen es proactivo y responsable, no le asustan los problemas; a jóvenes así los apoyaremos sin duda»."
+      },
+      {
+        "zh": "小陈心里明白，这次成功不只是他一个人的，因为每个同事都给他提供了帮助。",
+        "es": "Xiao Chen sabe que este éxito no es solo suyo, porque todos sus compañeros le ayudaron."
+      }
+    ],
+    "vocab": [
+      "通知",
+      "任务",
+      "负责",
+      "负责人",
+      "时间表",
+      "商量",
+      "整理",
+      "文件",
+      "打印机",
+      "加班",
+      "建议",
+      "推迟",
+      "提前",
+      "态度",
+      "总结"
+    ],
+    "grammar": [
+      "g4-015",
+      "g4-068",
+      "g4-082",
+      "g4-039"
+    ],
+    "questions": [
+      {
+        "type": "choice",
+        "q": "介绍会由谁负责？",
+        "options": [
+          "小陈",
+          "经理",
+          "老王",
+          "合作的公司"
+        ],
+        "answer": 0,
+        "explanation": "这项任务由小陈负责。"
+      },
+      {
+        "type": "truefalse",
+        "q": "打印机坏了以后，小陈就不打印了。",
+        "answer": false,
+        "explanation": "Fue a la copistería de abajo y esperó una hora: 他只好排队等了一个小时。"
+      },
+      {
+        "type": "ordering",
+        "q": "Ordena los acontecimientos",
+        "items": [
+          "经理通知大家开会。",
+          "小陈开始整理资料。",
+          "打印机突然坏了。",
+          "介绍会推迟了一个星期。",
+          "经理在年底总结时表扬了小陈。"
+        ],
+        "explanation": "Reunión, preparación, avería, aplazamiento y balance final."
+      },
+      {
+        "type": "blank",
+        "q": "事情是做不完的，能做一点是＿＿，别把身体累坏了。",
+        "answer": "一点",
+        "accept": [],
+        "explanation": "Verbo + 一X是一X: aprovechar lo que se pueda, por poco que sea."
+      },
+      {
+        "type": "short",
+        "q": "经理认为工作中最关键的是什么？",
+        "keywords": [
+          "态度"
+        ],
+        "sample": "她认为最关键的是态度。",
+        "explanation": "工作能力当然重要，但是关键还是态度。"
+      }
+    ]
+  },
+  {
+    "id": "s4-u15",
+    "level": "4",
+    "unit": 15,
+    "titleZh": "从工人到负责人",
+    "titleEs": "De obrero a jefe de departamento",
+    "summaryEs": "Wang Hai llega del campo a la ciudad para trabajar en una fábrica de bicicletas; gracias a su esfuerzo y a un viejo obrero que lo toma como alumno, termina dirigiendo el departamento técnico.",
+    "sentences": [
+      {
+        "zh": "王海二十岁那年从农村来到城市打工，在一家自行车厂当工人。",
+        "es": "A los veinte años, Wang Hai dejó el campo y se fue a la ciudad a trabajar como obrero en una fábrica de bicicletas."
+      },
+      {
+        "zh": "工厂的工作很累，工资也不高，可是他做事非常认真。",
+        "es": "El trabajo en la fábrica era duro y el sueldo bajo, pero él lo hacía todo con mucho cuidado."
+      },
+      {
+        "zh": "厂里有一位技术特别好的老工人姓李，他看王海又聪明又能吃苦，就收他做了自己的学生。",
+        "es": "En la fábrica había un viejo obrero apellidado Li, con una técnica excelente; al ver que Wang Hai era listo y trabajador, lo tomó como alumno."
+      },
+      {
+        "zh": "每天下班以后，王海都留下来跟老李学习修车。",
+        "es": "Cada día, después del trabajo, Wang Hai se quedaba a aprender a reparar bicicletas con el viejo Li."
+      },
+      {
+        "zh": "他说：“累是累，可是能学到真正的技术，我觉得很值得。”",
+        "es": "Decía: «Cansado sí que estoy, pero aprendo un oficio de verdad y creo que vale la pena»."
+      },
+      {
+        "zh": "三年以后，他的技术已经达到了厂里的最高标准。",
+        "es": "Tres años después, su técnica ya alcanzaba el nivel más alto de la fábrica."
+      },
+      {
+        "zh": "那一年，工厂要招聘一名技术部门的负责人，条件是要有五年以上的工作经验。",
+        "es": "Ese año, la fábrica buscaba un responsable para el departamento técnico; el requisito era tener más de cinco años de experiencia."
+      },
+      {
+        "zh": "王海只工作了三年，不符合规定，可是他还是决定去应聘。",
+        "es": "Wang Hai solo llevaba tres años trabajando y no cumplía el requisito, pero aun así decidió presentarse."
+      },
+      {
+        "zh": "朋友对他说：“即使你去面试，也不一定能成功。”",
+        "es": "Un amigo le dijo: «Aunque vayas a la entrevista, no es seguro que lo consigas»."
+      },
+      {
+        "zh": "王海却说：“失败了也没关系，至少我能获得一次经验。”",
+        "es": "Pero Wang Hai respondió: «Si fracaso, no pasa nada; al menos ganaré experiencia»."
+      },
+      {
+        "zh": "面试的时候，他没有说很多好听的话，而是按照经理的要求，很快把一辆坏车修好了。",
+        "es": "En la entrevista no se dedicó a decir cosas bonitas; siguiendo las indicaciones del director, reparó rápidamente una bicicleta averiada."
+      },
+      {
+        "zh": "经理说，作为技术人员，最重要的是能力，而不是工作了多少年。",
+        "es": "El director dijo que, para un técnico, lo más importante es la capacidad y no los años trabajados."
+      },
+      {
+        "zh": "最终，工厂选他为技术部门的负责人。",
+        "es": "Al final, la fábrica lo eligió como responsable del departamento técnico."
+      },
+      {
+        "zh": "正式上班以后，他的收入提高了不少，年底还拿到了一笔奖金。",
+        "es": "Cuando empezó oficialmente en el puesto, sus ingresos subieron bastante y a final de año recibió además una prima."
+      },
+      {
+        "zh": "王海今后的目标是开一家自己的修车店。",
+        "es": "El objetivo de Wang Hai a partir de ahora es abrir su propio taller de reparación."
+      },
+      {
+        "zh": "他说：“我出来打工的目的不只是赚钱，更是为了让自己不断进步。”",
+        "es": "Dice: «No vine a trabajar solo para ganar dinero, sino sobre todo para seguir mejorando»."
+      },
+      {
+        "zh": "“将来，我想让更多从农村来的年轻人加入我的店，让他们也有一份好职业。”",
+        "es": "«En el futuro quiero que más jóvenes del campo se unan a mi taller y tengan también una buena profesión»."
+      },
+      {
+        "zh": "想起这些年的经历，王海觉得，只要考虑清楚自己想要什么，每个人都能成为更好的自己。",
+        "es": "Recordando su trayectoria, Wang Hai piensa que, si uno tiene claro lo que quiere, cualquiera puede llegar a ser una versión mejor de sí mismo."
+      }
+    ],
+    "vocab": [
+      "打工",
+      "工厂",
+      "工人",
+      "工资",
+      "标准",
+      "招聘",
+      "部门",
+      "经验",
+      "符合",
+      "应聘",
+      "面试",
+      "按照",
+      "作为",
+      "奖金",
+      "目标"
+    ],
+    "grammar": [
+      "g4-018",
+      "g4-060",
+      "g4-088",
+      "g4-041"
+    ],
+    "questions": [
+      {
+        "type": "choice",
+        "q": "工厂招聘负责人的条件是什么？",
+        "options": [
+          "有五年以上的工作经验",
+          "本科毕业",
+          "会说外语",
+          "年龄在三十岁以下"
+        ],
+        "answer": 0,
+        "explanation": "条件是要有五年以上的工作经验。"
+      },
+      {
+        "type": "truefalse",
+        "q": "面试的时候，王海说了很多好听的话。",
+        "answer": false,
+        "explanation": "他没有说很多好听的话，而是……把一辆坏车修好了。"
+      },
+      {
+        "type": "ordering",
+        "q": "Ordena los acontecimientos",
+        "items": [
+          "王海来到城市打工。",
+          "老李收他做学生。",
+          "王海去应聘技术部门的负责人。",
+          "王海拿到了年底的奖金。"
+        ],
+        "explanation": "Llega a la ciudad, aprende con Li, se presenta al puesto y recibe la prima."
+      },
+      {
+        "type": "blank",
+        "q": "最终，工厂选他＿＿技术部门的负责人。",
+        "answer": "为",
+        "accept": [
+          "做",
+          "当"
+        ],
+        "explanation": "选 + persona + 为 + cargo: elegir a alguien como…"
+      },
+      {
+        "type": "short",
+        "q": "王海今后的目标是什么？",
+        "keywords": [
+          "修车店"
+        ],
+        "sample": "他想开一家自己的修车店。",
+        "explanation": "王海今后的目标是开一家自己的修车店。"
+      }
+    ]
+  },
+  {
+    "id": "s4-u16",
+    "level": "4",
+    "unit": 16,
+    "titleZh": "家乡的冬天",
+    "titleEs": "Los inviernos de mi tierra",
+    "summaryEs": "Un narrador del nordeste de China observa cómo cambian el clima y su entorno, y cuenta cómo un grupo de jóvenes logró recuperar un bosque y un río contaminados.",
+    "sentences": [
+      {
+        "zh": "我的家乡在中国东北，那里的冬天以前非常寒冷。",
+        "es": "Mi tierra está en el nordeste de China, donde antes los inviernos eran muy fríos."
+      },
+      {
+        "zh": "小时候，一月的气温常常低于零下三十摄氏度，江上的冰有一米多深。",
+        "es": "Cuando era pequeño, en enero la temperatura bajaba a menudo de treinta grados bajo cero y el hielo del río tenía más de un metro de grosor."
+      },
+      {
+        "zh": "可是这些年，由于全球气候变化，冬天越来越暖和了。",
+        "es": "Pero en estos años, debido al cambio climático global, los inviernos son cada vez más templados."
+      },
+      {
+        "zh": "去年冬天，最低温度只有零下十五度，很多老人都说从来没见过。",
+        "es": "El invierno pasado la temperatura mínima fue de solo quince bajo cero; muchos mayores dicen que nunca habían visto algo así."
+      },
+      {
+        "zh": "夏天却常常出现高温，有几天的气温甚至高于三十八度。",
+        "es": "En cambio, en verano hay a menudo olas de calor, y algunos días se superan incluso los treinta y ocho grados."
+      },
+      {
+        "zh": "科学家认为，由于人们大量使用汽车和塑料，地球的温度一年比一年高，因此奇怪的天气也越来越多。",
+        "es": "Los científicos creen que, debido al uso masivo de coches y plásticos, la temperatura de la Tierra sube cada año y por eso hay cada vez más fenómenos meteorológicos extraños."
+      },
+      {
+        "zh": "我家附近原来有一片很大的树林，春天开花，秋天落叶，景色非常美。",
+        "es": "Cerca de mi casa había un gran bosque: florecía en primavera, se le caían las hojas en otoño y el paisaje era precioso."
+      },
+      {
+        "zh": "后来，有人在树林旁边开了一家工厂，江水被污染了，鱼也少了很多。",
+        "es": "Más tarde alguien abrió una fábrica junto al bosque; el río se contaminó y los peces disminuyeron mucho."
+      },
+      {
+        "zh": "很多年轻人为了保护这片树林而行动起来。",
+        "es": "Muchos jóvenes se pusieron manos a la obra para proteger aquel bosque."
+      },
+      {
+        "zh": "他们一方面给有关部门写信，要求工厂停止污染；另一方面每个周末都去江边收垃圾，种树。",
+        "es": "Por un lado escribieron a los organismos competentes exigiendo que la fábrica dejara de contaminar; por otro, cada fin de semana iban a la orilla del río a recoger basura y plantar árboles."
+      },
+      {
+        "zh": "有一次，他们一天就收了二十多桶塑料垃圾。",
+        "es": "Una vez recogieron en un solo día más de veinte cubos de basura plástica."
+      },
+      {
+        "zh": "现在，江水比以前干净多了，空气也好了，晚上还能看到满天的星星。",
+        "es": "Ahora el río está mucho más limpio que antes, el aire también ha mejorado y por la noche se ve el cielo lleno de estrellas."
+      },
+      {
+        "zh": "保护环境不只是一些人的事，而是每个人的责任。",
+        "es": "Proteger el medio ambiente no es cosa de unos pocos, sino responsabilidad de todos."
+      },
+      {
+        "zh": "我们可以从小事做起：节约用水，不浪费食物，不乱扔垃圾。",
+        "es": "Podemos empezar por las cosas pequeñas: ahorrar agua, no desperdiciar comida y no tirar basura en cualquier sitio."
+      },
+      {
+        "zh": "夏天的时候，空调温度不要开得太低，这样能减少很多浪费。",
+        "es": "En verano no hay que poner el aire acondicionado demasiado frío; así se reduce mucho el derroche."
+      },
+      {
+        "zh": "森林里的老虎和熊需要我们保护，我们自己也需要一个干净的地球。",
+        "es": "Los tigres y los osos del bosque necesitan nuestra protección, y nosotros también necesitamos una Tierra limpia."
+      },
+      {
+        "zh": "只要每个人都做一点，大自然就会变得更美好。",
+        "es": "Si cada uno aporta un poco, la naturaleza será más hermosa."
+      }
+    ],
+    "vocab": [
+      "寒冷",
+      "气温",
+      "低于",
+      "摄氏度",
+      "全球",
+      "气候",
+      "暖和",
+      "高温",
+      "高于",
+      "大量",
+      "塑料",
+      "污染",
+      "保护",
+      "垃圾",
+      "节约"
+    ],
+    "grammar": [
+      "g4-016",
+      "g4-086",
+      "g4-038",
+      "g4-067"
+    ],
+    "questions": [
+      {
+        "type": "choice",
+        "q": "作者的家乡在哪儿？",
+        "options": [
+          "中国东北",
+          "中国南部",
+          "海边的城市",
+          "国外"
+        ],
+        "answer": 0,
+        "explanation": "我的家乡在中国东北。"
+      },
+      {
+        "type": "truefalse",
+        "q": "去年冬天的最低温度是零下三十摄氏度。",
+        "answer": false,
+        "explanation": "去年冬天，最低温度只有零下十五度。"
+      },
+      {
+        "type": "ordering",
+        "q": "Ordena los acontecimientos",
+        "items": [
+          "树林旁边开了一家工厂。",
+          "江水被污染了。",
+          "年轻人开始保护树林。",
+          "江水比以前干净多了。"
+        ],
+        "explanation": "La fábrica contamina el río, los jóvenes reaccionan y el río se recupera."
+      },
+      {
+        "type": "blank",
+        "q": "很多年轻人为了保护这片树林＿＿行动起来。",
+        "answer": "而",
+        "accept": [],
+        "explanation": "为了……而……: hacer algo con un propósito; 而 une el fin con la acción."
+      },
+      {
+        "type": "short",
+        "q": "年轻人是怎么保护树林的？",
+        "keywords": [
+          "写信",
+          "垃圾"
+        ],
+        "sample": "他们一方面给有关部门写信，另一方面每个周末去江边收垃圾、种树。",
+        "explanation": "他们一方面给有关部门写信……另一方面每个周末都去江边收垃圾，种树。"
+      }
+    ]
+  },
+  {
+    "id": "s4-u17",
+    "level": "4",
+    "unit": 17,
+    "titleZh": "奶奶的新手机",
+    "titleEs": "El móvil nuevo de la abuela",
+    "summaryEs": "Una abuela de setenta y dos años aprende a usar el smartphone, descubre internet y consigue evitar un mensaje fraudulento gracias a su prudencia.",
+    "sentences": [
+      {
+        "zh": "我奶奶今年七十二岁，以前她的手机只能用来打电话。",
+        "es": "Mi abuela tiene setenta y dos años; antes su móvil solo servía para llamar."
+      },
+      {
+        "zh": "去年，我给她买了一部新手机，并教她怎么使用。",
+        "es": "El año pasado le compré un móvil nuevo y le enseñé a usarlo."
+      },
+      {
+        "zh": "一开始，她连密码都记不住，说明书看了好几遍也看不懂。",
+        "es": "Al principio ni siquiera recordaba la contraseña, y aunque leyó el manual varias veces no lo entendía."
+      },
+      {
+        "zh": "我告诉她：“学手机不是为了跟上年轻人，而是为了让生活更方便。”",
+        "es": "Le dije: «Aprender a usar el móvil no es para estar a la altura de los jóvenes, sino para que tu vida sea más cómoda»."
+      },
+      {
+        "zh": "慢慢地，她不仅学会了发送短信，还学会了用视频跟我聊天。",
+        "es": "Poco a poco no solo aprendió a enviar mensajes, sino también a hablar conmigo por videollamada."
+      },
+      {
+        "zh": "现在她去菜市场买菜，甚至会自己扫码付钱。",
+        "es": "Ahora, cuando va al mercado, incluso paga ella sola escaneando el código QR."
+      },
+      {
+        "zh": "她还喜欢在网上查找做菜的方法，看到好看的图片，就转发给家里人。",
+        "es": "También le gusta buscar recetas en internet y, cuando ve fotos bonitas, las reenvía a la familia."
+      },
+      {
+        "zh": "互联网的出现大大加快了获取信息的速度，对老人来说也是这样。",
+        "es": "Internet ha acelerado enormemente la obtención de información, y también para los mayores."
+      },
+      {
+        "zh": "可是网上的消息不一定都准确。",
+        "es": "Pero las noticias de internet no siempre son exactas."
+      },
+      {
+        "zh": "有一天，奶奶收到一条短信，说她的银行卡出了问题，要她马上进入一个网址，输入密码。",
+        "es": "Un día la abuela recibió un SMS que decía que su tarjeta bancaria tenía un problema y que debía entrar enseguida en una dirección web e introducir su contraseña."
+      },
+      {
+        "zh": "奶奶有点儿紧张，但是她没有马上回复，而是先打电话问我。",
+        "es": "La abuela se puso algo nerviosa, pero no respondió enseguida, sino que primero me llamó."
+      },
+      {
+        "zh": "我查看了那个网页，发现它跟银行的网站很像，其实是假的。",
+        "es": "Revisé aquella página y vi que se parecía mucho a la web del banco, pero en realidad era falsa."
+      },
+      {
+        "zh": "我告诉奶奶，银行是不会用短信让人发出密码的。",
+        "es": "Le expliqué que un banco nunca pide la contraseña por SMS."
+      },
+      {
+        "zh": "后来，奶奶把这件事告诉了网上认识的网友，让大家都注意。",
+        "es": "Más tarde, la abuela contó lo ocurrido a sus amigos de internet para que todos tuvieran cuidado."
+      },
+      {
+        "zh": "她说：“科技发展得这么快，我们老人不能怕，而要不断学习新知识。”",
+        "es": "Dijo: «La tecnología avanza tan deprisa que los mayores no podemos tener miedo, sino que debemos aprender sin parar»."
+      },
+      {
+        "zh": "现在，很多公司也推出了专门用于老人的手机，字大，声音也大，便于使用。",
+        "es": "Ahora muchas empresas han lanzado móviles pensados para personas mayores, con letras grandes y volumen alto, fáciles de usar."
+      },
+      {
+        "zh": "科学家还在研究，怎样能让技术更好地为老人服务。",
+        "es": "Los científicos siguen investigando cómo hacer que la tecnología sirva mejor a los mayores."
+      },
+      {
+        "zh": "我想，技术没有好坏，关键是我们是否能够正确地使用它。",
+        "es": "Creo que la tecnología no es buena ni mala; la clave está en si sabemos usarla correctamente."
+      }
+    ],
+    "vocab": [
+      "使用",
+      "密码",
+      "说明书",
+      "发送",
+      "短信",
+      "视频",
+      "扫码",
+      "查找",
+      "图片",
+      "转发",
+      "互联网",
+      "获取",
+      "信息",
+      "网址",
+      "回复"
+    ],
+    "grammar": [
+      "g4-019",
+      "g4-072",
+      "g4-071",
+      "g4-065"
+    ],
+    "questions": [
+      {
+        "type": "choice",
+        "q": "奶奶收到那条短信以后，先做了什么？",
+        "options": [
+          "打电话问作者",
+          "马上回复了短信",
+          "输入了密码",
+          "去了银行"
+        ],
+        "answer": 0,
+        "explanation": "她没有马上回复，而是先打电话问我。"
+      },
+      {
+        "type": "truefalse",
+        "q": "奶奶现在去买菜会自己扫码付钱。",
+        "answer": true,
+        "explanation": "现在她去菜市场买菜，甚至会自己扫码付钱。"
+      },
+      {
+        "type": "ordering",
+        "q": "Ordena los acontecimientos",
+        "items": [
+          "作者给奶奶买了一部新手机。",
+          "奶奶学会了用视频聊天。",
+          "奶奶收到了一条奇怪的短信。",
+          "奶奶把这件事告诉了网友。"
+        ],
+        "explanation": "Compra del móvil, aprendizaje, mensaje fraudulento y aviso a los demás."
+      },
+      {
+        "type": "blank",
+        "q": "慢慢地，她＿＿学会了发送短信，还学会了用视频跟我聊天。",
+        "answer": "不仅",
+        "accept": [
+          "不光"
+        ],
+        "explanation": "不仅/不光……，还……: no solo…, sino también…"
+      },
+      {
+        "type": "short",
+        "q": "作者认为使用技术的关键是什么？",
+        "keywords": [
+          "正确",
+          "使用"
+        ],
+        "sample": "关键是我们是否能够正确地使用技术。",
+        "explanation": "技术没有好坏，关键是我们是否能够正确地使用它。"
+      }
+    ]
+  },
+  {
+    "id": "s4-u18",
+    "level": "4",
+    "unit": 18,
+    "titleZh": "一个村子的变化",
+    "titleEs": "Cómo cambió un pueblo",
+    "summaryEs": "Una periodista visita un pueblo del sur que, gracias a una carretera nueva y a la venta por internet, ha multiplicado sus ingresos, aunque el cambio también trae problemas.",
+    "sentences": [
+      {
+        "zh": "去年年底，杂志记者刘方去南方的一个小村子做调查。",
+        "es": "A finales del año pasado, la periodista de revista Liu Fang fue a investigar a un pequeño pueblo del sur."
+      },
+      {
+        "zh": "十年前，这里的经济很不好，许多年轻人不得不离开农村，去城里打工。",
+        "es": "Hace diez años la economía local iba muy mal y muchos jóvenes tuvieron que dejar el campo para trabajar en la ciudad."
+      },
+      {
+        "zh": "原因很简单：村里没有公路，水果种得再好也卖不出去。",
+        "es": "La razón era sencilla: el pueblo no tenía carretera, y por buena que fuera la fruta no había forma de venderla."
+      },
+      {
+        "zh": "后来，村子附近修了一条公路，河上也建了一座新桥。",
+        "es": "Después se construyó una carretera cerca del pueblo y también un puente nuevo sobre el río."
+      },
+      {
+        "zh": "加上网上购物越来越流行，大家开始在网上卖水果。",
+        "es": "Además, como las compras por internet estaban cada vez más de moda, la gente empezó a vender fruta en línea."
+      },
+      {
+        "zh": "拿王大姐来说，她以前一年只能赚一万块钱，去年赚了五万，是以前的五倍。",
+        "es": "Tomemos el caso de la señora Wang: antes ganaba solo diez mil yuanes al año; el año pasado ganó cincuenta mil, cinco veces más."
+      },
+      {
+        "zh": "调查发现，目前村里百分之六十的家庭都在做网上生意。",
+        "es": "La investigación reveló que actualmente el sesenta por ciento de las familias del pueblo tiene un negocio en internet."
+      },
+      {
+        "zh": "其中，年轻人的数量增加得最快，有一部分人甚至从城里回到了家乡。",
+        "es": "Entre ellos, el número de jóvenes es el que más ha crecido; algunos incluso han vuelto de la ciudad a su pueblo."
+      },
+      {
+        "zh": "实际上，这种情况在中国并不少见，在亚洲其他国家也很普遍。",
+        "es": "En realidad, esta situación no es rara en China y también es habitual en otros países de Asia."
+      },
+      {
+        "zh": "不过，也有少数人反对这种做法。",
+        "es": "Sin embargo, una minoría se opone a esta forma de hacer las cosas."
+      },
+      {
+        "zh": "他们的看法是，卖的人多了，市场竞争就会越来越大，价格可能会下降。",
+        "es": "En su opinión, si hay más vendedores la competencia en el mercado será cada vez mayor y los precios podrían bajar."
+      },
+      {
+        "zh": "另外，有的人只想快点儿赚钱，水果的质量不好，产生了不少问题。",
+        "es": "Además, hay quien solo quiere ganar dinero rápido y vende fruta de mala calidad, lo que ha generado bastantes problemas."
+      },
+      {
+        "zh": "刘方认为，这些问题不是不能解决的，关键是要有好的管理。",
+        "es": "Liu Fang cree que estos problemas no son irresolubles; la clave es una buena gestión."
+      },
+      {
+        "zh": "此外，村里还请了专家给大家上课，教他们怎么种出更好的水果。",
+        "es": "Además, el pueblo invitó a expertos a dar clases para enseñar a cultivar mejor fruta."
+      },
+      {
+        "zh": "去年，村里普通家庭的收入增长了百分之三十二点五，大约三分之一的家庭买了汽车。",
+        "es": "El año pasado los ingresos de una familia corriente del pueblo crecieron un 32,5 % y aproximadamente un tercio de las familias se compró un coche."
+      },
+      {
+        "zh": "刘方估计，今后几年这里的经济还会继续发展。",
+        "es": "Liu Fang calcula que en los próximos años la economía local seguirá desarrollándose."
+      },
+      {
+        "zh": "她在文章的最后写道：“没有一个地方是不能改变的，只要找对方法。”",
+        "es": "Al final de su artículo escribió: «No hay ningún lugar que no pueda cambiar, siempre que se encuentre el método adecuado»."
+      },
+      {
+        "zh": "相信许多读者看了这篇文章，都会对今天的农村有新的看法。",
+        "es": "Seguramente muchos lectores, tras leer el artículo, verán el campo de hoy con otros ojos."
+      }
+    ],
+    "vocab": [
+      "记者",
+      "调查",
+      "经济",
+      "不得不",
+      "农村",
+      "公路",
+      "流行",
+      "目前",
+      "其中",
+      "数量",
+      "实际上",
+      "普遍",
+      "少数",
+      "竞争",
+      "估计"
+    ],
+    "grammar": [
+      "g4-020",
+      "g4-093",
+      "g4-035",
+      "g4-064"
+    ],
+    "questions": [
+      {
+        "type": "choice",
+        "q": "王大姐去年赚的钱是以前的几倍？",
+        "options": [
+          "五倍",
+          "四倍",
+          "两倍",
+          "十倍"
+        ],
+        "answer": 0,
+        "explanation": "去年赚了五万，是以前的五倍。"
+      },
+      {
+        "type": "truefalse",
+        "q": "村里所有的人都支持在网上卖水果。",
+        "answer": false,
+        "explanation": "也有少数人反对这种做法。"
+      },
+      {
+        "type": "ordering",
+        "q": "Ordena los acontecimientos",
+        "items": [
+          "许多年轻人去城里打工。",
+          "村子附近修了一条公路。",
+          "大家开始在网上卖水果。",
+          "一部分年轻人回到了家乡。"
+        ],
+        "explanation": "Emigración, carretera, venta en línea y regreso de algunos jóvenes."
+      },
+      {
+        "type": "blank",
+        "q": "调查发现，目前村里＿＿的家庭都在做网上生意。",
+        "answer": "百分之六十",
+        "accept": [
+          "60%"
+        ],
+        "explanation": "Porcentajes: 百分之 + número (百分之六十 = 60 %)."
+      },
+      {
+        "type": "short",
+        "q": "少数人为什么反对在网上卖水果？",
+        "keywords": [
+          "竞争",
+          "价格"
+        ],
+        "sample": "他们认为卖的人多了，市场竞争会越来越大，价格可能会下降。",
+        "explanation": "卖的人多了，市场竞争就会越来越大，价格可能会下降。"
+      }
+    ]
+  },
+  {
+    "id": "s4-u19",
+    "level": "4",
+    "unit": 19,
+    "titleZh": "不放弃者之歌",
+    "titleEs": "La canción de quienes no se rinden",
+    "summaryEs": "El equipo femenino de voleibol de una universidad, que nunca había ganado nada, llega a la final del torneo de la ciudad con una nueva entrenadora y una capitana que también toca el piano.",
+    "sentences": [
+      {
+        "zh": "我们大学的女子排球队已经有十年的历史了，可是从来没有在大赛中获奖。",
+        "es": "El equipo femenino de voleibol de nuestra universidad tiene ya diez años de historia, pero nunca había ganado un premio en una gran competición."
+      },
+      {
+        "zh": "今年春天，学校请来了一位新教练，她以前是国家队的队员。",
+        "es": "Esta primavera la universidad contrató a una nueva entrenadora que había sido jugadora de la selección nacional."
+      },
+      {
+        "zh": "第一次见面，教练就对大家说：“无论对手多强，我们都要打出自己的水平。”",
+        "es": "En la primera reunión, la entrenadora les dijo: «Por fuerte que sea el rival, tenemos que jugar a nuestro nivel»."
+      },
+      {
+        "zh": "从那天起，队员们每天早上六点开始练球，并且周末也不休息。",
+        "es": "Desde ese día las jugadoras entrenan cada mañana a partir de las seis, y además no descansan ni los fines de semana."
+      },
+      {
+        "zh": "队长林晓每天练完球，还要去琴房弹一个小时钢琴。",
+        "es": "La capitana, Lin Xiao, después de entrenar va cada día a la sala de música a tocar el piano una hora."
+      },
+      {
+        "zh": "有人问她累不累，她笑着说：“就是再累，我也不想放弃其中任何一个。”",
+        "es": "Cuando le preguntan si no está cansada, responde riendo: «Aunque estuviera agotada, no querría renunciar a ninguna de las dos cosas»."
+      },
+      {
+        "zh": "十一月，全市大学生排球大赛在体育馆举办，一共有十六支球队参赛。",
+        "es": "En noviembre se celebró en el pabellón el torneo universitario de voleibol de la ciudad, con dieciséis equipos participantes."
+      },
+      {
+        "zh": "第一场比赛，她们输给了一支很强的队。",
+        "es": "En el primer partido perdieron contra un equipo muy fuerte."
+      },
+      {
+        "zh": "比赛结束以后，很多队员都哭了，教练却说：“输了不可怕，可怕的是失去信心。”",
+        "es": "Al terminar, muchas jugadoras lloraron, pero la entrenadora dijo: «Perder no es lo terrible; lo terrible es perder la confianza»."
+      },
+      {
+        "zh": "后面几场比赛，她们一场比一场打得好，最后打败了去年的第三名，进入了决赛。",
+        "es": "En los partidos siguientes jugaron cada vez mejor y al final vencieron al tercer clasificado del año anterior y llegaron a la final."
+      },
+      {
+        "zh": "决赛那天，体育馆里坐满了观众，其中有很多是学校的球迷，他们一直在为她们加油。",
+        "es": "El día de la final el pabellón estaba lleno de público, entre ellos muchos aficionados de la universidad que no dejaron de animarlas."
+      },
+      {
+        "zh": "在最关键的时候，她们还差一分，教练叫了暂停。",
+        "es": "En el momento decisivo les faltaba un punto y la entrenadora pidió tiempo muerto."
+      },
+      {
+        "zh": "暂停只有三十秒，教练用很简单的话告诉队员们下一个动作该怎么做。",
+        "es": "El tiempo muerto duraba solo treinta segundos, y la entrenadora explicó con palabras muy sencillas cuál debía ser la siguiente jugada."
+      },
+      {
+        "zh": "最后，她们连得三分，赢得了比赛，拿到了学校的第一个大奖。",
+        "es": "Al final anotaron tres puntos seguidos, ganaron el partido y consiguieron el primer gran premio de la universidad."
+      },
+      {
+        "zh": "学校的一位作家把这个故事写成了一篇文章，叫作《不放弃者之歌》。",
+        "es": "Un escritor de la universidad convirtió la historia en un artículo titulado «La canción de quienes no se rinden»."
+      },
+      {
+        "zh": "作者在文章中说，体育、音乐等活动都能让人学会坚持。",
+        "es": "En el artículo, el autor dice que el deporte, la música y otras actividades enseñan a perseverar."
+      },
+      {
+        "zh": "文章感动了很多读者，有一个剧院甚至打算把它演成话剧。",
+        "es": "El artículo emocionó a muchos lectores, y un teatro incluso piensa convertirlo en obra."
+      },
+      {
+        "zh": "林晓说：“比赛中的每一分、每一秒，都是我们最好的作品。”",
+        "es": "Lin Xiao dice: «Cada punto y cada segundo del partido son nuestra mejor obra»."
+      }
+    ],
+    "vocab": [
+      "排球",
+      "大赛",
+      "获奖",
+      "教练",
+      "队员",
+      "队长",
+      "钢琴",
+      "举办",
+      "参赛",
+      "打败",
+      "观众",
+      "球迷",
+      "加油",
+      "暂停",
+      "赢得"
+    ],
+    "grammar": [
+      "g4-021",
+      "g4-073",
+      "g4-084",
+      "g4-089"
+    ],
+    "questions": [
+      {
+        "type": "choice",
+        "q": "新教练以前是做什么的？",
+        "options": [
+          "国家队的队员",
+          "作家",
+          "钢琴老师",
+          "话剧演员"
+        ],
+        "answer": 0,
+        "explanation": "她以前是国家队的队员。"
+      },
+      {
+        "type": "truefalse",
+        "q": "第一场比赛，她们赢了。",
+        "answer": false,
+        "explanation": "第一场比赛，她们输给了一支很强的队。"
+      },
+      {
+        "type": "ordering",
+        "q": "Ordena los acontecimientos",
+        "items": [
+          "学校请来了一位新教练。",
+          "她们第一场比赛输了。",
+          "她们进入了决赛。",
+          "一位作家写了一篇关于她们的文章。"
+        ],
+        "explanation": "Llega la entrenadora, derrota inicial, final y artículo."
+      },
+      {
+        "type": "blank",
+        "q": "暂停只有三十＿＿，教练用很简单的话告诉队员们下一个动作该怎么做。",
+        "answer": "秒",
+        "accept": [],
+        "explanation": "秒 = segundo; el tiempo muerto dura treinta segundos."
+      },
+      {
+        "type": "short",
+        "q": "林晓每天练完球以后还做什么？",
+        "keywords": [
+          "钢琴"
+        ],
+        "sample": "她还要去琴房弹一个小时钢琴。",
+        "explanation": "队长林晓每天练完球，还要去琴房弹一个小时钢琴。"
+      }
+    ]
+  },
+  {
+    "id": "s4-u20",
+    "level": "4",
+    "unit": 20,
+    "titleZh": "在中国过春节",
+    "titleEs": "Año Nuevo chino en China",
+    "summaryEs": "Lucía, una estudiante española en Pekín, pasa la Fiesta de la Primavera en casa de su amiga Wang Li, en Shandong, y descubre costumbres, ópera de Pekín y la hospitalidad de una familia china.",
+    "sentences": [
+      {
+        "zh": "露西亚来自西班牙，是北京一所大学的国际学生。",
+        "es": "Lucía es de España y estudia como alumna internacional en una universidad de Pekín."
+      },
+      {
+        "zh": "今年春节，她的中国朋友王丽请她去自己的家乡过年。",
+        "es": "Este Año Nuevo chino, su amiga Wang Li la invitó a celebrarlo en su pueblo natal."
+      },
+      {
+        "zh": "王丽的家乡在山东省，在中国东部，是一个有着很长历史的地方。",
+        "es": "Wang Li es de la provincia de Shandong, en el este de China, una tierra con una historia muy larga."
+      },
+      {
+        "zh": "春节到来之前，各地的人都要回家跟家人在一起，火车站特别热闹。",
+        "es": "Antes de la llegada de la fiesta, gente de todas partes vuelve a casa para estar con la familia, y las estaciones de tren están animadísimas."
+      },
+      {
+        "zh": "王丽告诉她，中国北部和南部过春节的习惯有不少区别。",
+        "es": "Wang Li le contó que las costumbres de la fiesta difieren bastante entre el norte y el sur de China."
+      },
+      {
+        "zh": "比如，北方人过年一定要吃饺子，而很多南方人吃年糕。",
+        "es": "Por ejemplo, en el norte es obligatorio comer jiaozi, mientras que mucha gente del sur come pastel de arroz."
+      },
+      {
+        "zh": "大年三十晚上，全家人一边吃饭一边看电视，一起庆祝新年的到来。",
+        "es": "La víspera de Año Nuevo, toda la familia cena mientras ve la televisión y celebran juntos la llegada del nuevo año."
+      },
+      {
+        "zh": "王丽的奶奶给每个孩子都发了红包，露西亚也收到了一个。",
+        "es": "La abuela de Wang Li dio un sobre rojo a cada uno de los jóvenes, y Lucía también recibió uno."
+      },
+      {
+        "zh": "露西亚完全没想到自己也有，激动得不知道说什么好。",
+        "es": "Lucía no se lo esperaba en absoluto y se emocionó tanto que no sabía qué decir."
+      },
+      {
+        "zh": "奶奶笑着说：“你不说我也知道，你一定很想家吧。”",
+        "es": "La abuela le dijo sonriendo: «Aunque no lo digas, ya lo sé: seguro que echas mucho de menos tu casa»."
+      },
+      {
+        "zh": "露西亚在中国无亲无故，可是王丽一家人对她像对家人一样。",
+        "es": "Lucía no tiene familia ni conocidos en China, pero la familia de Wang Li la trató como a una más."
+      },
+      {
+        "zh": "第二天，王丽带她去看了京剧，还吃了很多当地的小吃。",
+        "es": "Al día siguiente, Wang Li la llevó a ver ópera de Pekín y probaron muchos aperitivos típicos de la zona."
+      },
+      {
+        "zh": "露西亚一句也听不懂，然而她还是被京剧深深地吸引了。",
+        "es": "Lucía no entendía ni una frase; sin embargo, la ópera de Pekín la cautivó profundamente."
+      },
+      {
+        "zh": "王丽说，京剧大约在十九世纪出现在首都北京，是中国最著名的艺术之一。",
+        "es": "Wang Li le explicó que la ópera de Pekín surgió hacia el siglo XIX en la capital y que es una de las artes más famosas de China."
+      },
+      {
+        "zh": "早上，她们在公园里看见王丽的爷爷正一心一意地练功夫。",
+        "es": "Por la mañana vieron en el parque al abuelo de Wang Li practicando kung-fu con total concentración."
+      },
+      {
+        "zh": "爷爷说，功夫跟中国的文字一样，有着几千年的历史。",
+        "es": "El abuelo dijo que el kung-fu, igual que la escritura china, tiene miles de años de historia."
+      },
+      {
+        "zh": "离开的时候，露西亚说：“世界各地的文化不完全相同，然而人与人之间的友好是相同的。”",
+        "es": "Al marcharse, Lucía dijo: «Las culturas del mundo no son iguales, pero la amabilidad entre las personas es la misma en todas partes»."
+      },
+      {
+        "zh": "她希望今后能为两国的交流做一点事，让中国和西班牙的友谊越来越深。",
+        "es": "Espera poder contribuir en el futuro al intercambio entre ambos países para que la amistad entre China y España sea cada vez más profunda."
+      }
+    ],
+    "vocab": [
+      "国际",
+      "家乡",
+      "省",
+      "东部",
+      "有着",
+      "到来",
+      "各地",
+      "热闹",
+      "区别",
+      "庆祝",
+      "红包",
+      "京剧",
+      "小吃",
+      "吸引",
+      "友谊"
+    ],
+    "grammar": [
+      "g4-024",
+      "g4-025",
+      "g4-077",
+      "g4-090"
+    ],
+    "questions": [
+      {
+        "type": "choice",
+        "q": "王丽的家乡在哪儿？",
+        "options": [
+          "山东省",
+          "北京",
+          "中国南部",
+          "西班牙"
+        ],
+        "answer": 0,
+        "explanation": "王丽的家乡在山东省，在中国东部。"
+      },
+      {
+        "type": "truefalse",
+        "q": "露西亚能听懂京剧。",
+        "answer": false,
+        "explanation": "露西亚一句也听不懂。"
+      },
+      {
+        "type": "ordering",
+        "q": "Ordena los acontecimientos",
+        "items": [
+          "王丽请露西亚去她的家乡过年。",
+          "奶奶给露西亚发了红包。",
+          "王丽带她去看京剧。",
+          "露西亚离开王丽的家乡。"
+        ],
+        "explanation": "Invitación, víspera de Año Nuevo con el sobre rojo, ópera al día siguiente y despedida."
+      },
+      {
+        "type": "blank",
+        "q": "露西亚在中国＿＿，可是王丽一家人对她像对家人一样。",
+        "answer": "无亲无故",
+        "accept": [],
+        "explanation": "无A无B: sin A ni B; 无亲无故 = sin familia ni conocidos."
+      },
+      {
+        "type": "short",
+        "q": "大年三十晚上，奶奶给了露西亚什么？",
+        "keywords": [
+          "红包"
+        ],
+        "sample": "奶奶给了她一个红包。",
+        "explanation": "王丽的奶奶给每个孩子都发了红包，露西亚也收到了一个。"
+      }
+    ]
+  }
+]

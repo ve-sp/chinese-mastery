@@ -1,0 +1,5104 @@
+[
+  {
+    "id": "g4-001",
+    "level": "4",
+    "official": "敢",
+    "title": "敢 — atreverse a hacer algo",
+    "structure": "Sujeto + 敢 / 不敢 + verbo",
+    "structurePinyin": "gǎn / bù gǎn + verbo",
+    "explanation": "敢 es un verbo modal (能愿动词) que significa «atreverse a», «tener el valor de». Igual que 能、会 o 可以, va delante del verbo principal y expresa la actitud del sujeto ante la acción: si tiene valor (o descaro) suficiente para hacerla. No describe capacidad física ni permiso, sino valentía o falta de miedo.\n\nLa negación es siempre 不敢: 我不敢一个人走夜路 («No me atrevo a caminar solo de noche»). Para el pasado no se usa 没敢 con mucha frecuencia, pero existe y es correcto cuando se narra que en una ocasión concreta alguien no se atrevió: 那天我没敢告诉他 («Aquel día no me atreví a decírselo»). La pregunta típica es 敢不敢 + verbo o 你敢 + verbo + 吗？\n\nMatices importantes: 1) 敢 puede llevar un adverbio de grado delante: 很敢说 («se atreve a decir lo que piensa»), 真敢 + verbo («¡qué valor/descaro tiene para…!»). 2) En tono de desafío o amenaza, 你敢！ significa «¡Ni se te ocurra!» o «¡A que no te atreves!». 3) 不敢当 es una fórmula cortés fija para rechazar un elogio («no lo merezco»). 4) Con verbos de opinión, 我不敢说 / 我不敢肯定 equivale a «no me atrevo a asegurarlo», es decir, una forma prudente de expresar duda.\n\nRegistro: neutro, se usa igual en el habla y en la escritura.",
+    "whenToUse": "Cuando quieras hablar de valentía, miedo o descaro para hacer algo: 敢 + verbo (se atreve), 不敢 + verbo (no se atreve), 没敢 + verbo (no se atrevió en una ocasión concreta).",
+    "formula": [
+      "Sujeto + 敢 + verbo (+ objeto)",
+      "Sujeto + 不敢 / 没敢 + verbo",
+      "Sujeto + 敢不敢 + verbo？",
+      "Sujeto + 很 / 真 + 敢 + verbo"
+    ],
+    "positive": [
+      {
+        "zh": "她敢一个人去国外旅游。",
+        "es": "Ella se atreve a viajar sola al extranjero."
+      },
+      {
+        "zh": "你真敢说，连经理的错误都指出来了。",
+        "es": "Sí que te atreves a hablar: hasta señalaste el error del gerente."
+      },
+      {
+        "zh": "只要你敢试，就有机会成功。",
+        "es": "Con tal de que te atrevas a intentarlo, tendrás la oportunidad de triunfar."
+      }
+    ],
+    "negative": [
+      {
+        "zh": "我不敢一个人在家看那个电影。",
+        "es": "No me atrevo a ver esa película solo en casa."
+      },
+      {
+        "zh": "他做错了事，没敢告诉父母。",
+        "es": "Hizo algo mal y no se atrevió a contárselo a sus padres."
+      },
+      {
+        "zh": "这件事我不敢肯定，你再问问别人吧。",
+        "es": "No me atrevo a asegurarlo; pregúntale a otra persona."
+      }
+    ],
+    "questions": [
+      {
+        "zh": "你敢不敢跟老师说实话？",
+        "es": "¿Te atreves a decirle la verdad al profesor?"
+      },
+      {
+        "zh": "这么高的地方，你敢跳下去吗？",
+        "es": "Desde un sitio tan alto, ¿te atreves a saltar?"
+      },
+      {
+        "zh": "谁敢第一个回答这个问题？",
+        "es": "¿Quién se atreve a responder primero esta pregunta?"
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "我敢不去游泳，因为水太冷。",
+        "right": "我不敢去游泳，因为水太冷。",
+        "why": "La negación va delante de 敢 (不敢 + verbo), no entre 敢 y el verbo. En español «no me atrevo a ir» niega el verbo «atreverse», igual que en chino."
+      },
+      {
+        "wrong": "我不敢游泳，因为我没学过。",
+        "right": "我不会游泳，因为我没学过。",
+        "why": "Si el problema es que no sabes hacerlo (habilidad aprendida), se usa 不会. 不敢 implica que sabrías hacerlo pero tienes miedo."
+      },
+      {
+        "wrong": "她很敢。",
+        "right": "她很敢说。／她胆子很大。",
+        "why": "敢 como verbo modal necesita un verbo detrás. Para decir «es valiente» sin verbo usa 胆子很大 o 勇敢."
+      }
+    ],
+    "compare": [
+      {
+        "with": "敢 vs 会 vs 能",
+        "difference": "会 = saber hacer (habilidad aprendida); 能 = poder (capacidad o condiciones); 敢 = atreverse (valor). 我会游泳，但是水太深，我不敢游。"
+      },
+      {
+        "with": "敢 vs 勇敢",
+        "difference": "勇敢 es un adjetivo («valiente») y puede ir solo: 他很勇敢。敢 es un verbo modal y necesita un verbo detrás: 他敢说。"
+      }
+    ],
+    "exercises": [
+      {
+        "type": "completion",
+        "prompt": "外面太黑了，我＿＿一个人出去。",
+        "answer": "不敢",
+        "accept": [
+          "没敢"
+        ],
+        "hint": "Negación de «atreverse».",
+        "explanation": "不敢 + verbo: no se atreve a salir por miedo a la oscuridad."
+      },
+      {
+        "type": "ordering",
+        "tokens": [
+          "你",
+          "敢",
+          "不",
+          "敢",
+          "告诉",
+          "他"
+        ],
+        "answer": "你敢不敢告诉他",
+        "explanation": "Pregunta afirmativo-negativa: 敢不敢 + verbo + objeto."
+      },
+      {
+        "type": "translation",
+        "prompt": "No se atrevió a preguntarle al profesor.",
+        "answer": "他没敢问老师。",
+        "accept": [
+          "他不敢问老师。",
+          "她没敢问老师。",
+          "她不敢问老师。"
+        ],
+        "explanation": "En una ocasión pasada concreta, 没敢 es lo más natural; 不敢 también se acepta."
+      },
+      {
+        "type": "correction",
+        "prompt": "我敢不说真话。",
+        "answer": "我不敢说真话。",
+        "explanation": "La negación va delante del modal: 不敢 + verbo."
+      },
+      {
+        "type": "choice",
+        "prompt": "我学过开车，可是路上车太多，我不＿＿开。",
+        "options": [
+          "敢",
+          "会",
+          "要",
+          "能够"
+        ],
+        "answer": "敢",
+        "explanation": "Sabe conducir (学过), así que el problema es el miedo: 不敢."
+      },
+      {
+        "type": "construction",
+        "prompt": "Construye una frase con 不敢 explicando por qué no te atreves a hacer algo.",
+        "keywords": [
+          "不敢",
+          "因为"
+        ],
+        "sample": "因为我怕狗，所以我不敢去他家。"
+      }
+    ]
+  },
+  {
+    "id": "g4-002",
+    "level": "4",
+    "official": "各、各位、各种、任何、此",
+    "title": "各、各位、各种、任何、此 — pronombres demostrativos",
+    "structure": "各 + (clasificador) + sustantivo ／ 各位 ／ 各种 + sustantivo ／ 任何 + sustantivo + 都 ／ 此 + sustantivo",
+    "structurePinyin": "gè ／ gèwèi ／ gèzhǒng ／ rènhé ／ cǐ",
+    "explanation": "Este punto reúne cinco pronombres demostrativos de registro algo más formal.\n\n1) 各 (gè) significa «cada uno de», «los distintos». Se coloca directamente delante de algunos sustantivos (各国 «todos los países», 各地 «distintos lugares», 各班 «cada clase») o delante de ciertos clasificadores (各个、各位、各种、各类). Subraya que se habla de cada miembro de un conjunto por separado; por eso suele ir con 都 o con verbos como 有: 各班都有自己的老师.\n\n2) 各位 (gèwèi) es una forma de dirigirse con respeto a un grupo: 各位老师、各位朋友、各位 solo («señoras y señores», «todos ustedes»). Muy usado en discursos y avisos.\n\n3) 各种 (gèzhǒng) significa «todo tipo de», «diversos»: 各种水果、各种问题. Puede llevar 的 opcional (各种各样的 = «de todo tipo»).\n\n4) 任何 (rènhé) significa «cualquier», en el sentido de «ningún/cualquier… sin excepción». Va delante de sustantivos (a menudo sin clasificador) y casi siempre se refuerza con 都 o 也: 任何人都可以参加 («Cualquier persona puede participar»); en negación: 他没有任何问题 / 任何人也不能进去 («No tiene ningún problema» / «Nadie puede entrar»).\n\n5) 此 (cǐ) es el equivalente escrito y formal de 这 («este/esto»). Aparece en expresiones fijas: 因此 (por eso), 此外 (además), 从此 (desde entonces), 由此 (de esto), 此时 (en este momento), 此事 (este asunto). En el habla cotidiana se prefiere 这.",
+    "whenToUse": "各/各位/各种 para referirse a los miembros de un grupo uno por uno o a la variedad; 任何 para «cualquiera/ninguno sin excepción» (con 都/也); 此 en textos formales o expresiones fijas en lugar de 这.",
+    "formula": [
+      "各 + sustantivo / clasificador + 都 ...",
+      "各位 + (título) ，...",
+      "各种 + (各样的) + sustantivo",
+      "任何 + sustantivo + 都 / 也 + verbo",
+      "此 + sustantivo（此时、此事、此外、因此、从此）"
+    ],
+    "positive": [
+      {
+        "zh": "各位朋友，欢迎来到我们学校！",
+        "es": "Queridos amigos, ¡bienvenidos a nuestra escuela!"
+      },
+      {
+        "zh": "超市里有各种水果，你想买什么都有。",
+        "es": "En el supermercado hay todo tipo de fruta; encuentras lo que quieras."
+      },
+      {
+        "zh": "各班都要选一个代表参加比赛。",
+        "es": "Cada clase tiene que elegir un representante para participar en la competición."
+      },
+      {
+        "zh": "任何人都可以免费参观这个博物馆。",
+        "es": "Cualquier persona puede visitar este museo gratis."
+      },
+      {
+        "zh": "他三年前去了上海，从此再也没回来。",
+        "es": "Se fue a Shanghái hace tres años y desde entonces no ha vuelto."
+      }
+    ],
+    "negative": [
+      {
+        "zh": "我对这个计划没有任何意见。",
+        "es": "No tengo ninguna objeción a este plan."
+      },
+      {
+        "zh": "任何人也不能在这里抽烟。",
+        "es": "Nadie puede fumar aquí."
+      },
+      {
+        "zh": "各国的情况不一样，不能用同一个办法。",
+        "es": "La situación de cada país es diferente; no se puede usar el mismo método."
+      }
+    ],
+    "questions": [
+      {
+        "zh": "各位还有什么问题吗？",
+        "es": "¿Tienen ustedes alguna otra pregunta?"
+      },
+      {
+        "zh": "你对此有什么看法？",
+        "es": "¿Qué opinas de esto?"
+      },
+      {
+        "zh": "这件事你告诉任何人了吗？",
+        "es": "¿Le has contado esto a alguien?"
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "任何人可以参加。",
+        "right": "任何人都可以参加。",
+        "why": "任何 casi siempre necesita 都 (o 也) en el predicado para expresar «sin excepción». Sin 都 la frase suena incompleta."
+      },
+      {
+        "wrong": "我不有任何问题。",
+        "right": "我没有任何问题。",
+        "why": "La negación de 有 es siempre 没有. «Ningún problema» = 没有任何问题."
+      },
+      {
+        "wrong": "各位的学生请坐下。",
+        "right": "各位同学请坐下。",
+        "why": "各位 va directamente delante del título o grupo, sin 的: 各位老师、各位同学."
+      },
+      {
+        "wrong": "此个问题很难。",
+        "right": "这个问题很难。",
+        "why": "此 no lleva clasificador como 这; en el habla normal usa 这个. 此 aparece en combinaciones fijas como 此事、此时."
+      }
+    ],
+    "compare": [
+      {
+        "with": "各 vs 每",
+        "difference": "每 («cada») insiste en que todos los elementos comparten algo y suele llevar clasificador: 每个人. 各 resalta que cada uno es distinto o actúa por separado y es más formal: 各国、各地、各有各的想法."
+      },
+      {
+        "with": "任何 vs 什么",
+        "difference": "什么 + 都/也 también puede significar «cualquier cosa/nada» (我什么都不想吃), pero 任何 es más formal y va delante de un sustantivo: 任何东西都不想吃."
+      },
+      {
+        "with": "此 vs 这",
+        "difference": "Mismo significado («este»). 此 es escrito/formal y aparece en compuestos fijos; 这 es el demostrativo general."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "completion",
+        "prompt": "＿＿人都不能随便进入这个房间。",
+        "answer": "任何",
+        "hint": "«Cualquier/ninguna persona», con 都.",
+        "explanation": "任何 + sustantivo + 都 = sin excepción."
+      },
+      {
+        "type": "ordering",
+        "tokens": [
+          "商店",
+          "里",
+          "有",
+          "各种",
+          "各样",
+          "的",
+          "衣服"
+        ],
+        "answer": "商店里有各种各样的衣服",
+        "explanation": "各种各样的 + sustantivo = «de todo tipo»."
+      },
+      {
+        "type": "translation",
+        "prompt": "Señoras y señores, la reunión empieza ahora.",
+        "answer": "各位，会议现在开始。",
+        "accept": [
+          "各位，现在开始开会。",
+          "各位，会议马上开始。"
+        ],
+        "explanation": "各位 se usa para dirigirse a un público."
+      },
+      {
+        "type": "correction",
+        "prompt": "他不有任何朋友。",
+        "answer": "他没有任何朋友。",
+        "explanation": "有 se niega con 没: 没有任何 + sustantivo."
+      },
+      {
+        "type": "choice",
+        "prompt": "他十年前离开了家乡，从＿＿再也没回去过。",
+        "options": [
+          "此",
+          "各",
+          "任何",
+          "每"
+        ],
+        "answer": "此",
+        "explanation": "从此 = desde entonces."
+      },
+      {
+        "type": "choice",
+        "prompt": "＿＿地的天气不一样，出发前要查一下。",
+        "options": [
+          "各",
+          "任何",
+          "此",
+          "各位"
+        ],
+        "answer": "各",
+        "explanation": "各地 = los distintos lugares; 各 va directamente con 地."
+      },
+      {
+        "type": "construction",
+        "prompt": "Construye una frase negativa con 任何.",
+        "keywords": [
+          "任何"
+        ],
+        "sample": "我今天不想见任何人。"
+      }
+    ]
+  },
+  {
+    "id": "g4-003",
+    "level": "4",
+    "official": "打、袋、棵、台、幅",
+    "title": "打、袋、棵、台、幅 — clasificadores nominales específicos",
+    "structure": "Número / 这 / 那 + 打 / 袋 / 棵 / 台 / 幅 + sustantivo",
+    "structurePinyin": "dá ／ dài ／ kē ／ tái ／ fú",
+    "explanation": "Los clasificadores específicos (专用名量词) son los que se usan con un grupo concreto de sustantivos. En HSK 4 se añaden cinco:\n\n1) 打 (dá) = «docena» (del inglés dozen). Se usa con cosas que se venden por docenas: 一打鸡蛋、两打啤酒、一打铅笔. Atención: se pronuncia dá, no dǎ (el verbo «pegar»).\n\n2) 袋 (dài) = «bolsa», «paquete», «saco». Para cosas que vienen dentro de una bolsa: 一袋米、两袋牛奶、一袋面包. También puede usarse como sustantivo (袋子 = bolsa).\n\n3) 棵 (kē) = clasificador de árboles y plantas: 一棵树、两棵草、几棵花. Viene del radical 木 (madera).\n\n4) 台 (tái) = clasificador de máquinas, aparatos y equipos: 一台电脑、一台空调、两台冰箱、一台电视. También se usa para espectáculos en escena (一台节目).\n\n5) 幅 (fú) = clasificador de cuadros, pinturas, mapas y telas: 一幅画、一幅地图、一幅照片 (más formal que 张).\n\nForma: número/demostrativo + clasificador + sustantivo. Si el sustantivo ya se conoce, puede omitirse: 我买了两袋 («compré dos bolsas»). Como todos los clasificadores, admiten duplicación con sentido de «cada uno»: 棵棵树都很高. Para el español es útil pensar en «una docena de», «una bolsa de», pero en chino el clasificador es obligatorio incluso cuando el español no usa nada («un árbol» = 一棵树).",
+    "whenToUse": "Siempre que cuentes o señales: docenas (打), contenido de bolsas (袋), árboles y plantas (棵), máquinas y aparatos (台), cuadros y mapas (幅).",
+    "formula": [
+      "Número + 打 + 鸡蛋 / 啤酒 / 铅笔",
+      "Número + 袋 + 米 / 牛奶 / 面包",
+      "Número + 棵 + 树 / 草",
+      "Número + 台 + 电脑 / 空调 / 冰箱",
+      "Número + 幅 + 画 / 地图"
+    ],
+    "positive": [
+      {
+        "zh": "妈妈让我去超市买一打鸡蛋和两袋牛奶。",
+        "es": "Mamá me pidió que fuera al supermercado a comprar una docena de huevos y dos bolsas de leche."
+      },
+      {
+        "zh": "我家门口有一棵很老的树。",
+        "es": "Delante de mi casa hay un árbol muy viejo."
+      },
+      {
+        "zh": "公司新买了十台电脑。",
+        "es": "La empresa ha comprado diez ordenadores nuevos."
+      },
+      {
+        "zh": "墙上挂着一幅中国地图。",
+        "es": "En la pared cuelga un mapa de China."
+      }
+    ],
+    "negative": [
+      {
+        "zh": "这台空调已经不能用了。",
+        "es": "Este aire acondicionado ya no funciona."
+      },
+      {
+        "zh": "院子里一棵树也没有。",
+        "es": "En el patio no hay ni un solo árbol."
+      },
+      {
+        "zh": "我没买那幅画，太贵了。",
+        "es": "No compré ese cuadro; era demasiado caro."
+      }
+    ],
+    "questions": [
+      {
+        "zh": "你家有几台电视？",
+        "es": "¿Cuántos televisores hay en tu casa?"
+      },
+      {
+        "zh": "这袋米多少钱？",
+        "es": "¿Cuánto cuesta esta bolsa de arroz?"
+      },
+      {
+        "zh": "这幅画是谁画的？",
+        "es": "¿Quién pintó este cuadro?"
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "我买了一个电脑。",
+        "right": "我买了一台电脑。",
+        "why": "个 se oye mucho en el habla, pero el clasificador correcto y esperado en HSK para aparatos es 台."
+      },
+      {
+        "wrong": "那里有三个树。",
+        "right": "那里有三棵树。",
+        "why": "Árboles y plantas usan 棵, no 个."
+      },
+      {
+        "wrong": "一打的鸡蛋",
+        "right": "一打鸡蛋",
+        "why": "Entre número + clasificador y sustantivo no se pone 的 (como en español «una docena de huevos», la preposición «de» no se traduce)."
+      }
+    ],
+    "compare": [
+      {
+        "with": "幅 vs 张",
+        "difference": "张 se usa para objetos planos en general (一张纸、一张照片、一张画). 幅 es más formal y específico para obras de arte, mapas o telas: 一幅画 suena más culto que 一张画."
+      },
+      {
+        "with": "台 vs 个 / 辆",
+        "difference": "台 es para máquinas que no se desplazan (ordenador, frigorífico); los vehículos usan 辆 (一辆车). 个 es genérico y menos preciso."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "completion",
+        "prompt": "公园里种了很多＿＿树。",
+        "answer": "棵",
+        "hint": "Clasificador para árboles.",
+        "explanation": "树 lleva 棵."
+      },
+      {
+        "type": "completion",
+        "prompt": "我们办公室有五＿＿电脑。",
+        "answer": "台",
+        "hint": "Clasificador para máquinas.",
+        "explanation": "电脑 lleva 台."
+      },
+      {
+        "type": "ordering",
+        "tokens": [
+          "墙上",
+          "挂",
+          "着",
+          "一",
+          "幅",
+          "画"
+        ],
+        "answer": "墙上挂着一幅画",
+        "explanation": "Lugar + verbo + 着 + número + clasificador + sustantivo."
+      },
+      {
+        "type": "translation",
+        "prompt": "Compra una docena de huevos y una bolsa de arroz.",
+        "answer": "买一打鸡蛋和一袋米。",
+        "accept": [
+          "你买一打鸡蛋和一袋米吧。",
+          "请买一打鸡蛋和一袋米。"
+        ],
+        "explanation": "打 = docena; 袋 = bolsa."
+      },
+      {
+        "type": "correction",
+        "prompt": "他家门前有两个大树。",
+        "answer": "他家门前有两棵大树。",
+        "explanation": "树 lleva el clasificador 棵."
+      },
+      {
+        "type": "choice",
+        "prompt": "这＿＿地图是十年前的，已经旧了。",
+        "options": [
+          "幅",
+          "棵",
+          "袋",
+          "台"
+        ],
+        "answer": "幅",
+        "explanation": "Mapas y cuadros: 幅."
+      },
+      {
+        "type": "construction",
+        "prompt": "Describe lo que compraste usando al menos dos de estos clasificadores: 打、袋、台.",
+        "keywords": [
+          "袋"
+        ],
+        "sample": "我昨天买了一打啤酒、两袋面包和一台新冰箱。"
+      }
+    ]
+  },
+  {
+    "id": "g4-004",
+    "level": "4",
+    "official": "脸、手、盒、屋子、桌子",
+    "title": "脸、手、盒、屋子、桌子 — sustantivos usados como clasificadores",
+    "structure": "一 + 脸 / 手 / 盒 / 屋子 / 桌子 + sustantivo",
+    "structurePinyin": "yì liǎn ／ yì shǒu ／ yì hé ／ yì wūzi ／ yì zhuōzi",
+    "explanation": "Los clasificadores «prestados» (借用名量词) son sustantivos normales que se usan temporalmente como unidad de medida, indicando el recipiente o la superficie donde está algo. Equivalen al español «una caja de», «una mesa llena de», «la cara cubierta de».\n\n1) 脸 (liǎn, cara): 一脸 + sustantivo = la cara llena/cubierta de algo. Se usa sobre todo con expresiones y emociones: 一脸笑容 («con una gran sonrisa»), 一脸不高兴 («con cara de enfado»), 一脸汗 / 一脸的水 («la cara empapada de sudor/agua»).\n\n2) 手 (shǒu, mano): 一手 + sustantivo = las manos llenas de algo: 一手油 («las manos llenas de grasa»), 一手的土. También 一手好字 («una letra excelente»), 一手好菜 («cocina de maravilla»), que expresan una habilidad.\n\n3) 盒 (hé, caja): 一盒 + sustantivo = una caja de: 一盒巧克力、两盒饼干、一盒牛奶. Es el más «normal» y admite cualquier número.\n\n4) 屋子 (wūzi, habitación): 一屋子 + sustantivo = una habitación llena de: 一屋子人、一屋子的书.\n\n5) 桌子 (zhuōzi, mesa): 一桌子 + sustantivo = una mesa llena de: 一桌子菜.\n\nRegla clave: con 脸、手、屋子、桌子 el número casi siempre es 一, y 一 no significa «uno» sino «todo/lleno» (一屋子人 = la habitación llena de gente). Es frecuente añadir 的: 一脸的汗、一桌子的菜. Con 盒 sí se cuenta con cualquier número (三盒). Estas frases suelen funcionar como objeto de 有/是/做/买 o como complemento descriptivo.",
+    "whenToUse": "Para describir de forma expresiva que algo cubre o llena un lugar (cara, manos, habitación, mesa) o para contar cosas en cajas (盒).",
+    "formula": [
+      "一 + 脸 + (的) + emoción / sustancia",
+      "一 + 手 + (的) + sustancia ／ 一手好 + habilidad",
+      "Número + 盒 + sustantivo",
+      "一 + 屋子 / 桌子 + (的) + sustantivo"
+    ],
+    "positive": [
+      {
+        "zh": "她一脸笑容地走了进来。",
+        "es": "Entró con una gran sonrisa en la cara."
+      },
+      {
+        "zh": "修完车，他弄了一手油。",
+        "es": "Después de arreglar el coche, tenía las manos llenas de grasa."
+      },
+      {
+        "zh": "奶奶做了一桌子菜等我们回家。",
+        "es": "La abuela preparó una mesa llena de platos esperando que volviéramos."
+      },
+      {
+        "zh": "生日那天，朋友送了我两盒巧克力。",
+        "es": "El día de mi cumpleaños, un amigo me regaló dos cajas de bombones."
+      },
+      {
+        "zh": "会议开始前，一屋子人都在等经理。",
+        "es": "Antes de la reunión, la habitación llena de gente esperaba al gerente."
+      }
+    ],
+    "negative": [
+      {
+        "zh": "冰箱里一盒牛奶也没有了。",
+        "es": "En la nevera no queda ni una caja de leche."
+      },
+      {
+        "zh": "他一脸不高兴，什么话也没说。",
+        "es": "Tenía cara de disgusto y no dijo nada."
+      }
+    ],
+    "questions": [
+      {
+        "zh": "你怎么一脸的汗？刚跑步回来吗？",
+        "es": "¿Por qué tienes la cara empapada de sudor? ¿Acabas de volver de correr?"
+      },
+      {
+        "zh": "一盒饼干多少钱？",
+        "es": "¿Cuánto cuesta una caja de galletas?"
+      },
+      {
+        "zh": "谁做了这一桌子好菜？",
+        "es": "¿Quién ha preparado esta mesa llena de buenos platos?"
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "她有三脸笑容。",
+        "right": "她一脸笑容。",
+        "why": "Con 脸 (y con 手、屋子、桌子) el número es 一, que significa «todo/lleno», no una cantidad."
+      },
+      {
+        "wrong": "房间里有一屋子的很多人。",
+        "right": "房间里有很多人。／一屋子人。",
+        "why": "一屋子 ya expresa «muchísimo/lleno»; no se combina con 很多 ni se repite el lugar innecesariamente."
+      },
+      {
+        "wrong": "我买了一个盒巧克力。",
+        "right": "我买了一盒巧克力。",
+        "why": "Cuando 盒 funciona como clasificador va directamente tras el número, sin 个. 一个盒子 significaría «una caja» (el objeto vacío)."
+      }
+    ],
+    "compare": [
+      {
+        "with": "一桌子菜 vs 一桌菜",
+        "difference": "一桌菜 (con 桌 como clasificador de banquetes) = «un menú para una mesa»; 一桌子菜 subraya la abundancia: «la mesa llena de platos»."
+      },
+      {
+        "with": "Clasificadores prestados vs clasificadores específicos",
+        "difference": "Los específicos (棵、台) clasifican por la forma o tipo del objeto; los prestados miden por el recipiente o superficie (盒、桌子、屋子)."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "completion",
+        "prompt": "他听到这个好消息，一＿＿笑容。",
+        "answer": "脸",
+        "hint": "Parte del cuerpo donde se ve la expresión.",
+        "explanation": "一脸笑容 = con la cara sonriente."
+      },
+      {
+        "type": "ordering",
+        "tokens": [
+          "妈妈",
+          "做",
+          "了",
+          "一",
+          "桌子",
+          "菜"
+        ],
+        "answer": "妈妈做了一桌子菜",
+        "explanation": "Verbo + 了 + 一桌子 + sustantivo."
+      },
+      {
+        "type": "translation",
+        "prompt": "La habitación estaba llena de libros.",
+        "answer": "一屋子都是书。",
+        "accept": [
+          "屋子里有一屋子的书。",
+          "一屋子的书。",
+          "满屋子都是书。"
+        ],
+        "explanation": "一屋子 + sustantivo expresa que la habitación está llena."
+      },
+      {
+        "type": "correction",
+        "prompt": "她一脸的很高兴。",
+        "answer": "她一脸高兴。",
+        "accept": [
+          "她一脸的高兴。",
+          "她很高兴。"
+        ],
+        "explanation": "一脸 ya expresa intensidad («toda la cara»); no se combina con 很. Se dice 一脸(的)高兴 o simplemente 她很高兴."
+      },
+      {
+        "type": "choice",
+        "prompt": "我给你带了一＿＿饼干，路上吃吧。",
+        "options": [
+          "盒",
+          "脸",
+          "屋子",
+          "棵"
+        ],
+        "answer": "盒",
+        "explanation": "Las galletas vienen en caja: 一盒饼干."
+      },
+      {
+        "type": "construction",
+        "prompt": "Describe una fiesta o comida usando 一桌子 o 一屋子.",
+        "keywords": [
+          "一"
+        ],
+        "sample": "过年的时候，一屋子人一起吃了一桌子好菜。"
+      }
+    ]
+  },
+  {
+    "id": "g4-005",
+    "level": "4",
+    "official": "场、顿、趟",
+    "title": "场、顿、趟 — clasificadores verbales",
+    "structure": "Verbo + (了/过) + número + 场 / 顿 / 趟 (+ objeto)",
+    "structurePinyin": "chǎng ／ dùn ／ tàng",
+    "explanation": "Los clasificadores verbales (动量词) cuentan cuántas veces ocurre una acción. Ya conoces 次 y 遍; en HSK 4 se añaden tres más específicos:\n\n1) 场 (chǎng): cuenta acontecimientos que tienen un desarrollo completo, de principio a fin: lluvias, enfermedades, llantos, partidos, películas, exámenes. 下了一场大雨 («cayó un buen chaparrón»), 哭了一场 («lloró a lágrima viva»), 病了一场 («pasó una enfermedad»), 看了一场比赛. Ojo: 场 también es clasificador nominal (一场电影), y en el sentido de «sesión/espectáculo» se pronuncia chǎng; en 一场雨 algunos hablantes dicen cháng, pero en HSK se estudia como chǎng.\n\n2) 顿 (dùn): cuenta comidas y también reprimendas o palizas: 吃了一顿饭、请他吃一顿, 骂了他一顿 («le echó una buena bronca»), 批评了一顿. Expresa una acción intensa y completa.\n\n3) 趟 (tàng): cuenta viajes de ida y vuelta (o un trayecto completo): 去了一趟北京 («fui una vez a Pekín y volví»), 跑一趟 («hacer un viaje/recado»), 来一趟.\n\nPosición: el clasificador verbal va detrás del verbo (y de 了/过). Si el objeto es un sustantivo común, va detrás: 去一趟商店、吃一顿饭. Si el objeto es un pronombre personal, va delante del clasificador: 骂了他一顿、找你一趟. Con lugares, ambos órdenes son posibles: 去一趟上海 / 去上海一趟.",
+    "whenToUse": "场 para eventos con duración y desarrollo (lluvia, enfermedad, partido, llanto); 顿 para comidas y broncas; 趟 para viajes o desplazamientos de ida y vuelta.",
+    "formula": [
+      "Verbo + 了 + 一场 + 雨 / 病 / 比赛",
+      "吃 / 骂 / 打 + (pronombre) + 一顿 + (饭)",
+      "去 / 来 / 跑 + 一趟 + lugar ／ 去 + lugar + 一趟"
+    ],
+    "positive": [
+      {
+        "zh": "昨天晚上下了一场大雨。",
+        "es": "Anoche cayó un aguacero."
+      },
+      {
+        "zh": "考试没考好，她大哭了一场。",
+        "es": "Le salió mal el examen y lloró a lágrima viva."
+      },
+      {
+        "zh": "为了感谢你，我请你吃一顿饭吧。",
+        "es": "Para darte las gracias, te invito a comer."
+      },
+      {
+        "zh": "他回家太晚，被爸爸骂了一顿。",
+        "es": "Volvió a casa demasiado tarde y su padre le echó una bronca."
+      },
+      {
+        "zh": "下午我得去一趟银行。",
+        "es": "Esta tarde tengo que ir un momento al banco."
+      }
+    ],
+    "negative": [
+      {
+        "zh": "今年夏天一场雨也没下。",
+        "es": "Este verano no ha caído ni una sola lluvia."
+      },
+      {
+        "zh": "这次出差太忙了，我连一顿好饭都没吃上。",
+        "es": "Este viaje de trabajo fue tan ajetreado que no pude hacer ni una comida decente."
+      },
+      {
+        "zh": "你不用白跑一趟，我帮你带回来。",
+        "es": "No hace falta que hagas el viaje en vano; yo te lo traigo."
+      }
+    ],
+    "questions": [
+      {
+        "zh": "你去过几趟上海？",
+        "es": "¿Cuántas veces has ido a Shanghái?"
+      },
+      {
+        "zh": "昨天那场比赛你看了吗？",
+        "es": "¿Viste el partido de ayer?"
+      },
+      {
+        "zh": "你能来我办公室一趟吗？",
+        "es": "¿Puedes pasar un momento por mi oficina?"
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "我一趟去了北京。",
+        "right": "我去了一趟北京。",
+        "why": "El clasificador verbal va detrás del verbo, no delante. En español «fui una vez» también pone «una vez» detrás."
+      },
+      {
+        "wrong": "妈妈骂了一顿他。",
+        "right": "妈妈骂了他一顿。",
+        "why": "Si el objeto es un pronombre personal, va delante del clasificador verbal: 骂了他一顿."
+      },
+      {
+        "wrong": "我吃了三次饭。",
+        "right": "我吃了三顿饭。",
+        "why": "Para contar comidas lo natural es 顿; 次 suena poco idiomático con 饭."
+      }
+    ],
+    "compare": [
+      {
+        "with": "趟 vs 次",
+        "difference": "次 cuenta veces en general (我去过三次北京). 趟 cuenta desplazamientos concretos de ida y vuelta y se usa mucho para recados: 去一趟超市."
+      },
+      {
+        "with": "场 vs 次",
+        "difference": "次 es neutro y cuenta repeticiones; 场 presenta el evento como algo completo con principio y fin, a menudo intenso: 大病了一场."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "completion",
+        "prompt": "你明天有空吗？来我家一＿＿吧。",
+        "answer": "趟",
+        "hint": "Desplazamiento de ida y vuelta.",
+        "explanation": "来一趟 = venir (una vez, un momento)."
+      },
+      {
+        "type": "completion",
+        "prompt": "昨天他们大吃了一＿＿。",
+        "answer": "顿",
+        "hint": "Clasificador de comidas.",
+        "explanation": "吃一顿 = una comida."
+      },
+      {
+        "type": "ordering",
+        "tokens": [
+          "老师",
+          "批评",
+          "了",
+          "他",
+          "一",
+          "顿"
+        ],
+        "answer": "老师批评了他一顿",
+        "explanation": "Verbo + 了 + pronombre + 一顿."
+      },
+      {
+        "type": "translation",
+        "prompt": "Ayer por la tarde cayó un fuerte aguacero.",
+        "answer": "昨天下午下了一场大雨。",
+        "accept": [
+          "昨天下午下了场大雨。"
+        ],
+        "explanation": "La lluvia, como evento completo, se cuenta con 场."
+      },
+      {
+        "type": "correction",
+        "prompt": "我一趟去了超市。",
+        "answer": "我去了一趟超市。",
+        "explanation": "El clasificador verbal va detrás del verbo."
+      },
+      {
+        "type": "choice",
+        "prompt": "他病了一＿＿，瘦了很多。",
+        "options": [
+          "场",
+          "顿",
+          "趟",
+          "台"
+        ],
+        "answer": "场",
+        "explanation": "Una enfermedad como evento completo: 病了一场."
+      },
+      {
+        "type": "construction",
+        "prompt": "Construye una frase con 趟 sobre un recado que tienes que hacer.",
+        "keywords": [
+          "趟"
+        ],
+        "sample": "我下班以后要去一趟邮局。"
+      }
+    ]
+  },
+  {
+    "id": "g4-006",
+    "level": "4",
+    "official": "十分、更加、稍、稍微、尤其、多么",
+    "title": "十分、更加、稍、稍微、尤其、多么 — adverbios de grado",
+    "structure": "十分 / 更加 / 稍(微) / 尤其 / 多么 + adjetivo o verbo psicológico",
+    "structurePinyin": "shífēn ／ gèngjiā ／ shāo ／ shāowēi ／ yóuqí ／ duōme",
+    "explanation": "Seis adverbios que matizan la intensidad. Todos van delante del adjetivo o verbo.\n\n1) 十分 (shífēn) = «sumamente, muy». Más formal y fuerte que 很: 十分重要、十分满意. Negación: 不十分 = «no del todo» (他不十分清楚), frente a 十分不 = «nada en absoluto» (十分不满意).\n\n2) 更加 (gèngjiā) = «aún más, todavía más». Versión más formal y enfática de 更; implica comparación con un estado anterior o con otra cosa: 雨下得更加大了. Suele llevar adjetivos de dos sílabas: 更加努力、更加重要.\n\n3) 稍 (shāo) y 4) 稍微 (shāowēi) = «un poco, ligeramente». Indican una cantidad pequeña y casi nunca van solos: requieren detrás 一点儿、一些、一下 o un verbo reduplicado: 稍微等一下、稍微贵了一点儿、请稍等. 稍 es más escrito (稍等、稍有不同); 稍微 es más oral.\n\n5) 尤其 (yóuqí) = «especialmente, sobre todo». Destaca un elemento dentro de un grupo ya mencionado: 我喜欢运动，尤其喜欢游泳. Puede ir delante del verbo o de un sustantivo/sujeto (尤其是 + sustantivo): 大家都很累，尤其是他.\n\n6) 多么 (duōme) = «¡qué…!, ¡cuán…!». Se usa en exclamaciones: 这里的风景多么美啊！ suele terminar en 啊. También en «无论多么… 都…» («por muy… que sea»). Es más enfático y literario que 多.\n\nRegistro: 十分、更加、稍、尤其 son algo más formales que 很、更、有点儿.",
+    "whenToUse": "十分 para intensidad alta; 更加 para «todavía más»; 稍/稍微 + 一点儿/一下 para «un poco»; 尤其 para destacar un caso dentro de un grupo; 多么 en exclamaciones.",
+    "formula": [
+      "十分 + adj./verbo psicológico",
+      "更加 + adj. (comparación con antes u otra cosa)",
+      "稍(微) + adj./verbo + 一点儿 / 一些 / 一下",
+      "..., 尤其 + (是) + elemento destacado",
+      "多么 + adj. + 啊！"
+    ],
+    "positive": [
+      {
+        "zh": "这次考试十分重要，你一定要认真准备。",
+        "es": "Este examen es muy importante; tienes que prepararlo a conciencia."
+      },
+      {
+        "zh": "听了老师的话，他学习更加努力了。",
+        "es": "Tras escuchar al profesor, estudia todavía con más empeño."
+      },
+      {
+        "zh": "请稍等，经理马上就来。",
+        "es": "Espere un momento, por favor; el gerente viene enseguida."
+      },
+      {
+        "zh": "这件衣服稍微大了一点儿。",
+        "es": "Esta ropa me queda un poco grande."
+      },
+      {
+        "zh": "我喜欢吃水果，尤其是西瓜。",
+        "es": "Me gusta comer fruta, sobre todo sandía."
+      },
+      {
+        "zh": "今天的天气多么好啊！",
+        "es": "¡Qué buen tiempo hace hoy!"
+      }
+    ],
+    "negative": [
+      {
+        "zh": "我对这个结果不十分满意。",
+        "es": "No estoy del todo satisfecho con este resultado."
+      },
+      {
+        "zh": "他说的不太对，尤其是最后一句。",
+        "es": "Lo que dijo no es del todo correcto, sobre todo la última frase."
+      },
+      {
+        "zh": "这个问题稍微有点儿难，不过不是不能解决。",
+        "es": "Este problema es un poco difícil, pero no es imposible de resolver."
+      }
+    ],
+    "questions": [
+      {
+        "zh": "你能稍微说慢一点儿吗？",
+        "es": "¿Puedes hablar un poco más despacio?"
+      },
+      {
+        "zh": "你知道健康是多么重要吗？",
+        "es": "¿Sabes lo importante que es la salud?"
+      },
+      {
+        "zh": "为什么下雨以后路更加难走了？",
+        "es": "¿Por qué después de llover el camino está todavía más difícil?"
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "请稍微等。",
+        "right": "请稍微等一下。／请稍等。",
+        "why": "稍微 necesita un complemento de cantidad pequeña: 一下、一点儿、一些. Solo la forma fija 稍等 va sin él."
+      },
+      {
+        "wrong": "这个菜很更加好吃。",
+        "right": "这个菜更加好吃。",
+        "why": "No se acumulan dos adverbios de grado. 更加 ya expresa el grado."
+      },
+      {
+        "wrong": "我尤其喜欢水果，西瓜。",
+        "right": "我喜欢水果，尤其喜欢西瓜。",
+        "why": "尤其 introduce el elemento destacado y va después de mencionar el grupo general, como «sobre todo» en español."
+      },
+      {
+        "wrong": "这里多么漂亮。",
+        "right": "这里多么漂亮啊！",
+        "why": "多么 es exclamativo; normalmente necesita 啊 y signo de exclamación."
+      }
+    ],
+    "compare": [
+      {
+        "with": "十分 vs 很 vs 非常",
+        "difference": "很 es el grado neutro (a veces casi vacío); 非常 y 十分 son fuertes; 十分 es más formal y permite 不十分 («no del todo»), mientras que 不非常 no se usa."
+      },
+      {
+        "with": "稍微 vs 有点儿",
+        "difference": "有点儿 + adj. suele expresar algo negativo o no deseado (有点儿贵). 稍微 + adj. + 一点儿 es neutro y puede ir en comparaciones o peticiones (稍微快一点儿)."
+      },
+      {
+        "with": "更加 vs 更",
+        "difference": "Mismo significado; 更 es más oral y se usa con adjetivos de una sílaba (更好); 更加 es más formal y prefiere palabras de dos sílabas (更加美丽)."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "completion",
+        "prompt": "这件事＿＿重要，你别忘了。",
+        "answer": "十分",
+        "accept": [
+          "非常"
+        ],
+        "hint": "«Muy», formal.",
+        "explanation": "十分 + adjetivo = sumamente."
+      },
+      {
+        "type": "completion",
+        "prompt": "你能＿＿便宜一点儿吗？",
+        "answer": "稍微",
+        "accept": [
+          "稍"
+        ],
+        "hint": "«Un poco», con 一点儿.",
+        "explanation": "稍微 + adj. + 一点儿."
+      },
+      {
+        "type": "ordering",
+        "tokens": [
+          "我",
+          "喜欢",
+          "运动",
+          "，",
+          "尤其",
+          "喜欢",
+          "游泳"
+        ],
+        "answer": "我喜欢运动，尤其喜欢游泳",
+        "explanation": "Grupo general + ，尤其 + elemento destacado."
+      },
+      {
+        "type": "translation",
+        "prompt": "¡Qué bonito es este lugar!",
+        "answer": "这个地方多么漂亮啊！",
+        "accept": [
+          "这里多么漂亮啊！",
+          "这个地方多么美啊！",
+          "这里多么美啊！"
+        ],
+        "explanation": "多么 + adj. + 啊！"
+      },
+      {
+        "type": "correction",
+        "prompt": "请你稍微等。",
+        "answer": "请你稍微等一下。",
+        "explanation": "稍微 necesita 一下/一点儿 detrás del verbo."
+      },
+      {
+        "type": "choice",
+        "prompt": "春天来了，公园变得＿＿美丽了。",
+        "options": [
+          "更加",
+          "稍",
+          "多么",
+          "尤其"
+        ],
+        "answer": "更加",
+        "explanation": "Cambio respecto a antes: «todavía más bonito» → 更加."
+      },
+      {
+        "type": "choice",
+        "prompt": "北方冬天很冷，＿＿是一月。",
+        "options": [
+          "尤其",
+          "十分",
+          "稍微",
+          "更加"
+        ],
+        "answer": "尤其",
+        "explanation": "尤其是 + elemento destacado dentro del invierno."
+      },
+      {
+        "type": "construction",
+        "prompt": "Escribe una frase con 尤其 sobre tus gustos.",
+        "keywords": [
+          "尤其"
+        ],
+        "sample": "我喜欢看电影，尤其喜欢看中国电影。"
+      }
+    ]
+  },
+  {
+    "id": "g4-007",
+    "level": "4",
+    "official": "共、全、光、仅、仅仅、至少",
+    "title": "共、全、光、仅、仅仅、至少 — adverbios de alcance",
+    "structure": "共 + número ／ 全 + verbo/adj. ／ 光 / 仅 / 仅仅 + verbo o sustantivo ／ 至少 + cantidad",
+    "structurePinyin": "gòng ／ quán ／ guāng ／ jǐn ／ jǐnjǐn ／ zhìshǎo",
+    "explanation": "Estos adverbios delimitan el alcance (范围) de lo que se dice: el total, la totalidad, la exclusividad o el mínimo.\n\n1) 共 (gòng) = «en total». Va delante de un verbo seguido de una cantidad, o directamente delante del número: 我们班共有三十个学生、共三百块. Es la forma escrita de 一共.\n\n2) 全 (quán) = «todo, completamente». Como adverbio va delante del verbo o adjetivo e indica que la totalidad está afectada: 他们全来了 («vinieron todos»), 衣服全湿了 («la ropa está completamente mojada»). Es más oral y enfático que 都. Ojo: 全 también es adjetivo (全班 «toda la clase», 全家).\n\n3) 光 (guāng) = «solo, únicamente», muy coloquial. Puede ir delante del verbo (他光吃饭不吃菜 «solo come arroz, no los platos») o delante de un sustantivo/sujeto (光你一个人去不行 «que vayas tú solo no basta»). Con frecuencia aparece 不光 «no solo».\n\n4) 仅 (jǐn) y 5) 仅仅 (jǐnjǐn) = «solo, apenas, nada más que». Más formales que 只. Subrayan que la cantidad o el alcance es pequeño: 仅用了十分钟 («solo tardó diez minutos»), 这仅仅是开始 («esto es solo el comienzo»). 仅仅 es más enfático que 仅 y puede ir delante del sujeto: 仅仅他一个人知道.\n\n6) 至少 (zhìshǎo) = «al menos, como mínimo». Va delante de la cantidad, del verbo o al principio de la frase: 至少要三天 / 你至少应该告诉我一声 / 至少他很诚实.\n\nObserva el contraste: 共 y 全 hablan del total; 光、仅、仅仅 limitan; 至少 fija un mínimo.",
+    "whenToUse": "共 para sumar un total; 全 para «todos/completamente»; 光 (coloquial), 仅 y 仅仅 (formales) para «solo»; 至少 para «al menos».",
+    "formula": [
+      "Sujeto + 共 + (有/是) + cantidad",
+      "Sujeto(plural) + 全 + verbo / adj.",
+      "光 / 仅 / 仅仅 + verbo + cantidad pequeña",
+      "光 / 仅仅 + sujeto + ...",
+      "至少 + (verbo) + cantidad ／ 至少 + oración"
+    ],
+    "positive": [
+      {
+        "zh": "这次活动共有两百人参加。",
+        "es": "En total participaron doscientas personas en esta actividad."
+      },
+      {
+        "zh": "下了一场大雨，我的衣服全湿了。",
+        "es": "Cayó un chaparrón y mi ropa quedó empapada."
+      },
+      {
+        "zh": "他光喝酒不吃菜，很快就醉了。",
+        "es": "Solo bebía sin comer nada y se emborrachó enseguida."
+      },
+      {
+        "zh": "这个城市仅用了十年就发展起来了。",
+        "es": "Esta ciudad se desarrolló en apenas diez años."
+      },
+      {
+        "zh": "这仅仅是一个开始，以后还有很多工作。",
+        "es": "Esto es solo el principio; después habrá mucho más trabajo."
+      },
+      {
+        "zh": "从这儿到机场至少要一个小时。",
+        "es": "De aquí al aeropuerto se tarda como mínimo una hora."
+      }
+    ],
+    "negative": [
+      {
+        "zh": "他说的话我不全相信。",
+        "es": "No me creo todo lo que dice."
+      },
+      {
+        "zh": "光说不做是没有用的。",
+        "es": "Hablar sin hacer nada no sirve de nada."
+      },
+      {
+        "zh": "你不舒服的话，至少别去上班了。",
+        "es": "Si te encuentras mal, al menos no vayas a trabajar."
+      }
+    ],
+    "questions": [
+      {
+        "zh": "这些东西共多少钱？",
+        "es": "¿Cuánto cuestan todas estas cosas en total?"
+      },
+      {
+        "zh": "你们全准备好了吗？",
+        "es": "¿Estáis todos preparados?"
+      },
+      {
+        "zh": "学好一门外语至少需要几年？",
+        "es": "¿Cuántos años hacen falta como mínimo para dominar un idioma extranjero?"
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "全学生都来了。",
+        "right": "学生全来了。／全班学生都来了。",
+        "why": "Como adverbio, 全 va detrás del sujeto y delante del verbo. Delante de un sustantivo solo funciona con algunos colectivos (全班、全家、全国)."
+      },
+      {
+        "wrong": "他至少有吃了三碗饭。",
+        "right": "他至少吃了三碗饭。",
+        "why": "至少 va directamente delante del verbo o de la cantidad; no se añade 有 de forma gratuita."
+      },
+      {
+        "wrong": "我不全都知道。",
+        "right": "我不全知道。／我不都知道。",
+        "why": "No se combinan 全 y 都 detrás de la negación. 不全 = «no todo» (negación parcial); 全不 = «nada de nada»."
+      }
+    ],
+    "compare": [
+      {
+        "with": "不全 vs 全不",
+        "difference": "不全 = no todo (negación parcial): 我不全认识 «no conozco a todos». 全不 = ninguno (negación total): 我全不认识 «no conozco a ninguno»."
+      },
+      {
+        "with": "光 / 仅 / 仅仅 vs 只",
+        "difference": "Los cuatro significan «solo». 只 es el general; 光 es coloquial; 仅 y 仅仅 son formales y enfatizan que la cantidad es poca."
+      },
+      {
+        "with": "共 vs 一共",
+        "difference": "Mismo significado. 一共 es oral y frecuente; 共 es escrito y aparece en avisos, informes y cuentas."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "completion",
+        "prompt": "做完这些作业＿＿需要两个小时，不会更少。",
+        "answer": "至少",
+        "hint": "«Como mínimo».",
+        "explanation": "至少 + cantidad = mínimo."
+      },
+      {
+        "type": "completion",
+        "prompt": "我们公司＿＿有三个部门，一百多个员工。",
+        "answer": "共",
+        "accept": [
+          "一共"
+        ],
+        "hint": "«En total».",
+        "explanation": "共有 + número."
+      },
+      {
+        "type": "ordering",
+        "tokens": [
+          "这",
+          "仅仅",
+          "是",
+          "我",
+          "的",
+          "第一",
+          "步"
+        ],
+        "answer": "这仅仅是我的第一步",
+        "explanation": "仅仅 va delante del verbo 是."
+      },
+      {
+        "type": "translation",
+        "prompt": "Mis amigos vinieron todos.",
+        "answer": "我的朋友全来了。",
+        "accept": [
+          "我的朋友都来了。",
+          "我的朋友们全来了。",
+          "我的朋友们都来了。"
+        ],
+        "explanation": "Sujeto + 全 + verbo."
+      },
+      {
+        "type": "correction",
+        "prompt": "全人都同意了。",
+        "answer": "大家全同意了。",
+        "accept": [
+          "所有人都同意了。",
+          "大家都同意了。"
+        ],
+        "explanation": "全 como adverbio va detrás del sujeto; «todos» como sujeto es 大家 o 所有人."
+      },
+      {
+        "type": "choice",
+        "prompt": "你别＿＿玩手机，也看看书吧。",
+        "options": [
+          "光",
+          "共",
+          "至少",
+          "全"
+        ],
+        "answer": "光",
+        "explanation": "光 + verbo = «solo hacer algo» (coloquial)."
+      },
+      {
+        "type": "construction",
+        "prompt": "Escribe una frase con 至少 dando un consejo.",
+        "keywords": [
+          "至少"
+        ],
+        "sample": "你每天至少要睡七个小时。"
+      }
+    ]
+  },
+  {
+    "id": "g4-008",
+    "level": "4",
+    "official": "按时、从来、赶紧、赶快、已、忽然、将、将要、从、本来",
+    "title": "按时、从来、赶紧、赶快、已、忽然、将、将要、从、本来 — adverbios de tiempo",
+    "structure": "Sujeto + adverbio de tiempo + verbo",
+    "structurePinyin": "ànshí ／ cónglái ／ gǎnjǐn ／ gǎnkuài ／ yǐ ／ hūrán ／ jiāng ／ jiāngyào ／ cóng ／ běnlái",
+    "explanation": "Diez adverbios que sitúan la acción en el tiempo. Todos van delante del verbo (algunos también delante del sujeto).\n\n1) 按时 (ànshí) = «a tiempo, puntualmente, a la hora fijada»: 按时吃药、按时完成.\n\n2) 从来 (cónglái) = «siempre (desde siempre)» y, sobre todo, en negación «nunca»: 从来不 + verbo (hábito: «nunca hace») / 从来没 + verbo + 过 (experiencia: «nunca ha hecho»). En afirmativa: 他从来都是这样.\n\n3) 赶紧 (gǎnjǐn) y 4) 赶快 (gǎnkuài) = «enseguida, rápido, sin perder tiempo». Indican prisa ante una situación. 赶快 es más frecuente en órdenes (赶快走吧！); 赶紧 también narra lo que alguien hizo deprisa (他赶紧跑了过去).\n\n5) 已 (yǐ) = forma escrita de 已经 «ya»: 天已黑了、已到 + lugar.\n\n6) 忽然 (hūrán) = «de repente», algo inesperado: 忽然下起雨来. Puede ir delante del sujeto: 忽然，灯灭了. (También es adjetivo poco frecuente; aquí es adverbio).\n\n7) 将 (jiāng) y 8) 将要 (jiāngyào) = «estar a punto de, ir a» (futuro), registro formal o escrito: 会议将在下周举行; 飞机将要起飞. 将要 indica algo más inminente. (将 también es preposición = 把; ver g4-015.)\n\n9) 从 (cóng), como adverbio, solo delante de una negación: 从不 / 从没 = «nunca», equivalente formal y breve de 从来不/从来没: 他从不迟到. No confundir con la preposición 从 («desde»).\n\n10) 本来 (běnlái) = «originalmente, en principio, al principio»: 我本来想去，后来下雨了 («en principio iba a ir, pero luego llovió»). También significa «obviamente, por naturaleza»: 本来就应该这样 («así es como debe ser»).",
+    "whenToUse": "Para situar la acción en el tiempo: puntualidad (按时), nunca/siempre (从来, 从不/从没), prisa (赶紧/赶快), ya (已), de repente (忽然), futuro formal (将/将要), plan original (本来).",
+    "formula": [
+      "按时 + verbo",
+      "从来 + 不 / 没 + verbo (+ 过)",
+      "从 + 不 / 没 + verbo",
+      "赶紧 / 赶快 + verbo",
+      "已 + verbo/adj. + (了)",
+      "忽然 + verbo ／ 忽然，oración",
+      "将 / 将要 + verbo",
+      "本来 + verbo，后来 / 可是 ..."
+    ],
+    "positive": [
+      {
+        "zh": "医生说要按时吃药。",
+        "es": "El médico dijo que hay que tomar la medicina a sus horas."
+      },
+      {
+        "zh": "要下雨了，我们赶快回家吧！",
+        "es": "Va a llover, ¡volvamos a casa enseguida!"
+      },
+      {
+        "zh": "听到孩子哭，妈妈赶紧跑了过去。",
+        "es": "Al oír llorar al niño, la madre corrió hacia él a toda prisa."
+      },
+      {
+        "zh": "我们正在聊天，他忽然站了起来。",
+        "es": "Estábamos charlando y de repente se puso de pie."
+      },
+      {
+        "zh": "比赛将于明天上午九点开始。",
+        "es": "La competición empezará mañana a las nueve de la mañana."
+      },
+      {
+        "zh": "火车将要到站了，请准备下车。",
+        "es": "El tren está a punto de llegar a la estación; prepárense para bajar."
+      },
+      {
+        "zh": "我本来想去旅游，可是工作太忙了。",
+        "es": "En principio quería irme de viaje, pero tenía demasiado trabajo."
+      },
+      {
+        "zh": "等我到的时候，会议已结束了。",
+        "es": "Cuando llegué, la reunión ya había terminado."
+      }
+    ],
+    "negative": [
+      {
+        "zh": "他从来不喝咖啡。",
+        "es": "Él nunca toma café."
+      },
+      {
+        "zh": "我从来没去过南方。",
+        "es": "Nunca he estado en el sur."
+      },
+      {
+        "zh": "她工作认真，从不迟到。",
+        "es": "Es muy responsable en el trabajo; nunca llega tarde."
+      },
+      {
+        "zh": "你没按时交作业，老师不高兴了。",
+        "es": "No entregaste los deberes a tiempo y el profesor se enfadó."
+      }
+    ],
+    "questions": [
+      {
+        "zh": "你每天都按时睡觉吗？",
+        "es": "¿Te acuestas todos los días a la hora debida?"
+      },
+      {
+        "zh": "你本来不是想学医吗？怎么学了法律？",
+        "es": "¿No querías estudiar medicina al principio? ¿Cómo es que estudiaste derecho?"
+      },
+      {
+        "zh": "为什么灯忽然灭了？",
+        "es": "¿Por qué se ha apagado la luz de repente?"
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "我从来没去北京。",
+        "right": "我从来没去过北京。",
+        "why": "Para la experiencia («nunca he…») se necesita 过: 从来没 + verbo + 过."
+      },
+      {
+        "wrong": "他从来没抽烟。（queriendo decir que no es fumador）",
+        "right": "他从来不抽烟。",
+        "why": "从来不 expresa un hábito o una decisión («nunca fuma»); 从来没…过 expresa ausencia de experiencia («nunca ha fumado»)."
+      },
+      {
+        "wrong": "他从迟到。",
+        "right": "他从不迟到。",
+        "why": "El adverbio 从 («nunca») solo existe seguido de 不 o 没."
+      },
+      {
+        "wrong": "忽然他站起来了很快。",
+        "right": "他忽然站了起来。",
+        "why": "忽然 ya expresa lo repentino; además el adverbio va delante del verbo, no al final como en español («se levantó de repente»)."
+      }
+    ],
+    "compare": [
+      {
+        "with": "忽然 vs 突然",
+        "difference": "Ambos = «de repente». 突然 es también adjetivo (这件事很突然、突然的消息); 忽然 solo funciona como adverbio."
+      },
+      {
+        "with": "本来 vs 原来",
+        "difference": "Ambos = «originalmente». 原来 además expresa descubrimiento («¡así que era eso!»: 原来是你！). 本来 además significa «lógicamente, como debe ser» (本来就该这样)."
+      },
+      {
+        "with": "将 / 将要 vs 要 / 快要",
+        "difference": "Todos expresan futuro. 要、快要…了 son orales; 将、将要 son formales (noticias, avisos). 快要 no admite expresión de tiempo concreta; 将 sí (将于明天)."
+      },
+      {
+        "with": "赶紧 / 赶快 vs 马上",
+        "difference": "马上 = «inmediatamente» (en el tiempo). 赶紧/赶快 añaden la idea de prisa ante una urgencia."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "completion",
+        "prompt": "她工作很认真，＿＿没迟到过。",
+        "answer": "从来",
+        "accept": [
+          "从"
+        ],
+        "hint": "«Nunca», con 没…过.",
+        "explanation": "从来没 + verbo + 过 = nunca (experiencia)."
+      },
+      {
+        "type": "completion",
+        "prompt": "我＿＿打算今天去，可是下雨了，只好明天去。",
+        "answer": "本来",
+        "accept": [
+          "原来"
+        ],
+        "hint": "«En principio».",
+        "explanation": "本来 + plan + 可是 + cambio."
+      },
+      {
+        "type": "ordering",
+        "tokens": [
+          "飞机",
+          "将要",
+          "起飞",
+          "了"
+        ],
+        "answer": "飞机将要起飞了",
+        "explanation": "Sujeto + 将要 + verbo + 了."
+      },
+      {
+        "type": "translation",
+        "prompt": "Tienes que entregar los deberes a tiempo.",
+        "answer": "你要按时交作业。",
+        "accept": [
+          "你得按时交作业。",
+          "你应该按时交作业。",
+          "你必须按时交作业。"
+        ],
+        "explanation": "按时 + verbo."
+      },
+      {
+        "type": "correction",
+        "prompt": "我从来没吃烤鸭。",
+        "answer": "我从来没吃过烤鸭。",
+        "explanation": "Experiencia negada: 从来没 + verbo + 过."
+      },
+      {
+        "type": "choice",
+        "prompt": "电影快开始了，你＿＿进去吧！",
+        "options": [
+          "赶快",
+          "本来",
+          "从来",
+          "已"
+        ],
+        "answer": "赶快",
+        "explanation": "Orden con prisa: 赶快 + verbo."
+      },
+      {
+        "type": "choice",
+        "prompt": "我们正在上课，＿＿外面下起了大雨。",
+        "options": [
+          "忽然",
+          "按时",
+          "将要",
+          "从"
+        ],
+        "answer": "忽然",
+        "explanation": "Algo inesperado: 忽然."
+      },
+      {
+        "type": "construction",
+        "prompt": "Escribe una frase con 本来 sobre un plan que cambió.",
+        "keywords": [
+          "本来"
+        ],
+        "sample": "我本来想周末去爬山，可是朋友病了，我们就没去。"
+      }
+    ]
+  },
+  {
+    "id": "g4-009",
+    "level": "4",
+    "official": "重新、往往、偶尔、再次、老",
+    "title": "重新、往往、偶尔、再次、老 — adverbios de frecuencia",
+    "structure": "Sujeto + 重新 / 往往 / 偶尔 / 再次 / 老 + verbo",
+    "structurePinyin": "chóngxīn ／ wǎngwǎng ／ ǒu'ěr ／ zàicì ／ lǎo",
+    "explanation": "Cinco adverbios que hablan de repetición o frecuencia.\n\n1) 重新 (chóngxīn) = «de nuevo, otra vez desde el principio», normalmente porque lo anterior estaba mal o hay que cambiarlo: 重新写一遍、重新开始. Implica volver a empezar o rehacer, no solo repetir.\n\n2) 往往 (wǎngwǎng) = «a menudo, suele ocurrir que». Expresa una regularidad o tendencia general basada en la experiencia, y necesita un contexto o condición: 周末的时候，他往往去爬山; 第一次做的事往往很难. No se usa para el futuro ni para deseos personales (no se dice 我以后往往来).\n\n3) 偶尔 (ǒu'ěr) = «de vez en cuando, ocasionalmente», baja frecuencia: 我偶尔喝一点儿酒.\n\n4) 再次 (zàicì) = «una vez más, nuevamente». Es la forma formal de 再一次; se usa en discursos, noticias o despedidas: 再次感谢大家、他再次获得第一名. Puede referirse a pasado o futuro.\n\n5) 老 (lǎo), como adverbio = «siempre, todo el rato, no paras de…», muy coloquial y a menudo con tono de queja: 你怎么老迟到？、他老说这件事. Equivale a 总是 en el habla. También 老 + 不/没 = «hace mucho que no»: 老没见你了.\n\nOrden: todos van detrás del sujeto y delante del verbo. Frecuencia de mayor a menor: 老/总是 > 往往/常常 > 偶尔.",
+    "whenToUse": "重新 para rehacer; 往往 para tendencias habituales observadas; 偶尔 para «a veces, rara vez»; 再次 para «una vez más» (formal); 老 para «siempre» con queja en el habla.",
+    "formula": [
+      "重新 + verbo (+ 一遍/一次)",
+      "(contexto) + Sujeto + 往往 + verbo",
+      "Sujeto + 偶尔 + verbo",
+      "再次 + verbo",
+      "Sujeto + 老 + verbo ／ 老 + 不/没 + verbo"
+    ],
+    "positive": [
+      {
+        "zh": "这篇文章写得不好，你重新写一遍吧。",
+        "es": "Este texto no está bien escrito; vuelve a escribirlo."
+      },
+      {
+        "zh": "放假的时候，年轻人往往喜欢出去旅游。",
+        "es": "En vacaciones, los jóvenes suelen querer salir de viaje."
+      },
+      {
+        "zh": "我平时不喝酒，只是偶尔喝一点儿。",
+        "es": "Normalmente no bebo; solo tomo un poco de vez en cuando."
+      },
+      {
+        "zh": "最后，我再次感谢大家的帮助。",
+        "es": "Para terminar, agradezco una vez más la ayuda de todos."
+      },
+      {
+        "zh": "你怎么老玩手机？",
+        "es": "¿Por qué no paras de jugar con el móvil?"
+      }
+    ],
+    "negative": [
+      {
+        "zh": "他偶尔也会不高兴，但是很快就好了。",
+        "es": "De vez en cuando también se enfada, pero se le pasa enseguida."
+      },
+      {
+        "zh": "我们老没见面了，周末一起吃饭吧。",
+        "es": "Hace mucho que no nos vemos; comamos juntos el fin de semana."
+      },
+      {
+        "zh": "第一次做饭往往做不好，别着急。",
+        "es": "La primera vez que cocinas, a menudo no sale bien; no te agobies."
+      }
+    ],
+    "questions": [
+      {
+        "zh": "电脑坏了，要不要重新买一台？",
+        "es": "El ordenador se ha estropeado, ¿compramos uno nuevo?"
+      },
+      {
+        "zh": "你偶尔也会想家吗？",
+        "es": "¿A veces también echas de menos tu casa?"
+      },
+      {
+        "zh": "他为什么老不接电话？",
+        "es": "¿Por qué nunca contesta al teléfono?"
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "我明天往往去图书馆。",
+        "right": "我明天会去图书馆。／周末我往往去图书馆。",
+        "why": "往往 describe una tendencia regular ya observada; no sirve para una acción futura concreta."
+      },
+      {
+        "wrong": "我再次写这个汉字。（queriendo decir «rehacerlo porque estaba mal»）",
+        "right": "我重新写这个汉字。",
+        "why": "重新 implica rehacer desde el principio, a menudo para corregir; 再次 solo repite la acción, y es formal."
+      },
+      {
+        "wrong": "我偶尔去看电影常常。",
+        "right": "我偶尔去看电影。",
+        "why": "Los adverbios de frecuencia van delante del verbo, no al final como «a menudo» en español; y no se combinan dos frecuencias contradictorias."
+      }
+    ],
+    "compare": [
+      {
+        "with": "往往 vs 常常",
+        "difference": "常常 es simple frecuencia y puede referirse al futuro o a deseos (以后常常来玩儿). 往往 resume una regularidad observada y necesita una condición o contexto (下雨的时候，他往往不出门)."
+      },
+      {
+        "with": "重新 vs 再",
+        "difference": "再 = otra vez (repetición futura): 再说一遍. 重新 = volver a hacer desde el principio, a menudo de otra forma: 重新安排."
+      },
+      {
+        "with": "老 vs 总是",
+        "difference": "Significan lo mismo; 老 es más coloquial y suele llevar queja."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "completion",
+        "prompt": "你的计划有问题，我们得＿＿安排一下。",
+        "answer": "重新",
+        "hint": "Rehacer desde el principio.",
+        "explanation": "重新 + verbo = volver a hacer desde cero."
+      },
+      {
+        "type": "completion",
+        "prompt": "我不常运动，只是＿＿去游游泳。",
+        "answer": "偶尔",
+        "hint": "«De vez en cuando».",
+        "explanation": "偶尔 = baja frecuencia."
+      },
+      {
+        "type": "ordering",
+        "tokens": [
+          "周末",
+          "他",
+          "往往",
+          "在",
+          "家",
+          "看",
+          "书"
+        ],
+        "answer": "周末他往往在家看书",
+        "explanation": "Contexto temporal + sujeto + 往往 + verbo."
+      },
+      {
+        "type": "translation",
+        "prompt": "Gracias una vez más a todos.",
+        "answer": "再次感谢大家。",
+        "accept": [
+          "再次谢谢大家。",
+          "我再次感谢大家。"
+        ],
+        "explanation": "再次 = una vez más (formal)."
+      },
+      {
+        "type": "correction",
+        "prompt": "我下个星期往往去上海。",
+        "answer": "我下个星期要去上海。",
+        "accept": [
+          "我下个星期会去上海。"
+        ],
+        "explanation": "往往 no se usa para una acción futura concreta."
+      },
+      {
+        "type": "choice",
+        "prompt": "你怎么＿＿忘带钥匙？",
+        "options": [
+          "老",
+          "重新",
+          "再次",
+          "偶尔"
+        ],
+        "answer": "老",
+        "explanation": "Queja coloquial: 老 + verbo = «siempre»."
+      },
+      {
+        "type": "construction",
+        "prompt": "Escribe una frase con 往往 sobre una costumbre de la gente.",
+        "keywords": [
+          "往往"
+        ],
+        "sample": "天气冷的时候，人们往往喜欢吃火锅。"
+      }
+    ]
+  },
+  {
+    "id": "g4-010",
+    "level": "4",
+    "official": "故意、互相、相互",
+    "title": "故意、互相、相互 — adverbios de modo",
+    "structure": "Sujeto + 故意 + verbo ／ Sujeto(plural) + 互相 / 相互 + verbo",
+    "structurePinyin": "gùyì ／ hùxiāng ／ xiānghù",
+    "explanation": "Tres adverbios de modo (方式副词) que indican cómo se realiza la acción.\n\n1) 故意 (gùyì) = «a propósito, adrede, intencionadamente». Indica que alguien hace algo conscientemente, a menudo algo que no debería: 他故意不接我的电话. Negación habitual: 不是故意的 («no fue a propósito»), 我不是故意的 es la disculpa típica. Puede ir con 地 (故意地), pero normalmente se omite.\n\n2) 互相 (hùxiāng) = «mutuamente, el uno al otro». El sujeto debe ser plural (dos o más personas) y el verbo, de dos o más sílabas o con complemento: 互相帮助、互相学习、互相认识. En chino no se añade un pronombre reflexivo: 我们互相帮助 = «nos ayudamos (mutuamente)».\n\n3) 相互 (xiānghù) = mismo significado que 互相, pero más formal y escrito. Además, 相互 puede funcionar como atributo delante de un sustantivo: 相互关系 («relación mutua»), 相互的理解; 互相 no suele usarse así.\n\nColocación: los tres van detrás del sujeto y delante del verbo (o delante de 不 en el caso de 故意). No se usan con verbos monosilábicos solos: 互相帮 suena incompleto; mejor 互相帮助 o 互相帮一下.",
+    "whenToUse": "故意 para acciones hechas adrede; 互相 (oral y general) y 相互 (formal) para acciones recíprocas entre varias personas.",
+    "formula": [
+      "Sujeto + 故意 + (不) + verbo",
+      "不是故意的",
+      "Sujeto(plural) + 互相 + verbo bisílabo",
+      "Sujeto(plural) + 相互 + verbo ／ 相互 + (的) + sustantivo"
+    ],
+    "positive": [
+      {
+        "zh": "他故意说得很大声，让大家都听见。",
+        "es": "Habló en voz muy alta a propósito para que todos lo oyeran."
+      },
+      {
+        "zh": "同学之间应该互相帮助。",
+        "es": "Los compañeros deberían ayudarse mutuamente."
+      },
+      {
+        "zh": "我们是在一次会议上互相认识的。",
+        "es": "Nos conocimos en una reunión."
+      },
+      {
+        "zh": "两国之间的相互了解越来越深。",
+        "es": "El entendimiento mutuo entre los dos países es cada vez más profundo."
+      }
+    ],
+    "negative": [
+      {
+        "zh": "对不起，我不是故意的。",
+        "es": "Perdona, no lo hice a propósito."
+      },
+      {
+        "zh": "他们俩吵架以后，互相不说话了。",
+        "es": "Después de pelearse, los dos dejaron de hablarse."
+      },
+      {
+        "zh": "她故意不告诉我考试的时间。",
+        "es": "Adrede no me dijo la hora del examen."
+      }
+    ],
+    "questions": [
+      {
+        "zh": "你是故意的吧？",
+        "es": "Lo has hecho a propósito, ¿verdad?"
+      },
+      {
+        "zh": "你们互相认识吗？",
+        "es": "¿Os conocéis?"
+      },
+      {
+        "zh": "他为什么故意迟到？",
+        "es": "¿Por qué llegó tarde a propósito?"
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "我互相帮助他。",
+        "right": "我们互相帮助。",
+        "why": "互相 exige un sujeto plural y no lleva objeto: la reciprocidad ya está en el adverbio."
+      },
+      {
+        "wrong": "我们互相自己介绍。",
+        "right": "我们互相介绍了一下。",
+        "why": "El español usa pronombres reflexivos («nos presentamos»); en chino 互相 es suficiente y no se añade 自己."
+      },
+      {
+        "wrong": "我不故意打破了杯子。",
+        "right": "我不是故意打破杯子的。",
+        "why": "Para negar la intención se usa 不是故意(的), no 不故意."
+      }
+    ],
+    "compare": [
+      {
+        "with": "互相 vs 相互",
+        "difference": "Mismo significado. 互相 es oral y solo va delante de verbos; 相互 es formal y también puede ir delante de sustantivos (相互关系)."
+      },
+      {
+        "with": "故意 vs 特意",
+        "difference": "故意 suele tener matiz negativo (hacer algo mal adrede). 特意 («expresamente») es positivo: 我特意为你做的菜."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "completion",
+        "prompt": "对不起，我不是＿＿的，请原谅我。",
+        "answer": "故意",
+        "hint": "«A propósito».",
+        "explanation": "不是故意的 = no fue adrede."
+      },
+      {
+        "type": "ordering",
+        "tokens": [
+          "朋友",
+          "之间",
+          "应该",
+          "互相",
+          "理解"
+        ],
+        "answer": "朋友之间应该互相理解",
+        "explanation": "Sujeto plural + modal + 互相 + verbo."
+      },
+      {
+        "type": "translation",
+        "prompt": "Nos ayudamos el uno al otro.",
+        "answer": "我们互相帮助。",
+        "accept": [
+          "我们相互帮助。"
+        ],
+        "explanation": "Sujeto plural + 互相 + verbo; sin pronombre reflexivo."
+      },
+      {
+        "type": "correction",
+        "prompt": "我互相学习他。",
+        "answer": "我们互相学习。",
+        "explanation": "互相 requiere sujeto plural y no lleva objeto."
+      },
+      {
+        "type": "choice",
+        "prompt": "这次合作加深了两个公司的＿＿了解。",
+        "options": [
+          "相互",
+          "故意",
+          "互相帮助",
+          "重新"
+        ],
+        "answer": "相互",
+        "explanation": "Delante de un sustantivo/verbo nominalizado en registro formal: 相互."
+      },
+      {
+        "type": "construction",
+        "prompt": "Escribe una frase con 故意.",
+        "keywords": [
+          "故意"
+        ],
+        "sample": "他故意把我的书藏起来了。"
+      }
+    ]
+  },
+  {
+    "id": "g4-011",
+    "level": "4",
+    "official": "却",
+    "title": "却 — sin embargo, en cambio",
+    "structure": "(Cláusula 1)，Sujeto + 却 + verbo / adj.",
+    "structurePinyin": "..., zhǔyǔ + què + ...",
+    "explanation": "却 (què) es un adverbio de enlace (关联副词) que expresa contraste o algo contrario a lo esperado: «sin embargo», «en cambio», «pero». Funciona como 但是 o 可是, pero con una diferencia gramatical fundamental: 却 es adverbio, así que va DETRÁS del sujeto y DELANTE del verbo o adjetivo, nunca al principio de la frase.\n\n    我很累，他却一点儿也不累。(Yo estoy cansado; él, en cambio, no lo está en absoluto.)\n\nSe combina frecuentemente con conjunciones al principio de la segunda cláusula: 虽然……，但是……却……; 可是……却…… Esta doble marca es frecuente y natural: 虽然他很努力，但是成绩却不太好.\n\nMatices:\n- Expresa sorpresa o algo inesperado: 大家都以为他会来，他却没来.\n- Es algo más formal y escrito que 可是, aunque se oye en el habla.\n- Puede contrastar dos sujetos distintos (yo… él, en cambio…) o dos hechos del mismo sujeto (他很有钱，却不快乐).\n- No une palabras sueltas ni sustantivos: siempre precede a un predicado.",
+    "whenToUse": "Cuando la segunda parte de la frase contradice lo esperado o contrasta con la primera. Colócalo tras el sujeto de la segunda cláusula.",
+    "formula": [
+      "Cláusula 1，Sujeto 2 + 却 + predicado",
+      "虽然 + Cláusula 1，(但是 / 可是) + Sujeto + 却 + predicado",
+      "Sujeto + adj. / verbo，却 + predicado contrario"
+    ],
+    "positive": [
+      {
+        "zh": "外面很冷，屋子里却很暖和。",
+        "es": "Fuera hace mucho frío; dentro de la casa, en cambio, se está calentito."
+      },
+      {
+        "zh": "他学了三年汉语，说得却不太好。",
+        "es": "Lleva tres años estudiando chino y, sin embargo, no lo habla muy bien."
+      },
+      {
+        "zh": "虽然他很有钱，但是却一点儿也不快乐。",
+        "es": "Aunque tiene mucho dinero, no es nada feliz."
+      },
+      {
+        "zh": "大家都以为她会生气，她却笑了。",
+        "es": "Todos pensaban que se enfadaría, pero ella se rió."
+      }
+    ],
+    "negative": [
+      {
+        "zh": "我给他打了很多次电话，他却一直没接。",
+        "es": "Lo llamé muchas veces, pero él no contestó."
+      },
+      {
+        "zh": "这个问题看起来很简单，却不容易回答。",
+        "es": "Esta pregunta parece sencilla, pero no es fácil de responder."
+      }
+    ],
+    "questions": [
+      {
+        "zh": "你明明知道，为什么却不告诉我？",
+        "es": "Si lo sabías perfectamente, ¿por qué no me lo dijiste?"
+      },
+      {
+        "zh": "大家都来了，他怎么却没来？",
+        "es": "Han venido todos; ¿cómo es que él no ha venido?"
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "我想去，却他不想去。",
+        "right": "我想去，他却不想去。",
+        "why": "却 es adverbio: va detrás del sujeto (他), no delante como «pero» en español."
+      },
+      {
+        "wrong": "外面很冷，却屋子里很暖和。",
+        "right": "外面很冷，屋子里却很暖和。",
+        "why": "却 nunca va al principio de la cláusula; se coloca delante del predicado."
+      },
+      {
+        "wrong": "我喜欢苹果却西瓜。",
+        "right": "我喜欢苹果，却不喜欢西瓜。",
+        "why": "却 no une sustantivos; une cláusulas y debe ir delante de un verbo o adjetivo."
+      }
+    ],
+    "compare": [
+      {
+        "with": "却 vs 但是 / 可是",
+        "difference": "但是 y 可是 son conjunciones y van al principio de la cláusula, delante del sujeto. 却 es adverbio y va detrás del sujeto. Pueden combinarse: 但是他却……"
+      },
+      {
+        "with": "却 vs 倒",
+        "difference": "倒 también expresa algo contrario a lo esperado, pero es más coloquial y a veces suaviza (这个办法倒不错). 却 es más neutro y escrito."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "completion",
+        "prompt": "春天到了，天气＿＿还很冷。",
+        "answer": "却",
+        "accept": [
+          "却还"
+        ],
+        "hint": "Adverbio de contraste delante del predicado.",
+        "explanation": "Sujeto + 却 + predicado contrario a lo esperado."
+      },
+      {
+        "type": "ordering",
+        "tokens": [
+          "他",
+          "很",
+          "聪明",
+          "，",
+          "却",
+          "不",
+          "努力"
+        ],
+        "answer": "他很聪明，却不努力",
+        "explanation": "却 va delante del predicado de la segunda cláusula."
+      },
+      {
+        "type": "translation",
+        "prompt": "Yo estoy muy ocupado; él, en cambio, está muy libre.",
+        "answer": "我很忙，他却很闲。",
+        "accept": [
+          "我很忙，他却很有空。",
+          "我很忙，他却没什么事。"
+        ],
+        "explanation": "Sujeto 2 + 却 + predicado."
+      },
+      {
+        "type": "correction",
+        "prompt": "大家都同意，却小王不同意。",
+        "answer": "大家都同意，小王却不同意。",
+        "explanation": "却 va detrás del sujeto 小王."
+      },
+      {
+        "type": "choice",
+        "prompt": "这家饭馆很有名，菜的味道＿＿很一般。",
+        "options": [
+          "却",
+          "但是",
+          "所以",
+          "而且"
+        ],
+        "answer": "却",
+        "explanation": "La posición (tras el sujeto 菜的味道) exige un adverbio: 却."
+      },
+      {
+        "type": "construction",
+        "prompt": "Escribe una frase con 虽然……，(但是)……却…….",
+        "keywords": [
+          "虽然",
+          "却"
+        ],
+        "sample": "虽然这件衣服很贵，但是质量却不太好。"
+      }
+    ]
+  },
+  {
+    "id": "g4-012",
+    "level": "4",
+    "official": "也许、恐怕",
+    "title": "也许、恐怕 — adverbios de probabilidad",
+    "structure": "(Sujeto) + 也许 / 恐怕 + predicado",
+    "structurePinyin": "yěxǔ ／ kǒngpà",
+    "explanation": "也许 y 恐怕 son adverbios modales (情态副词) que expresan una suposición o estimación del hablante.\n\n1) 也许 (yěxǔ) = «quizás, tal vez, a lo mejor». Es neutro: la posibilidad puede ser buena o mala. Puede ir delante del predicado o al principio de la frase, delante del sujeto: 他也许不来了 / 也许他已经走了. Se combina a menudo con 会: 明天也许会下雨. También puede ir solo como respuesta: —他会来吗？—也许吧.\n\n2) 恐怕 (kǒngpà) = «me temo que, probablemente». Expresa una suposición con preocupación o con un matiz negativo/indeseado; también se usa para suavizar una mala noticia o una negativa cortés: 恐怕来不及了 («me temo que ya no da tiempo»), 这件事恐怕不行. Con cantidades significa «aproximadamente, probablemente»: 他恐怕有五十岁了. Va delante del predicado o al principio de la frase.\n\nAtención: 恐怕 como adverbio NO significa «tener miedo de algo» (eso es 怕 o 害怕), aunque etimológicamente venga de ahí. En la frase 恐怕他不会来了 no hay miedo, solo una suposición pesimista.\n\nRegistro: ambos son de uso común, oral y escrito. 恐怕 es una herramienta útil para la cortesía, como el español «me temo que…».",
+    "whenToUse": "也许 para cualquier posibilidad o duda neutra; 恐怕 para suposiciones con matiz negativo, preocupación o para rechazar algo con cortesía.",
+    "formula": [
+      "Sujeto + 也许 + (会) + verbo",
+      "也许 + oración",
+      "Sujeto + 恐怕 + predicado (negativo/no deseado)",
+      "恐怕 + oración",
+      "恐怕 + cantidad aproximada"
+    ],
+    "positive": [
+      {
+        "zh": "他还没到，也许路上堵车了。",
+        "es": "Todavía no ha llegado; quizás haya atasco."
+      },
+      {
+        "zh": "也许你说得对，我再想想。",
+        "es": "Tal vez tengas razón; déjame pensarlo otra vez."
+      },
+      {
+        "zh": "已经十点了，恐怕来不及了。",
+        "es": "Ya son las diez; me temo que no vamos a llegar a tiempo."
+      },
+      {
+        "zh": "这本书恐怕有五百页。",
+        "es": "Este libro debe de tener unas quinientas páginas."
+      }
+    ],
+    "negative": [
+      {
+        "zh": "他今天也许不会来了。",
+        "es": "Puede que hoy ya no venga."
+      },
+      {
+        "zh": "这么贵的东西，我恐怕买不起。",
+        "es": "Una cosa tan cara, me temo que no me la puedo permitir."
+      },
+      {
+        "zh": "对不起，明天恐怕不行，我有别的安排。",
+        "es": "Lo siento, me temo que mañana no puedo; tengo otro compromiso."
+      }
+    ],
+    "questions": [
+      {
+        "zh": "也许他忘了，你再给他打个电话，好吗？",
+        "es": "Tal vez se le haya olvidado; ¿por qué no lo vuelves a llamar?"
+      },
+      {
+        "zh": "你明天也许会有时间吗？",
+        "es": "¿Quizá tengas tiempo mañana?"
+      },
+      {
+        "zh": "这么晚了，商店恐怕已经关门了吧？",
+        "es": "Es tan tarde... ¿me temo que la tienda ya habrá cerrado, no?"
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "我恐怕狗。",
+        "right": "我怕狗。／我害怕狗。",
+        "why": "恐怕 es un adverbio de suposición, no el verbo «tener miedo». Para el miedo usa 怕 o 害怕."
+      },
+      {
+        "wrong": "恐怕明天是好天气，我们可以去玩儿。",
+        "right": "也许明天是好天气，我们可以去玩儿。",
+        "why": "恐怕 se usa para posibilidades no deseadas; para una posibilidad agradable se usa 也许."
+      },
+      {
+        "wrong": "他会也许来。",
+        "right": "他也许会来。",
+        "why": "也许 va delante del verbo modal 会, no detrás."
+      }
+    ],
+    "compare": [
+      {
+        "with": "也许 vs 可能",
+        "difference": "可能 es también adverbio («posiblemente»), pero además es adjetivo/sustantivo (这是可能的、有可能). 也许 solo es adverbio y no se dice 很也许."
+      },
+      {
+        "with": "恐怕 vs 怕 / 害怕",
+        "difference": "怕/害怕 son verbos de miedo (我怕黑). 恐怕 es adverbio de suposición negativa (恐怕要下雨了)."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "completion",
+        "prompt": "天这么黑，＿＿要下大雨了。",
+        "answer": "恐怕",
+        "accept": [
+          "也许"
+        ],
+        "hint": "Suposición con preocupación.",
+        "explanation": "恐怕 indica que el hablante teme ese resultado."
+      },
+      {
+        "type": "ordering",
+        "tokens": [
+          "他",
+          "也许",
+          "已经",
+          "回家",
+          "了"
+        ],
+        "answer": "他也许已经回家了",
+        "explanation": "Sujeto + 也许 + 已经 + verbo + 了."
+      },
+      {
+        "type": "translation",
+        "prompt": "Me temo que no puedo ayudarte.",
+        "answer": "我恐怕帮不了你。",
+        "accept": [
+          "恐怕我帮不了你。",
+          "我恐怕不能帮你。",
+          "恐怕我不能帮你。"
+        ],
+        "explanation": "恐怕 suaviza una negativa."
+      },
+      {
+        "type": "correction",
+        "prompt": "我恐怕考试，所以每天都复习。",
+        "answer": "我怕考试，所以每天都复习。",
+        "accept": [
+          "我害怕考试，所以每天都复习。"
+        ],
+        "explanation": "Para «tener miedo de» se usa 怕/害怕, no 恐怕."
+      },
+      {
+        "type": "choice",
+        "prompt": "——他会喜欢这个礼物吗？——＿＿吧，他喜欢运动。",
+        "options": [
+          "也许",
+          "恐怕",
+          "故意",
+          "从来"
+        ],
+        "answer": "也许",
+        "explanation": "Suposición neutra/positiva, sola como respuesta: 也许吧."
+      },
+      {
+        "type": "construction",
+        "prompt": "Rechaza con cortesía una invitación usando 恐怕.",
+        "keywords": [
+          "恐怕"
+        ],
+        "sample": "谢谢你的邀请，不过周六我恐怕没有时间。"
+      }
+    ]
+  },
+  {
+    "id": "g4-013",
+    "level": "4",
+    "official": "才4、就5、并1、还4、竟然、究竟、正好、到底、难道、千万、确实、只好、差（一）点儿",
+    "title": "Adverbios de tono: 才、就、并、还、竟然、究竟、正好、到底、难道、千万、确实、只好、差（一）点儿",
+    "structure": "Sujeto + adverbio de tono + predicado",
+    "structurePinyin": "cái ／ jiù ／ bìng ／ hái ／ jìngrán ／ jiūjìng ／ zhènghǎo ／ dàodǐ ／ nándào ／ qiānwàn ／ quèshí ／ zhǐhǎo ／ chà (yì) diǎnr",
+    "explanation": "Los adverbios de tono (语气副词) no cambian el hecho descrito, sino la actitud del hablante: énfasis, sorpresa, insistencia, resignación… Todos van detrás del sujeto y delante del predicado (难道、究竟、到底 también pueden ir delante del sujeto). Los números del temario indican la acepción concreta de palabras con varios sentidos; aquí interpretamos:\n\n1) 才4 (cái) = énfasis afirmativo o refutación, normalmente con 呢 al final: 这才是真正的朋友 («ESTO sí que es un verdadero amigo»), 我才不去呢！(«¡Yo sí que no voy!/¡Ni hablar!»). No es el 才 temporal («hasta entonces») ni el de cantidad.\n\n2) 就5 (jiù) = énfasis de insistencia o confirmación: «precisamente, justamente, erre que erre». 我家就在前面 («mi casa está justo ahí delante»), 我就不信我学不会！(«¡Me niego a creer que no pueda aprenderlo!»), 他就是不听 («simplemente no hace caso»). No es el 就 de «enseguida» ni el de consecuencia.\n\n3) 并1 (bìng) = adverbio delante de una negación (并不 / 并没有) que refuta una suposición: «en absoluto, en realidad no (como se cree)». 这个问题并不难 («este problema no es nada difícil, en contra de lo que piensas»). (并2, conjunción «y además», se ve en g4-019.)\n\n4) 还4 (hái) = tono de reproche, ironía o sorpresa: 你还是大学生呢，这个字都不认识！(«¡Y eso que eres universitario…!»); 他还真来了 («pues sí que vino»). No es el 还 de «todavía» ni de «además».\n\n5) 竟然 (jìngrán) = «inesperadamente, ¡resulta que…!». Sorpresa ante algo inesperado: 他竟然忘了自己的生日.\n\n6) 究竟 (jiūjìng) y 7) 到底 (dàodǐ) = en preguntas, «¿pero en definitiva…?», «¿de una vez…?»: insisten en obtener la respuesta real: 你到底去不去？ 究竟 es más formal. 到底 además significa «por fin, finalmente» (他到底还是来了). No se usan con 吗.\n\n8) 正好 (zhènghǎo) = «justo, precisamente, por casualidad oportuna»: 你来得正好 / 我正好也要去.\n\n9) 难道 (nándào) = pregunta retórica «¿acaso…?»: 难道你不知道吗？ Suele cerrar con 吗 o 不成.\n\n10) 千万 (qiānwàn) = «sea como sea, por favor» en consejos y advertencias, muchas veces 千万别 / 千万不要: 千万别忘了.\n\n11) 确实 (quèshí) = «realmente, efectivamente», confirma algo: 他确实很忙.\n\n12) 只好 (zhǐhǎo) = «no tener más remedio que»: 没有车了，我们只好走回去.\n\n13) 差（一）点儿 (chà (yì) diǎnr) = «casi, por poco». Ojo: con cosas no deseadas, 差点儿 + verbo y 差点儿没 + verbo significan lo mismo (no ocurrió): 差点儿摔倒 = 差点儿没摔倒 («por poco me caigo»). Con cosas deseadas, 差点儿没 + verbo = por poco no lo consigo (sí ocurrió): 差点儿没赶上火车 («por poco pierdo el tren», lo cogí).",
+    "whenToUse": "Úsalos para dar color emocional a la frase: énfasis (才、就), refutación (并), reproche (还), sorpresa (竟然), insistencia en preguntas (究竟、到底), coincidencia (正好), pregunta retórica (难道), advertencia (千万), confirmación (确实), resignación (只好) o un «casi» (差点儿).",
+    "formula": [
+      "Sujeto + 才 + 不 / 是 + ... + 呢",
+      "Sujeto + 就 + (不 / 是) + verbo",
+      "Sujeto + 并 + 不 / 没(有) + predicado",
+      "Sujeto + 还 + (是) + identidad + 呢，...",
+      "Sujeto + 竟然 + predicado",
+      "Sujeto + 究竟 / 到底 + pregunta (sin 吗)",
+      "Sujeto + 正好 + verbo ／ verbo + 得 + 正好",
+      "难道 + Sujeto + ... + 吗？",
+      "千万 + 别 / 要 + verbo",
+      "Sujeto + 确实 + predicado",
+      "..., 只好 + verbo",
+      "Sujeto + 差(一)点儿 + (没) + verbo"
+    ],
+    "positive": [
+      {
+        "zh": "你别管我，我才不怕呢！",
+        "es": "Déjame en paz, ¡yo sí que no tengo miedo!"
+      },
+      {
+        "zh": "你要找的书就在桌子上。",
+        "es": "El libro que buscas está justo encima de la mesa."
+      },
+      {
+        "zh": "你还是老师呢，怎么能说这样的话？",
+        "es": "¡Y eso que eres profesor! ¿Cómo puedes decir algo así?"
+      },
+      {
+        "zh": "我以为他会生气，他竟然笑了。",
+        "es": "Pensaba que se enfadaría, ¡y resulta que se rió!"
+      },
+      {
+        "zh": "我正好也要去超市，我们一起走吧。",
+        "es": "Justo yo también tengo que ir al supermercado; vamos juntos."
+      },
+      {
+        "zh": "他到底还是通过了考试。",
+        "es": "Al final, aprobó el examen."
+      },
+      {
+        "zh": "这个地方确实很漂亮，值得一去。",
+        "es": "Este lugar es realmente bonito; merece la pena ir."
+      },
+      {
+        "zh": "最后一班车已经走了，我们只好打车回去。",
+        "es": "El último autobús ya se había ido, así que no tuvimos más remedio que volver en taxi."
+      },
+      {
+        "zh": "路上很滑，我差点儿摔倒。",
+        "es": "El camino resbalaba y por poco me caigo."
+      }
+    ],
+    "negative": [
+      {
+        "zh": "这道题并不难，你再想想。",
+        "es": "Este ejercicio no es nada difícil (en contra de lo que crees); piénsalo otra vez."
+      },
+      {
+        "zh": "我说过多少次了，他就是不听。",
+        "es": "Se lo he dicho no sé cuántas veces, pero simplemente no hace caso."
+      },
+      {
+        "zh": "出门千万别忘了带护照。",
+        "es": "Cuando salgas, sobre todo no te olvides del pasaporte."
+      },
+      {
+        "zh": "我早上起晚了，差点儿没赶上飞机。",
+        "es": "Esta mañana me levanté tarde y por poco pierdo el avión (pero lo cogí)."
+      }
+    ],
+    "questions": [
+      {
+        "zh": "你到底去不去？快决定吧！",
+        "es": "Pero, ¿vas o no vas? ¡Decídete ya!"
+      },
+      {
+        "zh": "这究竟是怎么回事？",
+        "es": "¿Qué es lo que ha pasado en realidad?"
+      },
+      {
+        "zh": "难道你不认识我了吗？",
+        "es": "¿Acaso ya no me reconoces?"
+      },
+      {
+        "zh": "他竟然一个人去了？",
+        "es": "¿Que se fue solo? ¡No me lo esperaba!"
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "你到底去不去吗？",
+        "right": "你到底去不去？",
+        "why": "到底 y 究竟 van en preguntas con pronombre interrogativo o forma afirmativo-negativa, nunca con 吗."
+      },
+      {
+        "wrong": "这个问题并难。",
+        "right": "这个问题并不难。",
+        "why": "并1 solo aparece delante de una negación (并不、并没有) para refutar una suposición."
+      },
+      {
+        "wrong": "千万忘了带钥匙。",
+        "right": "千万别忘了带钥匙。",
+        "why": "千万 refuerza una advertencia; sin 别/不要 la frase dice lo contrario de lo que se quiere."
+      },
+      {
+        "wrong": "下雨了，我只好不去了公园。",
+        "right": "下雨了，我只好不去公园了。",
+        "why": "只好 va delante del verbo; el 了 de cambio de situación va al final de la frase."
+      },
+      {
+        "wrong": "竟然他忘了我的名字？",
+        "right": "他竟然忘了我的名字？",
+        "why": "竟然 es adverbio y normalmente va detrás del sujeto."
+      }
+    ],
+    "compare": [
+      {
+        "with": "到底 vs 究竟",
+        "difference": "En preguntas son equivalentes; 究竟 es más formal. 到底 además significa «por fin» (到底来了) y «al fin y al cabo» (他到底是孩子)."
+      },
+      {
+        "with": "竟然 vs 居然",
+        "difference": "Ambos expresan sorpresa ante lo inesperado; 居然 es algo más oral. Son intercambiables en la mayoría de casos."
+      },
+      {
+        "with": "只好 vs 不得不",
+        "difference": "只好 = no hay otra opción (resignación tranquila). 不得不 = obligación forzosa más fuerte (我不得不离开)."
+      },
+      {
+        "with": "并不 vs 不",
+        "difference": "不 simplemente niega. 并不 niega contradiciendo una idea previa del oyente: 他并不笨 «no es tonto, aunque lo parezca/lo creas»."
+      },
+      {
+        "with": "确实 vs 的确",
+        "difference": "Ambos = «realmente». 确实 también es adjetivo (消息确实 «la noticia es cierta»); 的确 solo es adverbio."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "completion",
+        "prompt": "你说他很有钱？其实他＿＿没有钱。",
+        "answer": "并",
+        "hint": "Refutar una suposición delante de 没有.",
+        "explanation": "并没有 = en realidad no (contra lo que se cree)."
+      },
+      {
+        "type": "completion",
+        "prompt": "你＿＿想好了没有？我们等你半天了。",
+        "answer": "到底",
+        "accept": [
+          "究竟"
+        ],
+        "hint": "Insistencia en la pregunta.",
+        "explanation": "到底/究竟 en preguntas sin 吗."
+      },
+      {
+        "type": "completion",
+        "prompt": "他学了一个月，＿＿说得这么好！",
+        "answer": "竟然",
+        "accept": [
+          "居然"
+        ],
+        "hint": "Sorpresa.",
+        "explanation": "竟然 = inesperadamente."
+      },
+      {
+        "type": "ordering",
+        "tokens": [
+          "难道",
+          "你",
+          "不",
+          "知道",
+          "这件",
+          "事",
+          "吗"
+        ],
+        "answer": "难道你不知道这件事吗",
+        "explanation": "难道 + sujeto + … + 吗 (pregunta retórica)."
+      },
+      {
+        "type": "ordering",
+        "tokens": [
+          "开车",
+          "的",
+          "时候",
+          "千万",
+          "别",
+          "喝酒"
+        ],
+        "answer": "开车的时候千万别喝酒",
+        "explanation": "千万 + 别 + verbo."
+      },
+      {
+        "type": "translation",
+        "prompt": "Por poco me olvido de tu cumpleaños.",
+        "answer": "我差点儿忘了你的生日。",
+        "accept": [
+          "我差一点儿忘了你的生日。",
+          "我差点儿把你的生日忘了。"
+        ],
+        "explanation": "差(一)点儿 + verbo = casi ocurre (algo no deseado)."
+      },
+      {
+        "type": "translation",
+        "prompt": "No había taxis, así que no tuvimos más remedio que ir andando.",
+        "answer": "没有出租车，我们只好走路去。",
+        "accept": [
+          "没有出租车，我们只好走着去。",
+          "没有出租车了，我们只好走路去。"
+        ],
+        "explanation": "只好 + verbo = única opción."
+      },
+      {
+        "type": "correction",
+        "prompt": "你究竟喜欢不喜欢他吗？",
+        "answer": "你究竟喜欢不喜欢他？",
+        "explanation": "究竟 no se combina con 吗."
+      },
+      {
+        "type": "choice",
+        "prompt": "我正想给你打电话，你＿＿来了。",
+        "options": [
+          "正好",
+          "千万",
+          "并",
+          "只好"
+        ],
+        "answer": "正好",
+        "explanation": "Coincidencia oportuna: 正好."
+      },
+      {
+        "type": "choice",
+        "prompt": "——你也去吧？——我＿＿不去呢，太远了！",
+        "options": [
+          "才",
+          "就",
+          "并",
+          "确实"
+        ],
+        "answer": "才",
+        "explanation": "才……呢 = refutación enfática («¡ni hablar!»)."
+      },
+      {
+        "type": "choice",
+        "prompt": "你＿＿是大学生呢，连这个都不知道？",
+        "options": [
+          "还",
+          "只好",
+          "千万",
+          "正好"
+        ],
+        "answer": "还",
+        "explanation": "还4: reproche irónico («¡y eso que eres…!»)."
+      },
+      {
+        "type": "construction",
+        "prompt": "Escribe una frase con 确实 y otra idea con 只好.",
+        "keywords": [
+          "确实",
+          "只好"
+        ],
+        "sample": "这件衣服确实很漂亮，可是太贵了，我只好不买了。"
+      }
+    ]
+  },
+  {
+    "id": "g4-014",
+    "level": "4",
+    "official": "自、当、由1、随着、等1",
+    "title": "自、当、由、随着、等 — preposiciones de tiempo y lugar",
+    "structure": "自 / 由 + lugar o tiempo ／ 当 + ……的时候 ／ 随着 + cambio ／ 等 + suceso + (以后)",
+    "structurePinyin": "zì ／ dāng ／ yóu ／ suízhe ／ děng",
+    "explanation": "Cinco preposiciones que introducen el tiempo o el lugar de la acción. Interpretación de los índices: 由1 = «desde» (origen en el tiempo o el espacio), distinto de 由2 (agente, g4-015); 等1 = preposición temporal «cuando/una vez que…», distinta de 等2 (partícula «etcétera», g4-021).\n\n1) 自 (zì) = «desde», formal y escrito. Marca el punto de partida: 自明天起 («a partir de mañana»), 本次列车自北京开往上海. A menudo va detrás del verbo en forma fija: 来自 («proceder de»): 他来自西班牙.\n\n2) 当 (dāng) = «cuando, en el momento en que». Estructura fija: 当 + oración + 的时候 / 时. Va al principio de la frase: 当我到家的时候，天已经黑了. Es más formal que el simple ……的时候.\n\n3) 由1 (yóu) = «desde, a partir de, de» (punto de partida), formal: 由北京出发、由此往东走、由小到大 («de pequeño a grande»). Se combina con 到: 由……到…….\n\n4) 随着 (suízhe) = «a medida que, con, conforme». Introduce un cambio que provoca otro cambio. Va al principio de la frase y la segunda parte suele llevar 越来越 o un verbo de cambio: 随着经济的发展，人们的生活越来越好.\n\n5) 等1 (děng) = «cuando, una vez que (espera a que)». Indica que una acción se hará tras otro suceso; suele combinarse con 以后/的时候 y con 再 o 就: 等你回来，我们再吃饭; 等雨停了以后再走. Nace del verbo 等 «esperar» y conserva esa idea de espera.",
+    "whenToUse": "自/由 para el punto de partida (registro formal); 当……的时候 para «en el momento en que»; 随着 para cambios graduales relacionados; 等……(以后)，再/就…… para acciones que esperan a otro suceso.",
+    "formula": [
+      "自 + tiempo / lugar (+ 起)",
+      "来自 + lugar",
+      "当 + oración + 的时候 / 时，...",
+      "由 + lugar + verbo de movimiento ／ 由 A 到 B",
+      "随着 + sustantivo (de cambio)，Sujeto + 越来越 / verbo de cambio",
+      "等 + oración + (以后 / 的时候)，(Sujeto) + 再 / 就 + verbo"
+    ],
+    "positive": [
+      {
+        "zh": "新的规定自下个月一日起开始实行。",
+        "es": "El nuevo reglamento entrará en vigor a partir del día uno del mes que viene."
+      },
+      {
+        "zh": "这些学生来自世界各国。",
+        "es": "Estos estudiantes proceden de países de todo el mundo."
+      },
+      {
+        "zh": "当我听到这个消息的时候，我高兴得跳了起来。",
+        "es": "Cuando oí la noticia, salté de alegría."
+      },
+      {
+        "zh": "这次航班由上海飞往北京。",
+        "es": "Este vuelo va de Shanghái a Pekín."
+      },
+      {
+        "zh": "随着年龄的增长，他越来越成熟了。",
+        "es": "Con la edad, se ha ido volviendo cada vez más maduro."
+      },
+      {
+        "zh": "等你回来以后，我们再讨论这个问题。",
+        "es": "Cuando vuelvas, hablaremos de este asunto."
+      }
+    ],
+    "negative": [
+      {
+        "zh": "当我到车站的时候，火车还没有来。",
+        "es": "Cuando llegué a la estación, el tren todavía no había llegado."
+      },
+      {
+        "zh": "等雨停了再走吧，现在别出去。",
+        "es": "Espera a que pare de llover y luego te vas; ahora no salgas."
+      },
+      {
+        "zh": "随着天气变冷，来公园的人不多了。",
+        "es": "A medida que hace más frío, ya no viene mucha gente al parque."
+      }
+    ],
+    "questions": [
+      {
+        "zh": "你来自哪个国家？",
+        "es": "¿De qué país vienes?"
+      },
+      {
+        "zh": "等我下班以后再说，好吗？",
+        "es": "¿Lo hablamos cuando salga del trabajo, vale?"
+      },
+      {
+        "zh": "当你遇到困难的时候，你会找谁帮忙？",
+        "es": "Cuando te encuentras con dificultades, ¿a quién pides ayuda?"
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "当我小，我住在农村。",
+        "right": "当我小的时候，我住在农村。",
+        "why": "当 necesita cerrar con 的时候 o 时; no basta con «cuando» al estilo español."
+      },
+      {
+        "wrong": "随着经济发展，人们的生活很好。",
+        "right": "随着经济的发展，人们的生活越来越好了。",
+        "why": "随着 implica cambio gradual; la segunda parte debe expresar cambio (越来越、变得、……了), no un estado fijo."
+      },
+      {
+        "wrong": "等你回来，我们吃饭了。",
+        "right": "等你回来，我们再吃饭。",
+        "why": "等 introduce una condición futura; la acción posterior suele marcarse con 再 o 就, no con 了."
+      }
+    ],
+    "compare": [
+      {
+        "with": "自 / 由 vs 从",
+        "difference": "Los tres significan «desde». 从 es el general y oral; 自 y 由 son formales y escritos (avisos, noticias, horarios)."
+      },
+      {
+        "with": "当……的时候 vs ……的时候",
+        "difference": "Mismo significado; con 当 la frase es más formal y marca con claridad el inicio de la subordinada."
+      },
+      {
+        "with": "等……再 vs ……以后",
+        "difference": "……以后 solo ordena en el tiempo. 等……再 subraya que la segunda acción espera a que ocurra la primera."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "completion",
+        "prompt": "＿＿我到机场的时候，飞机已经起飞了。",
+        "answer": "当",
+        "hint": "«Cuando», con 的时候.",
+        "explanation": "当……的时候."
+      },
+      {
+        "type": "completion",
+        "prompt": "＿＿科学技术的发展，手机越来越方便了。",
+        "answer": "随着",
+        "hint": "«A medida que».",
+        "explanation": "随着 + cambio + 越来越."
+      },
+      {
+        "type": "ordering",
+        "tokens": [
+          "等",
+          "你",
+          "病",
+          "好",
+          "了",
+          "再",
+          "去",
+          "上班"
+        ],
+        "answer": "等你病好了再去上班",
+        "explanation": "等 + suceso + 了 + 再 + verbo."
+      },
+      {
+        "type": "translation",
+        "prompt": "Este profesor viene de Francia.",
+        "answer": "这位老师来自法国。",
+        "accept": [
+          "这个老师来自法国。"
+        ],
+        "explanation": "来自 + lugar = proceder de."
+      },
+      {
+        "type": "correction",
+        "prompt": "当我小，我很喜欢画画儿。",
+        "answer": "当我小的时候，我很喜欢画画儿。",
+        "explanation": "当 necesita 的时候/时."
+      },
+      {
+        "type": "choice",
+        "prompt": "本次列车＿＿北京开往西安。",
+        "options": [
+          "由",
+          "当",
+          "随着",
+          "等"
+        ],
+        "answer": "由",
+        "explanation": "Punto de partida formal: 由 + lugar."
+      },
+      {
+        "type": "construction",
+        "prompt": "Escribe una frase con 随着 sobre un cambio en tu vida o en la sociedad.",
+        "keywords": [
+          "随着"
+        ],
+        "sample": "随着汉语水平的提高，我能看懂的中文书越来越多了。"
+      }
+    ]
+  },
+  {
+    "id": "g4-015",
+    "level": "4",
+    "official": "将、由2、叫、让",
+    "title": "将、由、叫、让 — preposiciones que introducen agente o paciente",
+    "structure": "Sujeto + 将 + objeto + verbo + otros ／ Tarea + 由 + agente + verbo ／ Paciente + 叫 / 让 + agente + verbo + otros",
+    "structurePinyin": "jiāng ／ yóu ／ jiào ／ ràng",
+    "explanation": "Cuatro preposiciones que marcan quién realiza la acción (施事, agente) o quién la recibe (受事, paciente).\n\n1) 将 (jiāng), preposición = 把, en registro escrito y formal. Introduce el objeto que es manipulado: 请将手机关掉 («apaguen los móviles, por favor»), 他将文件放在桌子上. Sigue las mismas reglas que 把: el verbo debe llevar algún complemento (了、结果、lugar, etc.). (No confundir con el adverbio de futuro 将, g4-008.)\n\n2) 由2 (yóu) = «a cargo de, por». Introduce al responsable de una tarea; el sujeto suele ser la tarea o asunto: 这件事由我负责 («de este asunto me encargo yo»), 会议由王经理主持. A diferencia de 被, no tiene matiz negativo y se usa mucho en contextos laborales y oficiales. (由1 = «desde», ver g4-014.)\n\n3) 叫 (jiào) y 4) 让 (ràng) = «por» en la voz pasiva, equivalentes orales de 被. Estructura: paciente + 叫/让 + agente + verbo + complemento. A diferencia de 被, el agente NO puede omitirse: 我的自行车让人偷了 (si no se sabe quién, se pone 人). Suelen describir hechos no deseados: 杯子叫他打破了, 我让雨淋湿了.\n\nRegla común con 将、叫、让: el verbo no va solo; necesita 了, un complemento de resultado, de dirección o de lugar. Las negaciones y los modales van delante de la preposición: 没让人发现、不能将……",
+    "whenToUse": "将 = 把 en textos formales e instrucciones; 由 para asignar responsabilidades; 叫/让 = 被 en el habla, siempre con el agente explícito.",
+    "formula": [
+      "Sujeto + 将 + objeto + verbo + complemento",
+      "Asunto + 由 + persona + verbo (负责 / 主持 / 决定...)",
+      "Paciente + 叫 / 让 + agente + verbo + 了 / complemento",
+      "Paciente + 没 + 叫 / 让 + agente + verbo + complemento"
+    ],
+    "positive": [
+      {
+        "zh": "请将您的护照交给工作人员。",
+        "es": "Por favor, entregue su pasaporte al personal."
+      },
+      {
+        "zh": "这次活动由我们班负责。",
+        "es": "De esta actividad se encarga nuestra clase."
+      },
+      {
+        "zh": "我的蛋糕叫弟弟吃了。",
+        "es": "Mi hermano pequeño se ha comido mi pastel."
+      },
+      {
+        "zh": "我的衣服让雨淋湿了。",
+        "es": "La lluvia me ha empapado la ropa."
+      }
+    ],
+    "negative": [
+      {
+        "zh": "还好，这件事没让老师知道。",
+        "es": "Menos mal que el profesor no se enteró de esto."
+      },
+      {
+        "zh": "请不要将垃圾扔在这里。",
+        "es": "Por favor, no tiren basura aquí."
+      },
+      {
+        "zh": "最后的决定不由我来做，由经理决定。",
+        "es": "La decisión final no la tomo yo; la decide el gerente."
+      }
+    ],
+    "questions": [
+      {
+        "zh": "这个问题由谁来回答？",
+        "es": "¿Quién se encarga de responder a esta pregunta?"
+      },
+      {
+        "zh": "你的钱包叫谁拿走了？",
+        "es": "¿Quién se ha llevado tu cartera?"
+      },
+      {
+        "zh": "我的自行车是不是让人借走了？",
+        "es": "¿Alguien se ha llevado prestada mi bicicleta?"
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "我的手机让偷了。",
+        "right": "我的手机让人偷了。／我的手机被偷了。",
+        "why": "Con 叫/让 el agente es obligatorio; si no se conoce, usa 人. Solo 被 permite omitirlo."
+      },
+      {
+        "wrong": "请将门关。",
+        "right": "请将门关上。",
+        "why": "Igual que con 把, el verbo necesita un complemento (上、好、了…)."
+      },
+      {
+        "wrong": "我让他没打。",
+        "right": "我没让他打。",
+        "why": "La negación va delante de 让/叫, no delante del verbo final."
+      },
+      {
+        "wrong": "这件事被我负责。",
+        "right": "这件事由我负责。",
+        "why": "Para asignar responsabilidades se usa 由, que es neutro; 被 indica que el sujeto sufre una acción."
+      }
+    ],
+    "compare": [
+      {
+        "with": "将 vs 把",
+        "difference": "Misma gramática y significado. 把 es general y oral; 将 aparece en textos escritos, avisos e instrucciones."
+      },
+      {
+        "with": "叫 / 让 vs 被",
+        "difference": "被 vale para el habla y la escritura y permite omitir el agente (被偷了). 叫/让 son orales y exigen agente (让人偷了)."
+      },
+      {
+        "with": "由 vs 被",
+        "difference": "被 = el sujeto sufre la acción (pasiva, a menudo negativa). 由 = la persona es responsable de hacer algo; el sujeto es la tarea, sin matiz negativo."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "completion",
+        "prompt": "这个项目＿＿李经理负责。",
+        "answer": "由",
+        "hint": "Responsable de una tarea.",
+        "explanation": "由 + persona + 负责."
+      },
+      {
+        "type": "completion",
+        "prompt": "我的书＿＿人拿走了。",
+        "answer": "让",
+        "accept": [
+          "叫",
+          "被"
+        ],
+        "hint": "Pasiva oral con agente.",
+        "explanation": "让/叫 + agente (人) + verbo + complemento."
+      },
+      {
+        "type": "ordering",
+        "tokens": [
+          "请",
+          "将",
+          "手机",
+          "关",
+          "上"
+        ],
+        "answer": "请将手机关上",
+        "explanation": "将 + objeto + verbo + complemento."
+      },
+      {
+        "type": "translation",
+        "prompt": "Mi gato se ha comido el pescado. (Usa 让 o 叫)",
+        "answer": "鱼让我的猫吃了。",
+        "accept": [
+          "鱼叫我的猫吃了。",
+          "鱼让我家的猫吃了。",
+          "鱼叫我家的猫吃了。"
+        ],
+        "explanation": "Paciente + 让/叫 + agente + verbo + 了."
+      },
+      {
+        "type": "correction",
+        "prompt": "我的电脑叫弄坏了。",
+        "answer": "我的电脑叫人弄坏了。",
+        "accept": [
+          "我的电脑被弄坏了。",
+          "我的电脑叫弟弟弄坏了。"
+        ],
+        "explanation": "Con 叫 el agente es obligatorio."
+      },
+      {
+        "type": "choice",
+        "prompt": "请＿＿表格填好以后交给我。",
+        "options": [
+          "将",
+          "由",
+          "让",
+          "随着"
+        ],
+        "answer": "将",
+        "explanation": "将 = 把 (formal): 将 + objeto + verbo + complemento."
+      },
+      {
+        "type": "construction",
+        "prompt": "Escribe una frase pasiva con 让 o 叫 sobre algo que te pasó.",
+        "keywords": [
+          "让"
+        ],
+        "sample": "我的雨伞让朋友借走了。"
+      }
+    ]
+  },
+  {
+    "id": "g4-016",
+    "level": "4",
+    "official": "由于1",
+    "title": "由于 (preposición) — debido a, a causa de",
+    "structure": "由于 + sustantivo / frase nominal，oración",
+    "structurePinyin": "yóuyú + sustantivo, ...",
+    "explanation": "由于 tiene dos usos en el temario: 由于1 es la preposición (介词) que introduce la causa en forma de sustantivo o frase nominal, y 由于2 es la conjunción que introduce una cláusula causal completa (ver g4-020). En esta lección tratamos 由于1.\n\nComo preposición, 由于 significa «debido a», «a causa de», «por». Va seguido de un sustantivo o de una frase nominal y forma un complemento de causa que normalmente se coloca al principio de la frase o detrás del sujeto, delante del verbo:\n\n    由于天气的原因，航班推迟了。(Debido al tiempo, el vuelo se retrasó.)\n    他由于工作的关系，经常出差。(Por motivos de trabajo, viaja a menudo.)\n\nSon muy frecuentes las fórmulas 由于……的原因 («por razones de…»), 由于……的关系 («debido a…») y 由于……的影响 («por la influencia de…»).\n\nRegistro: 由于 es más formal que 因为; aparece en noticias, avisos, informes y redacciones. A diferencia de 因为, 由于 NO puede ir en la segunda parte de una frase para dar la causa después del efecto (no se dice *他没来，由于生病*; en ese caso se usa 是因为). Además, la consecuencia puede marcarse con 所以 o 因此, aunque con la preposición seguida de un sustantivo corto se suele omitir.",
+    "whenToUse": "Cuando quieras expresar la causa con un sustantivo o frase nominal en registro formal, al principio de la frase o delante del verbo.",
+    "formula": [
+      "由于 + sustantivo，Sujeto + verbo",
+      "Sujeto + 由于 + sustantivo + verbo",
+      "由于 + ……的原因 / 关系 / 影响，..."
+    ],
+    "positive": [
+      {
+        "zh": "由于大雨，比赛推迟到了下周。",
+        "es": "Debido a la lluvia, el partido se aplazó a la semana siguiente."
+      },
+      {
+        "zh": "由于工作的关系，他在中国住了五年。",
+        "es": "Por motivos de trabajo, vivió cinco años en China."
+      },
+      {
+        "zh": "他由于身体原因，提前退休了。",
+        "es": "Por razones de salud, se jubiló anticipadamente."
+      }
+    ],
+    "negative": [
+      {
+        "zh": "由于时间的关系，今天不能回答所有的问题。",
+        "es": "Por falta de tiempo, hoy no podemos responder a todas las preguntas."
+      },
+      {
+        "zh": "由于交通问题，很多人没能按时到达。",
+        "es": "Debido a problemas de tráfico, mucha gente no pudo llegar a tiempo."
+      }
+    ],
+    "questions": [
+      {
+        "zh": "由于什么原因，会议取消了？",
+        "es": "¿Por qué motivo se canceló la reunión?"
+      },
+      {
+        "zh": "他是由于什么原因离开公司的？",
+        "es": "¿Por qué motivo dejó la empresa?"
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "比赛推迟了，由于天气。",
+        "right": "由于天气的原因，比赛推迟了。",
+        "why": "由于 no se pone al final como «debido a» en español; el complemento de causa va delante. Si se quiere la causa al final, usa ……是因为……."
+      },
+      {
+        "wrong": "由于下雨的原因了，我们没去。",
+        "right": "由于下雨的原因，我们没去。",
+        "why": "Tras la frase nominal de causa no se añade 了."
+      },
+      {
+        "wrong": "由于他，所以我知道了。（queriendo decir «gracias a él»）",
+        "right": "多亏了他，我才知道。",
+        "why": "由于 indica causa neutra; para agradecer a alguien («gracias a») se usa 多亏 o 幸亏, más natural."
+      }
+    ],
+    "compare": [
+      {
+        "with": "由于 vs 因为",
+        "difference": "因为 es oral y general y puede ir en la segunda cláusula (……，因为……). 由于 es formal, va en la primera parte y combina bien con 因此 (由于……，因此……)."
+      },
+      {
+        "with": "由于1 (preposición) vs 由于2 (conjunción)",
+        "difference": "由于1 + sustantivo (由于大雨); 由于2 + cláusula completa con sujeto y verbo (由于天气不好，……). Ver g4-020."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "completion",
+        "prompt": "＿＿身体的原因，他没参加这次比赛。",
+        "answer": "由于",
+        "accept": [
+          "因为"
+        ],
+        "hint": "Causa formal + sustantivo.",
+        "explanation": "由于 + ……的原因."
+      },
+      {
+        "type": "ordering",
+        "tokens": [
+          "由于",
+          "大雾",
+          "，",
+          "飞机",
+          "不能",
+          "起飞"
+        ],
+        "answer": "由于大雾，飞机不能起飞",
+        "explanation": "由于 + sustantivo，oración."
+      },
+      {
+        "type": "translation",
+        "prompt": "Por motivos de trabajo, no puedo ir.",
+        "answer": "由于工作的关系，我不能去。",
+        "accept": [
+          "由于工作的原因，我不能去。",
+          "由于工作原因，我不能去。"
+        ],
+        "explanation": "由于……的关系/原因."
+      },
+      {
+        "type": "correction",
+        "prompt": "我没去上课，由于生病。",
+        "answer": "由于生病，我没去上课。",
+        "accept": [
+          "我没去上课，是因为生病了。"
+        ],
+        "explanation": "由于 va delante; para dar la causa al final se usa 是因为."
+      },
+      {
+        "type": "choice",
+        "prompt": "＿＿时间的关系，我们今天就说到这里。",
+        "options": [
+          "由于",
+          "随着",
+          "当",
+          "等"
+        ],
+        "answer": "由于",
+        "explanation": "Causa: 由于……的关系."
+      },
+      {
+        "type": "construction",
+        "prompt": "Escribe un aviso formal con 由于……的原因.",
+        "keywords": [
+          "由于",
+          "原因"
+        ],
+        "sample": "由于天气的原因，今天的活动改到明天举行。"
+      }
+    ]
+  },
+  {
+    "id": "g4-017",
+    "level": "4",
+    "official": "对于、与1",
+    "title": "对于、与 — preposiciones que introducen el objeto o destinatario",
+    "structure": "对于 + tema，comentario ／ 与 + persona + verbo",
+    "structurePinyin": "duìyú ／ yǔ",
+    "explanation": "Dos preposiciones que introducen el objeto o la persona a la que se refiere la acción (对象).\n\n1) 对于 (duìyú) = «en cuanto a, respecto a, para». Introduce el tema sobre el que se opina o actúa. Puede ir al principio de la frase (más frecuente) o detrás del sujeto: 对于这个问题，大家的看法不一样 / 我对于这件事没有意见. Fórmula frecuente: 对于……来说 («para…»): 对于学生来说，时间很重要.\n\n2) 与1 (yǔ) = «con», preposición formal equivalente a 跟 o 和 (como preposición). Introduce a la otra persona o cosa con la que se relaciona la acción: 我与他见过一次面、这件事与你无关 («esto no tiene nada que ver contigo»), 与……相比 («en comparación con…»), 与……有关 («relacionado con…»). (与2, conjunción «y» entre sustantivos, ver g4-019.)\n\nInterpretamos así el índice: 与1 es la preposición, que va delante del verbo con el que se relaciona; si se puede insertar un adverbio delante de 与 (他没与我联系), es preposición.\n\nRegistro: ambos son formales. En la conversación cotidiana se usan más 对 y 跟.",
+    "whenToUse": "对于 para presentar el tema de una opinión o actitud; 与 en lugar de 跟 en registro formal (con, en comparación con, relacionado con).",
+    "formula": [
+      "对于 + tema，Sujeto + opinión / acción",
+      "Sujeto + 对于 + tema + verbo",
+      "对于 + persona + 来说，...",
+      "Sujeto + 与 + persona + verbo",
+      "A + 与 + B + 有关 / 无关 / 相比"
+    ],
+    "positive": [
+      {
+        "zh": "对于这个计划，大家都很满意。",
+        "es": "Todos están muy satisfechos con este plan."
+      },
+      {
+        "zh": "对于外国人来说，汉字比较难。",
+        "es": "Para los extranjeros, los caracteres chinos son bastante difíciles."
+      },
+      {
+        "zh": "我昨天与经理讨论了这个问题。",
+        "es": "Ayer hablé de este asunto con el gerente."
+      },
+      {
+        "zh": "他的病与吸烟有关。",
+        "es": "Su enfermedad está relacionada con el tabaco."
+      }
+    ],
+    "negative": [
+      {
+        "zh": "这件事与你无关，你别管了。",
+        "es": "Este asunto no tiene nada que ver contigo; no te metas."
+      },
+      {
+        "zh": "对于他的建议，我不太同意。",
+        "es": "No estoy muy de acuerdo con su sugerencia."
+      },
+      {
+        "zh": "毕业以后，他一直没与我联系。",
+        "es": "Desde que se graduó, no se ha puesto en contacto conmigo."
+      }
+    ],
+    "questions": [
+      {
+        "zh": "对于这个问题，你有什么看法？",
+        "es": "¿Qué opinas de este problema?"
+      },
+      {
+        "zh": "今年的成绩与去年相比怎么样？",
+        "es": "¿Cómo son los resultados de este año en comparación con los del año pasado?"
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "对于我，这个很难。",
+        "right": "对于我来说，这个很难。",
+        "why": "Para expresar «para mí (desde mi punto de vista)» se usa la fórmula completa 对于……来说."
+      },
+      {
+        "wrong": "我与他是好朋友对于。",
+        "right": "我与他是好朋友。",
+        "why": "Las preposiciones chinas van delante, nunca al final. No traduzcas literalmente el orden español."
+      },
+      {
+        "wrong": "老师对于学生很好。",
+        "right": "老师对学生很好。",
+        "why": "Para expresar trato o actitud hacia una persona («ser bueno con alguien») se usa 对, no 对于."
+      }
+    ],
+    "compare": [
+      {
+        "with": "对于 vs 对",
+        "difference": "Todo lo que se dice con 对于 puede decirse con 对, pero no al revés. 对 también expresa trato hacia personas (他对我很好) y puede ir detrás de modales y adverbios con más libertad; 对于 no expresa trato."
+      },
+      {
+        "with": "与 vs 跟 / 和",
+        "difference": "Como preposiciones son equivalentes. 跟 es oral; 和 es neutro; 与 es formal y escrito (与……有关、与……相比)."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "completion",
+        "prompt": "＿＿这件事，我想听听大家的意见。",
+        "answer": "对于",
+        "accept": [
+          "关于"
+        ],
+        "hint": "«En cuanto a».",
+        "explanation": "对于 + tema."
+      },
+      {
+        "type": "completion",
+        "prompt": "这次失败＿＿天气没有关系。",
+        "answer": "与",
+        "accept": [
+          "跟",
+          "和"
+        ],
+        "hint": "«Con», formal.",
+        "explanation": "与……没有关系."
+      },
+      {
+        "type": "ordering",
+        "tokens": [
+          "对于",
+          "我",
+          "来说",
+          "，",
+          "健康",
+          "最",
+          "重要"
+        ],
+        "answer": "对于我来说，健康最重要",
+        "explanation": "对于 + persona + 来说."
+      },
+      {
+        "type": "translation",
+        "prompt": "Esto no tiene nada que ver contigo.",
+        "answer": "这与你无关。",
+        "accept": [
+          "这件事与你无关。",
+          "这跟你没关系。",
+          "这与你没有关系。"
+        ],
+        "explanation": "与……无关."
+      },
+      {
+        "type": "correction",
+        "prompt": "她对于孩子们很热情。",
+        "answer": "她对孩子们很热情。",
+        "explanation": "Trato hacia personas: 对."
+      },
+      {
+        "type": "choice",
+        "prompt": "＿＿年轻人来说，找工作不太容易。",
+        "options": [
+          "对于",
+          "与",
+          "由",
+          "将"
+        ],
+        "answer": "对于",
+        "explanation": "对于……来说 = para…"
+      },
+      {
+        "type": "construction",
+        "prompt": "Da tu opinión sobre un tema usando 对于.",
+        "keywords": [
+          "对于"
+        ],
+        "sample": "对于网上购物，我觉得又方便又便宜。"
+      }
+    ]
+  },
+  {
+    "id": "g4-018",
+    "level": "4",
+    "official": "作为、按、按照",
+    "title": "作为、按、按照 — preposiciones de base o criterio",
+    "structure": "作为 + identidad，... ／ 按(照) + norma + verbo",
+    "structurePinyin": "zuòwéi ／ àn ／ ànzhào",
+    "explanation": "Estas preposiciones introducen la base, la condición o el criterio (凭借、依据) desde el que se actúa.\n\n1) 作为 (zuòwéi) = «como, en calidad de, en su condición de». Introduce una identidad o papel, y la frase dice lo que corresponde hacer o pensar desde ese papel: 作为学生，你应该努力学习 («como estudiante, deberías estudiar mucho»). Suele ir al principio de la frase. 作为 también es verbo («considerar como», «servir de»): 我把这本书作为礼物送给他, pero aquí lo estudiamos como preposición.\n\n2) 按照 (ànzhào) = «según, de acuerdo con, conforme a». Introduce una regla, plan, orden o costumbre que se sigue: 按照计划、按照规定、按照老师的要求. Su objeto suele ser de dos o más sílabas.\n\n3) 按 (àn) = mismo significado que 按照, pero más breve. Puede ir con palabras de una sílaba (按时 «a tiempo», 按月 «por meses», 按人 «por persona»), y también con frases más largas: 按顺序排队.\n\nPosición: los tres van delante del verbo; 作为 y 按照 aparecen muy a menudo al principio de la oración, separados por coma. Son de registro neutro a formal, muy habituales en instrucciones y en textos de trabajo.\n\nNo confundas 按 preposición con el verbo 按 «apretar» (按电梯), ni 作为 con 当 («hacer de»: 当老师).",
+    "whenToUse": "作为 para decir qué se espera de alguien según su papel; 按照/按 para indicar la norma, el plan o el criterio que se sigue.",
+    "formula": [
+      "作为 + identidad / papel，Sujeto + (应该) + verbo",
+      "按照 + plan / regla / requisito + verbo",
+      "按 + criterio (时 / 月 / 人 / 顺序) + verbo"
+    ],
+    "positive": [
+      {
+        "zh": "作为一名医生，他对病人非常负责。",
+        "es": "Como médico, es muy responsable con sus pacientes."
+      },
+      {
+        "zh": "我们按照原来的计划出发吧。",
+        "es": "Salgamos según el plan original."
+      },
+      {
+        "zh": "请大家按顺序上车。",
+        "es": "Suban al autobús en orden, por favor."
+      },
+      {
+        "zh": "这里的房租按月交。",
+        "es": "Aquí el alquiler se paga mensualmente."
+      }
+    ],
+    "negative": [
+      {
+        "zh": "他没按照老师的要求做作业。",
+        "es": "No hizo los deberes según lo que pidió el profesor."
+      },
+      {
+        "zh": "作为你的朋友，我不能不告诉你。",
+        "es": "Como amigo tuyo, no puedo no decírtelo."
+      },
+      {
+        "zh": "这次我们不按老办法做了。",
+        "es": "Esta vez no lo vamos a hacer a la manera de siempre."
+      }
+    ],
+    "questions": [
+      {
+        "zh": "作为班长，你觉得应该怎么解决这个问题？",
+        "es": "Como delegado de clase, ¿cómo crees que se debería resolver este problema?"
+      },
+      {
+        "zh": "我们是按人收费还是按小时收费？",
+        "es": "¿Cobramos por persona o por hora?"
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "我做了按照你的办法。",
+        "right": "我按照你的办法做了。",
+        "why": "按照 + criterio va delante del verbo, no detrás como «según tu método» en español."
+      },
+      {
+        "wrong": "作为学生，学习很重要我。",
+        "right": "作为学生，我觉得学习很重要。",
+        "why": "Tras 作为 hay que mantener un sujeto y un predicado coherentes."
+      },
+      {
+        "wrong": "按照时吃药。",
+        "right": "按时吃药。",
+        "why": "Con palabras de una sílaba (时、月) se usa 按, no 按照."
+      }
+    ],
+    "compare": [
+      {
+        "with": "按照 vs 按",
+        "difference": "Mismo significado. 按照 prefiere objetos de dos o más sílabas; 按 admite una sola sílaba (按时、按月) y es más compacto."
+      },
+      {
+        "with": "按照 vs 根据",
+        "difference": "按照 = seguir una norma o plan al actuar. 根据 = basarse en datos o hechos para llegar a una conclusión (根据调查，……)."
+      },
+      {
+        "with": "作为 vs 当",
+        "difference": "当 es verbo: «trabajar como, hacer de» (他当老师). 作为 introduce la identidad como base de lo que se dice (作为老师，他……)."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "completion",
+        "prompt": "＿＿一个中国人，我很了解春节的习惯。",
+        "answer": "作为",
+        "hint": "«En calidad de».",
+        "explanation": "作为 + identidad."
+      },
+      {
+        "type": "completion",
+        "prompt": "请＿＿时到达会议室。",
+        "answer": "按",
+        "hint": "Con una sola sílaba: 时.",
+        "explanation": "按时 = a la hora fijada."
+      },
+      {
+        "type": "ordering",
+        "tokens": [
+          "请",
+          "按照",
+          "要求",
+          "填",
+          "表格"
+        ],
+        "answer": "请按照要求填表格",
+        "explanation": "按照 + criterio + verbo."
+      },
+      {
+        "type": "translation",
+        "prompt": "Como padres, debemos dar buen ejemplo.",
+        "answer": "作为父母，我们应该做好榜样。",
+        "accept": [
+          "作为父母，我们应该给孩子做好榜样。",
+          "作为父母，我们要做好榜样。"
+        ],
+        "explanation": "作为 + papel, al principio."
+      },
+      {
+        "type": "correction",
+        "prompt": "我们做按照计划。",
+        "answer": "我们按照计划做。",
+        "explanation": "La preposición va delante del verbo."
+      },
+      {
+        "type": "choice",
+        "prompt": "＿＿学校的规定，学生不能在教室里吃东西。",
+        "options": [
+          "按照",
+          "作为",
+          "对于",
+          "随着"
+        ],
+        "answer": "按照",
+        "explanation": "Norma que se sigue: 按照 + 规定."
+      },
+      {
+        "type": "construction",
+        "prompt": "Escribe una frase con 作为 sobre tu papel (hijo/a, estudiante, trabajador/a…).",
+        "keywords": [
+          "作为"
+        ],
+        "sample": "作为一个学生，我每天都按时完成作业。"
+      }
+    ]
+  },
+  {
+    "id": "g4-019",
+    "level": "4",
+    "official": "并2、而1、与2",
+    "title": "并、而、与 — conjunciones entre palabras o grupos",
+    "structure": "Verbo1 + 并 + verbo2 ／ Adj.1 + 而 + adj.2 ／ Sustantivo1 + 与 + sustantivo2",
+    "structurePinyin": "bìng ／ ér ／ yǔ",
+    "explanation": "Tres conjunciones que unen palabras o grupos de palabras (no cláusulas completas). Interpretación de los índices: 并2 es la conjunción «y (además)», distinta del adverbio 并1 «en absoluto» (g4-013); 而1 une palabras o grupos (adjetivos, verbos), mientras que 而2 une cláusulas (g4-020); 与2 es la conjunción «y» entre sustantivos, distinta de la preposición 与1 «con» (g4-017).\n\n1) 并2 (bìng) = «y, y además». Une dos verbos o grupos verbales que comparten sujeto y suelen expresar acciones sucesivas o complementarias. Es formal: 会议讨论并通过了这个计划 («la reunión debatió y aprobó el plan»). No une sustantivos ni adjetivos.\n\n2) 而1 (ér) = une adjetivos o verbos, con valor de suma («y») o de contraste («pero»). Suma: 严肃而认真 («serio y riguroso»), 简单而方便. Contraste: 便宜而不好用 («barato pero poco práctico»), 少而精 («poco pero bueno»). Es literario y muy útil en redacciones.\n\n3) 与2 (yǔ) = «y», une sustantivos o pronombres, formal. Aparece mucho en títulos de libros, nombres de asignaturas y textos: 老人与海 («El viejo y el mar»), 经济与文化. Equivale a 和 entre sustantivos.\n\nDiferencia práctica con 和: 和 no puede unir verbos de forma natural en el predicado ni cláusulas, mientras que 并 (para verbos) y 而 (para adjetivos) sí.",
+    "whenToUse": "并 para unir dos acciones del mismo sujeto (formal); 而 para unir adjetivos o verbos con suma o contraste (literario); 与 para unir sustantivos en registro formal o títulos.",
+    "formula": [
+      "Sujeto + verbo1 + 并 + verbo2 (+ objeto)",
+      "Adj.1 + 而 + adj.2 ／ adj. + 而 + 不 + adj.",
+      "Sustantivo1 + 与 + sustantivo2"
+    ],
+    "positive": [
+      {
+        "zh": "公司研究并接受了他的建议。",
+        "es": "La empresa estudió y aceptó su propuesta."
+      },
+      {
+        "zh": "他在会上介绍了新产品，并回答了大家的问题。",
+        "es": "En la reunión presentó el nuevo producto y además respondió a las preguntas de todos."
+      },
+      {
+        "zh": "她的文章简单而清楚。",
+        "es": "Su artículo es sencillo y claro."
+      },
+      {
+        "zh": "这本书讲的是语言与文化的关系。",
+        "es": "Este libro trata de la relación entre lengua y cultura."
+      }
+    ],
+    "negative": [
+      {
+        "zh": "这种手机便宜而不好用。",
+        "es": "Este tipo de móvil es barato pero no es práctico."
+      },
+      {
+        "zh": "他没有检查并修改自己的作业，所以错了很多。",
+        "es": "No revisó ni corrigió sus deberes, así que tuvo muchos errores."
+      }
+    ],
+    "questions": [
+      {
+        "zh": "你读过《老人与海》吗？",
+        "es": "¿Has leído «El viejo y el mar»?"
+      },
+      {
+        "zh": "你能检查一下并告诉我结果吗？",
+        "es": "¿Puedes revisarlo y decirme el resultado?"
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "我买了苹果并香蕉。",
+        "right": "我买了苹果和香蕉。",
+        "why": "并2 une verbos o grupos verbales, no sustantivos. Para sustantivos usa 和 o 与."
+      },
+      {
+        "wrong": "他很高而很帅。",
+        "right": "他又高又帅。／他高大而英俊。",
+        "why": "而 une adjetivos sin 很 y en registro literario; en el habla se prefiere 又……又……."
+      },
+      {
+        "wrong": "我与他去了商店。（queriendo decir «él y yo»）",
+        "right": "我和他一起去了商店。",
+        "why": "En una conversación cotidiana 与 suena demasiado formal; además, si significa «con», se suele añadir 一起."
+      }
+    ],
+    "compare": [
+      {
+        "with": "并2 vs 并且",
+        "difference": "并 une verbos dentro de una cláusula (讨论并通过). 并且 puede unir verbos y también cláusulas completas (他很聪明，并且很努力). Ver g4-020."
+      },
+      {
+        "with": "与2 vs 和",
+        "difference": "Ambos unen sustantivos. 和 es general; 与 es formal y típico de títulos."
+      },
+      {
+        "with": "与1 (preposición) vs 与2 (conjunción)",
+        "difference": "Si puede ir un adverbio delante (我没与他联系), es preposición. Si une dos sustantivos simétricos que pueden intercambiarse (经济与文化 = 文化与经济), es conjunción."
+      },
+      {
+        "with": "而1 vs 而2",
+        "difference": "而1 une palabras (美丽而安静). 而2 une cláusulas con contraste (南方人爱吃米饭，而北方人爱吃面条)."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "completion",
+        "prompt": "大会讨论＿＿通过了新的规定。",
+        "answer": "并",
+        "hint": "Une dos verbos del mismo sujeto.",
+        "explanation": "verbo1 + 并 + verbo2."
+      },
+      {
+        "type": "completion",
+        "prompt": "这个小城安静＿＿美丽。",
+        "answer": "而",
+        "hint": "Une dos adjetivos (literario).",
+        "explanation": "adj. + 而 + adj."
+      },
+      {
+        "type": "ordering",
+        "tokens": [
+          "她",
+          "的",
+          "回答",
+          "简单",
+          "而",
+          "清楚"
+        ],
+        "answer": "她的回答简单而清楚",
+        "explanation": "adj.1 + 而 + adj.2."
+      },
+      {
+        "type": "translation",
+        "prompt": "Lengua y cultura (como título de un curso).",
+        "answer": "语言与文化",
+        "accept": [
+          "语言和文化"
+        ],
+        "explanation": "与 une sustantivos en títulos."
+      },
+      {
+        "type": "correction",
+        "prompt": "我喜欢音乐并电影。",
+        "answer": "我喜欢音乐和电影。",
+        "accept": [
+          "我喜欢音乐与电影。"
+        ],
+        "explanation": "并 no une sustantivos."
+      },
+      {
+        "type": "choice",
+        "prompt": "他填好表格，＿＿交给了老师。",
+        "options": [
+          "并",
+          "与",
+          "而",
+          "和"
+        ],
+        "answer": "并",
+        "explanation": "Une dos acciones del mismo sujeto."
+      },
+      {
+        "type": "construction",
+        "prompt": "Describe un lugar con dos adjetivos unidos por 而.",
+        "keywords": [
+          "而"
+        ],
+        "sample": "这个公园安静而干净，我很喜欢在这儿散步。"
+      }
+    ]
+  },
+  {
+    "id": "g4-020",
+    "level": "4",
+    "official": "此外、而2、既然、甚至、不过、并且、不光、不仅、另外、要是、因此、由于2、加上",
+    "title": "Conjunciones entre cláusulas: 此外、而、既然、甚至、不过、并且、不光、不仅、另外、要是、因此、由于、加上",
+    "structure": "Cláusula 1，conjunción + cláusula 2",
+    "structurePinyin": "cǐwài ／ ér ／ jìrán ／ shènzhì ／ búguò ／ bìngqiě ／ bùguāng ／ bùjǐn ／ lìngwài ／ yàoshi ／ yīncǐ ／ yóuyú ／ jiāshàng",
+    "explanation": "Trece conjunciones que unen cláusulas u oraciones. Las agrupamos por función:\n\nADICIÓN\n1) 此外 (cǐwài) = «además, aparte de esto», formal; va al principio de una oración nueva, tras coma o punto.\n2) 另外 (lìngwài) = «además, por otra parte», más oral que 此外. (También es adjetivo: 另外一个人).\n3) 并且 (bìngqiě) = «y además». Une cláusulas o predicados del mismo sujeto: 他会说汉语，并且说得很好.\n4) 不仅 (bùjǐn) y 5) 不光 (bùguāng) = «no solo», forman pareja con 而且/还/也 en la segunda cláusula: 不仅……而且……. 不光 es más coloquial. Si los sujetos son distintos, 不仅 va delante del sujeto; si es el mismo, detrás.\n6) 甚至 (shènzhì) = «incluso, hasta». Introduce el caso más extremo: 他忙得甚至没时间吃饭.\n7) 加上 (jiāshàng) = «sumado a que, además de que». Añade una causa más a otra: 天气不好，加上路远，我们就没去.\n\nCONTRASTE\n8) 而2 (ér) = «mientras que, en cambio». Contrasta dos situaciones: 哥哥喜欢运动，而弟弟喜欢看书. (而1, entre palabras, en g4-019.)\n9) 不过 (búguò) = «pero, sin embargo», más suave que 但是; suele matizar: 这件衣服很漂亮，不过有点儿贵.\n\nCAUSA, CONSECUENCIA, CONDICIÓN\n10) 由于2 (yóuyú) = «debido a que», conjunción seguida de una cláusula completa; combina con 所以/因此: 由于天气不好，比赛推迟了. (由于1 preposición, en g4-016.)\n11) 因此 (yīncǐ) = «por eso, por lo tanto», formal; inicia la cláusula de consecuencia.\n12) 既然 (jìrán) = «ya que, puesto que». Parte de un hecho ya conocido y saca una conclusión; la segunda parte lleva 就/也/还: 既然你不舒服，就早点儿休息吧.\n13) 要是 (yàoshi) = «si», condicional oral, equivalente a 如果; suele llevar 就 y opcionalmente 的话: 要是明天下雨的话，我们就不去了.",
+    "whenToUse": "Para construir textos bien conectados: añadir información (此外、另外、并且、不仅/不光……而且、甚至、加上), contrastar (而、不过), dar causa o consecuencia (由于、因此), deducir de un hecho conocido (既然) o poner una condición (要是).",
+    "formula": [
+      "……。此外 / 另外，……",
+      "Sujeto + 不仅 / 不光 + A，而且 / 还 + B",
+      "不仅 + Sujeto1 + A，而且 + Sujeto2 + B",
+      "A，并且 + B",
+      "……，甚至 + caso extremo",
+      "Causa 1，加上 + causa 2，(所以) ……",
+      "A，而 + B (contraste)",
+      "A，不过 + matiz",
+      "由于 + cláusula，所以 / 因此 + consecuencia",
+      "既然 + hecho conocido，(Sujeto) + 就 / 也 + conclusión",
+      "要是 + condición (+ 的话)，(Sujeto) + 就 + resultado"
+    ],
+    "positive": [
+      {
+        "zh": "这个房子离地铁站很近。此外，附近还有一个大超市。",
+        "es": "Esta casa está muy cerca del metro. Además, cerca hay un gran supermercado."
+      },
+      {
+        "zh": "南方人爱吃米饭，而北方人更爱吃面条。",
+        "es": "La gente del sur adora el arroz, mientras que la del norte prefiere los fideos."
+      },
+      {
+        "zh": "既然你已经决定了，我就不说什么了。",
+        "es": "Ya que lo has decidido, no voy a decir nada más."
+      },
+      {
+        "zh": "他太累了，甚至连饭都不想吃。",
+        "es": "Estaba tan cansado que ni siquiera quería comer."
+      },
+      {
+        "zh": "这家饭馆的菜很好吃，不过价格有点儿贵。",
+        "es": "La comida de este restaurante está muy buena, aunque es un poco cara."
+      },
+      {
+        "zh": "他不仅会说英语，而且还会说法语。",
+        "es": "No solo habla inglés, sino que también habla francés."
+      },
+      {
+        "zh": "她每天早上跑步，并且坚持了三年。",
+        "es": "Sale a correr cada mañana y lleva así tres años."
+      },
+      {
+        "zh": "要是你有时间的话，就来我家玩儿吧。",
+        "es": "Si tienes tiempo, ven a mi casa."
+      },
+      {
+        "zh": "由于他工作很努力，因此很快就当上了经理。",
+        "es": "Como trabajaba mucho, enseguida lo nombraron gerente."
+      },
+      {
+        "zh": "路很远，加上又下着雨，我们决定不去了。",
+        "es": "El camino es largo y, encima, está lloviendo, así que decidimos no ir."
+      },
+      {
+        "zh": "我不想去，另外，我也没有时间。",
+        "es": "No quiero ir y, además, tampoco tengo tiempo."
+      },
+      {
+        "zh": "不光孩子们喜欢这个动画片，大人也喜欢。",
+        "es": "No solo a los niños les gusta esta película de animación; a los adultos también."
+      }
+    ],
+    "negative": [
+      {
+        "zh": "既然你不想去，那就别去了。",
+        "es": "Ya que no quieres ir, entonces no vayas."
+      },
+      {
+        "zh": "要是明天不下雨，我们就去爬山。",
+        "es": "Si mañana no llueve, vamos a la montaña."
+      },
+      {
+        "zh": "他不仅没帮我，甚至还笑我。",
+        "es": "No solo no me ayudó, sino que incluso se rió de mí."
+      }
+    ],
+    "questions": [
+      {
+        "zh": "既然你知道了，为什么不早点儿告诉我？",
+        "es": "Ya que lo sabías, ¿por qué no me lo dijiste antes?"
+      },
+      {
+        "zh": "要是他不来的话，我们怎么办？",
+        "es": "Si él no viene, ¿qué hacemos?"
+      },
+      {
+        "zh": "除了价格，另外还有什么问题吗？",
+        "es": "Aparte del precio, ¿hay algún otro problema?"
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "既然下雨了，我们去公园吗？",
+        "right": "既然下雨了，我们就别去公园了。",
+        "why": "既然 parte de un hecho conocido para llegar a una conclusión o propuesta; la segunda parte suele llevar 就/也/还."
+      },
+      {
+        "wrong": "他不仅聪明，但是很努力。",
+        "right": "他不仅聪明，而且很努力。",
+        "why": "不仅/不光 se combinan con 而且/还/也, no con 但是 (aunque en español «no solo… sino también» tenga un «sino»)."
+      },
+      {
+        "wrong": "因为天气不好，因此比赛推迟了。",
+        "right": "由于天气不好，因此比赛推迟了。",
+        "why": "因此 combina con 由于, no con 因为 (con 因为 se usa 所以)."
+      },
+      {
+        "wrong": "我喜欢喝茶，而我喜欢喝咖啡。",
+        "right": "我喜欢喝茶，而他喜欢喝咖啡。",
+        "why": "而2 contrasta dos situaciones diferentes; si no hay contraste real, no se usa."
+      },
+      {
+        "wrong": "甚至我不知道他的名字。",
+        "right": "我甚至不知道他的名字。",
+        "why": "Con un solo sujeto, 甚至 va detrás del sujeto y delante del predicado."
+      }
+    ],
+    "compare": [
+      {
+        "with": "此外 vs 另外",
+        "difference": "Ambos = «además» al inicio de oración. 此外 es formal y escrito; 另外 es más oral y además puede ser adjetivo (另外两个人)."
+      },
+      {
+        "with": "不过 vs 但是 vs 而",
+        "difference": "但是 marca contraste claro; 不过 lo suaviza o añade un matiz; 而 contrapone dos hechos paralelos (A…, mientras que B…)."
+      },
+      {
+        "with": "既然 vs 因为",
+        "difference": "因为 da una causa (información nueva). 既然 parte de algo que ambos interlocutores ya saben y propone una conclusión (就……吧)."
+      },
+      {
+        "with": "要是 vs 如果",
+        "difference": "Mismo significado («si»). 要是 es más oral; 如果 neutro. Ambos admiten ……的话 y 就."
+      },
+      {
+        "with": "加上 vs 而且",
+        "difference": "加上 añade una causa más que lleva a un resultado; 而且 simplemente añade información."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "completion",
+        "prompt": "＿＿你已经来了，就一起吃饭吧。",
+        "answer": "既然",
+        "hint": "«Ya que» (hecho conocido).",
+        "explanation": "既然……就……"
+      },
+      {
+        "type": "completion",
+        "prompt": "这个问题很难，＿＿老师也不知道答案。",
+        "answer": "甚至",
+        "hint": "«Incluso».",
+        "explanation": "甚至 introduce el caso extremo."
+      },
+      {
+        "type": "completion",
+        "prompt": "＿＿你不喜欢的话，就别买了。",
+        "answer": "要是",
+        "accept": [
+          "如果"
+        ],
+        "hint": "«Si», oral.",
+        "explanation": "要是……的话，就……"
+      },
+      {
+        "type": "completion",
+        "prompt": "他工作很忙，＿＿孩子还小，所以很少出去玩儿。",
+        "answer": "加上",
+        "hint": "Añade otra causa.",
+        "explanation": "加上 + segunda causa."
+      },
+      {
+        "type": "ordering",
+        "tokens": [
+          "他",
+          "不仅",
+          "会",
+          "唱歌",
+          "，",
+          "而且",
+          "会",
+          "跳舞"
+        ],
+        "answer": "他不仅会唱歌，而且会跳舞",
+        "explanation": "Mismo sujeto: sujeto + 不仅 + A，而且 + B."
+      },
+      {
+        "type": "ordering",
+        "tokens": [
+          "由于",
+          "下雪",
+          "，",
+          "因此",
+          "航班",
+          "取消",
+          "了"
+        ],
+        "answer": "由于下雪，因此航班取消了",
+        "explanation": "由于……，因此……"
+      },
+      {
+        "type": "translation",
+        "prompt": "A mi hermano le gustan los deportes, mientras que a mí me gusta la música.",
+        "answer": "哥哥喜欢运动，而我喜欢音乐。",
+        "accept": [
+          "我哥哥喜欢运动，而我喜欢音乐。",
+          "弟弟喜欢运动，而我喜欢音乐。",
+          "我弟弟喜欢运动，而我喜欢音乐。"
+        ],
+        "explanation": "而2 contrasta dos situaciones."
+      },
+      {
+        "type": "translation",
+        "prompt": "El hotel es muy bonito, aunque está un poco lejos.",
+        "answer": "这个酒店很漂亮，不过有点儿远。",
+        "accept": [
+          "酒店很漂亮，不过有点儿远。",
+          "这家宾馆很漂亮，不过有点儿远。"
+        ],
+        "explanation": "不过 matiza con suavidad."
+      },
+      {
+        "type": "correction",
+        "prompt": "他不光学习好，但是体育也很好。",
+        "answer": "他不光学习好，而且体育也很好。",
+        "accept": [
+          "他不光学习好，体育也很好。"
+        ],
+        "explanation": "不光 se combina con 而且/也/还."
+      },
+      {
+        "type": "choice",
+        "prompt": "这个手机很好用。＿＿，价格也很便宜。",
+        "options": [
+          "此外",
+          "既然",
+          "要是",
+          "而"
+        ],
+        "answer": "此外",
+        "explanation": "Añade información al inicio de oración."
+      },
+      {
+        "type": "choice",
+        "prompt": "他每天坚持练习，＿＿他的汉语进步得很快。",
+        "options": [
+          "因此",
+          "不过",
+          "甚至",
+          "既然"
+        ],
+        "answer": "因此",
+        "explanation": "Consecuencia: 因此."
+      },
+      {
+        "type": "choice",
+        "prompt": "我们要完成作业，＿＿要预习新课。",
+        "options": [
+          "并且",
+          "而",
+          "既然",
+          "要是"
+        ],
+        "answer": "并且",
+        "explanation": "Añade una segunda acción del mismo sujeto."
+      },
+      {
+        "type": "construction",
+        "prompt": "Escribe una frase con 既然……就…….",
+        "keywords": [
+          "既然",
+          "就"
+        ],
+        "sample": "既然你身体不舒服，就在家休息吧。"
+      },
+      {
+        "type": "construction",
+        "prompt": "Escribe dos oraciones; la segunda empieza por 另外 o 此外.",
+        "keywords": [
+          "另外"
+        ],
+        "sample": "我想换一个房子，因为现在的太小了。另外，这里离公司也太远。"
+      }
+    ]
+  },
+  {
+    "id": "g4-021",
+    "level": "4",
+    "official": "等2、者、之、就是",
+    "title": "等、者、之、就是 — otras partículas",
+    "structure": "A、B + 等 ／ verbo/adj. + 者 ／ A + 之 + B ／ oración + 就是(了)",
+    "structurePinyin": "děng ／ zhě ／ zhī ／ jiùshì",
+    "explanation": "Cuatro partículas (助词) con funciones distintas. Interpretación: 等2 es la partícula «etcétera», distinta de la preposición temporal 等1 (g4-014); 就是 es la partícula final de oración que expresa afirmación o tranquilidad, no la conjunción «aunque» ni el adverbio «precisamente».\n\n1) 等2 (děng) = «etcétera, entre otros». Se coloca tras una enumeración. Puede indicar que la lista sigue (北京、上海等城市 «ciudades como Pekín, Shanghái, etc.») o cerrar una lista completa cuando va seguido del total (北京、上海、广州等三个城市). Se puede duplicar: 等等. Tras 等 suele ir un sustantivo que resume: 等地方、等问题.\n\n2) 者 (zhě) = sufijo que forma sustantivos de persona a partir de verbos, adjetivos o sustantivos, como el español «-dor», «-ista»: 作者 (autor), 记者 (periodista), 读者 (lector), 学者 (erudito), 志愿者 (voluntario), 爱好者 (aficionado), 前者/后者 (el primero / el segundo). Es formal y no productivo libremente en el habla.\n\n3) 之 (zhī) = partícula clásica equivalente a 的, en expresiones fijas y registro escrito: 三分之一 (un tercio), 之一 (uno de), 之间 (entre), 之后/之前 (después/antes), 之外 (aparte de), 之中. Ejemplo: 他是最好的学生之一 («es uno de los mejores estudiantes»). En fracciones el orden es denominador + 分之 + numerador.\n\n4) 就是 (jiùshì), partícula final (a veces 就是了) = «y ya está, no te preocupes». Tranquiliza o confirma una promesa: 我一定按时到就是了 («llegaré puntual, no te preocupes»); 你放心就是 («tú quédate tranquilo»). Tono oral.",
+    "whenToUse": "等 para cerrar listas; 者 para nombrar a personas por su actividad; 之 en fracciones y expresiones fijas (之一、之间、之后); 就是(了) al final para tranquilizar o asegurar algo.",
+    "formula": [
+      "A、B、C + 等 (+ número) + sustantivo resumen",
+      "verbo / adj. + 者（作者、读者、记者、爱好者）",
+      "denominador + 分之 + numerador ／ … + 之一 ／ A 和 B + 之间",
+      "oración (promesa / consejo) + 就是 (了)"
+    ],
+    "positive": [
+      {
+        "zh": "我去过北京、上海、西安等城市。",
+        "es": "He estado en ciudades como Pekín, Shanghái, Xi’an, etc."
+      },
+      {
+        "zh": "这本小说的作者是一位年轻的记者。",
+        "es": "El autor de esta novela es un periodista joven."
+      },
+      {
+        "zh": "我们班三分之一的同学是外国人。",
+        "es": "Un tercio de los compañeros de nuestra clase son extranjeros."
+      },
+      {
+        "zh": "长城是世界上最有名的地方之一。",
+        "es": "La Gran Muralla es uno de los lugares más famosos del mundo."
+      },
+      {
+        "zh": "你别担心，我明天还你钱就是了。",
+        "es": "No te preocupes, mañana te devuelvo el dinero y ya está."
+      }
+    ],
+    "negative": [
+      {
+        "zh": "这个问题跟读者没有关系。",
+        "es": "Este asunto no tiene nada que ver con los lectores."
+      },
+      {
+        "zh": "你不想说就不说就是了，没关系。",
+        "es": "Si no quieres decirlo, pues no lo digas y ya está; no pasa nada."
+      },
+      {
+        "zh": "两个国家之间没有直飞的航班。",
+        "es": "Entre los dos países no hay vuelos directos."
+      }
+    ],
+    "questions": [
+      {
+        "zh": "你是足球爱好者吗？",
+        "es": "¿Eres aficionado al fútbol?"
+      },
+      {
+        "zh": "你去过上海、广州等大城市吗？",
+        "es": "¿Has estado en grandes ciudades como Shanghái, Cantón, etc.?"
+      },
+      {
+        "zh": "你们之间发生了什么事？",
+        "es": "¿Qué ha pasado entre vosotros?"
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "三之一",
+        "right": "三分之一",
+        "why": "Las fracciones se forman con denominador + 分之 + numerador: 三分之一 = 1/3."
+      },
+      {
+        "wrong": "他是最好的学生的一。",
+        "right": "他是最好的学生之一。",
+        "why": "«Uno de los…» se dice ……之一, al final, no con 的一."
+      },
+      {
+        "wrong": "我喜欢苹果、香蕉，等。",
+        "right": "我喜欢苹果、香蕉等水果。",
+        "why": "等 va pegado a la enumeración (sin coma) y lo natural es añadir un sustantivo que resuma la categoría."
+      },
+      {
+        "wrong": "他是一个写者。",
+        "right": "他是一个作家。／他是这本书的作者。",
+        "why": "者 no se combina libremente con cualquier verbo; solo con palabras establecidas (作者、读者、记者…)."
+      }
+    ],
+    "compare": [
+      {
+        "with": "等 vs 什么的",
+        "difference": "Ambos = «etcétera». 等 es formal y puede ir seguido de sustantivo o número; 什么的 es coloquial y cierra la lista (苹果、香蕉什么的)."
+      },
+      {
+        "with": "之 vs 的",
+        "difference": "之 es la forma clásica de 的 y solo se usa en expresiones fijas (之一、之间、分之)."
+      },
+      {
+        "with": "就是(了) final vs 就是 «precisamente»",
+        "difference": "我就是王明 = «Yo soy precisamente Wang Ming» (adverbio + 是). 我去就是了 = «Iré, no te preocupes» (partícula final)."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "completion",
+        "prompt": "这次比赛，有中国、日本、韩国＿＿十个国家参加。",
+        "answer": "等",
+        "hint": "Cierra la enumeración.",
+        "explanation": "等 + número total."
+      },
+      {
+        "type": "completion",
+        "prompt": "我们班有二十个学生，四分＿＿一是男生。",
+        "answer": "之",
+        "hint": "Fracción.",
+        "explanation": "四分之一 = 1/4."
+      },
+      {
+        "type": "ordering",
+        "tokens": [
+          "他",
+          "是",
+          "我",
+          "最",
+          "好",
+          "的",
+          "朋友",
+          "之一"
+        ],
+        "answer": "他是我最好的朋友之一",
+        "explanation": "……之一 = uno de…"
+      },
+      {
+        "type": "translation",
+        "prompt": "Los lectores quieren conocer al autor.",
+        "answer": "读者想认识作者。",
+        "accept": [
+          "读者们想认识作者。",
+          "读者想见见作者。"
+        ],
+        "explanation": "读者 = lector; 作者 = autor."
+      },
+      {
+        "type": "correction",
+        "prompt": "他是我们公司最年轻的经理的一。",
+        "answer": "他是我们公司最年轻的经理之一。",
+        "explanation": "«Uno de» = ……之一."
+      },
+      {
+        "type": "choice",
+        "prompt": "你放心，我一定按时完成＿＿。",
+        "options": [
+          "就是了",
+          "等",
+          "之一",
+          "者"
+        ],
+        "answer": "就是了",
+        "explanation": "Partícula final de promesa tranquilizadora."
+      },
+      {
+        "type": "construction",
+        "prompt": "Escribe una frase con una enumeración terminada en 等.",
+        "keywords": [
+          "等"
+        ],
+        "sample": "我喜欢游泳、跑步、打篮球等运动。"
+      }
+    ]
+  },
+  {
+    "id": "g4-022",
+    "level": "4",
+    "official": "啊、嗯",
+    "title": "啊、嗯 — interjecciones",
+    "structure": "啊 / 嗯 (con distintos tonos)，+ oración",
+    "structurePinyin": "ā / á / ǎ / à ／ ńg / ňg / ǹg",
+    "explanation": "Las interjecciones (叹词) expresan reacciones: sorpresa, duda, acuerdo… Suelen ir solas o al principio de la frase, seguidas de coma o de signo de exclamación. Lo importante en 啊 y 嗯 es que el tono cambia el significado, igual que la entonación en «¿ah?», «¡ah!», «ah…» en español.\n\n啊 como interjección (no confundir con la partícula final neutra a: 好啊、多么美啊):\n- ā (1.º tono, alto y sostenido): admiración o sorpresa agradable. 啊，真美！(«¡Ah, qué bonito!»).\n- á (2.º tono, ascendente): pedir que repitan o pregunta sorprendida. 啊？你说什么？(«¿Eh? ¿Qué has dicho?»).\n- ǎ (3.º tono): sorpresa con desconcierto o incredulidad. 啊？他走了？(«¿Cómo? ¿Que se ha ido?»).\n- à (4.º tono, descendente): darse cuenta de algo o aceptar. 啊，我明白了。(«Ah, ya entiendo.»); 啊，好吧。(«Vale, de acuerdo.»).\n\n嗯 (sílaba nasal sin vocal, ng):\n- ǹg (4.º tono) o neutro: asentir, «sí», «ajá». —你吃饭了吗？—嗯。\n- ńg (2.º tono): pregunta o petición de repetición, «¿mm?». 嗯？你还没走？\n- ňg (3.º tono): sorpresa o desacuerdo, «¿cómo?». 嗯？怎么又坏了？\nTambién se usa 嗯…… para pensar o ganar tiempo, como «mmm…» o «eh…».\n\nEn la escritura el tono no se marca, así que el lector lo deduce por la puntuación y el contexto (? suele indicar tono ascendente). Las interjecciones no tienen forma negativa; se combinan con oraciones negativas normales.",
+    "whenToUse": "En el habla y en diálogos escritos, para reaccionar: sorpresa o admiración (啊), no haber oído (啊？/嗯？), darse cuenta (啊), asentir (嗯) o dudar (嗯……).",
+    "formula": [
+      "啊 (ā)，exclamación de admiración！",
+      "啊 (á / ǎ)？+ pregunta",
+      "啊 (à)，我明白了 / 好吧",
+      "嗯 (ǹg)。(asentir)",
+      "嗯 (ńg)？+ pregunta ／ 嗯……(pensar)"
+    ],
+    "positive": [
+      {
+        "zh": "啊，这里的风景太美了！",
+        "es": "¡Ah, qué paisaje tan bonito!"
+      },
+      {
+        "zh": "啊，我想起来了，你是小王的妹妹。",
+        "es": "¡Ah, ya me acuerdo! Eres la hermana pequeña de Xiao Wang."
+      },
+      {
+        "zh": "——明天早点儿来。——嗯，知道了。",
+        "es": "—Mañana ven un poco antes. —Vale, entendido."
+      },
+      {
+        "zh": "嗯……让我想一想再回答你。",
+        "es": "Mmm… déjame pensarlo y te respondo."
+      }
+    ],
+    "negative": [
+      {
+        "zh": "啊？你还没做完作业？",
+        "es": "¿Qué? ¿Todavía no has terminado los deberes?"
+      },
+      {
+        "zh": "嗯，我不太同意你的看法。",
+        "es": "Mmm, no estoy muy de acuerdo con tu opinión."
+      }
+    ],
+    "questions": [
+      {
+        "zh": "啊？你说什么？我没听清楚。",
+        "es": "¿Eh? ¿Qué has dicho? No te he oído bien."
+      },
+      {
+        "zh": "嗯？你怎么还在这儿？",
+        "es": "¿Mm? ¿Cómo es que sigues aquí?"
+      },
+      {
+        "zh": "啊？明天就考试？",
+        "es": "¿Cómo? ¿El examen es mañana?"
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "——你是学生吗？——嗯吗。",
+        "right": "——你是学生吗？——嗯，是。",
+        "why": "嗯 ya funciona como respuesta afirmativa; no lleva 吗. Si quieres, añade 是 o 对."
+      },
+      {
+        "wrong": "这里好美啊。（leído como interjección en 2.º tono）",
+        "right": "这里好美啊！（partícula final, tono neutro）",
+        "why": "Al final de la frase, 啊 es partícula modal en tono neutro; como interjección va al principio y con tono pleno."
+      },
+      {
+        "wrong": "啊！你说什么？（con 4.º tono, «ah, entiendo»）",
+        "right": "啊？你说什么？（2.º tono ascendente）",
+        "why": "Para pedir que repitan se usa el tono ascendente á; el 4.º tono indica que ya has entendido."
+      }
+    ],
+    "compare": [
+      {
+        "with": "啊 (interjección) vs 啊 (partícula final)",
+        "difference": "Interjección: al principio, con tono pleno y separada por coma o signo (啊，……). Partícula: al final, tono neutro, suaviza o exclama (好啊、真快啊)."
+      },
+      {
+        "with": "嗯 vs 对 / 是",
+        "difference": "嗯 es un asentimiento breve e informal («ajá»); 对 / 是 son respuestas más completas y claras, adecuadas en contextos formales."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "completion",
+        "prompt": "——你明天来吗？——＿＿，我一定来。",
+        "answer": "嗯",
+        "hint": "Asentir de forma breve.",
+        "explanation": "嗯 (ǹg) = sí, ajá."
+      },
+      {
+        "type": "ordering",
+        "tokens": [
+          "啊",
+          "，",
+          "我",
+          "明白",
+          "了"
+        ],
+        "answer": "啊，我明白了",
+        "explanation": "Interjección + coma + oración."
+      },
+      {
+        "type": "translation",
+        "prompt": "¿Eh? ¿Qué has dicho?",
+        "answer": "啊？你说什么？",
+        "accept": [
+          "嗯？你说什么？"
+        ],
+        "explanation": "啊 (á) o 嗯 (ńg) en tono ascendente para pedir repetición."
+      },
+      {
+        "type": "correction",
+        "prompt": "——你吃饭了吗？——嗯吗，吃了。",
+        "answer": "——你吃饭了吗？——嗯，吃了。",
+        "explanation": "嗯 no lleva 吗."
+      },
+      {
+        "type": "choice",
+        "prompt": "＿＿，长城真雄伟啊！（admiración）",
+        "options": [
+          "啊",
+          "嗯",
+          "吗",
+          "呢"
+        ],
+        "answer": "啊",
+        "explanation": "啊 (ā) expresa admiración."
+      },
+      {
+        "type": "construction",
+        "prompt": "Escribe un minidiálogo donde alguien responda con 嗯.",
+        "keywords": [
+          "嗯"
+        ],
+        "sample": "——你准备好了吗？——嗯，我们走吧。"
+      }
+    ]
+  },
+  {
+    "id": "g4-023",
+    "level": "4",
+    "official": "数词+形容词+量词",
+    "title": "数词 + 形容词 + 量词 — número + adjetivo + clasificador",
+    "structure": "Número + 大 / 小 / 满 / 整 + clasificador + sustantivo",
+    "structurePinyin": "shùcí + xíngróngcí + liàngcí",
+    "explanation": "En chino normalmente el clasificador va justo detrás del número (一碗面). Pero existe una estructura en la que se inserta un adjetivo entre ambos: 一大碗面 («un tazón grande de fideos»), 两小块蛋糕 («dos trocitos de pastel»). El adjetivo no describe tanto el objeto como la cantidad o el tamaño de la unidad, y suele añadir énfasis subjetivo: «¡un buen plato!», «un trocito de nada».\n\nRestricciones importantes:\n1) Solo unos pocos adjetivos monosilábicos entran aquí: sobre todo 大 y 小, y también 满 (lleno), 整 (entero), 长, 厚 (grueso). No se puede decir *一漂亮本书*.\n2) Los clasificadores admitidos son sobre todo de recipientes o porciones (碗、杯、瓶、盒、袋、箱、块、片、张、桌子、屋子…) y algunos de tiempo (一整天、一大早). Con clasificadores como 个、本、位 casi nunca se usa (不说 *一大个人*, aunque coloquialmente se oye 一大个西瓜).\n3) El número más frecuente es 一; con 满 y 整 casi siempre es 一 (一满杯、一整天).\n4) Con 大, 满 y 整 se subraya que la cantidad es grande o completa; con 小, que es pequeña.\n\nAlgunas expresiones fijas muy útiles: 一大早 («muy temprano por la mañana»), 一大堆 («un montón»), 一整天 («todo el día»), 一大半 («la mayor parte»).",
+    "whenToUse": "Cuando quieras resaltar el tamaño o la totalidad de una cantidad: un buen tazón, un trocito, un vaso lleno, el día entero.",
+    "formula": [
+      "一 / 两… + 大 / 小 + clasificador + sustantivo",
+      "一 + 满 + clasificador + sustantivo",
+      "一 + 整 + clasificador de tiempo / objeto",
+      "一大早、一大堆、一整天、一大半"
+    ],
+    "positive": [
+      {
+        "zh": "我饿极了，吃了一大碗面条。",
+        "es": "Tenía muchísima hambre y me comí un buen tazón de fideos."
+      },
+      {
+        "zh": "她只吃了一小块蛋糕。",
+        "es": "Solo se comió un trocito de pastel."
+      },
+      {
+        "zh": "他一大早就出门了。",
+        "es": "Salió de casa muy temprano por la mañana."
+      },
+      {
+        "zh": "我在图书馆看了一整天书。",
+        "es": "Estuve leyendo en la biblioteca todo el día."
+      },
+      {
+        "zh": "桌子上放着一大堆文件。",
+        "es": "Encima de la mesa hay un montón de documentos."
+      }
+    ],
+    "negative": [
+      {
+        "zh": "这么一小杯咖啡，怎么这么贵？",
+        "es": "¿Cómo puede ser tan caro un cafecito tan pequeño?"
+      },
+      {
+        "zh": "我一整天都没吃东西。",
+        "es": "No he comido nada en todo el día."
+      },
+      {
+        "zh": "一大半的学生都没来上课。",
+        "es": "La mayoría de los estudiantes no vinieron a clase."
+      }
+    ],
+    "questions": [
+      {
+        "zh": "你一个人能喝完这一大瓶水吗？",
+        "es": "¿Puedes beberte tú solo esta botella grande de agua?"
+      },
+      {
+        "zh": "你怎么买了两大箱苹果？",
+        "es": "¿Por qué has comprado dos cajas grandes de manzanas?"
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "我买了一漂亮件衣服。",
+        "right": "我买了一件漂亮的衣服。",
+        "why": "Solo adjetivos de tamaño/cantidad (大、小、满、整…) se insertan entre número y clasificador. Los demás van delante del sustantivo con 的."
+      },
+      {
+        "wrong": "他喝了一杯大水。",
+        "right": "他喝了一大杯水。",
+        "why": "El adjetivo va entre el número y el clasificador; no delante del sustantivo como «un vaso grande de agua» traducido palabra por palabra."
+      },
+      {
+        "wrong": "我等了你三整天。",
+        "right": "我等了你整整三天。",
+        "why": "Con 整 la estructura habitual es 一整天; para varios días se dice 整整 + número + 天."
+      }
+    ],
+    "compare": [
+      {
+        "with": "一大碗面 vs 一碗大面",
+        "difference": "一大碗面 = mucha cantidad (un tazón grande). 一碗大面 apenas se usa; si se quiere describir el objeto, se dice 一个大碗."
+      },
+      {
+        "with": "一整天 vs 整整一天",
+        "difference": "Ambos = «todo un día». 整整 + número es más enfático y admite cualquier número (整整三天)."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "completion",
+        "prompt": "他太渴了，一口气喝了一＿＿瓶水。",
+        "answer": "大",
+        "accept": [
+          "整"
+        ],
+        "hint": "Cantidad grande.",
+        "explanation": "一大瓶 = una botella grande."
+      },
+      {
+        "type": "ordering",
+        "tokens": [
+          "我",
+          "只",
+          "吃",
+          "了",
+          "一",
+          "小",
+          "块",
+          "面包"
+        ],
+        "answer": "我只吃了一小块面包",
+        "explanation": "número + 小 + clasificador + sustantivo."
+      },
+      {
+        "type": "translation",
+        "prompt": "Salió de casa muy temprano.",
+        "answer": "他一大早就出门了。",
+        "accept": [
+          "她一大早就出门了。",
+          "他一大早就出去了。",
+          "她一大早就出去了。"
+        ],
+        "explanation": "一大早 = muy temprano por la mañana."
+      },
+      {
+        "type": "correction",
+        "prompt": "妈妈做了一碗大米饭。（queriendo decir «un tazón grande de arroz»）",
+        "answer": "妈妈做了一大碗米饭。",
+        "explanation": "El adjetivo va entre número y clasificador."
+      },
+      {
+        "type": "choice",
+        "prompt": "我在家打扫了一＿＿天房间，累死了。",
+        "options": [
+          "整",
+          "漂亮",
+          "很",
+          "多"
+        ],
+        "answer": "整",
+        "explanation": "一整天 = todo el día."
+      },
+      {
+        "type": "construction",
+        "prompt": "Describe lo que comiste ayer usando 一大 o 一小 + clasificador.",
+        "keywords": [
+          "一"
+        ],
+        "sample": "昨天晚上我吃了一大碗米饭和一小盘青菜。"
+      }
+    ]
+  },
+  {
+    "id": "g4-024",
+    "level": "4",
+    "official": "一A一B",
+    "title": "一A一B — estructura de cuatro caracteres",
+    "structure": "一 + A + 一 + B",
+    "structurePinyin": "yī + A + yī + B",
+    "explanation": "一A一B es una estructura fija de cuatro caracteres (四字格) en la que A y B son normalmente sustantivos, verbos o adjetivos de una sílaba. Según la relación entre A y B, tiene dos valores principales:\n\n1) A y B son sinónimos o de significado parecido → expresa «todo, completamente», con énfasis: 一心一意 («de todo corazón, con total dedicación»), 一模一样 («exactamente igual»), 一生一世 («toda la vida»).\n\n2) A y B son opuestos o complementarios → describe una alternancia, un contraste o una correspondencia: 一问一答 («uno pregunta y otro responde»), 一前一后 («uno delante y otro detrás»), 一上一下, 一来一去 / 一来一回 («ida y vuelta»), 一举一动 («cada gesto, cada movimiento»), 一言一行 («cada palabra y cada acto»).\n\nCuando A y B son sustantivos de cosas pequeñas, también expresan algo muy poco o cada detalle: 一草一木 («cada hierba y cada árbol», «hasta el último detalle»), 一针一线 («una aguja, un hilo», «la cosa más pequeña»).\n\nFunciones en la frase: como predicado (这两张照片一模一样), como adverbio (他一心一意地工作), como atributo (他的一举一动) o como sujeto/objeto. El pronunciador debe tener en cuenta el cambio tonal de 一 (yí delante de 4.º tono, yì delante de los demás): 一模一样 = yìmú-yíyàng.\n\nMuchas combinaciones están lexicalizadas; no se puede crear cualquier 一A一B libremente. Aprende las más frecuentes como unidades.",
+    "whenToUse": "En descripciones, narraciones o redacciones para expresar totalidad (一心一意、一模一样) o alternancia y contraste (一问一答、一前一后、一来一回).",
+    "formula": [
+      "一 + A + 一 + B (A≈B) → totalidad / énfasis",
+      "一 + A + 一 + B (A↔B) → alternancia / contraste",
+      "Sujeto + 一心一意地 + verbo",
+      "A 和 B + 一模一样"
+    ],
+    "positive": [
+      {
+        "zh": "这对双胞胎长得一模一样。",
+        "es": "Estos gemelos son exactamente iguales."
+      },
+      {
+        "zh": "他一心一意地准备考试。",
+        "es": "Se dedica en cuerpo y alma a preparar el examen."
+      },
+      {
+        "zh": "两个孩子一前一后走进了教室。",
+        "es": "Los dos niños entraron en el aula uno detrás del otro."
+      },
+      {
+        "zh": "上课的时候，老师和学生一问一答，气氛很好。",
+        "es": "En clase, el profesor pregunta y los alumnos responden; el ambiente es muy bueno."
+      },
+      {
+        "zh": "父母的一言一行都会影响孩子。",
+        "es": "Cada palabra y cada acto de los padres influye en los hijos."
+      }
+    ],
+    "negative": [
+      {
+        "zh": "这两本书看起来一样，其实不是一模一样的。",
+        "es": "Estos dos libros parecen iguales, pero en realidad no son idénticos."
+      },
+      {
+        "zh": "他做事不一心一意，所以总是做不好。",
+        "es": "No pone todo su empeño en lo que hace, por eso siempre le sale mal."
+      }
+    ],
+    "questions": [
+      {
+        "zh": "你的手机怎么跟我的一模一样？",
+        "es": "¿Cómo es que tu móvil es exactamente igual que el mío?"
+      },
+      {
+        "zh": "从这儿到机场，一来一回要多长时间？",
+        "es": "De aquí al aeropuerto, ¿cuánto se tarda en ir y volver?"
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "他们两个一样一模。",
+        "right": "他们两个一模一样。",
+        "why": "El orden de las expresiones de cuatro caracteres es fijo: 一模一样."
+      },
+      {
+        "wrong": "他很一心一意学习。",
+        "right": "他一心一意地学习。",
+        "why": "一心一意 ya es enfático; no lleva 很. Como adverbio va con 地 delante del verbo."
+      },
+      {
+        "wrong": "这两件衣服很一模一样。",
+        "right": "这两件衣服一模一样。",
+        "why": "一模一样 expresa identidad total y no admite adverbios de grado."
+      }
+    ],
+    "compare": [
+      {
+        "with": "一模一样 vs 一样",
+        "difference": "一样 = igual (puede ser parcial: 差不多一样). 一模一样 = idéntico, sin la menor diferencia."
+      },
+      {
+        "with": "一A一B vs 又A又B",
+        "difference": "又A又B suma dos cualidades (又高又大). 一A一B es una expresión fija con sentido de totalidad o alternancia."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "completion",
+        "prompt": "他们俩的衣服一＿＿一样。",
+        "answer": "模",
+        "hint": "«Idéntico».",
+        "explanation": "一模一样."
+      },
+      {
+        "type": "completion",
+        "prompt": "他一＿＿一意地照顾生病的妈妈。",
+        "answer": "心",
+        "hint": "«De todo corazón».",
+        "explanation": "一心一意."
+      },
+      {
+        "type": "ordering",
+        "tokens": [
+          "他们",
+          "一",
+          "前",
+          "一",
+          "后",
+          "走",
+          "了",
+          "进来"
+        ],
+        "answer": "他们一前一后走了进来",
+        "explanation": "一前一后 como adverbio delante del verbo."
+      },
+      {
+        "type": "translation",
+        "prompt": "Tu bolso es exactamente igual que el mío.",
+        "answer": "你的包跟我的一模一样。",
+        "accept": [
+          "你的包和我的一模一样。",
+          "你的包跟我的包一模一样。"
+        ],
+        "explanation": "A 跟 B 一模一样."
+      },
+      {
+        "type": "correction",
+        "prompt": "这两张照片非常一模一样。",
+        "answer": "这两张照片一模一样。",
+        "explanation": "一模一样 no admite adverbios de grado."
+      },
+      {
+        "type": "choice",
+        "prompt": "孩子会学父母的一＿＿一动。",
+        "options": [
+          "举",
+          "心",
+          "模",
+          "问"
+        ],
+        "answer": "举",
+        "explanation": "一举一动 = cada gesto."
+      },
+      {
+        "type": "construction",
+        "prompt": "Escribe una frase con 一心一意 o 一模一样.",
+        "keywords": [
+          "一"
+        ],
+        "sample": "我的新手机跟你的一模一样。"
+      }
+    ]
+  },
+  {
+    "id": "g4-025",
+    "level": "4",
+    "official": "无A无B",
+    "title": "无A无B — sin… ni…",
+    "structure": "无 + A + 无 + B",
+    "structurePinyin": "wú + A + wú + B",
+    "explanation": "无A无B es una estructura de cuatro caracteres donde 无 (forma clásica de 没有, «no tener, sin») se repite delante de dos elementos A y B de significado parecido o relacionado. El resultado expresa una ausencia total y enfática: «sin… ni…», «totalmente sin».\n\nEjemplos frecuentes:\n- 无忧无虑 (wúyōu-wúlǜ): sin preocupaciones ni inquietudes, despreocupado. 小时候我过着无忧无虑的生活.\n- 无影无踪 (wúyǐng-wúzōng): sin dejar rastro. 他消失得无影无踪.\n- 无声无息 (wúshēng-wúxī): sin hacer ningún ruido, en silencio absoluto.\n- 无缘无故 (wúyuán-wúgù): sin motivo alguno. 他无缘无故生气了.\n- 无边无际 (wúbiān-wújì): sin límites, inmenso. 无边无际的大海.\n- 无穷无尽 (wúqióng-wújìn): inagotable, infinito.\n- 无亲无故 (wúqīn-wúgù): sin parientes ni amigos.\n\nA y B suelen ser sustantivos monosilábicos de significado próximo; la expresión es mucho más fuerte que un simple 没有. Puede funcionar como atributo con 的 (无忧无虑的生活), como complemento tras 得 (跑得无影无踪), como adverbio con 地 (无缘无故地哭了) o como predicado.\n\nRegistro: literario y expresivo, frecuente en narraciones y redacciones; en el habla se usan sobre todo 无缘无故 y 无忧无虑. Como ya contiene negación, no se combina con 不 ni con 很.",
+    "whenToUse": "Para enfatizar la falta total de algo en descripciones y narraciones: una vida despreocupada, algo que desaparece sin rastro, enfadarse sin motivo.",
+    "formula": [
+      "无 + A + 无 + B + 的 + sustantivo",
+      "verbo + 得 + 无A无B",
+      "无A无B + 地 + verbo",
+      "Sujeto + 无A无B"
+    ],
+    "positive": [
+      {
+        "zh": "孩子们无忧无虑地在公园里玩儿。",
+        "es": "Los niños juegan en el parque sin ninguna preocupación."
+      },
+      {
+        "zh": "风一吹，地上的叶子就飞得无影无踪了。",
+        "es": "Sopló el viento y las hojas del suelo volaron sin dejar rastro."
+      },
+      {
+        "zh": "站在海边，看着无边无际的大海，心情很好。",
+        "es": "De pie en la orilla, contemplando el mar inmenso, me siento muy bien."
+      },
+      {
+        "zh": "那只猫无声无息地走进了房间。",
+        "es": "El gato entró en la habitación sin hacer el menor ruido."
+      }
+    ],
+    "negative": [
+      {
+        "zh": "他无缘无故地对我发脾气，我很不高兴。",
+        "es": "Se enfadó conmigo sin motivo alguno y me sentó muy mal."
+      },
+      {
+        "zh": "他在这个城市无亲无故，生活很不容易。",
+        "es": "En esta ciudad no tiene familia ni amigos, y la vida no le resulta fácil."
+      }
+    ],
+    "questions": [
+      {
+        "zh": "你为什么无缘无故不来上课？",
+        "es": "¿Por qué faltas a clase sin ningún motivo?"
+      },
+      {
+        "zh": "你还记得小时候无忧无虑的日子吗？",
+        "es": "¿Aún recuerdas los días despreocupados de tu infancia?"
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "他不无缘无故地生气。",
+        "right": "他不会无缘无故地生气。",
+        "why": "无A无B ya contiene negación; negarlo directamente con 不 resulta confuso. Se niega el modal: 不会无缘无故……"
+      },
+      {
+        "wrong": "她的生活很无忧无虑。",
+        "right": "她的生活无忧无虑。",
+        "why": "Las expresiones de cuatro caracteres ya son enfáticas y no suelen llevar 很."
+      },
+      {
+        "wrong": "无忧无担心",
+        "right": "无忧无虑",
+        "why": "Las expresiones son fijas y simétricas (1+1+1+1); no se insertan palabras bisílabas."
+      }
+    ],
+    "compare": [
+      {
+        "with": "无A无B vs 没有A也没有B",
+        "difference": "Mismo significado de base, pero 无A无B es más compacto, literario y enfático; 没有……也没有…… es oral y neutro."
+      },
+      {
+        "with": "无A无B vs 有A有B",
+        "difference": "Son opuestos estructurales: 无A无B = carencia total; 有A有B = presencia de ambas cosas (ver g4-026)."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "completion",
+        "prompt": "小偷早就跑得无影无＿＿了。",
+        "answer": "踪",
+        "hint": "«Sin dejar rastro».",
+        "explanation": "无影无踪."
+      },
+      {
+        "type": "completion",
+        "prompt": "他无缘无＿＿地哭了起来。",
+        "answer": "故",
+        "hint": "«Sin motivo alguno».",
+        "explanation": "无缘无故."
+      },
+      {
+        "type": "ordering",
+        "tokens": [
+          "她",
+          "过",
+          "着",
+          "无忧无虑",
+          "的",
+          "生活"
+        ],
+        "answer": "她过着无忧无虑的生活",
+        "explanation": "无A无B + 的 + sustantivo."
+      },
+      {
+        "type": "translation",
+        "prompt": "Se enfadó sin ningún motivo.",
+        "answer": "他无缘无故地生气了。",
+        "accept": [
+          "她无缘无故地生气了。",
+          "他无缘无故生气了。",
+          "她无缘无故生气了。"
+        ],
+        "explanation": "无缘无故 + (地) + verbo."
+      },
+      {
+        "type": "correction",
+        "prompt": "孩子们很无忧无虑。",
+        "answer": "孩子们无忧无虑。",
+        "explanation": "Sin 很 delante de la expresión de cuatro caracteres."
+      },
+      {
+        "type": "choice",
+        "prompt": "猫＿＿地走到了我身后，吓了我一跳。",
+        "options": [
+          "无声无息",
+          "无边无际",
+          "无亲无故",
+          "一模一样"
+        ],
+        "answer": "无声无息",
+        "explanation": "Sin hacer ruido: 无声无息."
+      },
+      {
+        "type": "construction",
+        "prompt": "Escribe una frase con 无忧无虑 o 无缘无故.",
+        "keywords": [
+          "无"
+        ],
+        "sample": "退休以后，爷爷过着无忧无虑的生活。"
+      }
+    ]
+  },
+  {
+    "id": "g4-026",
+    "level": "4",
+    "official": "有A有B",
+    "title": "有A有B — con… y con…",
+    "structure": "有 + A + 有 + B",
+    "structurePinyin": "yǒu + A + yǒu + B",
+    "explanation": "有A有B es una estructura de cuatro caracteres donde 有 («tener, haber») se repite delante de dos elementos relacionados. Expresa que hay tanto A como B, y la valoración suele ser positiva: algo completo, animado o bien hecho.\n\nTipos de A y B:\n1) A y B son verbos opuestos o complementarios → describen una situación animada o equilibrada: 有说有笑 («charlando y riendo»), 有吃有喝 («con comida y bebida de sobra»), 有借有还 («lo que se pide prestado se devuelve»), 有来有往 («hay reciprocidad»).\n2) A y B son sustantivos relacionados → algo completo o rico: 有山有水 («con montañas y agua», paisaje bonito), 有头有尾 / 有始有终 («de principio a fin», terminar lo que se empieza), 有声有色 («vívido, con todo detalle»), 有血有肉 («lleno de vida, realista», sobre personajes), 有条有理 («ordenado y lógico»).\n\nFunciones: predicado (这里有山有水), adverbio con 地 (大家有说有笑地走进来), atributo con 的 (有血有肉的人物), complemento tras 得 (讲得有声有色).\n\nIgual que otras expresiones de cuatro caracteres, muchas combinaciones están fijadas y no se crean libremente. El nivel es neutro-literario; 有说有笑 y 有吃有喝 son muy orales.",
+    "whenToUse": "Para describir de forma expresiva y positiva situaciones completas o animadas: gente que charla y ríe, un lugar con montañas y ríos, alguien que termina lo que empieza.",
+    "formula": [
+      "有 + A + 有 + B (verbos opuestos) → situación animada / equilibrada",
+      "有 + A + 有 + B (sustantivos relacionados) → algo completo / rico",
+      "Sujeto + 有说有笑地 + verbo",
+      "verbo + 得 + 有声有色"
+    ],
+    "positive": [
+      {
+        "zh": "同学们有说有笑地走出了教室。",
+        "es": "Los compañeros salieron del aula charlando y riendo."
+      },
+      {
+        "zh": "这个地方有山有水，风景特别美。",
+        "es": "Este lugar tiene montañas y ríos; el paisaje es precioso."
+      },
+      {
+        "zh": "他讲故事讲得有声有色，大家都爱听。",
+        "es": "Cuenta las historias de forma muy vívida y a todos les encanta escucharle."
+      },
+      {
+        "zh": "做事要有始有终，不能做一半就放弃。",
+        "es": "Hay que terminar lo que se empieza; no se puede abandonar a medias."
+      }
+    ],
+    "negative": [
+      {
+        "zh": "有借有还，再借不难。你别忘了还他书。",
+        "es": "Si devuelves lo que pides prestado, no te costará pedir otra vez. No olvides devolverle el libro."
+      },
+      {
+        "zh": "他写的文章没有条理，不像你的有条有理。",
+        "es": "Sus artículos no tienen orden, no como los tuyos, que son claros y ordenados."
+      }
+    ],
+    "questions": [
+      {
+        "zh": "你们刚才有说有笑的，在聊什么？",
+        "es": "Hace un momento estabais charlando y riendo, ¿de qué hablabais?"
+      },
+      {
+        "zh": "这部小说里的人物是不是写得有血有肉？",
+        "es": "¿Los personajes de esta novela están retratados de forma realista?"
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "他们很有说有笑。",
+        "right": "他们有说有笑的。／他们有说有笑地聊天。",
+        "why": "La expresión de cuatro caracteres no lleva 很; puede cerrarse con 的 o usarse como adverbio con 地."
+      },
+      {
+        "wrong": "这里有水有山。",
+        "right": "这里有山有水。",
+        "why": "El orden de las expresiones fijas no se altera."
+      },
+      {
+        "wrong": "他有说有笑得走了进来。",
+        "right": "他有说有笑地走了进来。",
+        "why": "Delante de un verbo (función adverbial) se usa 地, no 得."
+      }
+    ],
+    "compare": [
+      {
+        "with": "有A有B vs 又A又B",
+        "difference": "又A又B suma dos cualidades de un adjetivo o verbo (又说又笑 también existe). 有A有B es más fijo y presenta los dos elementos como algo completo y positivo."
+      },
+      {
+        "with": "有A有B vs 无A无B",
+        "difference": "Opuestos: 有A有B = hay A y B (abundancia, totalidad); 无A无B = no hay ni A ni B (carencia total)."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "completion",
+        "prompt": "朋友们一边吃饭，一边有说有＿＿。",
+        "answer": "笑",
+        "hint": "«Charlar y reír».",
+        "explanation": "有说有笑."
+      },
+      {
+        "type": "ordering",
+        "tokens": [
+          "这个",
+          "城市",
+          "有",
+          "山",
+          "有",
+          "水"
+        ],
+        "answer": "这个城市有山有水",
+        "explanation": "有A有B como predicado."
+      },
+      {
+        "type": "translation",
+        "prompt": "Hay que terminar lo que se empieza.",
+        "answer": "做事要有始有终。",
+        "accept": [
+          "做事情要有始有终。",
+          "做事应该有始有终。"
+        ],
+        "explanation": "有始有终 = de principio a fin."
+      },
+      {
+        "type": "correction",
+        "prompt": "大家很有说有笑地吃饭。",
+        "answer": "大家有说有笑地吃饭。",
+        "explanation": "Sin 很."
+      },
+      {
+        "type": "choice",
+        "prompt": "他把旅行的经历讲得＿＿，大家都听得很入迷。",
+        "options": [
+          "有声有色",
+          "无影无踪",
+          "有借有还",
+          "一模一样"
+        ],
+        "answer": "有声有色",
+        "explanation": "Contar algo de forma vívida: 有声有色."
+      },
+      {
+        "type": "construction",
+        "prompt": "Describe una reunión de amigos con 有说有笑.",
+        "keywords": [
+          "有说有笑"
+        ],
+        "sample": "周末我们几个朋友在饭馆里有说有笑地吃了一顿饭。"
+      }
+    ]
+  },
+  {
+    "id": "g4-027",
+    "level": "4",
+    "official": "来得及/来不及",
+    "title": "来得及 / 来不及 — dar tiempo / no dar tiempo",
+    "structure": "(Sujeto) + 来得及 / 来不及 + (verbo)",
+    "structurePinyin": "láidejí ／ láibují",
+    "explanation": "来得及 y 来不及 son expresiones fijas formadas como complementos potenciales (verbo + 得/不 + resultado). Significan «hay tiempo suficiente / da tiempo» y «no hay tiempo / no da tiempo» para hacer algo.\n\nForma:\n1) Solas, como predicado: 快走吧，还来得及 («vámonos rápido, aún llegamos a tiempo»); 已经来不及了 («ya no hay tiempo»).\n2) Seguidas de un verbo o grupo verbal: 来得及 + verbo / 来不及 + verbo: 我来不及吃早饭就出门了 («no me dio tiempo a desayunar y salí»).\n\nNegación y pregunta: la forma negativa es 来不及 (no se dice *不来得及*). Para preguntar: 来得及吗？ o 来得及来不及？ y la respuesta es 来得及 o 来不及. Con 还 («todavía») y 已经 («ya») se combinan mucho: 还来得及、已经来不及了, y 了 aparece con 来不及 cuando se constata un cambio («ya es tarde»).\n\nMatices: 来得及 suele emplearse en frases con 还 para animar; 来不及 en narraciones para justificar algo que no se hizo por falta de tiempo (来不及告诉你). No describen capacidad ni permiso, solo tiempo disponible. Si lo que falta es la habilidad, se usa 不会 o 不能.",
+    "whenToUse": "Cuando hablas de si el tiempo disponible es suficiente para algo: animar a darse prisa (还来得及), lamentar que ya es tarde (来不及了) o explicar qué no se pudo hacer (来不及 + verbo).",
+    "formula": [
+      "(还) + 来得及 + (verbo)",
+      "(已经) + 来不及 + (了)",
+      "来不及 + verbo + 就 + otra acción",
+      "来得及吗？／ 来得及来不及？"
+    ],
+    "positive": [
+      {
+        "zh": "电影七点开始，现在去还来得及。",
+        "es": "La película empieza a las siete; si vamos ahora, todavía llegamos."
+      },
+      {
+        "zh": "别着急，我们来得及吃完饭再走。",
+        "es": "No te agobies, nos da tiempo a terminar de comer antes de irnos."
+      },
+      {
+        "zh": "只要你现在开始努力，一切都还来得及。",
+        "es": "Con tal de que empieces a esforzarte ahora, todavía estás a tiempo."
+      }
+    ],
+    "negative": [
+      {
+        "zh": "已经十点了，现在去机场来不及了。",
+        "es": "Ya son las diez; si vamos ahora al aeropuerto, no llegamos."
+      },
+      {
+        "zh": "早上起晚了，我来不及吃早饭就去上班了。",
+        "es": "Me levanté tarde y me fui a trabajar sin tiempo para desayunar."
+      },
+      {
+        "zh": "他走得太突然，我还没来得及跟他说再见。",
+        "es": "Se fue tan de repente que no me dio tiempo a despedirme de él."
+      }
+    ],
+    "questions": [
+      {
+        "zh": "火车还有二十分钟就开了，来得及吗？",
+        "es": "El tren sale en veinte minutos, ¿nos da tiempo?"
+      },
+      {
+        "zh": "明天再做来得及来不及？",
+        "es": "Si lo hacemos mañana, ¿llegaremos a tiempo o no?"
+      },
+      {
+        "zh": "现在报名还来得及吗？",
+        "es": "¿Todavía estoy a tiempo de inscribirme?"
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "我不来得及吃饭。",
+        "right": "我来不及吃饭。",
+        "why": "La negación va dentro de la expresión: 来不及. No se antepone 不."
+      },
+      {
+        "wrong": "我没有时间来得及做作业。",
+        "right": "我来不及做作业。／我没有时间做作业。",
+        "why": "来不及 ya significa «no tener tiempo»; no se mezcla con 没有时间."
+      },
+      {
+        "wrong": "我来不及游泳，因为我没学过。",
+        "right": "我不会游泳，因为我没学过。",
+        "why": "来不及 es solo falta de tiempo; la falta de habilidad se expresa con 不会."
+      }
+    ],
+    "compare": [
+      {
+        "with": "来不及 vs 赶不上",
+        "difference": "来不及 = no da tiempo a hacer algo (verbo). 赶不上 = no alcanzar algo concreto (un tren, una clase): 赶不上火车."
+      },
+      {
+        "with": "来得及 vs 有时间",
+        "difference": "有时间 = tener tiempo libre en general. 来得及 = el tiempo que queda basta para algo concreto antes de un límite."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "completion",
+        "prompt": "离考试还有一个月，现在复习还＿＿。",
+        "answer": "来得及",
+        "hint": "Todavía da tiempo.",
+        "explanation": "还来得及 = aún hay tiempo."
+      },
+      {
+        "type": "completion",
+        "prompt": "他走得太快了，我＿＿问他的名字。",
+        "answer": "没来得及",
+        "accept": [
+          "来不及"
+        ],
+        "hint": "No hubo tiempo (pasado).",
+        "explanation": "没来得及 / 来不及 + verbo."
+      },
+      {
+        "type": "ordering",
+        "tokens": [
+          "现在",
+          "出发",
+          "已经",
+          "来不及",
+          "了"
+        ],
+        "answer": "现在出发已经来不及了",
+        "explanation": "已经 + 来不及 + 了."
+      },
+      {
+        "type": "translation",
+        "prompt": "Ya no da tiempo; cojamos un taxi.",
+        "answer": "来不及了，我们打车吧。",
+        "accept": [
+          "已经来不及了，我们打车吧。",
+          "来不及了，我们坐出租车吧。"
+        ],
+        "explanation": "来不及了 = ya no hay tiempo."
+      },
+      {
+        "type": "correction",
+        "prompt": "快走吧，还不来得及。",
+        "answer": "快走吧，还来得及。",
+        "explanation": "La forma afirmativa es 来得及; la negativa es 来不及."
+      },
+      {
+        "type": "choice",
+        "prompt": "我早上太忙了，＿＿吃早饭。",
+        "options": [
+          "来不及",
+          "来得及",
+          "不来得及",
+          "没来不及"
+        ],
+        "answer": "来不及",
+        "explanation": "No hubo tiempo: 来不及 + verbo."
+      },
+      {
+        "type": "construction",
+        "prompt": "Cuenta algo que no te dio tiempo a hacer usando 来不及 o 没来得及.",
+        "keywords": [
+          "来"
+        ],
+        "sample": "昨天我太忙了，来不及给妈妈打电话。"
+      }
+    ]
+  },
+  {
+    "id": "g4-028",
+    "level": "4",
+    "official": "有的是",
+    "title": "有的是 — tener de sobra",
+    "structure": "Sujeto + 有的是 + sustantivo ／ Sustantivo + 有的是",
+    "structurePinyin": "yǒudeshì",
+    "explanation": "有的是 (yǒudeshì) es una expresión fija coloquial que significa «hay de sobra», «tener a montones», «no falta». Indica que algo existe en gran cantidad, con un tono de seguridad o despreocupación: «¡de eso hay mucho!».\n\nHay dos órdenes posibles:\n1) 有的是 + sustantivo: 我有的是时间 («tengo tiempo de sobra»), 他们家有的是钱.\n2) Sustantivo + 有的是 (el sustantivo pasa a ser tema): 时间有的是，别着急 («tiempo hay de sobra, no te preocupes»); 这种东西，超市里有的是.\n\nImportante: no hay que confundir 有的是 con la secuencia 有的 + 是 («algunos son…»), como en 有的是学生，有的是老师 («unos son estudiantes y otros profesores»). La diferencia se ve por el contexto y por la pronunciación: en la expresión fija 有的是, 的 se pronuncia neutro y el conjunto funciona como un verbo.\n\nNegación: 有的是 no tiene forma negativa directa (no se dice *没有的是*). Para expresar escasez se usa 不多、很少 o 没有多少. Tampoco admite adverbios de grado como 很: la abundancia ya está incluida.\n\nRegistro: oral e informal; tiene un tono algo enfático, a veces jactancioso (他有的是钱).",
+    "whenToUse": "En la conversación, para tranquilizar a alguien o presumir de que algo abunda: tiempo, dinero, oportunidades, cosas en una tienda.",
+    "formula": [
+      "Sujeto + 有的是 + sustantivo",
+      "Sustantivo (tema) + 有的是",
+      "Lugar + 有的是 + sustantivo"
+    ],
+    "positive": [
+      {
+        "zh": "别着急，我们有的是时间。",
+        "es": "Tranquilo, tenemos tiempo de sobra."
+      },
+      {
+        "zh": "这种水果，南方有的是。",
+        "es": "Esta fruta abunda en el sur."
+      },
+      {
+        "zh": "你还年轻，以后机会有的是。",
+        "es": "Todavía eres joven; oportunidades tendrás de sobra."
+      },
+      {
+        "zh": "他家有的是钱，可是他一点儿也不快乐。",
+        "es": "En su familia les sobra el dinero, pero él no es nada feliz."
+      }
+    ],
+    "negative": [
+      {
+        "zh": "时间有的是，你不用这么急。",
+        "es": "Tiempo hay de sobra; no hace falta que tengas tanta prisa."
+      },
+      {
+        "zh": "我们的时间不多了，不像你想的那样有的是。",
+        "es": "Ya no nos queda mucho tiempo; no es tanto como crees."
+      }
+    ],
+    "questions": [
+      {
+        "zh": "你怕什么？办法有的是，不是吗？",
+        "es": "¿De qué tienes miedo? Soluciones hay de sobra, ¿no?"
+      },
+      {
+        "zh": "书店里这种书有的是，为什么要在网上买？",
+        "es": "Libros de este tipo hay montones en la librería; ¿por qué comprarlo por internet?"
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "我很有的是时间。",
+        "right": "我有的是时间。",
+        "why": "有的是 ya expresa abundancia; no admite 很."
+      },
+      {
+        "wrong": "我没有的是钱。",
+        "right": "我没有多少钱。／我的钱不多。",
+        "why": "有的是 no tiene forma negativa; usa 没有多少 o 不多."
+      },
+      {
+        "wrong": "有的是人喜欢唱歌，有的是人喜欢跳舞。（queriendo decir «a unos les gusta…»）",
+        "right": "有的人喜欢唱歌，有的人喜欢跳舞。",
+        "why": "Para «algunos… otros…» se usa 有的 + sustantivo; 有的是 significa «hay de sobra»."
+      }
+    ],
+    "compare": [
+      {
+        "with": "有的是 vs 有很多",
+        "difference": "Ambos indican abundancia. 有很多 es neutro y descriptivo; 有的是 es coloquial, más enfático y transmite seguridad («de eso sobra»)."
+      },
+      {
+        "with": "有的是 vs 有的……是……",
+        "difference": "有的是 + sustantivo = hay de sobra. 有的 + 是 + sustantivo = algunos son… (有的是中国人，有的是日本人)."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "completion",
+        "prompt": "你别担心钱的问题，我＿＿钱。",
+        "answer": "有的是",
+        "hint": "«Tener de sobra».",
+        "explanation": "有的是 + sustantivo."
+      },
+      {
+        "type": "ordering",
+        "tokens": [
+          "这样",
+          "的",
+          "工作",
+          "机会",
+          "有的是"
+        ],
+        "answer": "这样的工作机会有的是",
+        "explanation": "Sustantivo (tema) + 有的是."
+      },
+      {
+        "type": "translation",
+        "prompt": "Tranquilo, tenemos tiempo de sobra.",
+        "answer": "别着急，我们有的是时间。",
+        "accept": [
+          "别急，我们有的是时间。",
+          "别着急，时间有的是。"
+        ],
+        "explanation": "有的是时间 / 时间有的是."
+      },
+      {
+        "type": "correction",
+        "prompt": "他非常有的是朋友。",
+        "answer": "他有的是朋友。",
+        "explanation": "有的是 no lleva adverbio de grado."
+      },
+      {
+        "type": "choice",
+        "prompt": "这种衣服商店里＿＿，不用着急买。",
+        "options": [
+          "有的是",
+          "有的",
+          "没有的是",
+          "很有的是"
+        ],
+        "answer": "有的是",
+        "explanation": "Abundancia: 有的是."
+      },
+      {
+        "type": "construction",
+        "prompt": "Tranquiliza a un amigo usando 有的是.",
+        "keywords": [
+          "有的是"
+        ],
+        "sample": "这次没考好没关系，以后机会有的是。"
+      }
+    ]
+  },
+  {
+    "id": "g4-029",
+    "level": "4",
+    "official": "说不定",
+    "title": "说不定 — a lo mejor, quién sabe",
+    "structure": "说不定 + oración ／ Sujeto + 说不定 + predicado ／ 还说不定",
+    "structurePinyin": "shuōbudìng",
+    "explanation": "说不定 (shuōbudìng) es una expresión fija con forma de complemento potencial (说 + 不 + 定, «no se puede decir con seguridad»). Tiene dos usos:\n\n1) Como adverbio de probabilidad = «a lo mejor, puede que, quién sabe si…». Es oral y expresa una suposición bastante probable: 说不定他已经到了 («a lo mejor ya ha llegado»), 他说不定忘了. Puede ir al principio de la frase o detrás del sujeto, igual que 也许.\n\n2) Como predicado = «no es seguro, todavía no se sabe». Suele llevar 还: 他来不来还说不定 («todavía no se sabe si vendrá»). En este uso la frase anterior presenta una alternativa (A不A, 什么, 哪…).\n\nComparado con 也许 y 可能, 说不定 es más coloquial y a menudo añade un matiz de «no te sorprendas si…»: 你去问问，说不定他会同意. Admite la forma afirmativa 说得定 solo en preguntas o frases retóricas, rara vez: 谁说得定呢？ («¿quién puede asegurarlo?»).\n\nNegación: no se niega 说不定 en sí; la negación va dentro del predicado: 说不定他不来了 («a lo mejor no viene»).",
+    "whenToUse": "En conversación para lanzar una suposición («a lo mejor…») o para decir que algo aún no está decidido (还说不定).",
+    "formula": [
+      "说不定 + oración",
+      "Sujeto + 说不定 + predicado",
+      "A 不 A / 疑问词 + 还说不定"
+    ],
+    "positive": [
+      {
+        "zh": "你再给他打个电话，说不定他已经回家了。",
+        "es": "Vuelve a llamarlo; a lo mejor ya ha vuelto a casa."
+      },
+      {
+        "zh": "天这么阴，说不定一会儿要下雨。",
+        "es": "Está tan nublado que a lo mejor llueve dentro de un rato."
+      },
+      {
+        "zh": "去试试吧，说不定你能通过。",
+        "es": "Ve a intentarlo; quién sabe, a lo mejor apruebas."
+      }
+    ],
+    "negative": [
+      {
+        "zh": "他到现在还没来，说不定不来了。",
+        "es": "Todavía no ha llegado; puede que ya no venga."
+      },
+      {
+        "zh": "明天去不去旅游还说不定，要看天气。",
+        "es": "Todavía no se sabe si mañana nos vamos de viaje; depende del tiempo."
+      }
+    ],
+    "questions": [
+      {
+        "zh": "你说他会不会同意？——还说不定呢。",
+        "es": "¿Crees que aceptará? —Todavía no se sabe."
+      },
+      {
+        "zh": "说不定他忘了，你提醒他一下吧？",
+        "es": "A lo mejor se le ha olvidado; ¿por qué no se lo recuerdas?"
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "不说不定他来。",
+        "right": "说不定他不来。",
+        "why": "说不定 no se niega directamente; la negación va en el predicado."
+      },
+      {
+        "wrong": "他说不定会来吗？",
+        "right": "他会来吗？／说不定他会来。",
+        "why": "说不定 expresa una suposición, no se combina con la pregunta con 吗."
+      },
+      {
+        "wrong": "这件事说不定。（sin contexto）",
+        "right": "这件事怎么办还说不定。",
+        "why": "Como predicado, 说不定 suele llevar 还 y una alternativa o pregunta implícita delante."
+      }
+    ],
+    "compare": [
+      {
+        "with": "说不定 vs 也许 / 可能",
+        "difference": "Los tres expresan posibilidad. 也许/可能 son neutros; 说不定 es más coloquial y puede funcionar como predicado (还说不定 = aún no se sabe)."
+      },
+      {
+        "with": "说不定 vs 恐怕",
+        "difference": "恐怕 indica una posibilidad temida o no deseada; 说不定 es neutro y a menudo esperanzador."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "completion",
+        "prompt": "你去问问老师，＿＿她知道答案。",
+        "answer": "说不定",
+        "accept": [
+          "也许",
+          "可能"
+        ],
+        "hint": "«A lo mejor» (coloquial).",
+        "explanation": "说不定 + oración."
+      },
+      {
+        "type": "ordering",
+        "tokens": [
+          "他",
+          "来",
+          "不",
+          "来",
+          "还",
+          "说不定"
+        ],
+        "answer": "他来不来还说不定",
+        "explanation": "Alternativa + 还说不定."
+      },
+      {
+        "type": "translation",
+        "prompt": "A lo mejor ya se ha ido.",
+        "answer": "说不定他已经走了。",
+        "accept": [
+          "他说不定已经走了。",
+          "说不定她已经走了。",
+          "她说不定已经走了。"
+        ],
+        "explanation": "说不定 + oración."
+      },
+      {
+        "type": "correction",
+        "prompt": "不说不定他今天很忙。",
+        "answer": "说不定他今天很忙。",
+        "explanation": "说不定 no se niega con 不."
+      },
+      {
+        "type": "choice",
+        "prompt": "我们下个月搬不搬家还＿＿。",
+        "options": [
+          "说不定",
+          "来不及",
+          "有的是",
+          "不怎么"
+        ],
+        "answer": "说不定",
+        "explanation": "Todavía no está decidido: 还说不定."
+      },
+      {
+        "type": "construction",
+        "prompt": "Haz una suposición sobre el tiempo de mañana con 说不定.",
+        "keywords": [
+          "说不定"
+        ],
+        "sample": "明天说不定会下雪，你多穿点儿衣服。"
+      }
+    ]
+  },
+  {
+    "id": "g4-030",
+    "level": "4",
+    "official": "不怎么",
+    "title": "不怎么 — no muy, no mucho",
+    "structure": "Sujeto + 不怎么 + adjetivo / verbo ／ 不怎么样",
+    "structurePinyin": "bù zěnme",
+    "explanation": "不怎么 (bù zěnme) es una expresión fija que suaviza la negación: «no muy», «no mucho», «no especialmente». Aunque contiene 怎么 («cómo»), aquí no hay pregunta: 怎么 indica grado y 不怎么 equivale a 不太 o 不很.\n\nForma:\n1) 不怎么 + adjetivo: 今天不怎么冷 («hoy no hace mucho frío»).\n2) 不怎么 + verbo (psicológico o de acción): 我不怎么喜欢吃辣的 («no me gusta mucho el picante»), 他不怎么说话 («no habla mucho»), 我最近不怎么运动 («últimamente apenas hago deporte»).\n\nLa forma fija 不怎么样 (bù zěnmeyàng) funciona como predicado y significa «nada del otro mundo», «regular, más bien malo»: 这家饭馆的菜不怎么样. Es una valoración negativa expresada con cortesía.\n\nMatiz: 不怎么 es más suave y coloquial que 不 solo; sirve para opinar sin ser tajante, algo muy valorado en la comunicación en chino. Frente a 不太, suena un poco más oral y con verbos de acción indica baja frecuencia («casi no»).\n\nPara expresar el grado opuesto (afirmativo) no se usa *怎么*: se usa 很、挺、特别 etc.",
+    "whenToUse": "Para dar una opinión negativa suavizada («no es muy…», «no me gusta mucho…», «casi no hago…») o calificar algo como mediocre (不怎么样).",
+    "formula": [
+      "Sujeto + 不怎么 + adjetivo",
+      "Sujeto + 不怎么 + verbo (+ objeto)",
+      "Sujeto + 不怎么样"
+    ],
+    "positive": [
+      {
+        "zh": "这个电影我不怎么喜欢，有点儿无聊。",
+        "es": "Esta película no me gusta mucho; es un poco aburrida."
+      },
+      {
+        "zh": "她平时不怎么说话，可是很聪明。",
+        "es": "Normalmente no habla mucho, pero es muy lista."
+      },
+      {
+        "zh": "今天不怎么热，我们出去走走吧。",
+        "es": "Hoy no hace mucho calor; salgamos a dar un paseo."
+      },
+      {
+        "zh": "那家酒店不怎么样，下次换一家吧。",
+        "es": "Ese hotel no es nada del otro mundo; la próxima vez cambiemos."
+      }
+    ],
+    "negative": [
+      {
+        "zh": "我最近工作太忙，不怎么运动。",
+        "es": "Últimamente tengo tanto trabajo que apenas hago deporte."
+      },
+      {
+        "zh": "他的汉语说得不怎么好，但是听得懂。",
+        "es": "No habla muy bien chino, pero lo entiende."
+      }
+    ],
+    "questions": [
+      {
+        "zh": "你觉得这个菜怎么样？——不怎么样，太咸了。",
+        "es": "¿Qué te parece este plato? —Nada especial, está demasiado salado."
+      },
+      {
+        "zh": "你为什么不怎么吃东西？不舒服吗？",
+        "es": "¿Por qué casi no comes? ¿No te encuentras bien?"
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "这个菜怎么不好吃。（queriendo decir «no está muy bueno»）",
+        "right": "这个菜不怎么好吃。",
+        "why": "怎么不 + adj. es una pregunta («¿por qué no está bueno?»). Para «no muy» el orden es 不怎么."
+      },
+      {
+        "wrong": "他不怎么样喜欢运动。",
+        "right": "他不怎么喜欢运动。",
+        "why": "不怎么样 es un predicado completo («regular»); delante de un verbo o adjetivo se usa 不怎么."
+      },
+      {
+        "wrong": "这本书很不怎么有意思。",
+        "right": "这本书不怎么有意思。",
+        "why": "不怎么 ya indica grado; no se combina con 很."
+      }
+    ],
+    "compare": [
+      {
+        "with": "不怎么 vs 不太",
+        "difference": "Casi equivalentes («no muy»). 不怎么 es más coloquial y con verbos de acción indica poca frecuencia (不怎么去 = casi no voy)."
+      },
+      {
+        "with": "不怎么样 vs 不好",
+        "difference": "不好 es una crítica directa; 不怎么样 es una crítica suavizada («regular», «nada especial»)."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "completion",
+        "prompt": "我＿＿喜欢喝咖啡，我更喜欢喝茶。",
+        "answer": "不怎么",
+        "accept": [
+          "不太"
+        ],
+        "hint": "«No mucho».",
+        "explanation": "不怎么 + verbo psicológico."
+      },
+      {
+        "type": "ordering",
+        "tokens": [
+          "这",
+          "家",
+          "饭馆",
+          "的",
+          "菜",
+          "不怎么样"
+        ],
+        "answer": "这家饭馆的菜不怎么样",
+        "explanation": "不怎么样 como predicado."
+      },
+      {
+        "type": "translation",
+        "prompt": "Hoy no hace mucho frío.",
+        "answer": "今天不怎么冷。",
+        "accept": [
+          "今天不太冷。"
+        ],
+        "explanation": "不怎么 + adjetivo."
+      },
+      {
+        "type": "correction",
+        "prompt": "我不怎么样喜欢这个颜色。",
+        "answer": "我不怎么喜欢这个颜色。",
+        "explanation": "Delante de verbo: 不怎么."
+      },
+      {
+        "type": "choice",
+        "prompt": "——你觉得那个电影怎么样？——＿＿，我看了一半就睡着了。",
+        "options": [
+          "不怎么样",
+          "不怎么",
+          "怎么不",
+          "说不定"
+        ],
+        "answer": "不怎么样",
+        "explanation": "Valoración negativa suavizada como respuesta: 不怎么样."
+      },
+      {
+        "type": "construction",
+        "prompt": "Habla de algo que casi no haces últimamente con 不怎么.",
+        "keywords": [
+          "不怎么"
+        ],
+        "sample": "我最近不怎么看电视，因为太忙了。"
+      }
+    ]
+  },
+  {
+    "id": "g4-031",
+    "level": "4",
+    "official": "就是说/这就是说",
+    "title": "就是说 / 这就是说 — es decir, o sea",
+    "structure": "Afirmación，(这)就是说，reformulación / conclusión",
+    "structurePinyin": "jiù shì shuō ／ zhè jiù shì shuō",
+    "explanation": "就是说 y 这就是说 son expresiones de enlace que introducen una explicación, una reformulación o una conclusión de lo dicho antes: «es decir», «o sea», «esto significa que…».\n\nUsos:\n1) Reformular o aclarar: 他是我爸爸的哥哥，就是说，他是我的伯伯 («es el hermano mayor de mi padre, es decir, mi tío»).\n2) Sacar una conclusión lógica: 飞机九点起飞，这就是说，我们七点就得出发 («el avión sale a las nueve, lo que significa que tenemos que salir a las siete»).\n3) En preguntas, para confirmar que se ha entendido: 就是说，你不来了？ («O sea, ¿que no vienes?»).\n\nForma: aparecen al principio de la segunda parte de la frase, normalmente separados por coma. 这就是说 resalta con 这 que se interpreta lo anterior (es algo más formal y explícito); 就是说 es más ágil y frecuente en la conversación. También existe 也就是说 («o sea, es decir»), muy común.\n\nNo se confunda con 就是 + verbo (adverbio «precisamente») ni con la partícula final 就是了 (g4-021). Aquí la combinación 就是说 funciona como un conector discursivo y no lleva sujeto.\n\nNegación: el conector no se niega; la negación va en la oración que introduce: 这就是说，他不同意.",
+    "whenToUse": "Para explicar con otras palabras lo que acabas de decir, sacar una conclusión o confirmar que has entendido lo que dijo otra persona.",
+    "formula": [
+      "Afirmación，就是说，reformulación",
+      "Hecho，这就是说，conclusión",
+      "就是说，+ pregunta de confirmación？",
+      "Afirmación，也就是说，..."
+    ],
+    "positive": [
+      {
+        "zh": "我们周一到周五上课，就是说，周末休息。",
+        "es": "Tenemos clase de lunes a viernes; es decir, los fines de semana descansamos."
+      },
+      {
+        "zh": "他是我妈妈的妹妹，就是说，是我的阿姨。",
+        "es": "Es la hermana menor de mi madre, o sea, mi tía."
+      },
+      {
+        "zh": "会议八点开始，这就是说，我们最晚七点半要到。",
+        "es": "La reunión empieza a las ocho, lo que significa que tenemos que llegar a las siete y media como muy tarde."
+      }
+    ],
+    "negative": [
+      {
+        "zh": "他一直没回我的邮件，这就是说，他可能不同意。",
+        "es": "No ha respondido a mi correo; eso significa que probablemente no está de acuerdo."
+      },
+      {
+        "zh": "票已经卖完了，就是说，我们今天看不了比赛了。",
+        "es": "Las entradas se han agotado; o sea, hoy no podremos ver el partido."
+      }
+    ],
+    "questions": [
+      {
+        "zh": "就是说，你明天不来了？",
+        "es": "O sea, ¿que mañana no vienes?"
+      },
+      {
+        "zh": "这就是说，我们得重新开始吗？",
+        "es": "¿Esto significa que tenemos que empezar de nuevo?"
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "他是我的同屋，我就是说他跟我住在一起。",
+        "right": "他是我的同屋，就是说，他跟我住在一起。",
+        "why": "就是说 funciona como conector y no lleva sujeto delante; va al inicio de la reformulación."
+      },
+      {
+        "wrong": "这就说是，我们赢了。",
+        "right": "这就是说，我们赢了。",
+        "why": "El orden fijo es 这 + 就是 + 说."
+      },
+      {
+        "wrong": "就是说他明天不来了吗？（confundido con 就是 «precisamente»）",
+        "right": "就是说，他明天不来了？",
+        "why": "Como conector, 就是说 va seguido de coma; la pregunta de confirmación suele hacerse con entonación, sin 吗."
+      }
+    ],
+    "compare": [
+      {
+        "with": "就是说 vs 这就是说",
+        "difference": "就是说 reformula o aclara; 这就是说 subraya que se interpreta o deduce algo de lo anterior y suena algo más formal."
+      },
+      {
+        "with": "就是说 vs 也就是说",
+        "difference": "Equivalentes; 也就是说 es muy común en explicaciones, presentaciones y textos."
+      },
+      {
+        "with": "就是说 vs 所以",
+        "difference": "所以 marca una consecuencia (causa → efecto). 就是说 presenta una reformulación o una implicación de lo dicho."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "completion",
+        "prompt": "这家商店二十四小时营业，＿＿，晚上也开门。",
+        "answer": "就是说",
+        "accept": [
+          "也就是说",
+          "这就是说"
+        ],
+        "hint": "«Es decir».",
+        "explanation": "就是说 introduce la reformulación."
+      },
+      {
+        "type": "ordering",
+        "tokens": [
+          "这",
+          "就是",
+          "说",
+          "，",
+          "我们",
+          "必须",
+          "马上",
+          "出发"
+        ],
+        "answer": "这就是说，我们必须马上出发",
+        "explanation": "这就是说 + coma + conclusión."
+      },
+      {
+        "type": "translation",
+        "prompt": "O sea, ¿que no estás de acuerdo?",
+        "answer": "就是说，你不同意？",
+        "accept": [
+          "也就是说，你不同意？",
+          "这就是说，你不同意？"
+        ],
+        "explanation": "Confirmación con 就是说."
+      },
+      {
+        "type": "correction",
+        "prompt": "他是我爸爸的父亲，我就是说他是我的爷爷。",
+        "answer": "他是我爸爸的父亲，就是说，他是我的爷爷。",
+        "explanation": "就是说 no lleva sujeto."
+      },
+      {
+        "type": "choice",
+        "prompt": "火车票只剩一张了，＿＿，我们俩不能一起走了。",
+        "options": [
+          "这就是说",
+          "说不定",
+          "有的是",
+          "不怎么"
+        ],
+        "answer": "这就是说",
+        "explanation": "Conclusión deducida: 这就是说."
+      },
+      {
+        "type": "construction",
+        "prompt": "Explica una regla y reformúlala con 就是说.",
+        "keywords": [
+          "就是说"
+        ],
+        "sample": "图书馆规定一次只能借三本书，就是说，你不能借四本。"
+      }
+    ]
+  }
+]

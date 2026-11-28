@@ -1,0 +1,1255 @@
+[
+  {
+    "id": "d4-u01",
+    "level": "4",
+    "unit": 1,
+    "titleEs": "¿Qué tal el chico de la cita?",
+    "speakers": {
+      "A": "男",
+      "B": "女"
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "zh": "听说你周末去见了你妈给你介绍的那个小伙子？怎么样？",
+        "es": "Me han dicho que el fin de semana fuiste a conocer al chico que te presentó tu madre. ¿Qué tal?"
+      },
+      {
+        "speaker": "B",
+        "zh": "嗯，还不错。他个子挺高的，戴着眼镜，样子十分帅。",
+        "es": "Mm, no está mal. Es bastante alto, lleva gafas y es muy guapo."
+      },
+      {
+        "speaker": "A",
+        "zh": "啊？那你怎么看起来不太高兴？",
+        "es": "¿Ah, sí? ¿Y por qué no pareces muy contenta?"
+      },
+      {
+        "speaker": "B",
+        "zh": "他哪儿都好，就是太害羞了，一个小时只说了十来句话。",
+        "es": "Todo en él está bien, salvo que es demasiado tímido: en una hora solo dijo unas diez frases."
+      },
+      {
+        "speaker": "A",
+        "zh": "第一次见面，稍微害羞一点儿也正常嘛。",
+        "es": "En una primera cita es normal ser un poco tímido."
+      },
+      {
+        "speaker": "B",
+        "zh": "可我喜欢性格活泼、幽默一点儿的男士。",
+        "es": "Pero a mí me gustan los hombres de carácter alegre y con algo de humor."
+      },
+      {
+        "speaker": "A",
+        "zh": "那你觉得他跟上次那位比怎么样？",
+        "es": "¿Y comparado con el de la última vez, qué te parece?"
+      },
+      {
+        "speaker": "B",
+        "zh": "上次那位说话够有意思的，可是脾气不太好。说到细心和耐心，他可不如这一位。",
+        "es": "El de la última vez era bastante divertido hablando, pero tenía mal genio. En cuanto a ser atento y paciente, no le llegaba a este."
+      },
+      {
+        "speaker": "A",
+        "zh": "那就再见一次吧，多了解了解，说不定你会更加喜欢他。",
+        "es": "Pues queda con él otra vez; conócelo mejor y a lo mejor te gusta más."
+      },
+      {
+        "speaker": "B",
+        "zh": "我也是这么想的，可是我不敢先给他打电话。",
+        "es": "Yo también lo pienso, pero no me atrevo a llamarle yo primero."
+      },
+      {
+        "speaker": "A",
+        "zh": "多么简单的事啊！你就说想请他看电影。",
+        "es": "¡Pero si es facilísimo! Dile que quieres invitarle al cine."
+      },
+      {
+        "speaker": "B",
+        "zh": "好吧，我试试。要是他不同意，你得请我吃饭！",
+        "es": "Vale, lo intentaré. Si dice que no, ¡me invitas a cenar!"
+      },
+      {
+        "speaker": "A",
+        "zh": "没问题！",
+        "es": "¡Hecho!"
+      }
+    ],
+    "questions": [
+      {
+        "type": "choice",
+        "q": "女的觉得那个小伙子有什么缺点？",
+        "options": [
+          "太害羞了",
+          "脾气不好",
+          "不够帅",
+          "太粗心了"
+        ],
+        "answer": 0,
+        "explanation": "就是太害羞了."
+      },
+      {
+        "type": "truefalse",
+        "q": "女的喜欢性格活泼、幽默的男士。",
+        "answer": true,
+        "explanation": "我喜欢性格活泼、幽默一点儿的男士."
+      },
+      {
+        "type": "choice",
+        "q": "上次见的那位男士怎么样？",
+        "options": [
+          "说话有意思，但脾气不好",
+          "很害羞",
+          "很细心",
+          "很有耐心"
+        ],
+        "answer": 0,
+        "explanation": "说话够有意思的，可是脾气不太好."
+      },
+      {
+        "type": "short",
+        "q": "女的为什么不给小伙子打电话？",
+        "keywords": [
+          "不敢"
+        ],
+        "sample": "因为她不敢先给他打电话。",
+        "explanation": "我不敢先给他打电话."
+      },
+      {
+        "type": "truefalse",
+        "q": "男的建议女的不要再见那个小伙子了。",
+        "answer": false,
+        "explanation": "Le sugiere quedar otra vez: 那就再见一次吧."
+      }
+    ]
+  },
+  {
+    "id": "d4-u02",
+    "level": "4",
+    "unit": 2,
+    "titleEs": "Pedir en un restaurante",
+    "speakers": {
+      "A": "男",
+      "B": "女"
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "zh": "这家餐厅的菜看起来不错啊，你想吃什么？",
+        "es": "La comida de este restaurante tiene buena pinta. ¿Qué quieres comer?"
+      },
+      {
+        "speaker": "B",
+        "zh": "我想吃他们的烤鱼，听说味道特别香。",
+        "es": "Quiero su pescado a la parrilla; dicen que tiene un sabor buenísimo."
+      },
+      {
+        "speaker": "A",
+        "zh": "好，再来一个西红柿鸡蛋汤和两碗米饭吧。",
+        "es": "Vale, y pedimos también una sopa de tomate y huevo y dos cuencos de arroz."
+      },
+      {
+        "speaker": "B",
+        "zh": "我们只有两个人，点太多吃不了。",
+        "es": "Solo somos dos; si pedimos demasiado no podremos acabarlo."
+      },
+      {
+        "speaker": "A",
+        "zh": "没关系，要是剩了，就带回家当明天的午餐。",
+        "es": "No pasa nada; si sobra, nos lo llevamos a casa para la comida de mañana."
+      },
+      {
+        "speaker": "B",
+        "zh": "这个鱼辣不辣？我最近不能吃太辣的。",
+        "es": "¿Este pescado pica? Últimamente no puedo comer cosas muy picantes."
+      },
+      {
+        "speaker": "A",
+        "zh": "我刚问了服务员，她说只是稍微有点儿辣。",
+        "es": "Acabo de preguntarle a la camarera y dice que solo pica un poquito."
+      },
+      {
+        "speaker": "B",
+        "zh": "那行。喝点儿什么？葡萄酒还是果汁？",
+        "es": "Entonces bien. ¿Qué bebemos? ¿Vino o zumo?"
+      },
+      {
+        "speaker": "A",
+        "zh": "我开车，喝不了酒，来两杯果汁吧。",
+        "es": "Conduzco, no puedo beber alcohol; pidamos dos zumos."
+      },
+      {
+        "speaker": "B",
+        "zh": "哇，一大盘鱼，一桌子菜！",
+        "es": "¡Hala, un plato enorme de pescado y la mesa llena de comida!"
+      },
+      {
+        "speaker": "A",
+        "zh": "你看你，一脸高兴的样子。快吃吧。",
+        "es": "Mírate, con la cara llena de felicidad. Venga, come."
+      },
+      {
+        "speaker": "B",
+        "zh": "嗯，这个鱼很鲜，一点儿也不咸。",
+        "es": "Mm, este pescado está muy fresco y nada salado."
+      },
+      {
+        "speaker": "A",
+        "zh": "吃完我来结账，上次是你请的。",
+        "es": "Cuando terminemos pago yo; la última vez invitaste tú."
+      },
+      {
+        "speaker": "B",
+        "zh": "好啊，那下次我请你吃快餐。",
+        "es": "Vale, pues la próxima te invito yo a comida rápida."
+      }
+    ],
+    "questions": [
+      {
+        "type": "choice",
+        "q": "男的为什么不喝葡萄酒？",
+        "options": [
+          "他要开车",
+          "他不喜欢喝酒",
+          "葡萄酒太贵",
+          "餐厅没有葡萄酒"
+        ],
+        "answer": 0,
+        "explanation": "我开车，喝不了酒."
+      },
+      {
+        "type": "truefalse",
+        "q": "那个鱼非常辣。",
+        "answer": false,
+        "explanation": "只是稍微有点儿辣."
+      },
+      {
+        "type": "short",
+        "q": "要是菜剩了，他们打算怎么办？",
+        "keywords": [
+          "带回家",
+          "午餐"
+        ],
+        "sample": "要是剩了，他们就带回家当明天的午餐。",
+        "explanation": "要是……就…… (si ..., entonces ...)."
+      },
+      {
+        "type": "choice",
+        "q": "今天谁结账？",
+        "options": [
+          "男的",
+          "女的",
+          "两个人一起",
+          "朋友"
+        ],
+        "answer": 0,
+        "explanation": "吃完我来结账 (lo dice el hombre)."
+      },
+      {
+        "type": "truefalse",
+        "q": "女的觉得鱼很鲜。",
+        "answer": true,
+        "explanation": "这个鱼很鲜，一点儿也不咸."
+      }
+    ]
+  },
+  {
+    "id": "d4-u03",
+    "level": "4",
+    "unit": 3,
+    "titleEs": "¿Comprar la tele online o en la tienda?",
+    "speakers": {
+      "A": "女",
+      "B": "男"
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "zh": "你看，这台电视正在打折，才三千来块钱。",
+        "es": "Mira, esta tele está rebajada; solo cuesta unos tres mil yuanes."
+      },
+      {
+        "speaker": "B",
+        "zh": "线上买的东西质量怎么样？我怕买到假货。",
+        "es": "¿Y la calidad de lo que se compra online? Me da miedo que sea falso."
+      },
+      {
+        "speaker": "A",
+        "zh": "这是大牌子，网上卖的人有的是，买过的顾客都说好。",
+        "es": "Es una marca grande; hay muchísima gente que la vende en internet y los clientes que la compraron dicen que es buena."
+      },
+      {
+        "speaker": "B",
+        "zh": "商场里也在打折，我昨天顺便去逛了逛。",
+        "es": "En el centro comercial también hay rebajas; ayer, de paso, fui a dar una vuelta."
+      },
+      {
+        "speaker": "A",
+        "zh": "那里的价格怎么样？",
+        "es": "¿Y qué tal los precios allí?"
+      },
+      {
+        "speaker": "B",
+        "zh": "那里的电视一台比一台贵，最便宜的至少要四千。",
+        "es": "Allí cada tele es más cara que la anterior; la más barata cuesta como mínimo cuatro mil."
+      },
+      {
+        "speaker": "A",
+        "zh": "那差了一千块呢。",
+        "es": "Entonces hay mil yuanes de diferencia."
+      },
+      {
+        "speaker": "B",
+        "zh": "可是商场里买的能送货上门，还免费帮你装好。",
+        "es": "Pero si la compras en el centro comercial te la llevan a casa y te la instalan gratis."
+      },
+      {
+        "speaker": "A",
+        "zh": "网上的也一样，而且可以用手机支付，不用带现金。",
+        "es": "En internet igual, y además puedes pagar con el móvil, sin llevar efectivo."
+      },
+      {
+        "speaker": "B",
+        "zh": "我还是想先在商店里看看质量。",
+        "es": "Yo prefiero ver primero la calidad en la tienda."
+      },
+      {
+        "speaker": "A",
+        "zh": "好吧，贵就贵点儿吧，看了放心。",
+        "es": "Vale, si es un poco más cara, pues que lo sea; así nos quedamos tranquilos."
+      },
+      {
+        "speaker": "B",
+        "zh": "不过光看不买也不行，今天我们一定要决定。",
+        "es": "Pero solo mirar sin comprar tampoco vale; hoy tenemos que decidirnos."
+      },
+      {
+        "speaker": "A",
+        "zh": "行，那我们下午就去，顺便给孩子买双皮鞋。",
+        "es": "Vale, vamos esta tarde y de paso le compramos unos zapatos al niño."
+      }
+    ],
+    "questions": [
+      {
+        "type": "choice",
+        "q": "网上的电视大约多少钱？",
+        "options": [
+          "三千来块钱",
+          "四千块钱",
+          "一千块钱",
+          "五千块钱"
+        ],
+        "answer": 0,
+        "explanation": "才三千来块钱."
+      },
+      {
+        "type": "truefalse",
+        "q": "商场里的电视比网上便宜。",
+        "answer": false,
+        "explanation": "En el centro comercial la más barata cuesta al menos 4000, más que online."
+      },
+      {
+        "type": "short",
+        "q": "男的为什么想去商场买电视？",
+        "keywords": [
+          "质量"
+        ],
+        "sample": "因为他怕买到假货，想先在商店里看看质量。",
+        "explanation": "我还是想先在商店里看看质量."
+      },
+      {
+        "type": "choice",
+        "q": "他们下午还要顺便买什么？",
+        "options": [
+          "皮鞋",
+          "毛衣",
+          "袜子",
+          "电脑"
+        ],
+        "answer": 0,
+        "explanation": "顺便给孩子买双皮鞋."
+      }
+    ]
+  },
+  {
+    "id": "d4-u04",
+    "level": "4",
+    "unit": 4,
+    "titleEs": "¿Tren o avión para ir a Pekín?",
+    "speakers": {
+      "A": "男",
+      "B": "女"
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "zh": "明天去北京开会，你买好票了吗？",
+        "es": "Mañana vamos a Pekín a la reunión; ¿ya tienes el billete?"
+      },
+      {
+        "speaker": "B",
+        "zh": "买了，我坐动车，早上七点的。你呢？",
+        "es": "Sí, voy en tren rápido, el de las siete de la mañana. ¿Y tú?"
+      },
+      {
+        "speaker": "A",
+        "zh": "我本来想坐飞机，可是那个航班常常不准时。",
+        "es": "Yo en principio quería ir en avión, pero ese vuelo a menudo no es puntual."
+      },
+      {
+        "speaker": "B",
+        "zh": "是啊，坐动车大约四个半小时就到了，也挺方便的。",
+        "es": "Sí, en tren rápido se llega en unas cuatro horas y media; es bastante cómodo."
+      },
+      {
+        "speaker": "A",
+        "zh": "会议十二点开始，我们来得及吗？",
+        "es": "La reunión empieza a las doce; ¿llegaremos a tiempo?"
+      },
+      {
+        "speaker": "B",
+        "zh": "来得及。下了车，首先换乘地铁，然后走十分钟左右就到了。",
+        "es": "Sí. Al bajar del tren, primero hacemos transbordo al metro y luego son unos diez minutos andando."
+      },
+      {
+        "speaker": "A",
+        "zh": "那我明天一早去火车站买票，说不定还有座位。",
+        "es": "Entonces mañana temprano voy a la estación a comprar el billete; a lo mejor aún quedan asientos."
+      },
+      {
+        "speaker": "B",
+        "zh": "你最好现在就在网上买，否则明天就买不到了。",
+        "es": "Mejor cómpralo ahora por internet; si no, mañana ya no habrá."
+      },
+      {
+        "speaker": "A",
+        "zh": "好，我赶紧买。对了，火车站离你家远不远？",
+        "es": "Vale, lo compro ya. Por cierto, ¿está lejos la estación de tu casa?"
+      },
+      {
+        "speaker": "B",
+        "zh": "大约二十公里，早上不堵车的话，半个小时就到。",
+        "es": "A unos veinte kilómetros; si por la mañana no hay atasco, en media hora estoy."
+      },
+      {
+        "speaker": "A",
+        "zh": "那我们六点半在火车站入口见吧。",
+        "es": "Entonces quedamos a las seis y media en la entrada de la estación."
+      },
+      {
+        "speaker": "B",
+        "zh": "好，你千万别错过车啊！",
+        "es": "Vale, ¡no vayas a perder el tren!"
+      }
+    ],
+    "questions": [
+      {
+        "type": "choice",
+        "q": "女的明天怎么去北京？",
+        "options": [
+          "坐动车",
+          "坐飞机",
+          "坐大巴",
+          "开车"
+        ],
+        "answer": 0,
+        "explanation": "我坐动车，早上七点的."
+      },
+      {
+        "type": "truefalse",
+        "q": "男的已经买好了明天的票。",
+        "answer": false,
+        "explanation": "Aún no; dice que va a comprarlo."
+      },
+      {
+        "type": "short",
+        "q": "为什么女的让男的现在就在网上买票？",
+        "keywords": [
+          "否则",
+          "买不到"
+        ],
+        "sample": "因为得现在就买，否则明天就买不到了。",
+        "explanation": "否则明天就买不到了."
+      },
+      {
+        "type": "choice",
+        "q": "他们明天在哪儿见面？",
+        "options": [
+          "火车站入口",
+          "地铁站出口",
+          "机场",
+          "会议室"
+        ],
+        "answer": 0,
+        "explanation": "六点半在火车站入口见."
+      },
+      {
+        "type": "truefalse",
+        "q": "从女的家到火车站大约二十公里。",
+        "answer": true,
+        "explanation": "大约二十公里."
+      }
+    ]
+  },
+  {
+    "id": "d4-u05",
+    "level": "4",
+    "unit": 5,
+    "titleEs": "¿Qué tal las vacaciones?",
+    "speakers": {
+      "A": "女",
+      "B": "男"
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "zh": "假期过得怎么样？听说你去南方旅行了？",
+        "es": "¿Qué tal las vacaciones? Me han dicho que te fuiste de viaje al sur."
+      },
+      {
+        "speaker": "B",
+        "zh": "是啊，去了一趟海南。那里有山有水，风景特别美。",
+        "es": "Sí, fui a Hainan. Allí hay montañas y agua, y el paisaje es precioso."
+      },
+      {
+        "speaker": "A",
+        "zh": "真好啊！我七天假哪儿也没去。",
+        "es": "¡Qué bien! Yo en los siete días de fiesta no fui a ningún sitio."
+      },
+      {
+        "speaker": "B",
+        "zh": "为什么？难得有空。",
+        "es": "¿Por qué? No siempre se tiene tiempo libre."
+      },
+      {
+        "speaker": "A",
+        "zh": "节假日到处都是人，有什么好去的？",
+        "es": "En festivos está todo lleno de gente; ¿qué gracia tiene ir?"
+      },
+      {
+        "speaker": "B",
+        "zh": "那你在家待了七天，不无聊吗？",
+        "es": "¿Y te quedaste siete días en casa? ¿No te aburriste?"
+      },
+      {
+        "speaker": "A",
+        "zh": "偶尔在家待几天也挺好的，既能休息，又能看看书。",
+        "es": "De vez en cuando quedarse unos días en casa está muy bien: puedes descansar y también leer."
+      },
+      {
+        "speaker": "B",
+        "zh": "那倒是。不过我觉得出去旅行还是值得的。",
+        "es": "Eso es verdad. Pero yo creo que viajar merece la pena."
+      },
+      {
+        "speaker": "A",
+        "zh": "那边的东西贵不贵？",
+        "es": "¿Y allí las cosas son caras?"
+      },
+      {
+        "speaker": "B",
+        "zh": "贵是贵，不过吃的东西很新鲜，我们每天都吃一顿那儿的美食。",
+        "es": "Caras sí son, pero la comida es muy fresca; cada día nos dábamos un festín de comida local."
+      },
+      {
+        "speaker": "A",
+        "zh": "听起来真愉快。有没有不满意的地方？",
+        "es": "Suena muy agradable. ¿Hubo algo que no te gustara?"
+      },
+      {
+        "speaker": "B",
+        "zh": "有一天下了一场大雨，我们只好在旅馆里待着。",
+        "es": "Un día cayó un chaparrón y tuvimos que quedarnos en el hotel."
+      },
+      {
+        "speaker": "A",
+        "zh": "那你们还会再去吗？",
+        "es": "¿Y volveréis?"
+      },
+      {
+        "speaker": "B",
+        "zh": "会的，我打算明年再次去那儿。",
+        "es": "Sí, pienso volver allí el año que viene."
+      }
+    ],
+    "questions": [
+      {
+        "type": "choice",
+        "q": "男的假期去了哪儿？",
+        "options": [
+          "海南",
+          "北京",
+          "哪儿也没去",
+          "上海"
+        ],
+        "answer": 0,
+        "explanation": "去了一趟海南."
+      },
+      {
+        "type": "truefalse",
+        "q": "女的觉得在家待几天很无聊。",
+        "answer": false,
+        "explanation": "偶尔在家待几天也挺好的."
+      },
+      {
+        "type": "short",
+        "q": "女的为什么节假日不出去旅行？",
+        "keywords": [
+          "人"
+        ],
+        "sample": "因为节假日到处都是人。",
+        "explanation": "节假日到处都是人，有什么好去的？"
+      },
+      {
+        "type": "choice",
+        "q": "关于那边的东西，男的怎么说？",
+        "options": [
+          "贵是贵，不过很新鲜",
+          "又便宜又好吃",
+          "不好吃",
+          "很便宜"
+        ],
+        "answer": 0,
+        "explanation": "贵是贵，不过吃的东西很新鲜."
+      },
+      {
+        "type": "truefalse",
+        "q": "男的明年还想再去那儿。",
+        "answer": true,
+        "explanation": "我打算明年再次去那儿."
+      }
+    ]
+  },
+  {
+    "id": "d4-u06",
+    "level": "4",
+    "unit": 6,
+    "titleEs": "Visitando un piso de alquiler",
+    "speakers": {
+      "A": "男",
+      "B": "女"
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "zh": "您好，我是来看房子的。",
+        "es": "Hola, vengo a ver el piso."
+      },
+      {
+        "speaker": "B",
+        "zh": "欢迎！这套房子就在市区，跟郊区的房子相比，上班方便多了。",
+        "es": "¡Bienvenido! Este piso está en el centro; comparado con los de las afueras, es mucho más cómodo para ir a trabajar."
+      },
+      {
+        "speaker": "A",
+        "zh": "房子大是大，就是客厅不怎么亮。",
+        "es": "El piso es grande, sí, pero el salón no es muy luminoso."
+      },
+      {
+        "speaker": "B",
+        "zh": "客厅的窗户不大，不过别的房间都很亮。",
+        "es": "La ventana del salón no es grande, pero las demás habitaciones son muy luminosas."
+      },
+      {
+        "speaker": "A",
+        "zh": "房租一个月多少钱？",
+        "es": "¿Cuánto es el alquiler al mes?"
+      },
+      {
+        "speaker": "B",
+        "zh": "四千五，水电费另外交。",
+        "es": "Cuatro mil quinientos, sin incluir agua y luz."
+      },
+      {
+        "speaker": "A",
+        "zh": "附近有停车场吗？我有车。",
+        "es": "¿Hay aparcamiento cerca? Tengo coche."
+      },
+      {
+        "speaker": "B",
+        "zh": "楼下有一个，不过车位要另外收费，一个月三百。",
+        "es": "Hay uno abajo, pero la plaza se paga aparte: trescientos al mes."
+      },
+      {
+        "speaker": "A",
+        "zh": "家具都是新的吗？",
+        "es": "¿Los muebles son nuevos?"
+      },
+      {
+        "speaker": "B",
+        "zh": "各种家具都是去年买的。要是有任何问题，您打个电话，我就请师傅上门修理。",
+        "es": "Todos los muebles se compraron el año pasado. Si hay cualquier problema, me llama y mando a un técnico a arreglarlo."
+      },
+      {
+        "speaker": "A",
+        "zh": "周围环境怎么样？晚上安静吗？",
+        "es": "¿Qué tal el entorno? ¿Hay ruido por la noche?"
+      },
+      {
+        "speaker": "B",
+        "zh": "这里晚上挺安静的。对了，此楼禁止吸烟，这点您得注意。",
+        "es": "Aquí por la noche no hay mucho ruido. Por cierto, en este edificio está prohibido fumar; téngalo en cuenta."
+      },
+      {
+        "speaker": "A",
+        "zh": "没关系，我不吸烟。我考虑一下，明天给您回电话。",
+        "es": "No hay problema, no fumo. Lo pensaré y mañana la llamo."
+      },
+      {
+        "speaker": "B",
+        "zh": "好的，欢迎您再来看看。",
+        "es": "De acuerdo, venga a verlo otra vez cuando quiera."
+      }
+    ],
+    "questions": [
+      {
+        "type": "choice",
+        "q": "男的觉得这套房子有什么问题？",
+        "options": [
+          "客厅不怎么亮",
+          "房子太小",
+          "离市区太远",
+          "家具太旧"
+        ],
+        "answer": 0,
+        "explanation": "房子大是大，就是客厅不怎么亮."
+      },
+      {
+        "type": "truefalse",
+        "q": "水电费已经在房租里了。",
+        "answer": false,
+        "explanation": "水电费另外交."
+      },
+      {
+        "type": "choice",
+        "q": "停车位一个月多少钱？",
+        "options": [
+          "三百",
+          "四千五",
+          "免费",
+          "五百"
+        ],
+        "answer": 0,
+        "explanation": "车位要另外收费，一个月三百."
+      },
+      {
+        "type": "short",
+        "q": "要是房子里的东西坏了，房东会怎么做？",
+        "keywords": [
+          "师傅",
+          "修理"
+        ],
+        "sample": "她会请师傅上门修理。",
+        "explanation": "我就请师傅上门修理."
+      },
+      {
+        "type": "truefalse",
+        "q": "男的今天就决定租这套房子了。",
+        "answer": false,
+        "explanation": "我考虑一下，明天给您回电话."
+      }
+    ]
+  },
+  {
+    "id": "d4-u07",
+    "level": "4",
+    "unit": 7,
+    "titleEs": "¡Ordena tu habitación!",
+    "speakers": {
+      "A": "女",
+      "B": "男"
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "zh": "儿子，你的房间怎么这么乱？衣服不是在床上，就是在地上。",
+        "es": "Hijo, ¿cómo tienes la habitación tan desordenada? La ropa, o está en la cama o en el suelo."
+      },
+      {
+        "speaker": "B",
+        "zh": "妈，我在写作业呢，等写完了再收拾。",
+        "es": "Mamá, estoy haciendo los deberes; cuando termine lo ordeno."
+      },
+      {
+        "speaker": "A",
+        "zh": "你每次都这么说。叫你收拾你就收拾，别等了。",
+        "es": "Siempre dices lo mismo. Si te digo que ordenes, ordenas; no esperes más."
+      },
+      {
+        "speaker": "B",
+        "zh": "好吧好吧。对了，妈，我把这个月的零花钱花了，能不能再给我一点儿？",
+        "es": "Vale, vale. Por cierto, mamá, me he gastado el dinero de este mes; ¿me puedes dar un poco más?"
+      },
+      {
+        "speaker": "A",
+        "zh": "什么？你上周才拿了二百块！",
+        "es": "¿Qué? ¡Si la semana pasada te llevaste doscientos!"
+      },
+      {
+        "speaker": "B",
+        "zh": "我买了几本书，还陪同学过了生日。",
+        "es": "Me compré unos libros y además celebré el cumpleaños de un compañero."
+      },
+      {
+        "speaker": "A",
+        "zh": "当我像你这么大的时候，一个月只有十块钱。",
+        "es": "Cuando yo tenía tu edad, solo tenía diez yuanes al mes."
+      },
+      {
+        "speaker": "B",
+        "zh": "那时候东西便宜嘛，现在什么都贵了。",
+        "es": "Es que entonces las cosas eran baratas; ahora todo es caro."
+      },
+      {
+        "speaker": "A",
+        "zh": "你啊，得养成好习惯，学会自己管钱。",
+        "es": "Tú tienes que adquirir buenos hábitos y aprender a administrar tu dinero."
+      },
+      {
+        "speaker": "B",
+        "zh": "知道了。您忙您的吧，我马上就收拾。",
+        "es": "Entendido. Tú sigue con lo tuyo, que ahora mismo lo ordeno."
+      },
+      {
+        "speaker": "A",
+        "zh": "你爸在厨房做饭呢，你收拾完了就下来吃饭。",
+        "es": "Tu padre está cocinando; cuando acabes de ordenar, baja a cenar."
+      },
+      {
+        "speaker": "B",
+        "zh": "好，等到我把房间收拾干净，就下去帮爸爸。",
+        "es": "Vale, cuando deje la habitación limpia bajo a ayudar a papá."
+      }
+    ],
+    "questions": [
+      {
+        "type": "choice",
+        "q": "儿子的衣服在哪儿？",
+        "options": [
+          "不是在床上，就是在地上",
+          "都在衣柜里",
+          "在洗衣机里",
+          "在厨房里"
+        ],
+        "answer": 0,
+        "explanation": "衣服不是在床上，就是在地上."
+      },
+      {
+        "type": "truefalse",
+        "q": "儿子这个月的零花钱还没花。",
+        "answer": false,
+        "explanation": "我把这个月的零花钱花了."
+      },
+      {
+        "type": "short",
+        "q": "儿子把零花钱花在什么地方了？",
+        "keywords": [
+          "书",
+          "生日"
+        ],
+        "sample": "他买了几本书，还陪同学过了生日。",
+        "explanation": "买了几本书，还陪同学过了生日."
+      },
+      {
+        "type": "choice",
+        "q": "妈妈小时候一个月有多少零花钱？",
+        "options": [
+          "十块钱",
+          "二百块",
+          "一百块",
+          "五十块"
+        ],
+        "answer": 0,
+        "explanation": "一个月只有十块钱."
+      },
+      {
+        "type": "truefalse",
+        "q": "爸爸正在厨房做饭。",
+        "answer": true,
+        "explanation": "他在厨房做饭呢."
+      }
+    ]
+  },
+  {
+    "id": "d4-u08",
+    "level": "4",
+    "unit": 8,
+    "titleEs": "En la consulta del médico",
+    "speakers": {
+      "A": "男",
+      "B": "女"
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "zh": "大夫，我这两天头痛得厉害，晚上也睡不好。",
+        "es": "Doctora, estos dos días me duele muchísimo la cabeza y por la noche tampoco duermo bien."
+      },
+      {
+        "speaker": "B",
+        "zh": "你先躺下，我把你的体温量一量。",
+        "es": "Túmbese primero, voy a tomarle la temperatura."
+      },
+      {
+        "speaker": "B",
+        "zh": "三十八度五，有点儿发烧。咳嗽吗？",
+        "es": "Treinta y ocho y medio, tiene algo de fiebre. ¿Tose?"
+      },
+      {
+        "speaker": "A",
+        "zh": "咳嗽，而且全身没有力气，难受死了。",
+        "es": "Sí, y además no tengo fuerzas en todo el cuerpo; estoy fatal."
+      },
+      {
+        "speaker": "B",
+        "zh": "最近是不是太累了？",
+        "es": "¿Ha estado muy cansado últimamente?"
+      },
+      {
+        "speaker": "A",
+        "zh": "是啊，公司忙死了，我每天都加班到十一二点。",
+        "es": "Sí, en la empresa hay un trabajo tremendo; cada día me quedo hasta las once o las doce."
+      },
+      {
+        "speaker": "B",
+        "zh": "你恐怕是感冒了，也许还有点儿严重，先打一针吧。",
+        "es": "Me temo que es un resfriado, quizá algo fuerte; primero le pondremos una inyección."
+      },
+      {
+        "speaker": "A",
+        "zh": "打针？我最怕打针了。能不能只吃药？",
+        "es": "¿Una inyección? Es lo que más miedo me da. ¿No puedo tomar solo pastillas?"
+      },
+      {
+        "speaker": "B",
+        "zh": "你烧得这么厉害，只吃药恐怕不够。",
+        "es": "Con la fiebre tan alta que tiene, me temo que solo con pastillas no basta."
+      },
+      {
+        "speaker": "A",
+        "zh": "好吧。那我要不要请几天假？",
+        "es": "Vale. ¿Y debo pedir unos días de baja?"
+      },
+      {
+        "speaker": "B",
+        "zh": "至少休息三天。还有，你吸烟吗？",
+        "es": "Descanse al menos tres días. Además, ¿fuma?"
+      },
+      {
+        "speaker": "A",
+        "zh": "吸，一天一包。",
+        "es": "Sí, un paquete al día."
+      },
+      {
+        "speaker": "B",
+        "zh": "吸烟对身体的坏处很大，你最好远离烟。",
+        "es": "Fumar es muy perjudicial para la salud; lo mejor es que lo deje."
+      },
+      {
+        "speaker": "A",
+        "zh": "好，我听您的，从今天开始，我再也不吸烟了。",
+        "es": "De acuerdo, le haré caso: desde hoy no vuelvo a fumar."
+      }
+    ],
+    "questions": [
+      {
+        "type": "choice",
+        "q": "男的体温是多少？",
+        "options": [
+          "三十八度五",
+          "三十九度",
+          "三十七度",
+          "三十六度五"
+        ],
+        "answer": 0,
+        "explanation": "三十八度五，有点儿发烧."
+      },
+      {
+        "type": "truefalse",
+        "q": "男的很喜欢打针。",
+        "answer": false,
+        "explanation": "我最怕打针了."
+      },
+      {
+        "type": "short",
+        "q": "男的为什么觉得很累？",
+        "keywords": [
+          "加班"
+        ],
+        "sample": "因为公司很忙，他每天都加班到十一二点。",
+        "explanation": "我每天都加班到十一二点."
+      },
+      {
+        "type": "choice",
+        "q": "大夫让男的至少休息几天？",
+        "options": [
+          "三天",
+          "一天",
+          "一个星期",
+          "两天"
+        ],
+        "answer": 0,
+        "explanation": "至少休息三天."
+      },
+      {
+        "type": "truefalse",
+        "q": "男的决定以后再也不吸烟了。",
+        "answer": true,
+        "explanation": "我再也不吸烟了."
+      }
+    ]
+  },
+  {
+    "id": "d4-u09",
+    "level": "4",
+    "unit": 9,
+    "titleEs": "Abrir una cuenta en el banco",
+    "speakers": {
+      "A": "女",
+      "B": "男"
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "zh": "您好，我想办理一张银行卡。",
+        "es": "Hola, quería sacarme una tarjeta bancaria."
+      },
+      {
+        "speaker": "B",
+        "zh": "好的，请您先把这张表格填写一下。",
+        "es": "Muy bien, primero rellene este formulario, por favor."
+      },
+      {
+        "speaker": "A",
+        "zh": "我已经填好了，您看看。",
+        "es": "Ya lo he rellenado, mírelo."
+      },
+      {
+        "speaker": "B",
+        "zh": "地址写得不够详细，请把几号楼几层也写上。",
+        "es": "La dirección no está lo bastante detallada; añada también el número de edificio y la planta."
+      },
+      {
+        "speaker": "A",
+        "zh": "好。还需要别的材料吗？",
+        "es": "Vale. ¿Hace falta algún otro documento?"
+      },
+      {
+        "speaker": "B",
+        "zh": "需要您的身份证。",
+        "es": "Necesito su documento de identidad."
+      },
+      {
+        "speaker": "A",
+        "zh": "啊，我的身份证上个月叫人拿走了，新的还没办好。",
+        "es": "Ay, el mes pasado me robaron el documento de identidad y el nuevo aún no está listo."
+      },
+      {
+        "speaker": "B",
+        "zh": "那您带了别的证件吗？比如护照。",
+        "es": "¿Y lleva algún otro documento? Por ejemplo, el pasaporte."
+      },
+      {
+        "speaker": "A",
+        "zh": "正好带了护照。我刚才差点儿把它忘在家里。",
+        "es": "Justo llevo el pasaporte. Hace un rato casi me lo dejo en casa."
+      },
+      {
+        "speaker": "B",
+        "zh": "护照也可以，您把它给我就是了。",
+        "es": "El pasaporte también vale; démelo y listo."
+      },
+      {
+        "speaker": "A",
+        "zh": "办好以后多久能用？",
+        "es": "Cuando esté hecha, ¿cuánto tardo en poder usarla?"
+      },
+      {
+        "speaker": "B",
+        "zh": "马上就能用。请您在这儿写上名字，好让我们把卡给您。",
+        "es": "Se puede usar enseguida. Firme aquí con su nombre para que podamos entregarle la tarjeta."
+      },
+      {
+        "speaker": "A",
+        "zh": "太好了，千万别让我再跑一趟了。",
+        "es": "Estupendo, que no tenga que volver otra vez, por favor."
+      },
+      {
+        "speaker": "B",
+        "zh": "不会的，您稍等十分钟。",
+        "es": "No se preocupe; espere diez minutos."
+      }
+    ],
+    "questions": [
+      {
+        "type": "choice",
+        "q": "女的想办什么事？",
+        "options": [
+          "办银行卡",
+          "办签证",
+          "办身份证",
+          "寄快递"
+        ],
+        "answer": 0,
+        "explanation": "我想办理一张银行卡."
+      },
+      {
+        "type": "truefalse",
+        "q": "女的的身份证叫人拿走了。",
+        "answer": true,
+        "explanation": "我的身份证上个月叫人拿走了."
+      },
+      {
+        "type": "short",
+        "q": "表格上的地址有什么问题？",
+        "keywords": [
+          "详细"
+        ],
+        "sample": "地址写得不够详细，要把几号楼几层也写上。",
+        "explanation": "地址写得不够详细."
+      },
+      {
+        "type": "choice",
+        "q": "女的最后用什么证件办卡？",
+        "options": [
+          "护照",
+          "身份证",
+          "学生证",
+          "驾驶证"
+        ],
+        "answer": 0,
+        "explanation": "正好带了护照 / 护照也可以."
+      },
+      {
+        "type": "truefalse",
+        "q": "女的今天忘了带护照。",
+        "answer": false,
+        "explanation": "差点儿忘在家里, pero lo trajo."
+      }
+    ]
+  },
+  {
+    "id": "d4-u10",
+    "level": "4",
+    "unit": 10,
+    "titleEs": "La boda de Xiao Wang",
+    "speakers": {
+      "A": "男",
+      "B": "女"
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "zh": "下周六小王结婚，邀请我们参加，你去不去？",
+        "es": "El sábado que viene se casa Xiao Wang y nos ha invitado; ¿vas a ir?"
+      },
+      {
+        "speaker": "B",
+        "zh": "我那天要加班，恐怕去不了。",
+        "es": "Ese día tengo que trabajar; me temo que no podré."
+      },
+      {
+        "speaker": "A",
+        "zh": "难道你不想去吗？你们不是好朋友吗？",
+        "es": "¿Es que no quieres ir? ¿No sois buenos amigos?"
+      },
+      {
+        "speaker": "B",
+        "zh": "想去啊，可是经理不让我请假。",
+        "es": "Claro que quiero, pero el jefe no me deja pedir el día."
+      },
+      {
+        "speaker": "A",
+        "zh": "你还是他最好的朋友呢，他结婚你都不去？",
+        "es": "¡Y se supone que eres su mejor amiga! ¿Y no vas a ir a su boda?"
+      },
+      {
+        "speaker": "B",
+        "zh": "你别开玩笑了，我又不是故意的。",
+        "es": "No bromees; no es que lo haga a propósito."
+      },
+      {
+        "speaker": "A",
+        "zh": "我知道。不过不管多忙，这种事说什么也得去。",
+        "es": "Ya lo sé. Pero por muy ocupada que estés, a algo así hay que ir sí o sí."
+      },
+      {
+        "speaker": "B",
+        "zh": "你说得对，那我再跟经理谈谈。",
+        "es": "Tienes razón; volveré a hablar con el jefe."
+      },
+      {
+        "speaker": "A",
+        "zh": "我们俩一起送点儿礼物吧，你觉得送什么好？",
+        "es": "Hagámosle un regalo juntos; ¿qué te parece que le regalemos?"
+      },
+      {
+        "speaker": "B",
+        "zh": "我也不知道，你有什么好主意？",
+        "es": "No lo sé; ¿tienes alguna buena idea?"
+      },
+      {
+        "speaker": "A",
+        "zh": "我们给他们买一对杯子，再写几句话祝他们幸福。",
+        "es": "Les compramos un par de tazas y les escribimos unas líneas deseándoles felicidad."
+      },
+      {
+        "speaker": "B",
+        "zh": "好主意！到时候我们还可以跟他们一起干杯。",
+        "es": "¡Buena idea! Y ese día podremos brindar con ellos."
+      },
+      {
+        "speaker": "A",
+        "zh": "那就这么说定了，你千万别忘了跟经理请假。",
+        "es": "Pues trato hecho; no te olvides de pedirle el día al jefe."
+      }
+    ],
+    "questions": [
+      {
+        "type": "choice",
+        "q": "女的为什么说恐怕去不了？",
+        "options": [
+          "那天要加班",
+          "她生病了",
+          "她不喜欢小王",
+          "她要去旅行"
+        ],
+        "answer": 0,
+        "explanation": "我那天要加班."
+      },
+      {
+        "type": "truefalse",
+        "q": "女的是故意不去小王的婚礼的。",
+        "answer": false,
+        "explanation": "我又不是故意的."
+      },
+      {
+        "type": "short",
+        "q": "他们打算送小王什么礼物？",
+        "keywords": [
+          "杯子"
+        ],
+        "sample": "他们打算买一对杯子，再写几句话祝他们幸福。",
+        "explanation": "买一对杯子，再写几句话祝他们幸福."
+      },
+      {
+        "type": "choice",
+        "q": "男的觉得这种事应该怎么样？",
+        "options": [
+          "不管多忙，说什么也得去",
+          "忙的话可以不去",
+          "送礼物就可以了",
+          "打个电话就行"
+        ],
+        "answer": 0,
+        "explanation": "不管多忙，这种事说什么也得去."
+      },
+      {
+        "type": "truefalse",
+        "q": "女的打算再跟经理谈谈。",
+        "answer": true,
+        "explanation": "那我再跟经理谈谈."
+      }
+    ]
+  }
+]

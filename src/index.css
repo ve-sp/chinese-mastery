@@ -1,0 +1,109 @@
+@import 'tailwindcss';
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: 'Inter', 'Noto Sans SC', system-ui, -apple-system, sans-serif;
+  --font-hanzi: 'Noto Serif SC', 'Noto Sans SC', 'PingFang SC', 'Hiragino Sans GB', serif;
+  --font-hanzi-sans: 'Noto Sans SC', 'PingFang SC', 'Hiragino Sans GB', sans-serif;
+
+  --color-navy: #17212f;
+  --color-navy-2: #243449;
+  --color-paper: #f8f7f3;
+  --color-mist: #e8e9e7;
+  --color-sage: #88a795;
+  --color-sage-dark: #5f806c;
+  --color-gold: #d9b879;
+  --color-gold-dark: #a8874a;
+
+  /* semantic tokens (switch in dark mode) */
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-line: var(--line);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-accent: var(--accent);
+  --color-accent-ink: var(--accent-ink);
+  --color-ok: var(--ok);
+  --color-bad: var(--bad);
+  --color-warn: var(--warn);
+}
+
+:root {
+  --bg: #f8f7f3;
+  --surface: #ffffff;
+  --surface-2: #f1f1ed;
+  --line: #e2e3df;
+  --ink: #17212f;
+  --muted: #687384;
+  --accent: #243449;
+  --accent-ink: #f8f7f3;
+  --ok: #4f7d62;
+  --bad: #b5524a;
+  --warn: #a8874a;
+  color-scheme: light;
+}
+
+.dark {
+  --bg: #121a25;
+  --surface: #17212f;
+  --surface-2: #1e2a3b;
+  --line: #2b3a50;
+  --ink: #eceae4;
+  --muted: #98a3b3;
+  --accent: #d9b879;
+  --accent-ink: #17212f;
+  --ok: #88a795;
+  --bad: #e08a80;
+  --warn: #d9b879;
+  color-scheme: dark;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+.hanzi {
+  font-family: var(--font-hanzi);
+}
+.hanzi-sans {
+  font-family: var(--font-hanzi-sans);
+}
+
+ruby rt {
+  font-family: var(--font-sans);
+  font-size: 0.55em;
+  color: var(--muted);
+  letter-spacing: 0;
+}
+
+.tone-1 { color: #4b7bb5; }
+.tone-2 { color: #4f8a5b; }
+.tone-3 { color: #a8874a; }
+.tone-4 { color: #b5524a; }
+.tone-5 { color: var(--muted); }
+.dark .tone-1 { color: #8fb4e3; }
+.dark .tone-2 { color: #9fcca9; }
+.dark .tone-3 { color: #e4c88f; }
+.dark .tone-4 { color: #ec9a91; }
+
+:focus-visible {
+  outline: 2px solid var(--color-gold);
+  outline-offset: 2px;
+}
+
+@keyframes fade-in {
+  from { opacity: 0; transform: translateY(4px); }
+  to { opacity: 1; transform: none; }
+}
+.animate-fade-in { animation: fade-in 0.2s ease-out; }

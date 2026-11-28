@@ -1,0 +1,4681 @@
+[
+  {
+    "id": "g4-032",
+    "level": "4",
+    "official": "一+量词+比+一+量词",
+    "title": "一天比一天 — cambio progresivo y comparación sucesiva",
+    "structure": "一 + 量词 + 比 + 一 + 量词 + 形容词/动词短语",
+    "structurePinyin": "yī + liàngcí + bǐ + yī + liàngcí + xíngróngcí",
+    "explanation": "La estructura 一 + clasificador + 比 + 一 + clasificador expresa que algo cambia de forma progresiva, paso a paso: cada unidad supera a la anterior. Equivale al español «cada vez más…», «día a día más…» o «uno más … que el otro». Por ejemplo, 天气一天比一天冷 significa «el tiempo se vuelve más frío día tras día».\n\nHay dos usos principales. El primero es temporal: con clasificadores o sustantivos de tiempo como 天、年、次、个月, describe una evolución en el tiempo: 他的汉语一年比一年好 («su chino mejora año tras año»). El segundo es comparativo entre los miembros de un grupo: con clasificadores como 个、件、本、家, indica que todos los elementos de una serie son cada vez más… o que todos son igual de…: 这些衣服一件比一件漂亮 («cada prenda es más bonita que la anterior», es decir, todas son preciosas).\n\nEn cuanto al orden, la estructura ocupa la posición de adverbial: va después del sujeto y antes del adjetivo o del verbo. Detrás de ella no se puede usar 很、非常、太 ni otros adverbios de grado, porque ya hay una comparación con 比; sí se puede añadir 了 al final para marcar el cambio: 孩子一天比一天高了. También puede ir seguida de verbos psicológicos o frases verbales (一次比一次进步大、一天比一天喜欢这里).\n\nEs una estructura neutra, frecuente tanto en la lengua hablada como en la escrita. No debe confundirse con 越来越, que expresa la misma idea de cambio progresivo pero sin referencia a unidades concretas; 一天比一天 subraya el ritmo, la sucesión de unidades.",
+    "whenToUse": "Para describir un cambio gradual medido en unidades (días, años, veces) o para decir que todos los elementos de una serie superan al anterior.",
+    "formula": [
+      "Sujeto + 一 + 天/年/次 + 比 + 一 + 天/年/次 + adjetivo (+ 了)",
+      "Sujeto (grupo) + 一 + 个/件/本 + 比 + 一 + 个/件/本 + adjetivo",
+      "Sujeto + 一 + 量词 + 比 + 一 + 量词 + verbo psicológico/frase verbal"
+    ],
+    "positive": [
+      {
+        "zh": "冬天快到了，天气一天比一天冷。",
+        "es": "Se acerca el invierno; el tiempo es cada día más frío."
+      },
+      {
+        "zh": "他的汉语水平一年比一年高。",
+        "es": "Su nivel de chino es más alto año tras año."
+      },
+      {
+        "zh": "这几家饭馆一家比一家热闹。",
+        "es": "Estos restaurantes son a cuál más animado."
+      },
+      {
+        "zh": "她的考试成绩一次比一次好。",
+        "es": "Sus notas de examen son mejores cada vez."
+      },
+      {
+        "zh": "来这里以后，我一天比一天喜欢这个城市了。",
+        "es": "Desde que llegué, cada día me gusta más esta ciudad."
+      }
+    ],
+    "negative": [
+      {
+        "zh": "最近他的身体一天比一天不好，我们都很担心。",
+        "es": "Últimamente su salud empeora día a día; todos estamos preocupados."
+      },
+      {
+        "zh": "他的作业一次比一次不认真。",
+        "es": "Sus deberes son cada vez menos cuidadosos."
+      },
+      {
+        "zh": "天气并没有一天比一天暖和，反而更冷了。",
+        "es": "El tiempo no ha ido mejorando día a día; al contrario, hace más frío."
+      }
+    ],
+    "questions": [
+      {
+        "zh": "你觉得你的口语是不是一天比一天流利了？",
+        "es": "¿Crees que tu expresión oral es cada día más fluida?"
+      },
+      {
+        "zh": "为什么这里的房租一年比一年贵？",
+        "es": "¿Por qué el alquiler aquí sube año tras año?"
+      },
+      {
+        "zh": "这些照片是不是一张比一张好看？",
+        "es": "¿No es cada foto más bonita que la anterior?"
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "天气一天比一天很冷。",
+        "right": "天气一天比一天冷。",
+        "why": "Igual que en cualquier frase con 比, no se usa 很 ni 非常 delante del adjetivo; la comparación ya expresa el grado."
+      },
+      {
+        "wrong": "他的汉语一天一天比好。",
+        "right": "他的汉语一天比一天好。",
+        "why": "El orden fijo es 一 + 量词 + 比 + 一 + 量词; 比 va en medio de las dos unidades, como en español «un día más que otro»."
+      },
+      {
+        "wrong": "天气比一天一天冷。",
+        "right": "天气一天比一天冷。",
+        "why": "No se trata de comparar el tiempo con «un día»; la estructura completa (一天比一天) funciona como un bloque adverbial delante del adjetivo."
+      }
+    ],
+    "compare": [
+      {
+        "with": "越来越",
+        "difference": "越来越 expresa un cambio progresivo general (天气越来越冷), sin unidades. 一天比一天 marca la sucesión de unidades concretas (días, años, veces) y suena más gráfico. Además, solo 一个比一个 puede comparar los miembros de un grupo, algo que 越来越 no puede hacer."
+      },
+      {
+        "with": "A比B + adjetivo",
+        "difference": "A比B compara dos elementos concretos (今天比昨天冷). 一天比一天 compara cada unidad con la anterior dentro de una serie continua."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "completion",
+        "prompt": "春天来了，天气一天＿＿一天暖和。",
+        "answer": "比",
+        "hint": "Palabra de comparación entre las dos unidades.",
+        "explanation": "La estructura es 一天比一天 + adjetivo."
+      },
+      {
+        "type": "ordering",
+        "tokens": [
+          "他的",
+          "成绩",
+          "一次",
+          "比",
+          "一次",
+          "好"
+        ],
+        "answer": "他的成绩一次比一次好",
+        "explanation": "Sujeto + 一次比一次 + adjetivo."
+      },
+      {
+        "type": "translation",
+        "prompt": "Su chino mejora año tras año.",
+        "answer": "他的汉语一年比一年好。",
+        "accept": [
+          "他的汉语水平一年比一年高。",
+          "她的汉语一年比一年好。"
+        ],
+        "explanation": "Cambio medido en años: 一年比一年 + adjetivo."
+      },
+      {
+        "type": "correction",
+        "prompt": "这些衣服一件比一件非常漂亮。",
+        "answer": "这些衣服一件比一件漂亮。",
+        "explanation": "Detrás de la estructura con 比 no se usan adverbios de grado como 非常."
+      },
+      {
+        "type": "choice",
+        "prompt": "这几本小说＿＿有意思，我都想看。",
+        "options": [
+          "一本比一本",
+          "一天比一天",
+          "越来越多",
+          "比一本"
+        ],
+        "answer": "一本比一本",
+        "explanation": "Se comparan los miembros de un grupo de libros, así que se usa el clasificador de libros: 一本比一本."
+      },
+      {
+        "type": "completion",
+        "prompt": "孩子一年比一年高＿＿。",
+        "answer": "了",
+        "hint": "Partícula que marca el cambio.",
+        "explanation": "Se puede añadir 了 al final para subrayar que se ha producido un cambio."
+      },
+      {
+        "type": "construction",
+        "prompt": "Construye una frase sobre un cambio gradual usando 一天比一天.",
+        "keywords": [
+          "一天比一天"
+        ],
+        "sample": "来中国以后，我的汉语一天比一天好了。"
+      }
+    ]
+  },
+  {
+    "id": "g4-033",
+    "level": "4",
+    "official": "在……方面",
+    "title": "在……方面 — «en el aspecto de…», «en cuanto a…»",
+    "structure": "在 + 名词/动词短语 + 方面",
+    "structurePinyin": "zài + … + fāngmiàn",
+    "explanation": "在……方面 delimita el ámbito o aspecto del que se habla: «en el aspecto de…», «en materia de…», «en lo que respecta a…». Entre 在 y 方面 se coloca un sustantivo o una frase verbal breve que nombra el campo: 在学习方面、在工作方面、在管理方面、在提高口语方面.\n\nEl conjunto funciona como complemento circunstancial. Lo más habitual es colocarlo al principio de la frase, a veces seguido de coma (在学习方面，他很努力), o bien después del sujeto y antes del predicado (他在学习方面很努力). Nunca va al final de la frase, como sí puede ocurrir en español («es muy trabajador en los estudios»).\n\nCon frecuencia aparece con verbos y expresiones como 有经验、有问题、有进步、取得成绩、存在困难、需要加强. También es muy común con un determinante delante de 方面: 在这方面、在很多方面、在各个方面. Con 这/那 se puede omitir el 个: 在这方面 o 在这个方面.\n\nEs una expresión algo formal, muy útil en el HSK 4 para redactar textos, informes o evaluaciones (por ejemplo: «tiene ventajas en este aspecto, pero en el aspecto de… todavía tiene que mejorar»). En la lengua hablada también se usa, aunque a veces se simplifica con 学习上、工作上 (在学习上).",
+    "whenToUse": "Para limitar una afirmación a un campo concreto: estudios, trabajo, salud, técnica, etc., sobre todo en registro semiformal o escrito.",
+    "formula": [
+      "在 + ámbito + 方面，sujeto + predicado",
+      "Sujeto + 在 + ámbito + 方面 + predicado",
+      "在 + 这/很多/各个 + 方面 + predicado"
+    ],
+    "positive": [
+      {
+        "zh": "在学习方面，他一直很努力。",
+        "es": "En cuanto a los estudios, siempre ha sido muy aplicado."
+      },
+      {
+        "zh": "王经理在管理方面很有经验。",
+        "es": "El gerente Wang tiene mucha experiencia en gestión."
+      },
+      {
+        "zh": "这几年，我们在环保方面做了很多工作。",
+        "es": "En estos años hemos hecho mucho en materia de protección del medio ambiente."
+      },
+      {
+        "zh": "在这方面，你比我懂得多。",
+        "es": "En este aspecto, tú sabes mucho más que yo."
+      }
+    ],
+    "negative": [
+      {
+        "zh": "他在语法方面没有什么问题，主要是发音不太好。",
+        "es": "En gramática no tiene ningún problema; lo que falla es sobre todo la pronunciación."
+      },
+      {
+        "zh": "在这方面，我们还不太了解，需要再研究一下。",
+        "es": "En este aspecto todavía no sabemos mucho; hay que estudiarlo más."
+      }
+    ],
+    "questions": [
+      {
+        "zh": "你在工作方面遇到什么困难了吗？",
+        "es": "¿Te has encontrado con alguna dificultad en el trabajo?"
+      },
+      {
+        "zh": "在哪些方面我们还需要提高？",
+        "es": "¿En qué aspectos todavía tenemos que mejorar?"
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "他很努力在学习方面。",
+        "right": "他在学习方面很努力。",
+        "why": "En chino los complementos de ámbito van delante del predicado, no al final como en español."
+      },
+      {
+        "wrong": "在学习的方面上，他很好。",
+        "right": "在学习方面，他很好。",
+        "why": "La fórmula es 在……方面, sin 的 ni 上 añadidos (no se mezcla con 在……上)."
+      },
+      {
+        "wrong": "他方面工作很认真。",
+        "right": "他在工作方面很认真。",
+        "why": "方面 no puede usarse solo como preposición; necesita el marco completo 在……方面."
+      }
+    ],
+    "compare": [
+      {
+        "with": "在……上（在学习上）",
+        "difference": "在……上 también indica el ámbito y es más coloquial y breve (在学习上). 在……方面 es un poco más formal y explícito; con 这/各个/很多 se prefiere 方面."
+      },
+      {
+        "with": "一方面……，另一方面……",
+        "difference": "一方面……另一方面…… enlaza dos razones o aspectos de una misma cuestión («por un lado…, por otro…»). 在……方面 solo delimita el campo de una afirmación."
+      },
+      {
+        "with": "关于",
+        "difference": "关于 introduce el tema del que se habla («acerca de»): 关于这个问题，我有意见. 在……方面 delimita el ámbito en el que algo es verdad («en el aspecto de»)."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "completion",
+        "prompt": "在工作＿＿，她是我们公司最认真的人。",
+        "answer": "方面",
+        "hint": "Cierra la fórmula de ámbito.",
+        "explanation": "La fórmula completa es 在……方面."
+      },
+      {
+        "type": "ordering",
+        "tokens": [
+          "他",
+          "在",
+          "技术",
+          "方面",
+          "很",
+          "有",
+          "经验"
+        ],
+        "answer": "他在技术方面很有经验",
+        "explanation": "Sujeto + 在……方面 + predicado."
+      },
+      {
+        "type": "translation",
+        "prompt": "En cuanto a la salud, debes tener más cuidado.",
+        "answer": "在健康方面，你要多注意。",
+        "accept": [
+          "在身体方面，你要多注意。",
+          "在健康方面，你应该多注意。"
+        ],
+        "explanation": "在 + 健康 + 方面 al principio de la frase."
+      },
+      {
+        "type": "correction",
+        "prompt": "她很优秀在语言方面。",
+        "answer": "她在语言方面很优秀。",
+        "explanation": "El complemento 在……方面 va delante del predicado."
+      },
+      {
+        "type": "choice",
+        "prompt": "＿＿这方面，我们还需要继续努力。",
+        "options": [
+          "在",
+          "从",
+          "对",
+          "跟"
+        ],
+        "answer": "在",
+        "explanation": "方面 forma marco con 在: 在这方面."
+      },
+      {
+        "type": "completion",
+        "prompt": "我们在很多＿＿都有相同的看法。",
+        "answer": "方面",
+        "hint": "«aspectos»",
+        "explanation": "在很多方面 = «en muchos aspectos»."
+      },
+      {
+        "type": "construction",
+        "prompt": "Describe a un compañero de trabajo usando 在……方面.",
+        "keywords": [
+          "在",
+          "方面"
+        ],
+        "sample": "小李在电脑方面懂得很多，大家有问题都找他。"
+      }
+    ]
+  },
+  {
+    "id": "g4-034",
+    "level": "4",
+    "official": "够……的",
+    "title": "够……的 — «bastante…», «realmente…» (grado alto)",
+    "structure": "够 + 形容词 + 的",
+    "structurePinyin": "gòu + xíngróngcí + de",
+    "explanation": "La estructura 够 + adjetivo + 的 expresa que una cualidad alcanza un grado alto, a menudo con un matiz de exclamación, queja o sorpresa: «¡ya es bastante…!», «¡vaya si es…!», «realmente…». 今天够冷的 no significa «hoy hace suficiente frío», sino «hoy sí que hace frío».\n\nAquí 够 (gòu) no indica cantidad suficiente, sino que funciona como adverbio de grado; 的 al final aporta un tono afirmativo y coloquial, y es casi obligatorio. A menudo se refuerza con 真 o 可: 你可真够忙的、这条路真够远的. También se combina con 了 para marcar que algo ya ha llegado al límite: 已经够麻烦的了 («ya es bastante complicado»), lo que suele implicar «no lo empeores».\n\nOrden: sujeto + (真/可/已经) + 够 + adjetivo + 的 (+ 了). Puede aparecer también con algunos verbos psicológicos o frases verbales, pero lo normal es con adjetivos como 累、忙、冷、热、远、贵、麻烦、难、厉害.\n\nRegistro: es coloquial y emotivo; muy frecuente en conversaciones y en los diálogos de comprensión auditiva del HSK. En la forma negativa, 不够 + adjetivo significa «no lo bastante» y el 的 desaparece: 这里不够安静 («aquí no hay suficiente silencio»). Es decir, la forma negativa no conserva el valor enfático de 够……的.",
+    "whenToUse": "En conversación, para comentar con énfasis (a menudo quejándose o asombrándose) que algo es muy frío, caro, lejos, cansado, etc.",
+    "formula": [
+      "Sujeto + (真/可) + 够 + adjetivo + 的",
+      "Sujeto + 已经 + 够 + adjetivo + 的 + 了",
+      "Negativo (no enfático): Sujeto + 不够 + adjetivo"
+    ],
+    "positive": [
+      {
+        "zh": "今天的气温才零下五度，真够冷的。",
+        "es": "Hoy estamos solo a cinco bajo cero; sí que hace frío."
+      },
+      {
+        "zh": "你每天加班到十点，可够辛苦的。",
+        "es": "Haces horas extra hasta las diez cada día; ¡qué duro!"
+      },
+      {
+        "zh": "这件事已经够麻烦的了，你别再给我添乱了。",
+        "es": "Este asunto ya es bastante complicado; no me lo compliques más."
+      },
+      {
+        "zh": "从这儿走到机场，路可够远的。",
+        "es": "Ir andando de aquí al aeropuerto, ¡vaya si está lejos!"
+      }
+    ],
+    "negative": [
+      {
+        "zh": "这个房间不够大，放不下两张床。",
+        "es": "Esta habitación no es lo bastante grande; no caben dos camas."
+      },
+      {
+        "zh": "你的解释还不够清楚，大家都没听懂。",
+        "es": "Tu explicación todavía no es lo bastante clara; nadie la ha entendido."
+      }
+    ],
+    "questions": [
+      {
+        "zh": "你一个人照顾三个孩子，不觉得够累的吗？",
+        "es": "Cuidas tú sola de tres niños, ¿no te parece agotador?"
+      },
+      {
+        "zh": "这家饭馆的菜是不是够贵的？",
+        "es": "¿No son bastante caros los platos de este restaurante?"
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "今天够冷。",
+        "right": "今天够冷的。",
+        "why": "Para el sentido enfático «sí que hace frío», el 的 final es necesario; sin él la frase queda incompleta o suena a «suficiente frío»."
+      },
+      {
+        "wrong": "这个房间不够大的。",
+        "right": "这个房间不够大。",
+        "why": "En la forma negativa 不够 + adjetivo («no lo bastante»), no se añade 的."
+      },
+      {
+        "wrong": "他够很忙的。",
+        "right": "他真够忙的。",
+        "why": "够 ya funciona como adverbio de grado; no se combina con 很. Para reforzar se pone 真 o 可 delante de 够."
+      }
+    ],
+    "compare": [
+      {
+        "with": "很/非常 + adjetivo",
+        "difference": "很冷 o 非常冷 describen de forma neutra. 够冷的 añade emoción (queja, asombro, ironía) y es típicamente oral."
+      },
+      {
+        "with": "够 + sustantivo/verbo (suficiente)",
+        "difference": "够 como verbo o adjetivo significa «bastar, ser suficiente»: 钱够了、时间不够. En 够……的 no se habla de cantidad suficiente sino de grado alto."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "completion",
+        "prompt": "坐了十几个小时的飞机，真够累＿＿。",
+        "answer": "的",
+        "hint": "Partícula final de la estructura.",
+        "explanation": "够 + adjetivo + 的: 够累的."
+      },
+      {
+        "type": "ordering",
+        "tokens": [
+          "这儿",
+          "的",
+          "夏天",
+          "可",
+          "够",
+          "热",
+          "的"
+        ],
+        "answer": "这儿的夏天可够热的",
+        "explanation": "Sujeto + 可 + 够 + adjetivo + 的."
+      },
+      {
+        "type": "translation",
+        "prompt": "Este trabajo sí que es complicado.",
+        "answer": "这个工作真够麻烦的。",
+        "accept": [
+          "这份工作真够麻烦的。",
+          "这个工作可够麻烦的。",
+          "这个工作够麻烦的。"
+        ],
+        "explanation": "真/可 + 够 + adjetivo + 的 para un comentario enfático."
+      },
+      {
+        "type": "correction",
+        "prompt": "你的声音不够大的，后面的人听不见。",
+        "answer": "你的声音不够大，后面的人听不见。",
+        "explanation": "En la negación 不够 + adjetivo no se usa 的."
+      },
+      {
+        "type": "choice",
+        "prompt": "外面零下十度，＿＿冷的！",
+        "options": [
+          "真够",
+          "真很",
+          "不够",
+          "够了"
+        ],
+        "answer": "真够",
+        "explanation": "La estructura enfática es 真够 + adjetivo + 的."
+      },
+      {
+        "type": "completion",
+        "prompt": "我已经够烦的＿＿，你就别再问了。",
+        "answer": "了",
+        "hint": "Indica que ya se ha llegado al límite.",
+        "explanation": "已经够……的了 = «ya es bastante…» (no lo empeores)."
+      },
+      {
+        "type": "construction",
+        "prompt": "Quéjate de algo (el tráfico, el calor, el trabajo) con 够……的.",
+        "keywords": [
+          "够",
+          "的"
+        ],
+        "sample": "每天早上都堵车，真够烦的。"
+      }
+    ]
+  },
+  {
+    "id": "g4-035",
+    "level": "4",
+    "official": "拿……来说",
+    "title": "拿……来说 — «tomemos como ejemplo…», «por ejemplo…»",
+    "structure": "拿 + 名词/代词 + 来说",
+    "structurePinyin": "ná + … + lái shuō",
+    "explanation": "拿……来说 sirve para introducir un ejemplo concreto que ilustra una afirmación general anterior: «tomemos el caso de…», «pongamos por ejemplo…», «sin ir más lejos…». Entre 拿 y 来说 se coloca un sustantivo, un pronombre o un nombre propio: 拿我来说、拿北京来说、拿这件事来说.\n\nLa estructura va normalmente al principio de la frase (o de la segunda frase de un párrafo), seguida de coma, y lo que viene después desarrolla el ejemplo: 很多年轻人都喜欢网购。拿我来说，衣服、书、吃的，都是在网上买的. Así, el discurso pasa de lo general a lo particular.\n\nTambién existe la variante 就拿……来说, donde 就 añade un tono de «precisamente», «sin ir más lejos»: 就拿我们公司来说吧. A veces se añade 吧 al final, lo que hace la frase más conversacional.\n\nLa frase no tiene forma negativa propia: lo que se niega es el contenido del ejemplo (拿我来说，我就不喜欢……). Es un recurso muy útil para la expresión oral y escrita del HSK 4, porque permite argumentar con ejemplos de manera ordenada. Su registro es neutro: se usa tanto al hablar como al escribir.",
+    "whenToUse": "Para apoyar una idea general con un ejemplo concreto, típico en argumentaciones, redacciones y opiniones.",
+    "formula": [
+      "Afirmación general。拿 + ejemplo + 来说，desarrollo",
+      "就拿 + ejemplo + 来说（吧），desarrollo"
+    ],
+    "positive": [
+      {
+        "zh": "现在手机的作用越来越大。拿我来说，买东西、看新闻都用手机。",
+        "es": "El papel del móvil es cada vez mayor. Yo mismo, por ejemplo, compro y leo las noticias con el móvil."
+      },
+      {
+        "zh": "中国的城市变化很快，就拿上海来说吧，十年前这里还没有这么多高楼。",
+        "es": "Las ciudades chinas cambian muy rápido; sin ir más lejos, en Shanghái hace diez años no había tantos rascacielos."
+      },
+      {
+        "zh": "学汉语有很多方法，拿记生词来说，可以用手机软件。",
+        "es": "Hay muchas formas de aprender chino; por ejemplo, para memorizar vocabulario se puede usar una aplicación del móvil."
+      }
+    ],
+    "negative": [
+      {
+        "zh": "不是每个人都喜欢运动，拿我妹妹来说，她就从来不去健身房。",
+        "es": "No a todo el mundo le gusta el deporte; mi hermana, por ejemplo, nunca va al gimnasio."
+      },
+      {
+        "zh": "这里的交通并不方便，就拿坐地铁来说，最近的站也要走二十分钟。",
+        "es": "El transporte aquí no es nada cómodo; por ejemplo, la estación de metro más cercana está a veinte minutos andando."
+      }
+    ],
+    "questions": [
+      {
+        "zh": "拿你来说，你每天花多长时间学习汉语？",
+        "es": "En tu caso, por ejemplo, ¿cuánto tiempo dedicas al chino cada día?"
+      },
+      {
+        "zh": "就拿这次考试来说，你觉得哪部分最难？",
+        "es": "Tomemos este examen: ¿qué parte te pareció la más difícil?"
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "拿我说，我每天都跑步。",
+        "right": "拿我来说，我每天都跑步。",
+        "why": "La fórmula fija es 拿……来说; no se puede omitir 来."
+      },
+      {
+        "wrong": "比如拿我来说，……",
+        "right": "拿我来说，…… / 比如我，……",
+        "why": "拿……来说 ya significa «por ejemplo»; añadir 比如 es redundante."
+      },
+      {
+        "wrong": "我拿来说，……",
+        "right": "拿我来说，……",
+        "why": "El ejemplo va entre 拿 y 来说, no delante de 拿."
+      }
+    ],
+    "compare": [
+      {
+        "with": "比如 / 例如",
+        "difference": "比如 y 例如 introducen ejemplos, a menudo una lista (比如苹果、香蕉). 拿……来说 toma un solo caso y lo desarrolla en una frase completa; es más argumentativo."
+      },
+      {
+        "with": "对……来说",
+        "difference": "对……来说 indica el punto de vista («para mí…»): 对我来说，汉字很难. 拿……来说 presenta un ejemplo: 拿我来说，我学了三年还记不住汉字."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "completion",
+        "prompt": "很多人周末喜欢在家休息，拿我＿＿＿＿，我周末几乎不出门。",
+        "answer": "来说",
+        "hint": "Cierra la estructura de ejemplo.",
+        "explanation": "拿……来说 introduce un ejemplo concreto."
+      },
+      {
+        "type": "ordering",
+        "tokens": [
+          "就",
+          "拿",
+          "我们",
+          "公司",
+          "来说",
+          "吧"
+        ],
+        "answer": "就拿我们公司来说吧",
+        "explanation": "就拿 + ejemplo + 来说吧."
+      },
+      {
+        "type": "translation",
+        "prompt": "Por ejemplo, en mi caso, aprendí a nadar a los cuarenta años.",
+        "answer": "拿我来说，我四十岁才学会游泳。",
+        "accept": [
+          "就拿我来说，我四十岁才学会游泳。",
+          "拿我来说，我四十岁的时候才学会游泳。"
+        ],
+        "explanation": "拿我来说 + desarrollo del ejemplo."
+      },
+      {
+        "type": "correction",
+        "prompt": "拿北京说，冬天非常冷。",
+        "answer": "拿北京来说，冬天非常冷。",
+        "explanation": "Falta 来: la fórmula es 拿……来说."
+      },
+      {
+        "type": "choice",
+        "prompt": "现在很多老人也会上网，＿＿我奶奶来说，她每天都看视频。",
+        "options": [
+          "拿",
+          "对",
+          "跟",
+          "在"
+        ],
+        "answer": "拿",
+        "explanation": "Se presenta un ejemplo, así que se usa 拿……来说; 对……来说 expresaría un punto de vista."
+      },
+      {
+        "type": "choice",
+        "prompt": "＿＿我来说，汉字比语法难多了。（punto de vista personal）",
+        "options": [
+          "对",
+          "拿",
+          "把",
+          "被"
+        ],
+        "answer": "对",
+        "explanation": "Aquí se expresa una opinión («para mí»), no un ejemplo: 对……来说."
+      },
+      {
+        "type": "construction",
+        "prompt": "Escribe una idea general y apóyala con un ejemplo usando 拿……来说.",
+        "keywords": [
+          "拿",
+          "来说"
+        ],
+        "sample": "现在网购非常普遍，拿我来说，衣服和书都是在网上买的。"
+      }
+    ]
+  },
+  {
+    "id": "g4-036",
+    "level": "4",
+    "official": "再也不/没……",
+    "title": "再也不/没…… — «nunca más», «ya no… nunca»",
+    "structure": "再也 + 不/没(有) + 动词短语",
+    "structurePinyin": "zài yě + bù/méi(yǒu) + …",
+    "explanation": "再也不…… y 再也没(有)…… expresan que una acción no se repite nunca más a partir de cierto momento: «nunca más», «ya no… jamás». Es una negación enfática y definitiva.\n\nLa diferencia entre ambas formas es la misma que entre 不 y 没: 再也不 se refiere a la voluntad o al futuro, a una decisión o promesa: 我再也不喝酒了 («no volveré a beber nunca más»); suele terminar en 了. 再也没(有) narra hechos pasados: desde un momento dado, algo no volvió a ocurrir: 他走了以后，我再也没见过他 («desde que se fue, no he vuelto a verlo»); suele ir con 过 o con un verbo + complemento, y no lleva 了 de cambio.\n\nEl orden es fijo: 再也 va delante de 不/没; no se puede decir 不再也 ni 也再不. A menudo la frase lleva antes una referencia temporal: 从那以后、自从……以后、……之后. En el lenguaje oral, 再也不 puede llevar también un verbo modal: 再也不想、再也不能、再也不敢.\n\nRegistro: neutro y muy expresivo, frecuente en narraciones (historias, recuerdos) y en promesas. Comparado con 不再 («ya no»), 再也不 es mucho más enfático y tajante.",
+    "whenToUse": "Para promesas o decisiones tajantes sobre el futuro (再也不……了) o para contar que algo no volvió a ocurrir desde un momento pasado (再也没……过).",
+    "formula": [
+      "Sujeto + 再也不 + verbo (+ 了) — decisión, futuro",
+      "(从那以后,) Sujeto + 再也没(有) + verbo + 过 — hecho pasado",
+      "Sujeto + 再也不 + 想/敢/能 + verbo + 了"
+    ],
+    "positive": [
+      {
+        "zh": "这次考试太难了，我再也不想考了。",
+        "es": "Este examen fue tan difícil que no quiero volver a presentarme nunca más."
+      },
+      {
+        "zh": "毕业以后，我再也没见过他。",
+        "es": "Desde que nos graduamos, no he vuelto a verlo."
+      },
+      {
+        "zh": "妈妈，对不起，我再也不说谎了。",
+        "es": "Mamá, perdona, no volveré a mentir nunca más."
+      },
+      {
+        "zh": "自从搬到郊区，他再也没迟到过。",
+        "es": "Desde que se mudó a las afueras, no ha vuelto a llegar tarde."
+      }
+    ],
+    "negative": [
+      {
+        "zh": "上次被狗咬了以后，他再也不敢一个人去公园了。",
+        "es": "Desde que lo mordió un perro, ya no se atreve a ir solo al parque."
+      },
+      {
+        "zh": "那本书借出去以后，就再也没回来。",
+        "es": "Desde que presté ese libro, nunca más volvió."
+      }
+    ],
+    "questions": [
+      {
+        "zh": "你真的再也不吃快餐了吗？",
+        "es": "¿De verdad no vas a volver a comer comida rápida?"
+      },
+      {
+        "zh": "离开家乡以后，你再也没回去过吗？",
+        "es": "¿No has vuelto nunca a tu pueblo desde que te fuiste?"
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "我也再不喝酒了。",
+        "right": "我再也不喝酒了。",
+        "why": "El orden fijo es 再也 + 不; no se separa ni se invierte."
+      },
+      {
+        "wrong": "去年他走了，我再也不见过他。",
+        "right": "去年他走了，我再也没见过他。",
+        "why": "Para hechos pasados se niega con 没, compatible con 过; 不 no puede ir con 过."
+      },
+      {
+        "wrong": "我再也没去那家饭馆了。（como promesa）",
+        "right": "我再也不去那家饭馆了。",
+        "why": "Una promesa o decisión sobre el futuro se expresa con 再也不……了."
+      }
+    ],
+    "compare": [
+      {
+        "with": "不再",
+        "difference": "不再 significa «ya no» y es más neutro y algo más formal (他不再抽烟了). 再也不 es una negación mucho más enfática, tipo «nunca jamás»."
+      },
+      {
+        "with": "从来不/没",
+        "difference": "从来不/没 dice que algo no ha ocurrido nunca, en ningún momento. 再也不/没 dice que algo ocurría antes pero dejó de ocurrir a partir de un momento."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "completion",
+        "prompt": "他上次骑车摔伤了，从那以后再也＿＿骑过车。",
+        "answer": "没",
+        "accept": [
+          "没有"
+        ],
+        "hint": "Hecho pasado, con 过.",
+        "explanation": "再也没 + verbo + 过 para hechos pasados."
+      },
+      {
+        "type": "completion",
+        "prompt": "我发誓，以后再也＿＿迟到了。",
+        "answer": "不",
+        "hint": "Promesa sobre el futuro.",
+        "explanation": "再也不……了 expresa una decisión o promesa."
+      },
+      {
+        "type": "ordering",
+        "tokens": [
+          "从那以后",
+          "我",
+          "再也",
+          "没",
+          "见过",
+          "她"
+        ],
+        "answer": "从那以后我再也没见过她",
+        "explanation": "Referencia temporal + sujeto + 再也没 + verbo + 过."
+      },
+      {
+        "type": "translation",
+        "prompt": "No volveré a creerte nunca más.",
+        "answer": "我再也不相信你了。",
+        "accept": [
+          "我再也不会相信你了。"
+        ],
+        "explanation": "Decisión tajante: 再也不……了."
+      },
+      {
+        "type": "correction",
+        "prompt": "他也再不来我家了。",
+        "answer": "他再也不来我家了。",
+        "explanation": "El orden correcto es 再也不."
+      },
+      {
+        "type": "choice",
+        "prompt": "他十年前去了国外，以后就＿＿回来过。",
+        "options": [
+          "再也没",
+          "再也不",
+          "不再",
+          "从来不"
+        ],
+        "answer": "再也没",
+        "explanation": "Hecho pasado con 过 a partir de un momento: 再也没."
+      },
+      {
+        "type": "construction",
+        "prompt": "Cuenta algo que dejaste de hacer después de una mala experiencia, usando 再也没 o 再也不.",
+        "keywords": [
+          "再也"
+        ],
+        "sample": "那次吃坏了肚子以后，我再也没去过那家饭馆。"
+      }
+    ]
+  },
+  {
+    "id": "g4-037",
+    "level": "4",
+    "official": "怎么都/也+不/没……",
+    "title": "怎么都/也不…… — «de ninguna manera», «por más que…, no…»",
+    "structure": "怎么 + (动词) + 都/也 + 不/没 + 动词短语",
+    "structurePinyin": "zěnme + (dòngcí) + dōu/yě + bù/méi + …",
+    "explanation": "En esta estructura el interrogativo 怎么 no pregunta nada, sino que tiene valor indefinido: «de cualquier manera», «hagas lo que hagas». Combinado con 都 o 也 y una negación, significa «de ninguna manera…», «por más que lo intente, no…». Por ejemplo, 这个字我怎么都记不住 = «por más que lo intento, no consigo recordar este carácter».\n\nHay dos patrones. (1) 怎么 + 都/也 + 不/没 + verbo: 他怎么都不同意 («no acepta de ninguna manera»). (2) 怎么 + verbo + 都/也 + 不/没/complemento potencial negativo: 我怎么找也找不到、门怎么推都推不开. En el segundo, el verbo se repite y la negación suele ser un complemento potencial (找不到、听不懂、睡不着), lo que expresa que el esfuerzo es inútil.\n\nLa elección de la negación sigue las reglas generales: 不 para voluntad, costumbre o resultado imposible (不同意、不肯、记不住); 没 para hechos pasados (怎么问他都没说). 都 y 也 son prácticamente intercambiables aquí; 也 es algo más frecuente en el habla.\n\nEl orden es fijo: 怎么 va antes de 都/也 y la negación después. Si hay sujeto, va delante de 怎么 (他怎么都不来) o, con objeto topicalizado, al principio (这道题我怎么做也做不对). Es una estructura muy común en la lengua oral y en las narraciones.",
+    "whenToUse": "Para enfatizar que algo no ocurre o no se consigue sea cual sea el método o el esfuerzo: negativa rotunda o intento fallido.",
+    "formula": [
+      "Sujeto + 怎么 + 都/也 + 不/没 + verbo",
+      "(Objeto) + Sujeto + 怎么 + verbo + 都/也 + verbo + 不 + resultado",
+      "Sujeto + 怎么 + 都/也 + 没 + verbo (pasado)"
+    ],
+    "positive": [
+      {
+        "zh": "这个汉字我怎么都记不住。",
+        "es": "Por más que lo intento, no consigo recordar este carácter."
+      },
+      {
+        "zh": "我们劝了他半天，他怎么也不同意。",
+        "es": "Estuvimos un buen rato intentando convencerlo, pero no hubo manera de que aceptara."
+      },
+      {
+        "zh": "钥匙我怎么找也找不到。",
+        "es": "Por más que busco las llaves, no las encuentro."
+      },
+      {
+        "zh": "昨天晚上太热了，我怎么都睡不着。",
+        "es": "Anoche hacía tanto calor que no había manera de dormirme."
+      },
+      {
+        "zh": "我怎么问，他都没告诉我原因。",
+        "es": "Le pregunté de todas las formas, pero no me dijo el motivo."
+      }
+    ],
+    "negative": [
+      {
+        "zh": "这扇窗户怎么关也关不上。",
+        "es": "Esta ventana no hay manera de cerrarla."
+      },
+      {
+        "zh": "孩子怎么都不肯吃药。",
+        "es": "El niño se niega en redondo a tomarse la medicina."
+      }
+    ],
+    "questions": [
+      {
+        "zh": "这道题你是不是怎么做都做不对？",
+        "es": "¿Este ejercicio no te sale bien hagas lo que hagas?"
+      },
+      {
+        "zh": "为什么电脑怎么都打不开？",
+        "es": "¿Por qué no hay manera de encender el ordenador?"
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "我都怎么记不住。",
+        "right": "我怎么都记不住。",
+        "why": "怎么 debe ir delante de 都/也; el orden fijo es 怎么 + 都/也 + negación."
+      },
+      {
+        "wrong": "钥匙我怎么找也没找得到。",
+        "right": "钥匙我怎么找也找不到。",
+        "why": "Para expresar imposibilidad se usa el complemento potencial negativo (找不到), no 没 + 得."
+      },
+      {
+        "wrong": "他怎么都同意。",
+        "right": "他怎么都不同意。",
+        "why": "Con 怎么 indefinido, 都/也 va seguido normalmente de una negación; sin ella la frase no expresa el sentido de «de ninguna manera»."
+      }
+    ],
+    "compare": [
+      {
+        "with": "无论/不管……都……",
+        "difference": "无论怎么……都…… es la versión explícita y algo más formal (无论怎么努力，他都考不上). 怎么都/也不 es más breve y oral, sin conjunción."
+      },
+      {
+        "with": "再也不/没",
+        "difference": "再也不 indica que algo no se repite desde un momento dado. 怎么都不 indica que algo no se logra con ningún método o esfuerzo."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "completion",
+        "prompt": "这个问题我怎么想＿＿想不明白。",
+        "answer": "也",
+        "accept": [
+          "都"
+        ],
+        "hint": "Adverbio que acompaña a 怎么 indefinido.",
+        "explanation": "怎么 + verbo + 也/都 + verbo + 不 + resultado."
+      },
+      {
+        "type": "ordering",
+        "tokens": [
+          "这个",
+          "门",
+          "怎么",
+          "推",
+          "都",
+          "推不开"
+        ],
+        "answer": "这个门怎么推都推不开",
+        "explanation": "Objeto/sujeto + 怎么 + verbo + 都 + complemento potencial negativo."
+      },
+      {
+        "type": "translation",
+        "prompt": "Por más que lo busqué, no encontré mi pasaporte.",
+        "answer": "我的护照我怎么找也找不到。",
+        "accept": [
+          "我的护照怎么找也找不到。",
+          "我怎么找都找不到我的护照。",
+          "我怎么找也没找到护照。",
+          "我的护照怎么找都没找到。"
+        ],
+        "explanation": "怎么找也找不到 / 怎么找也没找到."
+      },
+      {
+        "type": "correction",
+        "prompt": "她也怎么不肯说。",
+        "answer": "她怎么也不肯说。",
+        "explanation": "El orden correcto es 怎么 + 也 + negación."
+      },
+      {
+        "type": "choice",
+        "prompt": "我昨天晚上喝了咖啡，怎么＿＿睡不着。",
+        "options": [
+          "都",
+          "就",
+          "才",
+          "还"
+        ],
+        "answer": "都",
+        "explanation": "怎么都 + negación = «de ninguna manera»."
+      },
+      {
+        "type": "completion",
+        "prompt": "那个字太难了，我怎么写也写＿＿好。",
+        "answer": "不",
+        "hint": "Complemento potencial negativo.",
+        "explanation": "写不好: no logro escribirlo bien."
+      },
+      {
+        "type": "construction",
+        "prompt": "Describe algo que no conseguiste hacer por más que lo intentaste, con 怎么……也/都…….",
+        "keywords": [
+          "怎么",
+          "不"
+        ],
+        "sample": "这首歌的歌词我怎么记也记不住。"
+      }
+    ]
+  },
+  {
+    "id": "g4-038",
+    "level": "4",
+    "official": "为了……而……",
+    "title": "为了……而…… — finalidad: «con el fin de… (se hace…)»",
+    "structure": "为了 + 目的 + 而 + 动词短语",
+    "structurePinyin": "wèile + mùdì + ér + dòngcí duǎnyǔ",
+    "explanation": "为了……而…… une un propósito con la acción que se realiza para conseguirlo: «con el fin de…, (alguien) hace…», «por… (se esfuerza, trabaja, lucha)». La parte de 为了 indica el objetivo; 而 enlaza ese objetivo con el verbo principal que viene a continuación: 他为了买房子而努力工作 («trabaja duro para comprarse una casa»).\n\n而 es una conjunción de origen literario que aquí une un complemento de finalidad con el predicado. Su presencia hace la frase más formal y equilibrada; sin 而 la frase sigue siendo gramatical (他为了买房子努力工作), pero suena menos cuidada. Por eso 为了……而…… es típica del lenguaje escrito, los discursos y las redacciones del HSK 4.\n\nOrden: el sujeto puede ir al principio (他为了……而……) o justo antes de 而 cuando 为了 abre la frase con coma: 为了孩子的健康，父母而…… no es correcto; cuando hay coma se suele omitir 而 (为了孩子的健康，他们搬到了郊区). Es decir, 而 aparece cuando 为了 + objetivo y el verbo forman una sola unidad sin pausa.\n\nLos verbos que siguen a 而 suelen ser de esfuerzo o emoción: 努力、奋斗、工作、学习、放弃、感到高兴、担心、生气. También existe el uso causal 因为……而…… o simplemente 为……而…… (为成功而高兴), muy parecido. En negación, la negación va dentro de la parte del verbo: 不要为了钱而放弃理想.",
+    "whenToUse": "En registro formal o escrito, para presentar el objetivo de una acción y la acción misma en una sola frase cohesionada.",
+    "formula": [
+      "Sujeto + 为了 + objetivo + 而 + verbo",
+      "Sujeto + 不要/不应该 + 为了 + objetivo + 而 + verbo",
+      "为了 + objetivo，sujeto + verbo (con coma, sin 而)"
+    ],
+    "positive": [
+      {
+        "zh": "他为了实现自己的梦想而努力学习。",
+        "es": "Estudia con empeño para hacer realidad su sueño."
+      },
+      {
+        "zh": "很多年轻人为了更好的工作机会而来到大城市。",
+        "es": "Muchos jóvenes llegan a las grandes ciudades en busca de mejores oportunidades laborales."
+      },
+      {
+        "zh": "她为了照顾生病的母亲而放弃了出国留学。",
+        "es": "Renunció a estudiar en el extranjero para cuidar de su madre enferma."
+      },
+      {
+        "zh": "我们应该为了保护环境而减少使用塑料袋。",
+        "es": "Debemos reducir el uso de bolsas de plástico para proteger el medio ambiente."
+      }
+    ],
+    "negative": [
+      {
+        "zh": "不要为了一点儿小事而生气。",
+        "es": "No te enfades por una tontería."
+      },
+      {
+        "zh": "我们不应该为了钱而放弃自己的理想。",
+        "es": "No deberíamos renunciar a nuestros ideales por dinero."
+      }
+    ],
+    "questions": [
+      {
+        "zh": "你是为了找工作而学汉语的吗？",
+        "es": "¿Estudias chino para encontrar trabajo?"
+      },
+      {
+        "zh": "他为什么要为了这件事而辞职？",
+        "es": "¿Por qué tiene que dimitir por este asunto?"
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "为了通过考试，而他每天复习。",
+        "right": "他为了通过考试而每天复习。",
+        "why": "而 enlaza directamente el objetivo con el verbo; no se coloca tras una coma con el sujeto detrás. Con coma, se omite 而: 为了通过考试，他每天复习."
+      },
+      {
+        "wrong": "他为了而买房子努力工作。",
+        "right": "他为了买房子而努力工作。",
+        "why": "El objetivo va entre 为了 y 而; el verbo principal va detrás de 而."
+      },
+      {
+        "wrong": "他努力工作为了买房子而。",
+        "right": "他为了买房子而努力工作。",
+        "why": "En chino la finalidad con 为了 va antes del verbo principal, no al final como en español «trabaja para comprar una casa»."
+      }
+    ],
+    "compare": [
+      {
+        "with": "为了…… (sin 而)",
+        "difference": "为了 solo es neutro y frecuente en la lengua hablada. Con 而 la frase gana cohesión y tono formal, propio de textos escritos."
+      },
+      {
+        "with": "因为……而……",
+        "difference": "因为……而…… expresa causa («por haber…, (alguien) se pone…»): 他因为迟到而被批评了. 为了……而…… expresa finalidad, un objetivo futuro."
+      },
+      {
+        "with": "……是为了……",
+        "difference": "……是为了…… pone primero la acción y luego explica su finalidad: 我学汉语是为了去中国工作. 为了……而…… pone primero la finalidad."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "completion",
+        "prompt": "他为了让家人过上好日子＿＿每天辛苦工作。",
+        "answer": "而",
+        "hint": "Conjunción formal que enlaza finalidad y acción.",
+        "explanation": "为了……而…… + verbo."
+      },
+      {
+        "type": "ordering",
+        "tokens": [
+          "她",
+          "为了",
+          "减肥",
+          "而",
+          "每天",
+          "跑步"
+        ],
+        "answer": "她为了减肥而每天跑步",
+        "explanation": "Sujeto + 为了 + objetivo + 而 + verbo."
+      },
+      {
+        "type": "translation",
+        "prompt": "No renuncies a tu salud por el trabajo.",
+        "answer": "不要为了工作而放弃健康。",
+        "accept": [
+          "别为了工作而放弃健康。",
+          "不要为了工作而放弃你的健康。"
+        ],
+        "explanation": "La negación va delante de 为了: 不要为了……而……"
+      },
+      {
+        "type": "correction",
+        "prompt": "他努力学习而为了考上大学。",
+        "answer": "他为了考上大学而努力学习。",
+        "explanation": "La finalidad (为了……) va primero y el verbo después de 而."
+      },
+      {
+        "type": "choice",
+        "prompt": "他＿＿迟到而被老师批评了。",
+        "options": [
+          "因为",
+          "为了",
+          "虽然",
+          "如果"
+        ],
+        "answer": "因为",
+        "explanation": "Llegar tarde es una causa, no un objetivo: 因为……而……"
+      },
+      {
+        "type": "choice",
+        "prompt": "很多人＿＿健康而开始锻炼身体。",
+        "options": [
+          "为了",
+          "因为",
+          "虽然",
+          "即使"
+        ],
+        "answer": "为了",
+        "explanation": "La salud es la finalidad: 为了……而……"
+      },
+      {
+        "type": "construction",
+        "prompt": "Explica qué sacrificio hiciste para lograr un objetivo, usando 为了……而…….",
+        "keywords": [
+          "为了",
+          "而"
+        ],
+        "sample": "我为了通过HSK四级考试而放弃了很多周末的休息时间。"
+      }
+    ]
+  },
+  {
+    "id": "g4-039",
+    "level": "4",
+    "official": "动词+一X是一X",
+    "title": "V + 一X是一X — «lo que se pueda, ya es algo»",
+    "structure": "(能/多) + 动词 + 一 + 量词/名词 + 是 + 一 + 量词/名词",
+    "structurePinyin": "dòngcí + yī X + shì + yī X",
+    "explanation": "La estructura verbo + 一X是一X expresa que cada pequeña cantidad que se consiga cuenta, que hay que aprovechar lo que se pueda: «cada … que se gane, bienvenido sea», «lo que se pueda, ya es algo». Por ejemplo, 能省一点儿是一点儿 = «todo lo que se pueda ahorrar, bienvenido sea»; 多学一个是一个 = «cada (palabra) más que aprendas, eso que ganas».\n\nX suele ser un clasificador o un sustantivo de cantidad: 一点(儿)、一个、一天、一次、一分、一块. Delante del verbo es muy frecuente encontrar 能 (能帮一点是一点) o 多 (多赚一块是一块), que subrayan la idea de «cuanto más, mejor, aunque sea poco».\n\nHay también un matiz de resignación con algunas expresiones de tiempo: 过一天是一天 significa «ir tirando día a día», vivir sin planes. El contexto decide si el tono es positivo (aprovechar al máximo) o resignado (conformarse con lo que hay).\n\nEl orden es fijo y el 一X se repite idéntico a ambos lados de 是. Es una estructura coloquial, muy frecuente en el habla cotidiana. No tiene forma negativa propia: para negar la idea se dice, por ejemplo, 别浪费 o se usa otra estructura.",
+    "whenToUse": "En conversación, para animar a aprovechar cualquier pequeña ganancia (tiempo, dinero, ayuda, puntos) o para describir resignadamente que se va tirando.",
+    "formula": [
+      "能 + verbo + 一点(儿) + 是 + 一点(儿)",
+      "多 + verbo + 一 + 量词 + 是 + 一 + 量词",
+      "过 + 一天 + 是 + 一天 (ir tirando)"
+    ],
+    "positive": [
+      {
+        "zh": "现在东西这么贵，能省一点儿是一点儿。",
+        "es": "Con lo caro que está todo, cada poco que se pueda ahorrar, bienvenido sea."
+      },
+      {
+        "zh": "离考试只有一个星期了，多记一个词是一个。",
+        "es": "Solo queda una semana para el examen; cada palabra más que memorices, eso que ganas."
+      },
+      {
+        "zh": "大家都很忙，你能帮一点儿是一点儿吧。",
+        "es": "Todos están muy ocupados; ayuda en lo que puedas, que todo suma."
+      },
+      {
+        "zh": "他没有什么计划，过一天是一天。",
+        "es": "No tiene ningún plan; va tirando día a día."
+      }
+    ],
+    "negative": [
+      {
+        "zh": "别觉得只是一点儿时间就不重要，能多学一点儿是一点儿。",
+        "es": "No pienses que un poco de tiempo no importa; todo lo que puedas estudiar de más, cuenta."
+      },
+      {
+        "zh": "不要过一天是一天，你应该为将来做个计划。",
+        "es": "No vayas tirando día a día; deberías hacer planes para el futuro."
+      }
+    ],
+    "questions": [
+      {
+        "zh": "比赛快结束了，我们能不能多得一分是一分？",
+        "es": "El partido está a punto de terminar; ¿podemos sumar todos los puntos que podamos?"
+      },
+      {
+        "zh": "你这样过一天是一天，不担心以后吗？",
+        "es": "Si vas tirando así día a día, ¿no te preocupa el futuro?"
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "能省一点儿是两点儿。",
+        "right": "能省一点儿是一点儿。",
+        "why": "La cantidad se repite exactamente igual a ambos lados de 是."
+      },
+      {
+        "wrong": "能一点儿省是一点儿。",
+        "right": "能省一点儿是一点儿。",
+        "why": "El verbo va delante de la cantidad: 省一点儿."
+      },
+      {
+        "wrong": "能省一点儿就一点儿。",
+        "right": "能省一点儿是一点儿。",
+        "why": "La estructura usa 是, no 就; 就 crearía otra estructura (X就X吧) con otro sentido."
+      }
+    ],
+    "compare": [
+      {
+        "with": "越……越……",
+        "difference": "越多越好 dice que cuanto más, mejor, de forma general. 一X是一X subraya que cada pequeña unidad cuenta, aunque sea poca, con un matiz de aprovechar las oportunidades."
+      },
+      {
+        "with": "X就X（点儿）吧",
+        "difference": "贵就贵点儿吧 expresa aceptación de un inconveniente («que sea caro, da igual»). 能省一点是一点 anima a conseguir cualquier pequeña ganancia."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "completion",
+        "prompt": "时间不多了，能做一道题＿＿一道题。",
+        "answer": "是",
+        "hint": "Verbo que une las dos cantidades.",
+        "explanation": "Verbo + 一X + 是 + 一X."
+      },
+      {
+        "type": "ordering",
+        "tokens": [
+          "能",
+          "省",
+          "一点儿",
+          "是",
+          "一点儿"
+        ],
+        "answer": "能省一点儿是一点儿",
+        "explanation": "能 + verbo + 一点儿 + 是 + 一点儿."
+      },
+      {
+        "type": "translation",
+        "prompt": "Cada yuan que ganes de más, eso que tienes.",
+        "answer": "多赚一块是一块。",
+        "accept": [
+          "多赚一块钱是一块钱。",
+          "能多赚一块是一块。"
+        ],
+        "explanation": "多 + verbo + 一块 + 是 + 一块."
+      },
+      {
+        "type": "correction",
+        "prompt": "你能帮一点儿就是一点儿。",
+        "answer": "你能帮一点儿是一点儿。",
+        "explanation": "La estructura es V + 一X是一X, sin 就."
+      },
+      {
+        "type": "choice",
+        "prompt": "他没有工作，也没有计划，就这样过一天＿＿一天。",
+        "options": [
+          "是",
+          "比",
+          "又",
+          "就"
+        ],
+        "answer": "是",
+        "explanation": "过一天是一天 = ir tirando día a día."
+      },
+      {
+        "type": "completion",
+        "prompt": "比赛还有两分钟，大家加油，多进一个球是一个＿＿！",
+        "answer": "球",
+        "hint": "Repite exactamente la cantidad.",
+        "explanation": "一个球是一个球: la unidad se repite idéntica."
+      },
+      {
+        "type": "construction",
+        "prompt": "Anima a alguien a aprovechar el poco tiempo que queda antes de un examen, usando V + 一X是一X.",
+        "keywords": [
+          "是"
+        ],
+        "sample": "离考试还有三天，能多复习一点儿是一点儿。"
+      }
+    ]
+  },
+  {
+    "id": "g4-040",
+    "level": "4",
+    "official": "（没）有什么（好）X的",
+    "title": "有什么好X的 / 没什么好X的 — «¿qué hay que…?», «no hay por qué…»",
+    "structure": "有什么 + (好) + 动词/形容词 + 的 / 没(有)什么 + (好) + 动词 + 的",
+    "structurePinyin": "yǒu shénme (hǎo) X de / méi(yǒu) shénme (hǎo) X de",
+    "explanation": "Esta estructura sirve para quitar importancia a algo o para decir que no hay motivo para hacerlo o sentirlo. Tiene dos formas con un mismo sentido de fondo:\n\n1) 有什么(好)X的？ es una pregunta retórica: «¿qué hay que X?», es decir, «no hay por qué X»: 这有什么好哭的？ = «¿por qué lloras? no hay motivo». Suele expresar desdén, impaciencia o consuelo.\n\n2) 没(有)什么(好)X的 es la afirmación directa: «no hay nada que X», «no vale la pena X»: 没什么好担心的 = «no hay nada de qué preocuparse». Es más suave que la pregunta retórica.\n\n好 aquí no significa «bueno», sino «que merezca la pena / que sea razonable»; es opcional, pero muy frecuente: 有什么好怕的 = 有什么怕的. X suele ser un verbo (哭、怕、担心、看、说、生气、紧张、奇怪) o, sin 好, un adjetivo (有什么了不起的、有什么难的 — aquí 难 sin 好). El 的 final es necesario.\n\nEl tema del que se habla puede ir delante: 这件事有什么好担心的. Es una expresión muy coloquial y emocional; según el tono puede sonar a consuelo («tranquilo, no pasa nada») o a desprecio («¿y qué tiene de especial?»), así que conviene usarla con cuidado con desconocidos o superiores.",
+    "whenToUse": "En conversación, para tranquilizar a alguien o para restar valor a algo: no hay motivo para preocuparse, llorar, presumir, etc.",
+    "formula": [
+      "(Tema) + 有什么 + 好 + verbo + 的？ (pregunta retórica)",
+      "(Tema) + 没(有)什么 + 好 + verbo + 的。",
+      "(Tema) + 有什么 + adjetivo + 的？ (有什么难的)"
+    ],
+    "positive": [
+      {
+        "zh": "只是一次小考试，有什么好紧张的？",
+        "es": "Es solo un examen pequeño, ¿por qué te pones tan nervioso?"
+      },
+      {
+        "zh": "这个电影没什么好看的，我们换一个吧。",
+        "es": "Esta película no tiene nada interesante; cambiemos de película."
+      },
+      {
+        "zh": "他不就是会说几句英语吗？有什么了不起的？",
+        "es": "Solo sabe decir cuatro frases en inglés, ¿qué tiene de extraordinario?"
+      },
+      {
+        "zh": "这道题有什么难的？我五分钟就做完了。",
+        "es": "¿Qué tiene de difícil este ejercicio? Lo terminé en cinco minutos."
+      }
+    ],
+    "negative": [
+      {
+        "zh": "事情已经解决了，没什么好担心的。",
+        "es": "El asunto ya está resuelto; no hay nada de qué preocuparse."
+      },
+      {
+        "zh": "我们都是朋友，没有什么好客气的。",
+        "es": "Somos amigos; no hace falta tanta ceremonia."
+      }
+    ],
+    "questions": [
+      {
+        "zh": "输了一场比赛而已，有什么好哭的？",
+        "es": "Solo has perdido un partido, ¿por qué lloras?"
+      },
+      {
+        "zh": "他说的是实话，你有什么好生气的？",
+        "es": "Lo que dice es verdad, ¿por qué te enfadas?"
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "有什么好担心？",
+        "right": "有什么好担心的？",
+        "why": "El 的 final forma parte de la estructura y no se omite."
+      },
+      {
+        "wrong": "没什么好的担心。",
+        "right": "没什么好担心的。",
+        "why": "好 va pegado al verbo y 的 al final de todo: 好 + verbo + 的."
+      },
+      {
+        "wrong": "这有什么好担心的吗？",
+        "right": "这有什么好担心的？",
+        "why": "Ya hay un interrogativo (什么) que hace la pregunta retórica; no se añade 吗."
+      }
+    ],
+    "compare": [
+      {
+        "with": "不用/不必 + verbo",
+        "difference": "不用担心 da un consejo directo y neutro. 没什么好担心的 dice que no hay motivo objetivo; 有什么好担心的？ es más emotivo y puede sonar a reproche."
+      },
+      {
+        "with": "反问句 con 什么 (g4-053)",
+        "difference": "有什么好X的 es un caso fijo de pregunta retórica con 什么; las preguntas retóricas con interrogativos son más amplias (谁知道？哪儿有？)."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "completion",
+        "prompt": "只是感冒，没什么好怕＿＿。",
+        "answer": "的",
+        "hint": "Cierre obligatorio.",
+        "explanation": "没什么好 + verbo + 的."
+      },
+      {
+        "type": "ordering",
+        "tokens": [
+          "这",
+          "有",
+          "什么",
+          "好",
+          "奇怪",
+          "的"
+        ],
+        "answer": "这有什么好奇怪的",
+        "explanation": "Tema + 有什么 + 好 + X + 的."
+      },
+      {
+        "type": "translation",
+        "prompt": "No hay nada que discutir; hagámoslo así.",
+        "answer": "没什么好讨论的，就这么做吧。",
+        "accept": [
+          "没有什么好讨论的，就这么做吧。",
+          "没什么好讨论的，就这样做吧。"
+        ],
+        "explanation": "没什么好 + verbo + 的."
+      },
+      {
+        "type": "correction",
+        "prompt": "这有什么好哭？",
+        "answer": "这有什么好哭的？",
+        "explanation": "Falta el 的 final."
+      },
+      {
+        "type": "choice",
+        "prompt": "大家都认识，没什么好＿＿的，随便坐吧。",
+        "options": [
+          "客气",
+          "客气了",
+          "很客气",
+          "客人"
+        ],
+        "answer": "客气",
+        "explanation": "Entre 好 y 的 va un verbo sin otros elementos: 好客气的."
+      },
+      {
+        "type": "completion",
+        "prompt": "他只是比你高一点儿，有什么了不起＿＿？",
+        "answer": "的",
+        "hint": "Termina la pregunta retórica.",
+        "explanation": "有什么 + adjetivo + 的？"
+      },
+      {
+        "type": "construction",
+        "prompt": "Tranquiliza a un amigo nervioso antes de una entrevista usando 没什么好……的 o 有什么好……的.",
+        "keywords": [
+          "什么",
+          "好",
+          "的"
+        ],
+        "sample": "你准备得这么好，有什么好紧张的？"
+      }
+    ]
+  },
+  {
+    "id": "g4-041",
+    "level": "4",
+    "official": "X是X，Y是Y",
+    "title": "X是X，Y是Y — «una cosa es X y otra es Y»",
+    "structure": "X + 是 + X，Y + 是 + Y",
+    "structurePinyin": "X shì X, Y shì Y",
+    "explanation": "La estructura X是X，Y是Y insiste en que dos cosas son distintas y no deben mezclarse: «una cosa es X y otra (muy distinta) es Y», «X es X e Y es Y». Por ejemplo, 工作是工作，生活是生活 = «el trabajo es el trabajo y la vida personal es la vida personal», es decir, no hay que mezclarlos.\n\nX e Y suelen ser sustantivos, pronombres o frases breves del mismo tipo: 你是你，我是我 («tú eres tú y yo soy yo»: cada uno es independiente); 朋友是朋友，生意是生意 («la amistad es una cosa y los negocios otra»). La expresión fija 一是一，二是二 significa «las cosas claras», «sin mezclar ni exagerar», y se usa para alguien muy riguroso: 他做事一是一，二是二.\n\nCon frecuencia la estructura va seguida de una conclusión (不能混在一起、不要放在一起谈、要分清楚) o precedida de una situación que provoca la aclaración. Puede ir con 还是 si se quiere suavizar: 你是你，我是我，我们的想法还是不一样.\n\nRegistro: coloquial, con un tono firme. Es útil para marcar límites (trabajo/vida privada, amistad/dinero) o para defender la independencia de alguien. No tiene una forma negativa propia; para negar se usa 不能把X和Y混在一起 u otras expresiones.",
+    "whenToUse": "Para separar con firmeza dos ámbitos o dos personas que alguien está mezclando o confundiendo.",
+    "formula": [
+      "X 是 X，Y 是 Y（，不能混在一起）",
+      "一是一，二是二 (expresión fija: rigor, claridad)"
+    ],
+    "positive": [
+      {
+        "zh": "工作是工作，生活是生活，周末我不想谈工作。",
+        "es": "Una cosa es el trabajo y otra la vida personal; el fin de semana no quiero hablar de trabajo."
+      },
+      {
+        "zh": "你是你，我是我，你不用替我做决定。",
+        "es": "Tú eres tú y yo soy yo; no tienes que decidir por mí."
+      },
+      {
+        "zh": "朋友是朋友，生意是生意，钱的事要说清楚。",
+        "es": "La amistad es una cosa y los negocios otra; lo del dinero hay que dejarlo claro."
+      },
+      {
+        "zh": "李老师做事一是一，二是二，从来不马虎。",
+        "es": "El profesor Li es muy riguroso con las cosas; nunca es descuidado."
+      }
+    ],
+    "negative": [
+      {
+        "zh": "爱情是爱情，友谊是友谊，你别把它们混在一起。",
+        "es": "El amor es una cosa y la amistad otra; no las mezcles."
+      },
+      {
+        "zh": "成绩是成绩，能力是能力，分数高不一定能力强。",
+        "es": "Las notas son una cosa y la capacidad otra; sacar buena nota no significa necesariamente ser capaz."
+      }
+    ],
+    "questions": [
+      {
+        "zh": "你怎么不明白，工作是工作，家是家？",
+        "es": "¿Cómo no entiendes que una cosa es el trabajo y otra la familia?"
+      },
+      {
+        "zh": "我是我，他是他，为什么要拿我跟他比？",
+        "es": "Yo soy yo y él es él, ¿por qué me comparas con él?"
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "工作是生活，生活是工作。",
+        "right": "工作是工作，生活是生活。",
+        "why": "Cada elemento se repite a ambos lados de su propio 是 (X是X); si se cruzan, el sentido cambia por completo."
+      },
+      {
+        "wrong": "工作是工作，但是生活。",
+        "right": "工作是工作，生活是生活。",
+        "why": "Las dos mitades deben ser paralelas; la segunda parte también necesita Y是Y."
+      },
+      {
+        "wrong": "你是你的，我是我的。",
+        "right": "你是你，我是我。",
+        "why": "No se añade 的; se repite el mismo elemento tal cual."
+      }
+    ],
+    "compare": [
+      {
+        "with": "X是X (g4-049, 好是好，但是……)",
+        "difference": "X是X con un solo término es concesivo: «sí, es X, pero…» (贵是贵，但是质量好). X是X，Y是Y con dos términos separa dos cosas que no deben mezclarse."
+      },
+      {
+        "with": "不是……而是……",
+        "difference": "不是X而是Y corrige: «no es X sino Y». X是X，Y是Y no corrige, sino que insiste en que ambas cosas existen pero son distintas."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "completion",
+        "prompt": "朋友是朋友，生意＿＿生意。",
+        "answer": "是",
+        "hint": "Repite la misma estructura.",
+        "explanation": "Y是Y en paralelo con X是X."
+      },
+      {
+        "type": "ordering",
+        "tokens": [
+          "你",
+          "是",
+          "你，",
+          "我",
+          "是",
+          "我"
+        ],
+        "answer": "你是你，我是我",
+        "explanation": "X是X，Y是Y."
+      },
+      {
+        "type": "translation",
+        "prompt": "El trabajo es el trabajo y la familia es la familia.",
+        "answer": "工作是工作，家庭是家庭。",
+        "accept": [
+          "工作是工作，家是家。"
+        ],
+        "explanation": "Dos mitades paralelas con 是."
+      },
+      {
+        "type": "correction",
+        "prompt": "学习是学习，玩儿是学习。",
+        "answer": "学习是学习，玩儿是玩儿。",
+        "explanation": "Cada término se repite a ambos lados de su 是."
+      },
+      {
+        "type": "choice",
+        "prompt": "他做事＿＿，从来不夸大。",
+        "options": [
+          "一是一，二是二",
+          "一个比一个",
+          "一天比一天",
+          "一是一，一是二"
+        ],
+        "answer": "一是一，二是二",
+        "explanation": "Expresión fija para hablar de alguien riguroso y claro."
+      },
+      {
+        "type": "completion",
+        "prompt": "比赛是比赛，友谊是＿＿，输了也没关系。",
+        "answer": "友谊",
+        "hint": "Repite el segundo término.",
+        "explanation": "友谊是友谊."
+      },
+      {
+        "type": "construction",
+        "prompt": "Explica a alguien que no debe mezclar dos cosas distintas, usando X是X，Y是Y.",
+        "keywords": [
+          "是"
+        ],
+        "sample": "钱是钱，感情是感情，借钱的事我们还是写清楚吧。"
+      }
+    ]
+  },
+  {
+    "id": "g4-042",
+    "level": "4",
+    "official": "X也得X，不X也得X",
+    "title": "X也得X，不X也得X — «quieras o no, tienes que X»",
+    "structure": "X + 也得 + X，不 + X + 也得 + X",
+    "structurePinyin": "X yě děi X, bù X yě děi X",
+    "explanation": "La estructura X也得X，不X也得X expresa que algo tiene que hacerse sí o sí, independientemente de la voluntad de la persona: «quieras o no, tienes que hacerlo», «te guste o no». Por ejemplo, 这个会你去也得去，不去也得去 = «a esta reunión tienes que ir, quieras o no».\n\nX es normalmente un verbo (去、做、吃、学、写、参加) y se repite cuatro veces. 得 se pronuncia aquí děi y significa «tener que», igual que 必须 pero más coloquial. La primera mitad (X也得X) significa «si lo haces (de buena gana), tienes que hacerlo»; la segunda (不X也得X), «si no quieres, también tienes que hacerlo». Juntas eliminan cualquier alternativa.\n\nA veces se usa una variante con 想: 想去也得去，不想去也得去, que hace explícita la idea de voluntad. El sujeto (o el tema) suele ir delante: 明天的考试，你考也得考，不考也得考.\n\nRegistro: muy coloquial y tajante, con tono de obligación impuesta, a veces de padres a hijos, jefes a empleados, o de uno mismo resignado ante una obligación: 没办法，我写也得写，不写也得写. No conviene usarla con superiores o en contextos formales.",
+    "whenToUse": "En conversación, para imponer una obligación sin opción o para expresar resignación ante algo inevitable.",
+    "formula": [
+      "(Tema/Sujeto) + verbo + 也得 + verbo，不 + verbo + 也得 + verbo",
+      "想 + verbo + 也得 + verbo，不想 + verbo + 也得 + verbo"
+    ],
+    "positive": [
+      {
+        "zh": "这个药很苦，可是你吃也得吃，不吃也得吃。",
+        "es": "Esta medicina es muy amarga, pero quieras o no te la tienes que tomar."
+      },
+      {
+        "zh": "明天的会很重要，你去也得去，不去也得去。",
+        "es": "La reunión de mañana es muy importante; tienes que ir sí o sí."
+      },
+      {
+        "zh": "作业明天就要交了，我写也得写，不写也得写。",
+        "es": "Los deberes hay que entregarlos mañana; me guste o no, los tengo que escribir."
+      },
+      {
+        "zh": "老板说了，这个周末大家想加班也得加班，不想加班也得加班。",
+        "es": "El jefe lo ha dicho: este fin de semana todos tienen que hacer horas extra, quieran o no."
+      }
+    ],
+    "negative": [
+      {
+        "zh": "你不想学也得学，汉语考试下个月就到了。",
+        "es": "Aunque no quieras estudiar, tienes que hacerlo; el examen de chino es el mes que viene."
+      },
+      {
+        "zh": "这次比赛你不参加也得参加，队里没有别人了。",
+        "es": "En esta competición tienes que participar aunque no quieras; no queda nadie más en el equipo."
+      }
+    ],
+    "questions": [
+      {
+        "zh": "为什么这件事我做也得做，不做也得做？",
+        "es": "¿Por qué tengo que hacer esto sí o sí?"
+      },
+      {
+        "zh": "难道这个手术他做也得做，不做也得做吗？",
+        "es": "¿Es que tiene que operarse sí o sí?"
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "你去也得去，不去也去。",
+        "right": "你去也得去，不去也得去。",
+        "why": "Las dos mitades deben llevar 也得; sin 得 se pierde la idea de obligación."
+      },
+      {
+        "wrong": "你去也要得去，不去也要得去。",
+        "right": "你去也得去，不去也得去。",
+        "why": "得 (děi) ya significa «tener que»; no se combina con 要."
+      },
+      {
+        "wrong": "你去也得去，没去也得去。",
+        "right": "你去也得去，不去也得去。",
+        "why": "Se trata de voluntad o de una obligación futura, por eso se niega con 不, no con 没."
+      }
+    ],
+    "compare": [
+      {
+        "with": "必须",
+        "difference": "你必须去 es una obligación neutra. 去也得去，不去也得去 añade énfasis emocional: no hay alternativa y no importa la voluntad de la persona."
+      },
+      {
+        "with": "说什么也得X (g4-047)",
+        "difference": "说什么也得去 subraya la determinación («cueste lo que cueste, tengo que ir»). X也得X，不X也得X subraya que la voluntad no cuenta («quieras o no»)."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "completion",
+        "prompt": "这份报告你写也得写，不写也＿＿写。",
+        "answer": "得",
+        "hint": "«tener que» coloquial (děi).",
+        "explanation": "La segunda mitad también lleva 也得."
+      },
+      {
+        "type": "ordering",
+        "tokens": [
+          "你",
+          "吃",
+          "也得",
+          "吃，",
+          "不",
+          "吃",
+          "也得",
+          "吃"
+        ],
+        "answer": "你吃也得吃，不吃也得吃",
+        "explanation": "Sujeto + X也得X，不X也得X."
+      },
+      {
+        "type": "translation",
+        "prompt": "Quieras o no, tienes que estudiar.",
+        "answer": "你学也得学，不学也得学。",
+        "accept": [
+          "你想学也得学，不想学也得学。"
+        ],
+        "explanation": "Se repite el verbo 学 cuatro veces."
+      },
+      {
+        "type": "correction",
+        "prompt": "你参加也得参加，不参加也参加。",
+        "answer": "你参加也得参加，不参加也得参加。",
+        "explanation": "Falta 得 en la segunda mitad."
+      },
+      {
+        "type": "choice",
+        "prompt": "明天的考试你考也得考，＿＿考也得考。",
+        "options": [
+          "不",
+          "没",
+          "别",
+          "还"
+        ],
+        "answer": "不",
+        "explanation": "Voluntad o futuro: negación con 不."
+      },
+      {
+        "type": "completion",
+        "prompt": "手机里的照片太多了，删＿＿得删，不删也得删。",
+        "answer": "也",
+        "hint": "Adverbio antes de 得.",
+        "explanation": "X也得X."
+      },
+      {
+        "type": "construction",
+        "prompt": "Escribe una frase en la que alguien (un padre, un jefe) obliga a otro a hacer algo sin opción, con X也得X，不X也得X.",
+        "keywords": [
+          "也得",
+          "不"
+        ],
+        "sample": "这本书下周就要还，你看也得看，不看也得看。"
+      }
+    ]
+  },
+  {
+    "id": "g4-043",
+    "level": "4",
+    "official": "X就是了",
+    "title": "X就是了 — «y ya está», «no te preocupes, que…»",
+    "structure": "动词短语 + 就是了",
+    "structurePinyin": "dòngcí duǎnyǔ + jiù shì le",
+    "explanation": "就是了 al final de la frase da un tono de seguridad y despreocupación: «basta con…», «y ya está», «no te preocupes, que lo haré». Se usa para tranquilizar al interlocutor, para asegurar que algo se hará o para restar importancia a un problema.\n\nTiene dos usos principales. (1) Promesa o garantía: 你放心，我明天一定还你就是了 = «tranquilo, mañana te lo devuelvo sin falta». (2) Solución sencilla, a menudo un consejo: 不会就问老师就是了 = «si no lo sabes, pregúntale al profesor y ya está»; 你不喜欢，不吃就是了 = «si no te gusta, no te lo comas y punto».\n\nOrden: 就是了 se coloca al final de la frase, después del verbo y su complemento. Frecuentemente la frase anterior plantea un problema o preocupación y la siguiente da la solución con 就是了. A menudo aparece con 你放心、别着急、没关系.\n\nRegistro: coloquial. Según el tono puede sonar cariñoso y tranquilizador, o algo impaciente («¡que sí, que lo hago!»). No confundir con 就是 sin 了 en el sentido de «precisamente» o «sólo», ni con 就是 «es decir». La estructura no tiene forma negativa propia, pero el verbo que la precede puede ser negativo: 不去就是了 («pues no voy y ya está»).",
+    "whenToUse": "Para tranquilizar, prometer algo o proponer una solución sencilla con tono relajado (a veces algo impaciente).",
+    "formula": [
+      "(你放心，) Sujeto + verbo + objeto + 就是了",
+      "Problema，(就) + solución + 就是了",
+      "不 + verbo + 就是了 (renuncia sencilla)"
+    ],
+    "positive": [
+      {
+        "zh": "你放心，我明天一定把钱还给你就是了。",
+        "es": "Tranquilo, mañana te devuelvo el dinero sin falta."
+      },
+      {
+        "zh": "不知道路怎么走，问问别人就是了。",
+        "es": "Si no sabes el camino, pregúntale a alguien y ya está."
+      },
+      {
+        "zh": "别着急，坏了再买一个就是了。",
+        "es": "No te agobies; si se ha roto, compramos otro y listo."
+      },
+      {
+        "zh": "这件事你别管了，交给我就是了。",
+        "es": "No te preocupes de esto; déjamelo a mí y ya está."
+      }
+    ],
+    "negative": [
+      {
+        "zh": "你不喜欢这个菜，不吃就是了，别生气。",
+        "es": "Si no te gusta este plato, no te lo comas y punto; no te enfades."
+      },
+      {
+        "zh": "他不想去，我们不叫他就是了。",
+        "es": "Si él no quiere ir, pues no lo llamamos y ya está."
+      }
+    ],
+    "questions": [
+      {
+        "zh": "你着什么急？我等会儿做就是了，好吗？",
+        "es": "¿Por qué tanta prisa? Lo hago dentro de un rato, ¿vale?"
+      },
+      {
+        "zh": "如果实在太累，休息一天就是了，有什么问题？",
+        "es": "Si de verdad estás tan cansado, descansa un día y ya está; ¿qué problema hay?"
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "我就是了明天去。",
+        "right": "我明天去就是了。",
+        "why": "就是了 va al final de la frase, después del verbo y sus complementos."
+      },
+      {
+        "wrong": "你放心，我会还你就是。",
+        "right": "你放心，我会还你就是了。",
+        "why": "En este uso tranquilizador se necesita 了 final; 就是 solo no tiene este valor."
+      },
+      {
+        "wrong": "你别担心，问老师就是了吗？",
+        "right": "你别担心，问老师就是了。",
+        "why": "就是了 tiene un tono afirmativo y concluyente; no se combina con 吗."
+      }
+    ],
+    "compare": [
+      {
+        "with": "就行了 / 就可以了",
+        "difference": "问老师就行了 dice objetivamente que basta con eso. 问老师就是了 añade un tono subjetivo: tranquilizador o algo impaciente, «no le des más vueltas»."
+      },
+      {
+        "with": "就是 (= precisamente / es decir)",
+        "difference": "就是 sin 了 en mitad de la frase significa «precisamente», «solo» o «es decir» (他就是我说的那个人). 就是了 al final es la partícula de tranquilidad o promesa."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "completion",
+        "prompt": "你别生气，我下次注意＿＿＿＿＿＿。",
+        "answer": "就是了",
+        "hint": "Cierre tranquilizador.",
+        "explanation": "Verbo + 就是了 = promesa con tono relajado."
+      },
+      {
+        "type": "ordering",
+        "tokens": [
+          "不",
+          "会",
+          "就",
+          "问",
+          "老师",
+          "就是了"
+        ],
+        "answer": "不会就问老师就是了",
+        "explanation": "Problema + 就 + solución + 就是了."
+      },
+      {
+        "type": "translation",
+        "prompt": "Tranquilo, te llamo esta noche sin falta.",
+        "answer": "你放心，我今天晚上一定给你打电话就是了。",
+        "accept": [
+          "放心，我今天晚上一定给你打电话就是了。",
+          "你放心，我今晚一定给你打电话就是了。"
+        ],
+        "explanation": "Promesa + 就是了 al final."
+      },
+      {
+        "type": "correction",
+        "prompt": "我就是了明天给你回复。",
+        "answer": "我明天给你回复就是了。",
+        "explanation": "就是了 va al final de la frase."
+      },
+      {
+        "type": "choice",
+        "prompt": "电影票卖完了？那我们改天再看＿＿。",
+        "options": [
+          "就是了",
+          "就是",
+          "是的",
+          "就了"
+        ],
+        "answer": "就是了",
+        "explanation": "Solución sencilla con tono relajado: 就是了."
+      },
+      {
+        "type": "completion",
+        "prompt": "你不愿意去，不去就＿＿了，我不会怪你。",
+        "answer": "是",
+        "hint": "就……了",
+        "explanation": "不去就是了 = pues no vayas y ya está."
+      },
+      {
+        "type": "construction",
+        "prompt": "Tranquiliza a alguien que se preocupa porque perdió un objeto, usando 就是了.",
+        "keywords": [
+          "就是了"
+        ],
+        "sample": "雨伞丢了没关系，再买一把就是了。"
+      }
+    ]
+  },
+  {
+    "id": "g4-044",
+    "level": "4",
+    "official": "还X呢",
+    "title": "还X呢 — «¡y encima se dice X!» (ironía y reproche)",
+    "structure": "还 + 名词/动词短语 + 呢",
+    "structurePinyin": "hái + X + ne",
+    "explanation": "还X呢 es una estructura irónica que expresa reproche, burla o decepción: alguien tiene una identidad o condición X, pero no se comporta como se esperaría de ella. Equivale a «¡y se supone que eres X!», «¡vaya X estás hecho!». Por ejemplo, 还大学生呢，连这个字都不认识 = «¡y eso que eres universitario!, ni siquiera conoces este carácter».\n\nX suele ser un sustantivo de identidad, cargo o cualidad: 大学生、老师、哥哥、经理、北京人、专家. La frase con 还X呢 va normalmente al principio, y después se explica el comportamiento que contradice esa identidad, a menudo con 连……都/也…… o con una pregunta retórica.\n\nUn segundo uso, con verbo o frase verbal, rechaza lo que acaba de decir el otro: A: 我们去看电影吧。B: 还看电影呢，作业还没写完！ = «¿cine?, ¡si todavía no has terminado los deberes!». Aquí 还X呢 retoma las palabras del interlocutor para desecharlas.\n\n还 se pronuncia hái y 呢 es obligatorio al final. El sujeto puede ir delante (你还大学生呢) o omitirse. Registro: muy coloquial y emocional; puede resultar ofensivo, así que se usa entre personas de confianza o en tono de broma. No tiene forma negativa propia.",
+    "whenToUse": "Para reprochar irónicamente que alguien no está a la altura de lo que es (o dice ser), o para rechazar una propuesta repitiéndola.",
+    "formula": [
+      "(Sujeto +) 还 + identidad + 呢，+ comportamiento contrario",
+      "A: propuesta。B: 还 + verbo + 呢，+ razón para rechazarla"
+    ],
+    "positive": [
+      {
+        "zh": "还大学生呢，连这么简单的题都不会做。",
+        "es": "¡Y eso que eres universitario!, ni siquiera sabes hacer un ejercicio tan fácil."
+      },
+      {
+        "zh": "你还哥哥呢，怎么跟妹妹抢东西吃？",
+        "es": "¡Vaya hermano mayor!, ¿cómo le quitas la comida a tu hermana pequeña?"
+      },
+      {
+        "zh": "他还北京人呢，连故宫都没去过。",
+        "es": "¡Y dice que es de Pekín!, ni siquiera ha estado en la Ciudad Prohibida."
+      },
+      {
+        "zh": "还旅游呢，钱都花完了！",
+        "es": "¿Viajar?, ¡si ya nos hemos gastado todo el dinero!"
+      }
+    ],
+    "negative": [
+      {
+        "zh": "还老师呢，自己说的话都不记得。",
+        "es": "¡Y eso que es profesor!, no recuerda ni lo que él mismo ha dicho."
+      },
+      {
+        "zh": "还睡觉呢，都八点了，你上班要迟到了！",
+        "es": "¿Dormir?, ¡son ya las ocho, vas a llegar tarde al trabajo!"
+      }
+    ],
+    "questions": [
+      {
+        "zh": "你还经理呢，怎么连这点小事都解决不了？",
+        "es": "¡Y eres el gerente!, ¿cómo no puedes resolver ni un asunto tan pequeño?"
+      },
+      {
+        "zh": "还买新手机呢？你上个月刚买了一个！",
+        "es": "¿Otro móvil nuevo? ¡Si te compraste uno el mes pasado!"
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "还大学生，连这个都不知道。",
+        "right": "还大学生呢，连这个都不知道。",
+        "why": "呢 es obligatorio; sin él la frase pierde el tono irónico y queda incompleta."
+      },
+      {
+        "wrong": "你是还大学生呢。",
+        "right": "你还大学生呢。",
+        "why": "En esta estructura no se usa 是 entre el sujeto y 还; la estructura 还X呢 funciona sin verbo copulativo."
+      },
+      {
+        "wrong": "还大学生呢，你很聪明。",
+        "right": "你真是个好学生，很聪明。",
+        "why": "还X呢 siempre expresa reproche o ironía; no puede usarse para elogiar."
+      }
+    ],
+    "compare": [
+      {
+        "with": "还……呢 (acción en curso: 他还睡觉呢)",
+        "difference": "他还在睡觉呢 describe un hecho: «todavía está durmiendo». En 还X呢 irónico, X es una identidad o una propuesta que se rechaza, y la frase siguiente muestra la contradicción."
+      },
+      {
+        "with": "连……都……",
+        "difference": "连……都…… marca un ejemplo extremo («ni siquiera…»). Suele aparecer junto a 还X呢 para mostrar el comportamiento que contradice la identidad X."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "completion",
+        "prompt": "还医生＿＿，自己生病了也不去看。",
+        "answer": "呢",
+        "hint": "Partícula final obligatoria.",
+        "explanation": "还 + identidad + 呢."
+      },
+      {
+        "type": "ordering",
+        "tokens": [
+          "你",
+          "还",
+          "班长",
+          "呢",
+          "，",
+          "怎么",
+          "迟到了"
+        ],
+        "answer": "你还班长呢，怎么迟到了",
+        "explanation": "Sujeto + 还 + identidad + 呢，+ reproche."
+      },
+      {
+        "type": "translation",
+        "prompt": "¡Y eso que es cocinero!, ni siquiera sabe hacer arroz.",
+        "answer": "他还厨师呢，连米饭都不会做。",
+        "accept": [
+          "还厨师呢，连米饭都不会做。",
+          "他还厨师呢，连米饭也不会做。"
+        ],
+        "explanation": "还X呢 + 连……都/也……"
+      },
+      {
+        "type": "correction",
+        "prompt": "你是还老师呢，这个字也写错了。",
+        "answer": "你还老师呢，这个字也写错了。",
+        "explanation": "En 还X呢 no se usa 是."
+      },
+      {
+        "type": "choice",
+        "prompt": "A：我们周末去爬山吧！B：＿＿，你的腿还没好呢！",
+        "options": [
+          "还爬山呢",
+          "还爬山吧",
+          "也爬山呢",
+          "爬山就是了"
+        ],
+        "answer": "还爬山呢",
+        "explanation": "Se rechaza la propuesta repitiéndola con 还……呢."
+      },
+      {
+        "type": "completion",
+        "prompt": "你＿＿中国人呢，连这个成语都不知道？",
+        "answer": "还",
+        "hint": "Adverbio de la estructura irónica.",
+        "explanation": "你还中国人呢 = ¡y eres chino!"
+      },
+      {
+        "type": "construction",
+        "prompt": "Escribe un reproche irónico a alguien que no está a la altura de su cargo o identidad, con 还……呢.",
+        "keywords": [
+          "还",
+          "呢"
+        ],
+        "sample": "你还司机呢，连路都不认识。"
+      }
+    ]
+  },
+  {
+    "id": "g4-045",
+    "level": "4",
+    "official": "你X你的吧",
+    "title": "你X你的吧 — «tú sigue con lo tuyo»",
+    "structure": "你 + 动词 + 你的 + 吧",
+    "structurePinyin": "nǐ + dòngcí + nǐ de + ba",
+    "explanation": "La estructura 你X你的吧 invita al interlocutor a seguir con lo que está haciendo y a no preocuparse por el hablante ni por otra cosa: «tú sigue con lo tuyo», «no te preocupes por mí, sigue (trabajando, comiendo…)». Por ejemplo, 你忙你的吧，我自己去就行 = «tú sigue con tus cosas, ya voy yo solo».\n\nX es un verbo, normalmente monosilábico y de actividad cotidiana: 忙、做、吃、看、写、玩、睡、说. 你的 no se refiere a un objeto concreto, sino a «tu actividad», «lo tuyo». El 吧 final suaviza la frase y la convierte en sugerencia amable.\n\nLa estructura también puede aplicarse a otras personas: 他看他的书，我听我的音乐 = «él a lo suyo con su libro y yo a lo mío con mi música»: cada uno hace lo suyo sin molestar al otro. En este caso, entre 的 y el final puede aparecer un sustantivo (书、音乐) y no lleva 吧.\n\nTono: depende del contexto. Lo más frecuente es que sea amable y considerado («no te molestes por mí»). Pero con un tono seco puede expresar indiferencia o enfado: 你说你的，我不听 = «tú di lo que quieras, que no te escucho». Es una estructura muy coloquial. En negación se usa 别管我，你X你的吧 o 不用管我.",
+    "whenToUse": "Para decirle a alguien amablemente que no interrumpa su actividad por ti, o para describir que cada uno va a lo suyo.",
+    "formula": [
+      "你 + verbo + 你的 + 吧（，我……）",
+      "A + verbo + A的 (+ sustantivo)，B + verbo + B的 (+ sustantivo)",
+      "不用管我，你 + verbo + 你的 + 吧"
+    ],
+    "positive": [
+      {
+        "zh": "你忙你的吧，我在这儿等一会儿就行。",
+        "es": "Tú sigue con lo tuyo; yo espero aquí un rato y ya está."
+      },
+      {
+        "zh": "不用管我，你吃你的吧，我已经吃过了。",
+        "es": "No te preocupes por mí, sigue comiendo; yo ya he comido."
+      },
+      {
+        "zh": "你看你的书吧，我出去散散步。",
+        "es": "Tú sigue leyendo tu libro; yo voy a dar un paseo."
+      },
+      {
+        "zh": "在宿舍里，他玩他的游戏，我写我的作业，谁也不打扰谁。",
+        "es": "En la residencia, él va a lo suyo con sus juegos y yo con mis deberes; nadie molesta a nadie."
+      }
+    ],
+    "negative": [
+      {
+        "zh": "别管我了，你做你的吧。",
+        "es": "No te preocupes por mí, sigue con lo tuyo."
+      },
+      {
+        "zh": "你说你的，我不想听。",
+        "es": "Tú di lo que quieras, que no te pienso escuchar."
+      }
+    ],
+    "questions": [
+      {
+        "zh": "你写你的吧，我不打扰你，好吗？",
+        "es": "Sigue escribiendo, no te molesto, ¿vale?"
+      },
+      {
+        "zh": "我可以在旁边坐一会儿吗？你看你的电视吧。",
+        "es": "¿Puedo sentarme aquí un rato? Tú sigue viendo la tele."
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "你忙你吧。",
+        "right": "你忙你的吧。",
+        "why": "Se necesita 的: 你的 significa «lo tuyo», tu actividad."
+      },
+      {
+        "wrong": "你忙我的吧。",
+        "right": "你忙你的吧。",
+        "why": "El pronombre se repite: el mismo sujeto hace lo suyo (你……你的)."
+      },
+      {
+        "wrong": "你的忙你吧。",
+        "right": "你忙你的吧。",
+        "why": "El orden es sujeto + verbo + sujeto + 的; el verbo va entre los dos pronombres."
+      }
+    ],
+    "compare": [
+      {
+        "with": "你先忙吧",
+        "difference": "你先忙吧 es una fórmula de despedida («te dejo, que tienes cosas que hacer»). 你忙你的吧 subraya que no tiene que interrumpir lo que hace por el hablante."
+      },
+      {
+        "with": "各……各的",
+        "difference": "各做各的 / 各说各的 dice que cada uno hace lo suyo de forma general. 你X你的 se dirige a una persona concreta; con dos sujetos (他X他的，我X我的) expresa lo mismo que 各X各的."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "completion",
+        "prompt": "你睡你＿＿吧，我轻轻地出去。",
+        "answer": "的",
+        "hint": "«lo tuyo»",
+        "explanation": "你 + verbo + 你的 + 吧."
+      },
+      {
+        "type": "ordering",
+        "tokens": [
+          "你",
+          "忙",
+          "你的",
+          "吧"
+        ],
+        "answer": "你忙你的吧",
+        "explanation": "你 + verbo + 你的 + 吧."
+      },
+      {
+        "type": "translation",
+        "prompt": "Tú sigue trabajando; yo me voy a casa primero.",
+        "answer": "你忙你的吧，我先回家了。",
+        "accept": [
+          "你做你的吧，我先回家了。",
+          "你工作你的吧，我先回家了。"
+        ],
+        "explanation": "你X你的吧 + lo que hace el hablante."
+      },
+      {
+        "type": "correction",
+        "prompt": "不用管我，你吃我的吧。",
+        "answer": "不用管我，你吃你的吧。",
+        "explanation": "El pronombre se repite: 你吃你的."
+      },
+      {
+        "type": "choice",
+        "prompt": "他们俩在一个办公室，可是他做他的，她做＿＿，很少说话。",
+        "options": [
+          "她的",
+          "他的",
+          "你的",
+          "自己"
+        ],
+        "answer": "她的",
+        "explanation": "Cada persona hace lo suyo: 她做她的."
+      },
+      {
+        "type": "completion",
+        "prompt": "你＿＿你的吧，我不打扰你学习了。",
+        "answer": "学",
+        "accept": [
+          "看",
+          "写"
+        ],
+        "hint": "Verbo de actividad.",
+        "explanation": "你学你的吧: sigue estudiando."
+      },
+      {
+        "type": "construction",
+        "prompt": "Dile a un amigo que siga viendo su serie y que no se preocupe por ti, usando 你X你的吧.",
+        "keywords": [
+          "你",
+          "你的",
+          "吧"
+        ],
+        "sample": "你看你的电视剧吧，我自己做饭。"
+      }
+    ]
+  },
+  {
+    "id": "g4-046",
+    "level": "4",
+    "official": "让/叫你X你就X",
+    "title": "让/叫你X你就X — «si te dicen que X, tú X (y punto)»",
+    "structure": "让/叫 + 你 + 动词 + 你就 + 动词",
+    "structurePinyin": "ràng/jiào nǐ + X + nǐ jiù + X",
+    "explanation": "La estructura 让/叫你X你就X significa «si te digo (o te dicen) que hagas X, hazlo y no discutas». Expresa una orden o un consejo insistente con un matiz de impaciencia: el hablante no quiere más preguntas ni excusas. Por ejemplo, 让你去你就去，别问那么多 = «si te digo que vayas, ve y no preguntes tanto».\n\n让 y 叫 son verbos causativos («hacer que alguien haga algo», «decir a alguien que haga algo»); aquí son intercambiables, aunque 叫 es un poco más coloquial. X es un verbo o frase verbal y se repite tal cual en la segunda parte después de 就. El 就 indica consecuencia inmediata: «entonces, simplemente…».\n\nTambién puede aplicarse a otras personas: 老师让我们写，我们就写 = «si el profesor nos dice que escribamos, escribimos». Con frecuencia la estructura va seguida de 别……了 o 不要问为什么, que refuerzan el tono.\n\nPuede sonar autoritario, como cuando un padre habla a un hijo, pero también afectuoso entre amigos: 让你吃你就吃，别客气 = «si te digo que comas, come, no te cortes». Es coloquial. La forma negativa se construye con 别/不要: 让你别去你就别去 = «si te digo que no vayas, no vayas».",
+    "whenToUse": "En conversación, para insistir en que alguien haga lo que se le dice sin discutir; también para animar a alguien a no ser tan ceremonioso.",
+    "formula": [
+      "让/叫 + 你 + verbo + 你就 + verbo（，别……）",
+      "让/叫 + 你 + 别 + verbo + 你就 + 别 + verbo",
+      "A + 让 + B + verbo，B + 就 + verbo"
+    ],
+    "positive": [
+      {
+        "zh": "让你去你就去，别问那么多为什么。",
+        "es": "Si te digo que vayas, ve y no preguntes tanto por qué."
+      },
+      {
+        "zh": "叫你吃你就吃，在我家别客气。",
+        "es": "Si te digo que comas, come; en mi casa no te cortes."
+      },
+      {
+        "zh": "医生让你休息你就休息，工作的事以后再说。",
+        "es": "Si el médico te dice que descanses, descansa; lo del trabajo ya lo veremos."
+      },
+      {
+        "zh": "经理叫我们加班，我们就加班，有什么办法？",
+        "es": "Si el gerente nos dice que hagamos horas extra, las hacemos; ¿qué le vamos a hacer?"
+      }
+    ],
+    "negative": [
+      {
+        "zh": "让你别说你就别说，这件事很重要。",
+        "es": "Si te digo que no digas nada, no lo digas; este asunto es importante."
+      },
+      {
+        "zh": "妈妈叫你别玩手机你就别玩了。",
+        "es": "Si mamá te dice que dejes el móvil, déjalo."
+      }
+    ],
+    "questions": [
+      {
+        "zh": "让你等你就等，着什么急？",
+        "es": "Si te dicen que esperes, espera; ¿a qué viene tanta prisa?"
+      },
+      {
+        "zh": "老师让你重写，你就重写嘛，有什么好生气的？",
+        "es": "Si el profesor te dice que lo vuelvas a escribir, hazlo; ¿por qué te enfadas?"
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "让你去你去。",
+        "right": "让你去你就去。",
+        "why": "就 es necesario en la segunda parte para marcar la consecuencia inmediata y el tono de la estructura."
+      },
+      {
+        "wrong": "让你去就你去。",
+        "right": "让你去你就去。",
+        "why": "就 es un adverbio y va después del sujeto (你就去), nunca delante de él."
+      },
+      {
+        "wrong": "让你去你就走。（con el sentido de la estructura）",
+        "right": "让你走你就走。",
+        "why": "El mismo verbo X se repite en las dos partes; si cambia, se pierde la idea de «haz exactamente lo que se te dice»."
+      }
+    ],
+    "compare": [
+      {
+        "with": "X就是了",
+        "difference": "去就是了 lo dice el que va a actuar («vale, voy y ya está»), o propone una solución. 让你去你就去 lo dice quien da la orden e insiste en que se cumpla."
+      },
+      {
+        "with": "X也得X，不X也得X",
+        "difference": "去也得去，不去也得去 subraya que no importa la voluntad: es obligatorio. 让你去你就去 subraya que no hay que discutir ni pedir explicaciones."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "completion",
+        "prompt": "让你坐你＿＿坐，别站着了。",
+        "answer": "就",
+        "hint": "Adverbio de consecuencia.",
+        "explanation": "让你X你就X."
+      },
+      {
+        "type": "ordering",
+        "tokens": [
+          "叫",
+          "你",
+          "睡",
+          "你",
+          "就",
+          "睡"
+        ],
+        "answer": "叫你睡你就睡",
+        "explanation": "叫 + 你 + X + 你就 + X."
+      },
+      {
+        "type": "translation",
+        "prompt": "Si te digo que lo tomes, tómalo; no seas tan formal.",
+        "answer": "让你拿你就拿，别客气。",
+        "accept": [
+          "叫你拿你就拿，别客气。",
+          "让你拿你就拿，别那么客气。"
+        ],
+        "explanation": "让/叫你X你就X + 别客气."
+      },
+      {
+        "type": "correction",
+        "prompt": "让你走就你走。",
+        "answer": "让你走你就走。",
+        "explanation": "就 va después del sujeto."
+      },
+      {
+        "type": "choice",
+        "prompt": "医生让你少喝酒，你＿＿少喝点儿吧。",
+        "options": [
+          "就",
+          "才",
+          "都",
+          "再"
+        ],
+        "answer": "就",
+        "explanation": "La segunda parte lleva 就: 你就少喝点儿."
+      },
+      {
+        "type": "completion",
+        "prompt": "让你别去你就＿＿去。",
+        "answer": "别",
+        "hint": "Forma negativa.",
+        "explanation": "La negación se repite con 别 en las dos partes."
+      },
+      {
+        "type": "construction",
+        "prompt": "Escribe una frase en la que alguien insiste en que otra persona siga un consejo, usando 让/叫你X你就X.",
+        "keywords": [
+          "你就"
+        ],
+        "sample": "叫你多穿点儿你就多穿点儿，外面很冷。"
+      }
+    ]
+  },
+  {
+    "id": "g4-047",
+    "level": "4",
+    "official": "说什么/怎么（着）也得X",
+    "title": "说什么/怎么也得X — «sea como sea, hay que X»",
+    "structure": "说什么/怎么(着) + 也得 + 动词短语",
+    "structurePinyin": "shuō shénme / zěnme(zhe) + yě děi + X",
+    "explanation": "说什么也得X y 怎么(着)也得X expresan una determinación firme: algo debe hacerse pase lo que pase, cueste lo que cueste: «sea como sea, tengo que…», «como mínimo hay que…». Por ejemplo, 这次比赛我们说什么也得赢 = «este partido tenemos que ganarlo sí o sí».\n\nAquí 说什么 no significa «decir algo»; es una expresión fija equivalente a «digan lo que digan», «pase lo que pase». 怎么(着) significa «de una forma u otra» y es un poco más coloquial; 着 es opcional (怎么也得 / 怎么着也得). 得 se pronuncia děi: «tener que».\n\nHay un matiz útil: 怎么(着)也得 + cantidad expresa a menudo un mínimo estimado: 去机场怎么也得一个小时 = «ir al aeropuerto lleva como mínimo una hora»; 这件衣服怎么着也得五百块 = «esta prenda costará por lo menos quinientos yuanes». 说什么也得 se usa más para la voluntad.\n\nLa forma negativa usa 说什么也不/怎么也不 + verbo, con el sentido de «de ninguna manera»: 他说什么也不同意 = «no acepta de ninguna manera» (ver también 怎么都/也不, g4-037). Es una expresión coloquial y enfática, muy frecuente en el habla.",
+    "whenToUse": "Para expresar una decisión inquebrantable (hay que hacerlo sí o sí) o una estimación mínima (como poco…).",
+    "formula": [
+      "Sujeto + 说什么 + 也得 + verbo (determinación)",
+      "(Actividad) + 怎么(着) + 也得 + cantidad (mínimo)",
+      "Sujeto + 说什么 + 也不 + verbo (negativa rotunda)"
+    ],
+    "positive": [
+      {
+        "zh": "这次机会太难得了，我说什么也得试一试。",
+        "es": "Esta oportunidad es muy difícil de conseguir; sea como sea, tengo que intentarlo."
+      },
+      {
+        "zh": "你帮了我这么大的忙，我怎么着也得请你吃顿饭。",
+        "es": "Me has ayudado tanto que, como mínimo, tengo que invitarte a comer."
+      },
+      {
+        "zh": "从这儿开车到上海，怎么也得五个小时。",
+        "es": "De aquí a Shanghái en coche se tarda como poco cinco horas."
+      },
+      {
+        "zh": "奶奶生日，我们说什么也得回家一趟。",
+        "es": "Es el cumpleaños de la abuela; pase lo que pase, tenemos que ir a casa."
+      }
+    ],
+    "negative": [
+      {
+        "zh": "我们劝了半天，他说什么也不肯去医院。",
+        "es": "Estuvimos un buen rato insistiendo, pero no hubo manera de que fuera al hospital."
+      },
+      {
+        "zh": "这件事她说什么也不同意。",
+        "es": "En este asunto ella no está de acuerdo de ninguna manera."
+      }
+    ],
+    "questions": [
+      {
+        "zh": "这么重要的会，你说什么也得参加吧？",
+        "es": "Una reunión tan importante, tendrás que ir sí o sí, ¿no?"
+      },
+      {
+        "zh": "买一台这样的电脑，怎么着也得五千块吧？",
+        "es": "Un ordenador así costará como mínimo cinco mil yuanes, ¿no?"
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "我说什么也要得去。",
+        "right": "我说什么也得去。",
+        "why": "得 (děi) ya significa «tener que»; no se combina con 要. Se puede decir 说什么也要去, pero no 也要得."
+      },
+      {
+        "wrong": "我说什么得去。",
+        "right": "我说什么也得去。",
+        "why": "Falta 也, que enlaza la expresión indefinida (说什么) con el resultado, igual que en 怎么也/无论……也."
+      },
+      {
+        "wrong": "去机场说什么也得一个小时。",
+        "right": "去机场怎么也得一个小时。",
+        "why": "Para estimar un mínimo (tiempo, dinero) se usa 怎么(着)也得; 说什么也得 expresa voluntad o determinación."
+      }
+    ],
+    "compare": [
+      {
+        "with": "无论如何也要……",
+        "difference": "无论如何也要 es la versión más formal y escrita. 说什么/怎么也得 es coloquial y muy expresiva."
+      },
+      {
+        "with": "至少",
+        "difference": "至少一个小时 es una estimación neutra. 怎么也得一个小时 da la misma idea de mínimo con un tono más coloquial y convencido."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "completion",
+        "prompt": "明天的考试很重要，我说什么＿＿得去。",
+        "answer": "也",
+        "hint": "Adverbio entre 说什么 y 得.",
+        "explanation": "说什么也得 + verbo."
+      },
+      {
+        "type": "ordering",
+        "tokens": [
+          "这次",
+          "比赛",
+          "我们",
+          "说什么",
+          "也得",
+          "赢"
+        ],
+        "answer": "这次比赛我们说什么也得赢",
+        "explanation": "Tema + sujeto + 说什么也得 + verbo."
+      },
+      {
+        "type": "translation",
+        "prompt": "Ir de aquí a la estación lleva como mínimo media hora.",
+        "answer": "从这儿到车站怎么也得半个小时。",
+        "accept": [
+          "从这儿去车站怎么也得半个小时。",
+          "从这儿到车站怎么着也得半个小时。"
+        ],
+        "explanation": "Estimación mínima: 怎么(着)也得 + cantidad."
+      },
+      {
+        "type": "correction",
+        "prompt": "他说什么也要得来。",
+        "answer": "他说什么也得来。",
+        "explanation": "No se combinan 要 y 得 (děi)."
+      },
+      {
+        "type": "choice",
+        "prompt": "这么大的房子，房租＿＿也得一万块吧。",
+        "options": [
+          "怎么着",
+          "说什么",
+          "为什么",
+          "什么样"
+        ],
+        "answer": "怎么着",
+        "explanation": "Estimación de un mínimo: 怎么着也得."
+      },
+      {
+        "type": "choice",
+        "prompt": "妈妈病了，我＿＿也得回去看看她。",
+        "options": [
+          "说什么",
+          "为什么",
+          "什么时候",
+          "怎么样"
+        ],
+        "answer": "说什么",
+        "explanation": "Determinación firme: 说什么也得."
+      },
+      {
+        "type": "construction",
+        "prompt": "Expresa algo que quieres hacer este año pase lo que pase, con 说什么也得.",
+        "keywords": [
+          "说什么",
+          "也得"
+        ],
+        "sample": "今年我说什么也得通过HSK四级考试。"
+      }
+    ]
+  },
+  {
+    "id": "g4-048",
+    "level": "4",
+    "official": "X就X（点儿）吧",
+    "title": "X就X（点儿）吧 — «pues que sea X, da igual»",
+    "structure": "形容词/动词 + 就 + 形容词/动词 + (点儿) + 吧",
+    "structurePinyin": "X jiù X (diǎnr) ba",
+    "explanation": "La estructura X就X(点儿)吧 expresa aceptación resignada o tolerancia ante un inconveniente: «que sea X, no importa», «pues X, qué le vamos a hacer». Por ejemplo, 贵就贵点儿吧，质量好就行 = «que sea un poco caro, da igual; lo importante es que tenga buena calidad».\n\nX es normalmente un adjetivo con sentido negativo o poco deseable (贵、远、小、累、晚、旧、慢) o un verbo (去、等、输、丢). Con adjetivos, se suele añadir 点儿 o 一点儿 después del segundo X: 远就远点儿吧. Con verbos se usa sin 点儿 y a veces con 了: 丢就丢了吧 = «si se ha perdido, pues perdido está».\n\nLa frase suele ir acompañada de una justificación (只要……就行、反正……) que explica por qué el inconveniente es aceptable. 吧 al final aporta el tono de concesión o resignación; sin él la frase suena más brusca.\n\nEs una estructura coloquial y muy frecuente en el habla cotidiana, en diálogos de compras, planes o problemas menores. No tiene forma negativa propia: para rechazar el inconveniente se dice, por ejemplo, 太贵了，不买了. No confundir con X是X (g4-049), que admite algo pero introduce una objeción con 但是.",
+    "whenToUse": "Para aceptar con resignación o tolerancia un pequeño inconveniente, normalmente seguido de una razón que lo compensa.",
+    "formula": [
+      "Adjetivo + 就 + adjetivo + 点儿 + 吧，(只要……就行)",
+      "Verbo + 就 + verbo + (了) + 吧，(反正……)"
+    ],
+    "positive": [
+      {
+        "zh": "贵就贵点儿吧，只要质量好就行。",
+        "es": "Que sea un poco caro, da igual; lo importante es que tenga buena calidad."
+      },
+      {
+        "zh": "房子远就远点儿吧，反正有地铁。",
+        "es": "Que la casa esté un poco lejos, da igual; total, hay metro."
+      },
+      {
+        "zh": "手机丢就丢了吧，人没事就好。",
+        "es": "Si el móvil se ha perdido, pues perdido; lo importante es que estás bien."
+      },
+      {
+        "zh": "累就累点儿吧，年轻人多干点儿没关系。",
+        "es": "Que sea un poco cansado, no pasa nada; a los jóvenes no les viene mal trabajar un poco más."
+      }
+    ],
+    "negative": [
+      {
+        "zh": "输就输了吧，下次再努力。",
+        "es": "Si hemos perdido, pues hemos perdido; la próxima vez nos esforzamos más."
+      },
+      {
+        "zh": "晚就晚点儿吧，别开那么快，安全最重要。",
+        "es": "Si llegamos un poco tarde, da igual; no conduzcas tan rápido, la seguridad es lo primero."
+      }
+    ],
+    "questions": [
+      {
+        "zh": "小就小点儿吧，一个人住够了，不是吗？",
+        "es": "Que sea un poco pequeño, no importa; para vivir solo es suficiente, ¿no?"
+      },
+      {
+        "zh": "等就等一会儿吧，你急什么？",
+        "es": "Si hay que esperar un rato, se espera; ¿por qué tanta prisa?"
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "贵就点儿贵吧。",
+        "right": "贵就贵点儿吧。",
+        "why": "点儿 va detrás del segundo adjetivo: X就X点儿."
+      },
+      {
+        "wrong": "贵是贵点儿吧，只要质量好就行。",
+        "right": "贵就贵点儿吧，只要质量好就行。",
+        "why": "Para la aceptación resignada se usa 就; X是X sirve para conceder algo y luego objetar con 但是."
+      },
+      {
+        "wrong": "贵就便宜点儿吧。",
+        "right": "贵就贵点儿吧。",
+        "why": "El mismo elemento X se repite a ambos lados de 就."
+      }
+    ],
+    "compare": [
+      {
+        "with": "X是X，但是…… (g4-049)",
+        "difference": "贵是贵，但是质量好 admite un defecto y lo contrapone con una ventaja (tono argumentativo). 贵就贵点儿吧 acepta el defecto con resignación y decide no darle importancia."
+      },
+      {
+        "with": "V + 一X是一X (g4-039)",
+        "difference": "能省一点是一点 anima a obtener cualquier pequeña ganancia. 贵就贵点儿吧 se resigna a un pequeño inconveniente."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "completion",
+        "prompt": "旧就旧＿＿＿＿吧，还能用就行。",
+        "answer": "点儿",
+        "accept": [
+          "一点儿"
+        ],
+        "hint": "Cantidad pequeña tras el segundo adjetivo.",
+        "explanation": "Adjetivo + 就 + adjetivo + 点儿 + 吧."
+      },
+      {
+        "type": "ordering",
+        "tokens": [
+          "远",
+          "就",
+          "远",
+          "点儿",
+          "吧"
+        ],
+        "answer": "远就远点儿吧",
+        "explanation": "X就X点儿吧."
+      },
+      {
+        "type": "translation",
+        "prompt": "Si se ha roto, pues roto; compramos otro.",
+        "answer": "坏就坏了吧，再买一个。",
+        "accept": [
+          "坏了就坏了吧，再买一个。",
+          "坏就坏了吧，我们再买一个。"
+        ],
+        "explanation": "Verbo + 就 + verbo + 了吧."
+      },
+      {
+        "type": "correction",
+        "prompt": "慢就点儿慢吧，安全第一。",
+        "answer": "慢就慢点儿吧，安全第一。",
+        "explanation": "点儿 va después del segundo adjetivo."
+      },
+      {
+        "type": "choice",
+        "prompt": "A：这家酒店有点儿贵。B：＿＿，离景点很近。",
+        "options": [
+          "贵就贵点儿吧",
+          "贵是贵点儿吧",
+          "贵一点是一点",
+          "还贵呢"
+        ],
+        "answer": "贵就贵点儿吧",
+        "explanation": "Aceptación resignada del inconveniente: 贵就贵点儿吧."
+      },
+      {
+        "type": "completion",
+        "prompt": "比赛输＿＿输了吧，大家已经很努力了。",
+        "answer": "就",
+        "hint": "Une las dos X.",
+        "explanation": "输就输了吧."
+      },
+      {
+        "type": "construction",
+        "prompt": "Acepta un pequeño inconveniente de un piso (pequeño, lejos, viejo…) y da una razón, usando X就X点儿吧.",
+        "keywords": [
+          "就",
+          "点儿",
+          "吧"
+        ],
+        "sample": "房间小就小点儿吧，离公司近就行。"
+      }
+    ]
+  },
+  {
+    "id": "g4-049",
+    "level": "4",
+    "official": "X是X",
+    "title": "X是X，但是…… — «sí, es X, pero…» (concesión)",
+    "structure": "X + 是 + X，(但是/可是/就是/不过) + ……",
+    "structurePinyin": "X shì X, (dànshì/kěshì/jiùshì/búguò) …",
+    "explanation": "La estructura X是X expresa concesión: el hablante admite que algo es cierto, pero a continuación introduce una objeción o un matiz. Equivale al español «bonito sí que es, pero…», «sí, es caro, pero…». Por ejemplo, 这件衣服好看是好看，就是太贵了 = «bonita sí que es, lo malo es que es demasiado cara».\n\nX puede ser un adjetivo (好看是好看、便宜是便宜), un verbo (去是去，可是……; 喜欢是喜欢，但是……) o incluso una frase verbal breve (想去是想去). La segunda parte de la frase empieza casi siempre con 但是、可是、不过 o 就是 (este último significa «lo único malo es que…»). A veces se omite la conjunción, pero es poco frecuente.\n\nEl orden es fijo: el mismo elemento X se repite a ambos lados de 是, sin 很 ni otros adverbios en medio: 好是好, nunca 很好是很好. Si X es un verbo con objeto, el objeto suele ir delante como tema: 这本书我看是看了，可是没看懂 = «el libro sí que lo leí, pero no lo entendí».\n\nEl valor de la estructura es suavizar una crítica o una negativa: primero se reconoce lo positivo (o se acepta en parte) y después se expresa la reserva. Es muy común en la conversación y en las opiniones de los textos del HSK 4. No confundir con X是X，Y是Y (g4-041), que separa dos cosas distintas.",
+    "whenToUse": "Para reconocer algo y al mismo tiempo poner una objeción, de forma más suave que con un simple 但是.",
+    "formula": [
+      "Sujeto + adjetivo + 是 + adjetivo，但是/就是 + objeción",
+      "Sujeto + verbo + 是 + verbo (+ 了)，可是 + objeción",
+      "Objeto + sujeto + verbo + 是 + verbo + 了，不过 + matiz"
+    ],
+    "positive": [
+      {
+        "zh": "这件衣服好看是好看，就是太贵了。",
+        "es": "Bonita sí que es esta prenda, lo malo es que es demasiado cara."
+      },
+      {
+        "zh": "我想去是想去，可是没有时间。",
+        "es": "Ganas de ir sí que tengo, pero no tengo tiempo."
+      },
+      {
+        "zh": "汉语难是难，不过很有意思。",
+        "es": "El chino es difícil, sí, pero es muy interesante."
+      },
+      {
+        "zh": "这本小说我看是看了，但是没看懂。",
+        "es": "La novela sí que la leí, pero no la entendí."
+      }
+    ],
+    "negative": [
+      {
+        "zh": "他聪明是聪明，可是不努力，所以成绩不好。",
+        "es": "Listo sí que es, pero no se esfuerza, así que no saca buenas notas."
+      },
+      {
+        "zh": "我同意是同意，不过我不能保证一定成功。",
+        "es": "Estar de acuerdo, lo estoy, pero no puedo garantizar que salga bien."
+      }
+    ],
+    "questions": [
+      {
+        "zh": "这个房子便宜是便宜，可是离公司太远了，你还要租吗？",
+        "es": "Esta casa es barata, sí, pero está muy lejos de la empresa; ¿aun así la quieres alquilar?"
+      },
+      {
+        "zh": "他答应是答应了，可是真的会来吗？",
+        "es": "Decir que sí, lo dijo, pero ¿de verdad vendrá?"
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "这个菜很好吃是很好吃，就是太辣了。",
+        "right": "这个菜好吃是好吃，就是太辣了。",
+        "why": "No se ponen adverbios de grado (很) en la estructura; se repite el adjetivo solo."
+      },
+      {
+        "wrong": "这个菜好吃是，就是太辣了。",
+        "right": "这个菜好吃是好吃，就是太辣了。",
+        "why": "Hay que repetir X después de 是."
+      },
+      {
+        "wrong": "这个菜好吃是好吃，而且很便宜。",
+        "right": "这个菜好吃是好吃，就是太贵了。",
+        "why": "La segunda parte debe contener una objeción o contraste (但是/可是/就是/不过), no una ventaja añadida."
+      }
+    ],
+    "compare": [
+      {
+        "with": "虽然……但是……",
+        "difference": "虽然好看，但是太贵 es la concesión neutra y algo más formal. 好看是好看，就是太贵 es más coloquial y suaviza más la crítica."
+      },
+      {
+        "with": "X是X，Y是Y (g4-041)",
+        "difference": "X是X con objeción posterior concede algo. X是X，Y是Y separa dos cosas diferentes (工作是工作，生活是生活)."
+      },
+      {
+        "with": "X就X点儿吧 (g4-048)",
+        "difference": "贵是贵，但质量好 contrapone defecto y ventaja. 贵就贵点儿吧 acepta resignadamente el defecto."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "completion",
+        "prompt": "这个手机好用＿＿好用，就是有点儿重。",
+        "answer": "是",
+        "hint": "Verbo copulativo que une las dos X.",
+        "explanation": "X是X，就是……"
+      },
+      {
+        "type": "ordering",
+        "tokens": [
+          "汉字",
+          "难",
+          "是",
+          "难，",
+          "不过",
+          "很",
+          "有意思"
+        ],
+        "answer": "汉字难是难，不过很有意思",
+        "explanation": "Sujeto + X是X，不过 + matiz."
+      },
+      {
+        "type": "translation",
+        "prompt": "Barato sí que es, pero la calidad no es buena.",
+        "answer": "便宜是便宜，可是质量不好。",
+        "accept": [
+          "便宜是便宜，但是质量不好。",
+          "便宜是便宜，就是质量不好。",
+          "便宜是便宜，不过质量不太好。"
+        ],
+        "explanation": "X是X + conjunción adversativa."
+      },
+      {
+        "type": "correction",
+        "prompt": "这家饭馆很便宜是很便宜，就是有点儿远。",
+        "answer": "这家饭馆便宜是便宜，就是有点儿远。",
+        "explanation": "Se quita 很: se repite solo el adjetivo."
+      },
+      {
+        "type": "choice",
+        "prompt": "这个工作轻松是轻松，＿＿工资太低了。",
+        "options": [
+          "就是",
+          "而且",
+          "所以",
+          "因为"
+        ],
+        "answer": "就是",
+        "explanation": "La segunda parte debe ser una objeción: 就是 «lo malo es que»."
+      },
+      {
+        "type": "completion",
+        "prompt": "我喜欢是喜欢，＿＿＿＿现在没钱买。",
+        "answer": "可是",
+        "accept": [
+          "但是",
+          "不过",
+          "就是"
+        ],
+        "hint": "Conjunción adversativa.",
+        "explanation": "喜欢是喜欢，可是……"
+      },
+      {
+        "type": "construction",
+        "prompt": "Opina sobre una ciudad reconociendo una ventaja y añadiendo un inconveniente con X是X.",
+        "keywords": [
+          "是"
+        ],
+        "sample": "北京大是大，就是交通太堵了。"
+      }
+    ]
+  },
+  {
+    "id": "g4-050",
+    "level": "4",
+    "official": "形容词/心理动词+死了/厉害",
+    "title": "Complemento de grado 2: ……死了 / ……得厉害",
+    "structure": "形容词/心理动词 + 死了 ｜ 形容词/心理动词/动词 + 得 + 厉害",
+    "structurePinyin": "… + sǐ le ｜ … + de + lìhai",
+    "explanation": "En niveles anteriores se vio el complemento de grado básico (好极了、热得很、忙得不得了…). En esta segunda etapa se añaden dos complementos muy frecuentes en la lengua hablada: 死了 y 厉害, que indican un grado extremo.\n\n1) 死了: se coloca directamente detrás de un adjetivo o un verbo psicológico, sin 得: 累死了、饿死了、热死了、急死了、气死了、高兴死了、想死你了. Literalmente «hasta morir», equivale a «muerto de…», «muy muy…». Es muy coloquial y exagerado, y se usa sobre todo para sensaciones o emociones del hablante, en general negativas, aunque también con positivas (高兴死了、乐死了). 了 es obligatorio. Con 想 y 爱 el objeto va entre el verbo y 死了 o después: 想死你了 / 想你想死了.\n\n2) 厉害: se coloca detrás de 得: 疼得厉害、咳嗽得厉害、冷得厉害、紧张得厉害、变化得厉害. Indica que algo es intenso, fuerte o serio, a menudo malestar físico, emociones fuertes o cambios. A diferencia de 死了, necesita 得 y no lleva 了 obligatorio. Es menos exagerado y se puede usar en descripciones algo más objetivas (他病得很厉害, con 很 delante de 厉害).\n\nNinguno de los dos se combina con adverbios de grado delante del adjetivo (no 很累死了). No tienen forma negativa: para negar se usa 不太 + adjetivo o 没那么 + adjetivo. Ambos son coloquiales; en textos formales se prefieren 非常、十分、特别.",
+    "whenToUse": "Para expresar un grado muy alto de sensaciones, emociones o estados, sobre todo en conversación: 累死了 (exageración emocional), 疼得厉害 (intensidad fuerte, a menudo física).",
+    "formula": [
+      "Sujeto + adjetivo/verbo psicológico + 死了",
+      "Sujeto + adjetivo/verbo + 得 + (很) + 厉害",
+      "Sujeto + 想/爱 + persona + 死了 / 想 + persona + 想死了"
+    ],
+    "positive": [
+      {
+        "zh": "今天走了三万步，累死了！",
+        "es": "Hoy he caminado treinta mil pasos, ¡estoy muerto!"
+      },
+      {
+        "zh": "你怎么才来？我都急死了。",
+        "es": "¿Por qué llegas ahora? Estaba preocupadísimo."
+      },
+      {
+        "zh": "他昨天开始发烧，头疼得厉害。",
+        "es": "Desde ayer tiene fiebre y le duele mucho la cabeza."
+      },
+      {
+        "zh": "听到这个好消息，妈妈高兴死了。",
+        "es": "Al oír la buena noticia, mi madre se puso contentísima."
+      },
+      {
+        "zh": "这几年这个城市变化得很厉害。",
+        "es": "En estos años esta ciudad ha cambiado muchísimo."
+      }
+    ],
+    "negative": [
+      {
+        "zh": "今天不太冷，你不用穿那么多。",
+        "es": "Hoy no hace mucho frío, no hace falta que te abrigues tanto. (死了 no tiene forma negativa: se usa 不太 + adjetivo.)"
+      },
+      {
+        "zh": "我的腿已经没那么疼了，不像昨天疼得那么厉害。",
+        "es": "La pierna ya no me duele tanto; no como ayer, que me dolía muchísimo."
+      }
+    ],
+    "questions": [
+      {
+        "zh": "外面热死了，你要不要喝点儿冰水？",
+        "es": "Fuera hace un calor de muerte, ¿quieres un poco de agua fría?"
+      },
+      {
+        "zh": "你咳嗽得这么厉害，为什么不去医院？",
+        "es": "Toses tanto, ¿por qué no vas al hospital?"
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "我很累死了。",
+        "right": "我累死了。",
+        "why": "死了 ya expresa un grado extremo; no se combina con 很 ni 非常 delante del adjetivo."
+      },
+      {
+        "wrong": "我累得死了。",
+        "right": "我累死了。",
+        "why": "死了 se coloca directamente detrás del adjetivo, sin 得."
+      },
+      {
+        "wrong": "我的牙疼厉害。",
+        "right": "我的牙疼得厉害。",
+        "why": "厉害 como complemento de grado necesita 得 delante."
+      }
+    ],
+    "compare": [
+      {
+        "with": "……极了 / ……得很",
+        "difference": "好极了、忙得很 son complementos de grado neutros (vistos antes). 死了 es más exagerado y emocional; 厉害 subraya intensidad fuerte, a menudo negativa o física."
+      },
+      {
+        "with": "厉害 como adjetivo",
+        "difference": "Como adjetivo, 厉害 significa «impresionante, formidable» o «severo»: 他很厉害 («es un crack»). Como complemento de grado (疼得厉害) solo indica intensidad."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "completion",
+        "prompt": "一天没吃饭，我饿＿＿＿＿了！",
+        "answer": "死",
+        "hint": "Complemento exagerado, sin 得.",
+        "explanation": "Adjetivo + 死了: 饿死了."
+      },
+      {
+        "type": "completion",
+        "prompt": "她感冒了，咳嗽＿＿厉害。",
+        "answer": "得",
+        "hint": "Partícula de complemento de grado.",
+        "explanation": "厉害 necesita 得 delante."
+      },
+      {
+        "type": "ordering",
+        "tokens": [
+          "他",
+          "的",
+          "肚子",
+          "疼",
+          "得",
+          "厉害"
+        ],
+        "answer": "他的肚子疼得厉害",
+        "explanation": "Sujeto + adjetivo/verbo + 得 + 厉害."
+      },
+      {
+        "type": "translation",
+        "prompt": "¡Esta habitación es un horno! (Hace un calor de muerte en esta habitación.)",
+        "answer": "这个房间热死了！",
+        "accept": [
+          "这个房间热死了。",
+          "房间里热死了！"
+        ],
+        "explanation": "Adjetivo + 死了."
+      },
+      {
+        "type": "correction",
+        "prompt": "听了他的话，我非常气死了。",
+        "answer": "听了他的话，我气死了。",
+        "explanation": "死了 no va con adverbios de grado como 非常."
+      },
+      {
+        "type": "choice",
+        "prompt": "考试前一天晚上，我紧张＿＿，一夜没睡。",
+        "options": [
+          "得厉害",
+          "厉害",
+          "得死了",
+          "很死了"
+        ],
+        "answer": "得厉害",
+        "explanation": "厉害 se usa con 得: 紧张得厉害."
+      },
+      {
+        "type": "construction",
+        "prompt": "Describe cómo te sentiste después de un día muy duro usando 死了 y 厉害.",
+        "keywords": [
+          "死了",
+          "厉害"
+        ],
+        "sample": "今天加班到十一点，累死了，头也疼得厉害。"
+      }
+    ]
+  },
+  {
+    "id": "g4-051",
+    "level": "4",
+    "official": "动词+得/不+了",
+    "title": "Complemento potencial 2: V得了 / V不了",
+    "structure": "动词 + 得了 / 不了 (liǎo)",
+    "structurePinyin": "dòngcí + de liǎo / bu liǎo",
+    "explanation": "El complemento potencial ya se vio en su forma básica (看得见/看不见、听得懂/听不懂). En esta segunda etapa se estudia la forma con 了, que aquí se pronuncia liǎo (no le): V得了 = «poder V (ser posible / ser capaz de acabar)», V不了 = «no poder V».\n\nTiene dos valores principales. (1) Posibilidad general de que la acción se realice, por circunstancias objetivas: 明天下大雨，比赛进行不了 = «mañana llueve a cántaros, el partido no podrá celebrarse»; 我有事，去不了 = «tengo un asunto, no podré ir». (2) Capacidad de terminar o de soportar una cantidad: 这么多菜，我们吃不了 = «tantos platos, no podremos acabárnoslos»; 这点儿困难我受得了.\n\nForma: verbo (o algunos adjetivos) + 得了/不了. El objeto puede ir detrás (我吃不了辣的) o, más a menudo, delante como tema (这么多作业，我写不了). La pregunta se hace con 吗 o con la forma afirmativo-negativa: 你来得了来不了？. Expresiones muy frecuentes: 受不了 («no soportar»), 忘不了 («no poder olvidar»), 少不了 («ser imprescindible»), 来不了、去不了、走不了、好不了.\n\nLa forma negativa V不了 es mucho más frecuente que la positiva; V得了 aparece sobre todo en preguntas, respuestas y frases con 吗. Diferencia con 不能: 不能 suele indicar prohibición o falta de permiso, mientras que V不了 indica imposibilidad objetiva o falta de capacidad. Registro neutro, muy frecuente en la lengua oral.",
+    "whenToUse": "Para decir si una acción es posible o no por circunstancias objetivas, o si alguien es capaz de terminar/soportar algo.",
+    "formula": [
+      "Sujeto + verbo + 不了 (+ objeto)",
+      "Tema/objeto + sujeto + verbo + 得了/不了",
+      "Sujeto + verbo + 得了 + verbo + 不了？ (pregunta)"
+    ],
+    "positive": [
+      {
+        "zh": "这点儿小事我一个人做得了。",
+        "es": "Este asunto sin importancia lo puedo hacer yo solo."
+      },
+      {
+        "zh": "放心吧，他的病很快就好得了。",
+        "es": "Tranquilo, se pondrá bien pronto."
+      },
+      {
+        "zh": "那次旅行太美好了，我永远忘不了。",
+        "es": "Aquel viaje fue maravilloso; nunca podré olvidarlo."
+      },
+      {
+        "zh": "这么多菜，我们两个人吃不了。",
+        "es": "Con tantos platos, nosotros dos no podremos terminarlos."
+      }
+    ],
+    "negative": [
+      {
+        "zh": "我明天要加班，你的生日聚会我去不了了。",
+        "es": "Mañana tengo que hacer horas extra; no podré ir a tu fiesta de cumpleaños."
+      },
+      {
+        "zh": "这里太吵了，我真受不了。",
+        "es": "Aquí hay demasiado ruido; de verdad que no lo soporto."
+      },
+      {
+        "zh": "路上堵车，我们九点前到不了机场。",
+        "es": "Hay atasco; no podremos llegar al aeropuerto antes de las nueve."
+      }
+    ],
+    "questions": [
+      {
+        "zh": "这么重的箱子，你一个人拿得了吗？",
+        "es": "Una maleta tan pesada, ¿puedes con ella tú solo?"
+      },
+      {
+        "zh": "明天的会你来得了来不了？",
+        "es": "¿Podrás venir a la reunión de mañana o no?"
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "我不能吃了这么多。",
+        "right": "我吃不了这么多。",
+        "why": "Para la incapacidad de terminar una cantidad se usa el complemento potencial 吃不了, no 不能."
+      },
+      {
+        "wrong": "我不去了明天的会。",
+        "right": "明天的会我去不了。",
+        "why": "Para la imposibilidad por circunstancias se usa V不了; 不去了 expresa decisión, no imposibilidad."
+      },
+      {
+        "wrong": "这么多作业我写不了完。",
+        "right": "这么多作业我写不完。",
+        "why": "不了 ya es el complemento; no se combina con otro complemento de resultado (完). Se usa 写不完 o 写不了, no ambos."
+      }
+    ],
+    "compare": [
+      {
+        "with": "不能 + verbo",
+        "difference": "不能 suele expresar prohibición o falta de permiso (这里不能抽烟). V不了 expresa imposibilidad objetiva o incapacidad (我病了，去不了). Con verbos de capacidad física se prefiere V不了."
+      },
+      {
+        "with": "V不完 / V不动 / V不下",
+        "difference": "吃不完 (no acabar), 拿不动 (no poder con el peso), 坐不下 (no caber) concretan el tipo de imposibilidad. V不了 es más general y abarca varios de estos sentidos."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "completion",
+        "prompt": "我明天有考试，你的晚会我去不＿＿了。",
+        "answer": "了",
+        "hint": "Pronunciado liǎo.",
+        "explanation": "去不了 = no poder ir; el segundo 了 marca el cambio de situación."
+      },
+      {
+        "type": "ordering",
+        "tokens": [
+          "这么",
+          "多",
+          "水果",
+          "我",
+          "吃不了"
+        ],
+        "answer": "这么多水果我吃不了",
+        "explanation": "Tema + sujeto + V不了."
+      },
+      {
+        "type": "translation",
+        "prompt": "Hace tanto calor que no lo soporto.",
+        "answer": "太热了，我受不了。",
+        "accept": [
+          "天气太热了，我受不了。",
+          "热得我受不了。",
+          "太热了，我真受不了。"
+        ],
+        "explanation": "受不了 = no soportar."
+      },
+      {
+        "type": "correction",
+        "prompt": "外面下大雨，比赛不能进行了。（imposibilidad objetiva, usa complemento potencial）",
+        "answer": "外面下大雨，比赛进行不了了。",
+        "explanation": "La imposibilidad por circunstancias objetivas se expresa con V不了."
+      },
+      {
+        "type": "choice",
+        "prompt": "这个箱子太重了，你一个人拿＿＿吗？",
+        "options": [
+          "得了",
+          "不了了",
+          "了得",
+          "得不"
+        ],
+        "answer": "得了",
+        "explanation": "En preguntas con 吗 se usa la forma positiva V得了."
+      },
+      {
+        "type": "choice",
+        "prompt": "你帮了我这么多，我永远也忘＿＿你。",
+        "options": [
+          "不了",
+          "得了",
+          "不能",
+          "没有"
+        ],
+        "answer": "不了",
+        "explanation": "忘不了 = no poder olvidar."
+      },
+      {
+        "type": "construction",
+        "prompt": "Explica que no podrás asistir a algo por un motivo, usando V不了.",
+        "keywords": [
+          "不了"
+        ],
+        "sample": "我发烧了，明天的课上不了了。"
+      }
+    ]
+  },
+  {
+    "id": "g4-052",
+    "level": "4",
+    "official": "难道……吗？",
+    "title": "难道……吗？ — pregunta retórica: «¿acaso…?»",
+    "structure": "(主语 +) 难道 + (主语 +) 谓语 + 吗？",
+    "structurePinyin": "(zhǔyǔ) + nándào + … + ma?",
+    "explanation": "难道……吗？ forma una pregunta retórica: el hablante no busca información, sino que expresa sorpresa, reproche o una afirmación enfática. El sentido real es el contrario de lo que aparece en la frase: 难道你不知道吗？ = «¿acaso no lo sabes?» → «¡deberías saberlo!»; 难道他是小孩子吗？ = «¿acaso es un niño?» → «no es un niño».\n\nEsta lección es la segunda etapa de las preguntas retóricas: en niveles anteriores se vio 不是……吗？ (他不是去北京了吗？). 难道 es más fuerte y emotivo que 不是……吗.\n\nPosición: 难道 puede ir antes del sujeto (难道你忘了吗？) o después (你难道忘了吗？); la segunda es un poco más frecuente. 吗 al final es casi siempre necesario, aunque en el habla se puede sustituir por 不成 (难道……不成？, más literario) o, a veces, omitirse si la entonación es clara.\n\nLógica: frase afirmativa con 难道 → sentido negativo (难道他是你哥哥吗？ = no es tu hermano); frase negativa con 难道 → sentido afirmativo (难道你没看见吗？ = seguro que lo viste). A menudo va seguida o precedida de una frase que explica el reproche: 这么简单的题，难道你不会做吗？. Registro: neutro, muy frecuente en la conversación y en los textos del HSK 4, donde los ejercicios piden interpretar su verdadero significado.",
+    "whenToUse": "Para mostrar sorpresa, reproche o reforzar una afirmación mediante una pregunta que no espera respuesta.",
+    "formula": [
+      "Sujeto + 难道 + 不/没 + verbo + 吗？ → afirmación enfática",
+      "难道 + sujeto + verbo afirmativo + 吗？ → negación enfática",
+      "Sujeto + 难道 + 是 + … + 吗？"
+    ],
+    "positive": [
+      {
+        "zh": "这么重要的事，你难道忘了吗？",
+        "es": "Un asunto tan importante, ¿acaso lo has olvidado?"
+      },
+      {
+        "zh": "难道你是第一次来北京吗？",
+        "es": "¿Acaso es la primera vez que vienes a Pekín? (sorpresa)"
+      },
+      {
+        "zh": "他已经是大人了，难道还要父母帮他做决定吗？",
+        "es": "Ya es adulto, ¿acaso todavía necesita que sus padres decidan por él?"
+      }
+    ],
+    "negative": [
+      {
+        "zh": "难道你不知道明天考试吗？",
+        "es": "¿Acaso no sabes que mañana hay examen? (Deberías saberlo.)"
+      },
+      {
+        "zh": "你难道没看见门上的通知吗？",
+        "es": "¿Acaso no has visto el aviso de la puerta? (Seguro que lo viste.)"
+      },
+      {
+        "zh": "我们是朋友，难道我会骗你吗？",
+        "es": "Somos amigos, ¿acaso te engañaría? (Por supuesto que no.)"
+      }
+    ],
+    "questions": [
+      {
+        "zh": "难道这就是你说的好办法吗？",
+        "es": "¿Acaso este es el buen método del que hablabas?"
+      },
+      {
+        "zh": "都十二点了，难道他还没起床吗？",
+        "es": "Ya son las doce, ¿acaso todavía no se ha levantado?"
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "难道你不知道吧？",
+        "right": "难道你不知道吗？",
+        "why": "La partícula de la pregunta retórica es 吗; 吧 expresa suposición y no encaja con 难道."
+      },
+      {
+        "wrong": "难道你去哪儿吗？",
+        "right": "你要去哪儿？ / 难道你要走吗？",
+        "why": "难道……吗 no se combina con interrogativos como 哪儿、什么; es una pregunta de sí/no retórica."
+      },
+      {
+        "wrong": "你难道不知道吗？（usado para pedir información neutra）",
+        "right": "你知道吗？",
+        "why": "难道 implica sorpresa o reproche; para una pregunta neutra basta con 吗."
+      }
+    ],
+    "compare": [
+      {
+        "with": "不是……吗？",
+        "difference": "他不是走了吗？ recuerda un hecho supuestamente conocido, con sorpresa leve. 难道他走了吗？ es más fuerte: expresa incredulidad o reproche."
+      },
+      {
+        "with": "Preguntas retóricas con interrogativos (g4-053)",
+        "difference": "谁不知道？、哪儿有？ usan un interrogativo para negar. 难道……吗 no usa interrogativo, sino el adverbio 难道 + 吗."
+      },
+      {
+        "with": "到底",
+        "difference": "到底 aparece en preguntas verdaderas que piden una respuesta insistente (你到底去不去？). 难道 aparece en preguntas retóricas que no esperan respuesta."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "completion",
+        "prompt": "你天天迟到，＿＿＿＿不怕老板批评吗？",
+        "answer": "难道",
+        "hint": "Adverbio de pregunta retórica.",
+        "explanation": "难道……吗 expresa reproche."
+      },
+      {
+        "type": "ordering",
+        "tokens": [
+          "你",
+          "难道",
+          "没",
+          "听说",
+          "这件事",
+          "吗"
+        ],
+        "answer": "你难道没听说这件事吗",
+        "explanation": "Sujeto + 难道 + negación + verbo + 吗."
+      },
+      {
+        "type": "translation",
+        "prompt": "¿Acaso no confías en mí?",
+        "answer": "难道你不相信我吗？",
+        "accept": [
+          "你难道不相信我吗？"
+        ],
+        "explanation": "难道 + negación + 吗 → afirmación enfática (deberías confiar en mí)."
+      },
+      {
+        "type": "correction",
+        "prompt": "难道你不认识他吧？",
+        "answer": "难道你不认识他吗？",
+        "explanation": "难道 va con 吗, no con 吧."
+      },
+      {
+        "type": "choice",
+        "prompt": "“难道你没收到我的短信吗？”的意思是：",
+        "options": [
+          "说话人认为对方应该收到了短信",
+          "说话人知道对方没收到短信",
+          "说话人想知道短信的内容",
+          "说话人没发短信"
+        ],
+        "answer": "说话人认为对方应该收到了短信",
+        "explanation": "Pregunta retórica negativa → afirmación: deberías haberlo recibido."
+      },
+      {
+        "type": "choice",
+        "prompt": "这么简单的问题，＿＿你也不会吗？",
+        "options": [
+          "难道",
+          "到底",
+          "究竟",
+          "怎么样"
+        ],
+        "answer": "难道",
+        "explanation": "Pregunta retórica con 吗: 难道."
+      },
+      {
+        "type": "construction",
+        "prompt": "Reprocha a alguien que no haya hecho algo evidente, usando 难道……吗.",
+        "keywords": [
+          "难道",
+          "吗"
+        ],
+        "sample": "外面下这么大的雨，难道你没带伞吗？"
+      }
+    ]
+  },
+  {
+    "id": "g4-053",
+    "level": "4",
+    "official": "由疑问代词构成的反问句",
+    "title": "Preguntas retóricas con interrogativos: 谁、什么、哪儿、怎么",
+    "structure": "谁 / 什么 / 哪儿(哪里) / 怎么 + …？ (sin esperar respuesta)",
+    "structurePinyin": "shéi / shénme / nǎr (nǎli) / zěnme + …?",
+    "explanation": "En chino, los pronombres interrogativos pueden formar preguntas retóricas: preguntas cuya respuesta es obvia y que en realidad expresan una afirmación o negación enfática. La regla general: si la pregunta es afirmativa, significa una negación; si es negativa, una afirmación.\n\n1) 谁: 谁知道？ = «¿quién sabe?» → nadie lo sabe; 谁不想去？ = «¿quién no querría ir?» → todo el mundo quiere ir.\n\n2) 什么: 这有什么难的？ → no es difícil (ver también g4-040). Además, 什么 detrás de un adjetivo o verbo que acaba de decir el otro sirve para rechazarlo: 贵什么？一点儿也不贵 = «¿qué caro?, si no es nada caro»; 什么呀！ = «¡qué va!». 什么 también aparece en 你笑什么？ como reproche («¿de qué te ríes?»).\n\n3) 哪儿/哪里: 我哪儿知道？ = «¿y yo qué sé?» → no lo sé; 哪儿有那么多钱？ → no hay tanto dinero. 哪里 también se usa como respuesta modesta a un elogio (哪里哪里).\n\n4) 怎么: 我怎么能不去呢？ = «¿cómo no iba a ir?» → iré sin duda; 你怎么能这样说？ → no deberías hablar así. 怎么 + 会/能 es muy frecuente.\n\nSuelen terminar con 呢 o sin partícula, pero nunca con 吗 (no se dice 谁知道吗?). El tono distingue la pregunta retórica de una real. Son muy frecuentes en la conversación y en la comprensión auditiva del HSK 4, donde se pide entender el sentido real.",
+    "whenToUse": "En conversación o textos expresivos, para negar o afirmar con énfasis, mostrar desacuerdo, sorpresa o modestia.",
+    "formula": [
+      "谁 + 知道/不… ？ → nadie / todo el mundo",
+      "(Sujeto +) 哪儿/哪里 + verbo + …？ → negación",
+      "Sujeto + 怎么 + 能/会 + (不) + verbo + (呢)？",
+      "Adjetivo/verbo + 什么？ (rechazo de lo dicho)"
+    ],
+    "positive": [
+      {
+        "zh": "谁不希望自己的孩子健康快乐呢？",
+        "es": "¿Quién no desea que sus hijos estén sanos y sean felices? (Todo el mundo.)"
+      },
+      {
+        "zh": "他是我最好的朋友，我怎么能不帮他呢？",
+        "es": "Es mi mejor amigo, ¿cómo no iba a ayudarlo? (Lo ayudaré sin duda.)"
+      },
+      {
+        "zh": "这件衣服才一百块，贵什么？",
+        "es": "Esta prenda cuesta solo cien yuanes, ¿qué tiene de cara?"
+      },
+      {
+        "zh": "我们是老同学，这有什么不好意思的？",
+        "es": "Somos antiguos compañeros, ¿por qué te da vergüenza?"
+      }
+    ],
+    "negative": [
+      {
+        "zh": "他什么时候回来？我哪儿知道？",
+        "es": "¿Que cuándo vuelve? ¿Y yo qué sé? (No lo sé.)"
+      },
+      {
+        "zh": "我刚工作一年，哪儿有钱买房子？",
+        "es": "Llevo solo un año trabajando, ¿de dónde voy a sacar dinero para una casa?"
+      },
+      {
+        "zh": "这么重要的事，你怎么能忘了呢？",
+        "es": "Un asunto tan importante, ¿cómo has podido olvidarlo?"
+      }
+    ],
+    "questions": [
+      {
+        "zh": "谁说汉语一定很难？",
+        "es": "¿Quién dice que el chino tenga que ser difícil? (No necesariamente lo es.)"
+      },
+      {
+        "zh": "你着什么急？时间还早呢。",
+        "es": "¿A qué viene tanta prisa? Todavía es temprano."
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "谁知道吗？",
+        "right": "谁知道？ / 谁知道呢？",
+        "why": "Las preguntas con interrogativo no llevan 吗; como mucho 呢."
+      },
+      {
+        "wrong": "我哪儿知道，他什么时候来。（interpretado como «sé dónde»）",
+        "right": "我哪儿知道他什么时候来？（= no lo sé）",
+        "why": "哪儿 en 我哪儿知道 no pregunta por un lugar: es una negación enfática («¿y yo qué sé?»)."
+      },
+      {
+        "wrong": "我怎么能不去？（entendido como «no puedo ir»）",
+        "right": "我怎么能不去？= 我一定去。",
+        "why": "Pregunta retórica negativa = afirmación: «¿cómo no voy a ir?» significa que irá seguro."
+      }
+    ],
+    "compare": [
+      {
+        "with": "难道……吗？ (g4-052)",
+        "difference": "难道 forma preguntas retóricas de sí/no con 吗. Con interrogativos (谁、哪儿、怎么、什么) no se usa 吗 y el interrogativo lleva el peso de la negación."
+      },
+      {
+        "with": "Interrogativo con valor indefinido (怎么都不…)",
+        "difference": "En 怎么都不 o 谁都知道 el interrogativo significa «cualquiera» y la frase es afirmativa. En la pregunta retórica (谁知道？), la frase tiene forma de pregunta y expresa lo contrario de lo que dice."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "completion",
+        "prompt": "这么好的机会，＿＿不想要呢？",
+        "answer": "谁",
+        "hint": "«¿Quién…?» → todo el mundo.",
+        "explanation": "谁不想要 = todo el mundo lo quiere."
+      },
+      {
+        "type": "ordering",
+        "tokens": [
+          "我",
+          "哪儿",
+          "有",
+          "时间",
+          "看",
+          "电影"
+        ],
+        "answer": "我哪儿有时间看电影",
+        "explanation": "Sujeto + 哪儿 + 有 + … → no tengo tiempo."
+      },
+      {
+        "type": "translation",
+        "prompt": "¿Cómo no iba a recordarte? (Claro que te recuerdo.)",
+        "answer": "我怎么会不记得你呢？",
+        "accept": [
+          "我怎么能不记得你呢？",
+          "我怎么会忘了你呢？",
+          "我怎么会不记得你？"
+        ],
+        "explanation": "怎么 + 会/能 + negación + 呢 → afirmación."
+      },
+      {
+        "type": "correction",
+        "prompt": "这有什么难的吗？",
+        "answer": "这有什么难的？",
+        "explanation": "Con interrogativo retórico no se usa 吗."
+      },
+      {
+        "type": "choice",
+        "prompt": "“我哪儿知道他去哪儿了？”的意思是：",
+        "options": [
+          "我不知道他去哪儿了",
+          "我知道他去哪儿了",
+          "我想知道他去哪儿",
+          "他去了我知道的地方"
+        ],
+        "answer": "我不知道他去哪儿了",
+        "explanation": "Pregunta retórica afirmativa → negación."
+      },
+      {
+        "type": "choice",
+        "prompt": "A：你的汉语真好！B：＿＿，我还差得远呢。",
+        "options": [
+          "哪里哪里",
+          "什么什么",
+          "谁知道",
+          "怎么样"
+        ],
+        "answer": "哪里哪里",
+        "explanation": "哪里哪里 es la respuesta modesta a un elogio."
+      },
+      {
+        "type": "construction",
+        "prompt": "Responde con una pregunta retórica con 谁 a alguien que dice que el chino es imposible de aprender.",
+        "keywords": [
+          "谁"
+        ],
+        "sample": "谁说汉语学不会？只要努力就一定能学好。"
+      }
+    ]
+  },
+  {
+    "id": "g4-054",
+    "level": "4",
+    "official": "主语+把+宾语+动词（+一/了）+动词",
+    "title": "把字句 2: 把 + objeto + verbo reduplicado (V一V / V了V)",
+    "structure": "主语 + 把 + 宾语 + 动词 + (一/了) + 动词",
+    "structurePinyin": "zhǔyǔ + bǎ + bīnyǔ + dòngcí + (yī/le) + dòngcí",
+    "explanation": "La construcción con 把 pone el objeto delante del verbo para expresar cómo el sujeto «trata» o «dispone» de ese objeto: 我把作业写完了. Regla básica (vista en HSK 3): el verbo no puede ir solo; necesita algún elemento detrás (了, complemento, objeto…). En esta etapa se ve un nuevo «elemento final»: la reduplicación del verbo.\n\nCon un verbo reduplicado, la acción se presenta como breve, ligera o de prueba: 你把房间打扫打扫 = «limpia un poco la habitación». Hay tres formas:\n\n• V + V (monosílabo o bisílabo): 把衣服洗洗、把房间收拾收拾、把问题讨论讨论. Los bisílabos se repiten como ABAB.\n• V + 一 + V (solo monosílabos): 把桌子擦一擦、把这个词查一查. Suena aún más suave.\n• V + 了 + V (solo monosílabos, acción pasada): 他把衣服拍了拍、她把头发整理了一下 (con bisílabos es más habitual 了一下). V了V narra una acción breve ya realizada.\n\nUso: V(一)V es muy frecuente en peticiones, consejos y planes (registro amable y coloquial: 你把这篇文章改改吧). V了V aparece en narraciones para describir gestos breves: 他把眼镜擦了擦，又看了看那封信.\n\nRecuerda las reglas generales de 把: el objeto debe ser concreto o conocido, y la negación o los verbos modales van delante de 把 (别把……、要把……). En la forma reduplicada, la negación es poco natural (no se dice 没把衣服洗洗); para negar se usa otra forma: 他没把衣服洗干净.",
+    "whenToUse": "Para pedir, sugerir o narrar una acción breve y ligera sobre un objeto concreto: limpiar un poco, revisar, ordenar, probar.",
+    "formula": [
+      "Sujeto + 把 + objeto + V + V (petición/sugerencia)",
+      "Sujeto + 把 + objeto + V + 一 + V (monosílabo, tono suave)",
+      "Sujeto + 把 + objeto + V + 了 + V (gesto breve en el pasado)",
+      "Sujeto + 把 + objeto + AB + AB (bisílabo)"
+    ],
+    "positive": [
+      {
+        "zh": "客人快到了，你把房间收拾收拾吧。",
+        "es": "Los invitados están a punto de llegar; ordena un poco la habitación."
+      },
+      {
+        "zh": "你把这个词查一查，看看是什么意思。",
+        "es": "Busca esta palabra en el diccionario a ver qué significa."
+      },
+      {
+        "zh": "他把眼镜擦了擦，又看了一遍那封信。",
+        "es": "Se limpió un poco las gafas y volvió a leer la carta."
+      },
+      {
+        "zh": "我们把这个问题再讨论讨论吧。",
+        "es": "Discutamos un poco más esta cuestión."
+      }
+    ],
+    "negative": [
+      {
+        "zh": "别把东西翻来翻去，把桌子整理整理吧。",
+        "es": "No revuelvas las cosas; ordena un poco la mesa. (La reduplicación no se niega; la negación va delante de 把 con otra forma verbal.)"
+      },
+      {
+        "zh": "他没把衣服洗干净，你再把它洗一洗。",
+        "es": "No ha lavado bien la ropa; lávala otra vez un poco."
+      }
+    ],
+    "questions": [
+      {
+        "zh": "你能把这篇作文改一改吗？",
+        "es": "¿Puedes corregir un poco esta redacción?"
+      },
+      {
+        "zh": "要不要把车洗洗再出发？",
+        "es": "¿Lavamos un poco el coche antes de salir?"
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "你把房间打一扫打一扫。",
+        "right": "你把房间打扫打扫。",
+        "why": "Con verbos bisílabos no se usa 一: se repite ABAB (打扫打扫)."
+      },
+      {
+        "wrong": "你把桌子擦。",
+        "right": "你把桌子擦擦。 / 你把桌子擦一擦。",
+        "why": "En la frase con 把 el verbo no puede ir solo; la reduplicación sirve como elemento final."
+      },
+      {
+        "wrong": "他把衣服拍拍了。",
+        "right": "他把衣服拍了拍。",
+        "why": "Para el pasado, 了 se coloca entre las dos sílabas: V了V."
+      }
+    ],
+    "compare": [
+      {
+        "with": "把 + objeto + V + 一下",
+        "difference": "把桌子擦一下 y 把桌子擦擦 son casi equivalentes (acción breve). 一下 sirve con cualquier verbo y en cualquier tiempo; V了V solo con monosílabos y en narración."
+      },
+      {
+        "with": "Reduplicación sin 把 (擦擦桌子)",
+        "difference": "擦擦桌子 es igual de correcto y más neutro. Con 把 el objeto conocido se pone delante y se subraya el tratamiento que recibe."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "completion",
+        "prompt": "你把这些衣服洗＿＿洗吧。",
+        "answer": "一",
+        "hint": "Monosílabo reduplicado con tono suave.",
+        "explanation": "把 + objeto + V一V."
+      },
+      {
+        "type": "ordering",
+        "tokens": [
+          "你",
+          "把",
+          "房间",
+          "收拾",
+          "收拾",
+          "吧"
+        ],
+        "answer": "你把房间收拾收拾吧",
+        "explanation": "Sujeto + 把 + objeto + ABAB + 吧."
+      },
+      {
+        "type": "translation",
+        "prompt": "Revisa un poco tu trabajo antes de entregarlo.",
+        "answer": "交之前，你把作业检查检查。",
+        "accept": [
+          "交之前，你把作业检查一下。",
+          "你把作业检查检查再交。",
+          "你先把作业检查检查再交吧。"
+        ],
+        "explanation": "把 + objeto + 检查检查."
+      },
+      {
+        "type": "correction",
+        "prompt": "他把桌子擦擦了，然后坐下了。",
+        "answer": "他把桌子擦了擦，然后坐下了。",
+        "explanation": "Pasado: V了V (擦了擦)."
+      },
+      {
+        "type": "choice",
+        "prompt": "你把这个计划再＿＿吧。",
+        "options": [
+          "考虑考虑",
+          "考一虑考一虑",
+          "考虑了考虑",
+          "考考虑虑"
+        ],
+        "answer": "考虑考虑",
+        "explanation": "Bisílabo: ABAB sin 一."
+      },
+      {
+        "type": "completion",
+        "prompt": "她把头发整理＿＿一下，就出门了。",
+        "answer": "了",
+        "hint": "Bisílabo en pasado: V + 了 + 一下.",
+        "explanation": "Con bisílabos en pasado se usa V了一下."
+      },
+      {
+        "type": "construction",
+        "prompt": "Pide a alguien que haga una pequeña tarea doméstica usando 把 + V(一)V.",
+        "keywords": [
+          "把"
+        ],
+        "sample": "你把厨房打扫打扫，我去买菜。"
+      }
+    ]
+  },
+  {
+    "id": "g4-055",
+    "level": "4",
+    "official": "主语+把+宾语+动词+了",
+    "title": "把字句 2: 把 + objeto + verbo + 了 (eliminación o resultado)",
+    "structure": "主语 + 把 + 宾语 + 动词 + 了",
+    "structurePinyin": "zhǔyǔ + bǎ + bīnyǔ + dòngcí + le",
+    "explanation": "En esta forma de la oración con 把, el único elemento detrás del verbo es 了: 我把药吃了、他把旧手机卖了. Parece la forma más sencilla, pero tiene una limitación importante: solo funciona con verbos cuyo significado ya implica un resultado completo, normalmente la desaparición o separación del objeto: 吃、喝、卖、扔、丢、忘、关、交、还、花、删、退、辞、取消, etc. Con estos verbos, 了 indica que la acción se ha completado y el objeto «ya no está» o ha cambiado de estado: 把钱花了 = «se ha gastado el dinero».\n\nCon verbos que no implican resultado (看、写、学、听), V + 了 no basta; hay que añadir un complemento: 把书看完了 (no 把书看了 cuando se quiere decir «terminar de leer»; aunque 把书看了 se oye en el habla, suena incompleto en registro cuidado).\n\nUsos frecuentes: (1) Narrar acciones completadas: 他把工作辞了 = «ha dejado el trabajo». (2) Órdenes y peticiones, donde 了 indica «hazlo (y acaba con ello)»: 把药吃了！、把手机关了！、把这杯酒喝了吧.\n\nComo en todas las frases con 把: el objeto es concreto o conocido; la negación (没/别/不要) y los modales (要/应该/能) van delante de 把: 他没把钱还了 suena raro; se prefiere 他没把钱还给我 / 他还没还钱. Para pedir, 别把……扔了 es muy natural: «no lo tires».",
+    "whenToUse": "Para narrar o pedir acciones completas que hacen desaparecer, eliminar o cambiar el estado de un objeto concreto: comer, tirar, vender, apagar, olvidar.",
+    "formula": [
+      "Sujeto + 把 + objeto + verbo de resultado (吃/扔/卖/关…) + 了",
+      "(你) + 把 + objeto + verbo + 了 + (吧/！) — orden o petición",
+      "Sujeto + 别/不要 + 把 + objeto + verbo + 了"
+    ],
+    "positive": [
+      {
+        "zh": "我已经把药吃了，你放心吧。",
+        "es": "Ya me he tomado la medicina, quédate tranquilo."
+      },
+      {
+        "zh": "他把旧电脑卖了，又买了一台新的。",
+        "es": "Vendió el ordenador viejo y se compró uno nuevo."
+      },
+      {
+        "zh": "上课了，请大家把手机关了。",
+        "es": "Empieza la clase; por favor, apagad todos los móviles."
+      },
+      {
+        "zh": "她把工作辞了，准备去国外读硕士。",
+        "es": "Ha dejado el trabajo; se prepara para hacer un máster en el extranjero."
+      }
+    ],
+    "negative": [
+      {
+        "zh": "这些照片很重要，别把它们删了。",
+        "es": "Estas fotos son importantes; no las borres."
+      },
+      {
+        "zh": "你不要把这件事忘了。",
+        "es": "No te olvides de este asunto."
+      }
+    ],
+    "questions": [
+      {
+        "zh": "你把那些旧衣服扔了吗？",
+        "es": "¿Has tirado esa ropa vieja?"
+      },
+      {
+        "zh": "谁把我的牛奶喝了？",
+        "es": "¿Quién se ha bebido mi leche?"
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "我把药吃。",
+        "right": "我把药吃了。",
+        "why": "En la frase con 把 el verbo no puede ir solo; con verbos de resultado basta con 了."
+      },
+      {
+        "wrong": "我把这本书看了。（queriendo decir «la terminé»）",
+        "right": "我把这本书看完了。",
+        "why": "看 no implica un resultado; para expresar que se terminó hace falta un complemento de resultado (完)."
+      },
+      {
+        "wrong": "我把了钱花。",
+        "right": "我把钱花了。",
+        "why": "了 va detrás del verbo, no detrás de 把."
+      },
+      {
+        "wrong": "你把手机别关了。",
+        "right": "你别把手机关了。",
+        "why": "La negación 别 va delante de 把, no delante del verbo."
+      }
+    ],
+    "compare": [
+      {
+        "with": "Verbo + 了 + objeto (吃了药)",
+        "difference": "我吃了药 informa neutralmente. 我把药吃了 pone el objeto conocido en primer plano y subraya qué pasó con él (ya no está). En órdenes, 把药吃了！ es muy natural; 吃了药！ no."
+      },
+      {
+        "with": "把 + objeto + verbo + complemento de resultado (把书看完了)",
+        "difference": "Con verbos sin resultado inherente (看、写、听) se necesita un complemento (完、好、懂). Con verbos de eliminación (吃、扔、卖、关) basta 了."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "completion",
+        "prompt": "妈妈，我已经把牛奶喝＿＿。",
+        "answer": "了",
+        "hint": "Indica acción completada.",
+        "explanation": "把 + objeto + verbo de resultado + 了."
+      },
+      {
+        "type": "ordering",
+        "tokens": [
+          "他",
+          "把",
+          "旧",
+          "自行车",
+          "卖",
+          "了"
+        ],
+        "answer": "他把旧自行车卖了",
+        "explanation": "Sujeto + 把 + objeto + verbo + 了."
+      },
+      {
+        "type": "translation",
+        "prompt": "No tires esta caja.",
+        "answer": "别把这个盒子扔了。",
+        "accept": [
+          "不要把这个盒子扔了。",
+          "别把这个箱子扔了。",
+          "不要把这个箱子扔了。"
+        ],
+        "explanation": "别 + 把 + objeto + 扔了."
+      },
+      {
+        "type": "correction",
+        "prompt": "你把灯别关了，我还要看书。",
+        "answer": "你别把灯关了，我还要看书。",
+        "explanation": "别 va delante de 把."
+      },
+      {
+        "type": "choice",
+        "prompt": "我把这个月的工资都＿＿了。",
+        "options": [
+          "花",
+          "看",
+          "写",
+          "学"
+        ],
+        "answer": "花",
+        "explanation": "花 (gastar) implica un resultado completo; con 看/写/学 se necesitaría un complemento."
+      },
+      {
+        "type": "completion",
+        "prompt": "他不小心把钥匙＿＿了，进不了门。",
+        "answer": "丢",
+        "accept": [
+          "忘"
+        ],
+        "hint": "Verbo de pérdida.",
+        "explanation": "把钥匙丢了 = perdió las llaves."
+      },
+      {
+        "type": "construction",
+        "prompt": "Da una orden a un niño sobre la medicina o la tele usando 把……了.",
+        "keywords": [
+          "把",
+          "了"
+        ],
+        "sample": "快把药吃了，然后去睡觉。"
+      }
+    ]
+  },
+  {
+    "id": "g4-056",
+    "level": "4",
+    "official": "主语+把+宾语+动词+动量补语/时量补语",
+    "title": "把字句 2: 把 + objeto + verbo + complemento de frecuencia o duración",
+    "structure": "主语 + 把 + 宾语 + 动词 + (了) + 动量补语 / 时量补语",
+    "structurePinyin": "zhǔyǔ + bǎ + bīnyǔ + dòngcí + (le) + dòngliàng/shíliàng bǔyǔ",
+    "explanation": "En la oración con 把, el verbo necesita un elemento final. En esta forma ese elemento es un complemento que indica cuántas veces se realiza la acción (complemento de frecuencia, 动量补语: 一遍、两次、一下、几趟) o cuánto tiempo dura (complemento de duración, 时量补语: 十分钟、一个小时、半天).\n\nEjemplos: 他把课文读了三遍 = «leyó el texto tres veces»; 我把这个问题想了一个晚上 = «estuve pensando en este problema toda una noche»; 你把汤再热五分钟 = «calienta la sopa cinco minutos más».\n\nEl orden es: sujeto + 把 + objeto + verbo + (了) + complemento. 了 aparece cuando la acción ya ocurrió; en peticiones o planes no se usa: 把衣服再洗一遍. Frente a la frase sin 把 (读了三遍课文 / 课文读了三遍), la frase con 把 resalta el objeto conocido y la acción que el sujeto ejerce sobre él, a menudo con la idea de esfuerzo o de tratamiento completo.\n\nCon complementos de duración, la estructura es natural sobre todo cuando la acción afecta al objeto durante ese tiempo (把肉煮了两个小时、把孩子哄了半天、把他批评了一顿). No se usa con verbos sin efecto sobre el objeto (no *我把他等了一个小时 en registro cuidado; se prefiere 我等了他一个小时). Las reglas generales siguen vigentes: la negación y los modales van delante de 把 (他没把课文读三遍 suena poco natural; se prefiere 他课文只读了一遍).",
+    "whenToUse": "Para indicar cuántas veces o durante cuánto tiempo se actúa sobre un objeto concreto, subrayando el tratamiento que recibe.",
+    "formula": [
+      "Sujeto + 把 + objeto + verbo + 了 + número + 遍/次/下/趟",
+      "Sujeto + 把 + objeto + verbo + 了 + duración (一个小时/半天)",
+      "(Petición) 把 + objeto + 再 + verbo + número + 遍/分钟"
+    ],
+    "positive": [
+      {
+        "zh": "为了准备考试，他把课文读了五遍。",
+        "es": "Para preparar el examen, leyó el texto cinco veces."
+      },
+      {
+        "zh": "我把这个问题想了一个晚上，还是没想明白。",
+        "es": "Estuve toda la noche dándole vueltas a este problema y aun así no lo entendí."
+      },
+      {
+        "zh": "汤有点儿凉了，你把它再热两分钟。",
+        "es": "La sopa se ha enfriado un poco; caliéntala dos minutos más."
+      },
+      {
+        "zh": "老师把我们批评了一顿。",
+        "es": "El profesor nos echó una buena bronca."
+      }
+    ],
+    "negative": [
+      {
+        "zh": "这篇文章很重要，别只把它看一遍。",
+        "es": "Este artículo es importante; no lo leas solo una vez."
+      },
+      {
+        "zh": "你不要把肉煮太长时间，十分钟就够了。",
+        "es": "No cuezas la carne demasiado tiempo; con diez minutos basta."
+      }
+    ],
+    "questions": [
+      {
+        "zh": "你把这些生词写了几遍？",
+        "es": "¿Cuántas veces has escrito estas palabras nuevas?"
+      },
+      {
+        "zh": "能不能把会议推迟一个小时？",
+        "es": "¿Se puede retrasar la reunión una hora?"
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "他把三遍课文读了。",
+        "right": "他把课文读了三遍。",
+        "why": "El complemento de frecuencia va detrás del verbo, no delante ni junto al objeto."
+      },
+      {
+        "wrong": "我把这个词写三遍了。",
+        "right": "我把这个词写了三遍。",
+        "why": "Para una acción pasada, 了 va pegado al verbo, antes del complemento."
+      },
+      {
+        "wrong": "我把作业写。",
+        "right": "我把作业写了两个小时。 / 我把作业写完了。",
+        "why": "El verbo de una frase con 把 necesita algo detrás; aquí puede ser un complemento de duración o de resultado."
+      }
+    ],
+    "compare": [
+      {
+        "with": "Verbo + complemento + objeto (读了三遍课文)",
+        "difference": "读了三遍课文 informa neutralmente. 把课文读了三遍 coloca el objeto conocido en primer plano y suena más centrado en el esfuerzo o en el tratamiento del objeto."
+      },
+      {
+        "with": "把 + objeto + V一V / V一下 (g4-054)",
+        "difference": "V一下 o V一V expresan una acción breve e indeterminada. El complemento de frecuencia/duración da una cantidad concreta (三遍、十分钟)."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "completion",
+        "prompt": "他把这部电影看了三＿＿。",
+        "answer": "遍",
+        "accept": [
+          "次"
+        ],
+        "hint": "Clasificador de veces completas.",
+        "explanation": "Complemento de frecuencia: 三遍."
+      },
+      {
+        "type": "ordering",
+        "tokens": [
+          "我",
+          "把",
+          "课文",
+          "读",
+          "了",
+          "两遍"
+        ],
+        "answer": "我把课文读了两遍",
+        "explanation": "Sujeto + 把 + objeto + verbo + 了 + complemento de frecuencia."
+      },
+      {
+        "type": "translation",
+        "prompt": "Retrasaron el vuelo dos horas.",
+        "answer": "他们把航班推迟了两个小时。",
+        "accept": [
+          "航班被推迟了两个小时。",
+          "他们把航班推迟了两个钟头。"
+        ],
+        "explanation": "把 + objeto + verbo + 了 + duración."
+      },
+      {
+        "type": "correction",
+        "prompt": "妈妈把衣服两遍洗了。",
+        "answer": "妈妈把衣服洗了两遍。",
+        "explanation": "El complemento de frecuencia va después del verbo."
+      },
+      {
+        "type": "choice",
+        "prompt": "请你把这句话再说＿＿。",
+        "options": [
+          "一遍",
+          "一个",
+          "一点",
+          "一些"
+        ],
+        "answer": "一遍",
+        "explanation": "Para una repetición completa de la acción se usa 遍."
+      },
+      {
+        "type": "completion",
+        "prompt": "他把那个问题想＿＿一个下午。",
+        "answer": "了",
+        "hint": "Acción pasada.",
+        "explanation": "Verbo + 了 + duración."
+      },
+      {
+        "type": "construction",
+        "prompt": "Explica cuántas veces repasaste algo para un examen usando 把 + verbo + 遍.",
+        "keywords": [
+          "把",
+          "遍"
+        ],
+        "sample": "考试前我把所有的生词复习了三遍。"
+      }
+    ]
+  },
+  {
+    "id": "g4-057",
+    "level": "4",
+    "official": "主语+把+宾语+状语+动词",
+    "title": "把字句 2: 把 + objeto + adverbial + verbo",
+    "structure": "主语 + 把 + 宾语 + 状语 (往…/一/地-adverbial) + 动词 (+ 其他成分)",
+    "structurePinyin": "zhǔyǔ + bǎ + bīnyǔ + zhuàngyǔ + dòngcí",
+    "explanation": "En esta forma de la oración con 把, entre el objeto y el verbo aparece un adverbial (状语) que describe cómo, hacia dónde o de qué manera se realiza la acción. Los tipos más frecuentes son:\n\n• Dirección con 往/向: 把桌子往左边搬一搬、把车往前开一点儿.\n• Manera con 地 o adverbio: 把门轻轻地关上、把东西一个一个放好、把话慢慢说清楚、把房间好好打扫一下.\n• 一 + verbo (acción repentina, seguida de un resultado): 他把书往桌子上一扔，就走了 = «tiró el libro sobre la mesa y se fue». Aquí 一 + verbo es suficiente como elemento final porque va seguido de otra frase.\n• 都/全 sobre el objeto: 他把钱都花了 (都 va después del objeto porque lo totaliza).\n\nEs muy importante distinguir dos posiciones para los adverbiales: los adverbios de negación (不/没/别), los modales (要/能/应该) y los de tiempo (已经/马上/刚) van DELANTE de 把: 我已经把信寄了、你别把门关上. En cambio, los adverbiales de manera, dirección y totalidad que afectan directamente a la acción sobre el objeto van DETRÁS del objeto, justo antes del verbo.\n\nAunque haya un adverbial, el verbo sigue necesitando normalmente un elemento final (complemento, 了, reduplicación), salvo en el caso de 一 + verbo en una frase encadenada. Es una estructura frecuente en descripciones, instrucciones y narraciones.",
+    "whenToUse": "Para precisar cómo, hacia dónde o de qué forma se trata el objeto: mover algo hacia un lado, cerrar algo despacio, tirar algo de golpe.",
+    "formula": [
+      "Sujeto + 把 + objeto + 往/向 + dirección + verbo + complemento",
+      "Sujeto + 把 + objeto + adjetivo/adverbio + 地 + verbo + complemento",
+      "Sujeto + 把 + objeto + 往 + lugar + 一 + verbo，+ siguiente acción",
+      "Sujeto + 已经/别/要 + 把 + objeto + verbo + … (estos adverbios van delante de 把)"
+    ],
+    "positive": [
+      {
+        "zh": "请你把桌子往右边搬一搬。",
+        "es": "Por favor, mueve un poco la mesa hacia la derecha."
+      },
+      {
+        "zh": "孩子睡着了，她把门轻轻地关上了。",
+        "es": "El niño se había dormido y ella cerró la puerta con suavidad."
+      },
+      {
+        "zh": "他一回家就把包往沙发上一扔，躺下了。",
+        "es": "En cuanto llegó a casa, tiró la mochila al sofá y se tumbó."
+      },
+      {
+        "zh": "你把这件事好好地跟他解释一下。",
+        "es": "Explícale bien este asunto."
+      },
+      {
+        "zh": "老师把我们的作业一本一本地检查了一遍。",
+        "es": "El profesor revisó nuestros cuadernos uno por uno."
+      }
+    ],
+    "negative": [
+      {
+        "zh": "你别把车往那边开，那边不能停车。",
+        "es": "No lleves el coche hacia allí; allí no se puede aparcar."
+      },
+      {
+        "zh": "他没把话说清楚，大家都误会了。",
+        "es": "No se explicó con claridad y todos lo malinterpretaron."
+      }
+    ],
+    "questions": [
+      {
+        "zh": "能不能把声音稍微放小一点儿？",
+        "es": "¿Podrías bajar un poco el volumen?"
+      },
+      {
+        "zh": "你为什么把东西都往地上扔？",
+        "es": "¿Por qué tiras todas las cosas al suelo?"
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "我把信已经寄了。",
+        "right": "我已经把信寄了。",
+        "why": "Los adverbios de tiempo como 已经 van delante de 把, no entre el objeto y el verbo."
+      },
+      {
+        "wrong": "你把桌子搬往左边一点儿。",
+        "right": "你把桌子往左边搬一点儿。",
+        "why": "El adverbial de dirección con 往 va delante del verbo: 往左边搬."
+      },
+      {
+        "wrong": "她轻轻地把门关。",
+        "right": "她把门轻轻地关上了。",
+        "why": "El adverbial de manera que afecta al objeto suele ir detrás del objeto, y el verbo necesita un complemento (上了)."
+      }
+    ],
+    "compare": [
+      {
+        "with": "Adverbial delante de 把 (已经/没/要/别)",
+        "difference": "Negación, modales y adverbios de tiempo van delante de 把 (我已经把门关了). Dirección, manera y 都/全 que describen la acción sobre el objeto van entre el objeto y el verbo (把门轻轻地关上)."
+      },
+      {
+        "with": "Complemento de dirección (搬到左边)",
+        "difference": "把桌子搬到左边 indica el destino final (a la izquierda). 把桌子往左边搬 indica la dirección del movimiento (hacia la izquierda), sin destino exacto."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "completion",
+        "prompt": "请把椅子＿＿前面搬一点儿。",
+        "answer": "往",
+        "accept": [
+          "向"
+        ],
+        "hint": "Preposición de dirección.",
+        "explanation": "把 + objeto + 往 + dirección + verbo."
+      },
+      {
+        "type": "ordering",
+        "tokens": [
+          "她",
+          "把",
+          "门",
+          "轻轻地",
+          "关上",
+          "了"
+        ],
+        "answer": "她把门轻轻地关上了",
+        "explanation": "Sujeto + 把 + objeto + adverbial de manera + verbo + complemento."
+      },
+      {
+        "type": "translation",
+        "prompt": "Ya he enviado el documento.",
+        "answer": "我已经把文件发了。",
+        "accept": [
+          "我已经把文件发出去了。",
+          "我已经把文件寄了。",
+          "我已经把文件发给你了。"
+        ],
+        "explanation": "已经 va delante de 把."
+      },
+      {
+        "type": "correction",
+        "prompt": "他把钥匙往桌子上放一。",
+        "answer": "他把钥匙往桌子上一放。",
+        "explanation": "一 va delante del verbo: 往桌子上一放."
+      },
+      {
+        "type": "choice",
+        "prompt": "你＿＿把这些书放回去，我还要看。",
+        "options": [
+          "别",
+          "往",
+          "地",
+          "都"
+        ],
+        "answer": "别",
+        "explanation": "La negación 别 va delante de 把."
+      },
+      {
+        "type": "choice",
+        "prompt": "他把衣服＿＿床上一扔，就出去了。",
+        "options": [
+          "往",
+          "把",
+          "被",
+          "让"
+        ],
+        "answer": "往",
+        "explanation": "Dirección con 往 + 一 + verbo."
+      },
+      {
+        "type": "construction",
+        "prompt": "Da una instrucción para mover un mueble en una dirección concreta usando 把……往…….",
+        "keywords": [
+          "把",
+          "往"
+        ],
+        "sample": "我们把沙发往窗户那边搬一搬吧。"
+      }
+    ]
+  },
+  {
+    "id": "g4-058",
+    "level": "4",
+    "official": "主语+叫/让+宾语+动词+其他成分",
+    "title": "Pasiva 2: 叫/让 como marca de pasiva coloquial",
+    "structure": "主语 (receptor) + 叫/让 + 宾语 (agente) + 动词 + 其他成分",
+    "structurePinyin": "zhǔyǔ + jiào/ràng + bīnyǔ + dòngcí + qítā chéngfèn",
+    "explanation": "La pasiva con 被 ya se estudió en HSK 3: 我的自行车被偷了. En esta segunda etapa se añaden 叫 y 让, que pueden sustituir a 被 en la lengua hablada: 我的自行车叫人偷了、蛋糕让弟弟吃了.\n\nLa estructura es: receptor (sujeto) + 叫/让 + agente + verbo + otros elementos. Hay dos diferencias importantes con 被:\n\n1) Con 叫/让 el agente es obligatorio. Con 被 se puede omitir (我的手机被偷了), pero con 叫/让 no: hay que decir 我的手机叫人偷了 / 让小偷偷了. Si no se sabe quién fue, se usa 人 («alguien»).\n2) 叫/让 son más coloquiales; 被 es neutro y más habitual en textos escritos.\n\nComo en toda pasiva, el verbo no puede ir solo: necesita un elemento final (了, complemento de resultado, de dirección, de frecuencia, etc.): 叫雨淋湿了、让人拿走了、让老师批评了一顿. Además, esta pasiva suele expresar algo desagradable o no deseado para el sujeto. Se puede añadir 给 antes del verbo en el habla: 让小狗给吃了.\n\nLa negación y los modales van delante de 叫/让: 我的钱包没让人偷走、别叫他看见. Hay que tener cuidado con la ambigüedad: 让 y 叫 también son causativos («hacer que», «decir que»): 妈妈让我买菜 = «mamá me dice que compre». El contexto (y la presencia de un sujeto que sufre la acción) aclara cuándo son pasivos.",
+    "whenToUse": "En conversación, para contar que algo o alguien sufrió una acción (normalmente desagradable) causada por un agente que se menciona.",
+    "formula": [
+      "Receptor + 叫/让 + agente + verbo + 了 / complemento",
+      "Receptor + 叫/让 + 人 + verbo + complemento (agente desconocido)",
+      "Receptor + 没/别 + 叫/让 + agente + verbo + complemento"
+    ],
+    "positive": [
+      {
+        "zh": "我的自行车叫人偷走了。",
+        "es": "Me robaron la bicicleta (alguien se la llevó)."
+      },
+      {
+        "zh": "桌子上的蛋糕让弟弟吃完了。",
+        "es": "Mi hermano pequeño se comió el pastel que había en la mesa."
+      },
+      {
+        "zh": "我忘了带伞，衣服都叫雨淋湿了。",
+        "es": "Se me olvidó el paraguas y la lluvia me empapó la ropa."
+      },
+      {
+        "zh": "他上课玩手机，让老师批评了一顿。",
+        "es": "Usaba el móvil en clase y el profesor le echó una bronca."
+      }
+    ],
+    "negative": [
+      {
+        "zh": "还好，我的钱包没让小偷拿走。",
+        "es": "Menos mal que el ladrón no se llevó mi cartera."
+      },
+      {
+        "zh": "这件事千万别叫他知道了。",
+        "es": "Que él no se entere de esto bajo ningún concepto."
+      }
+    ],
+    "questions": [
+      {
+        "zh": "我的书是不是让你借走了？",
+        "es": "¿Te has llevado prestado mi libro?"
+      },
+      {
+        "zh": "你的电脑怎么叫人弄坏了？",
+        "es": "¿Cómo es que alguien te ha estropeado el ordenador?"
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "我的手机叫偷了。",
+        "right": "我的手机叫人偷了。 / 我的手机被偷了。",
+        "why": "Con 叫/让 el agente es obligatorio; si no se conoce, se usa 人. Solo con 被 puede omitirse."
+      },
+      {
+        "wrong": "我的钱包让小偷偷。",
+        "right": "我的钱包让小偷偷走了。",
+        "why": "En la pasiva el verbo necesita un elemento final (了, complemento de resultado...)."
+      },
+      {
+        "wrong": "我的钱包让小偷没偷走。",
+        "right": "我的钱包没让小偷偷走。",
+        "why": "La negación va delante de 叫/让, no delante del verbo."
+      }
+    ],
+    "compare": [
+      {
+        "with": "被",
+        "difference": "被 es neutro, propio también de la lengua escrita, y permite omitir el agente (被偷了). 叫/让 son coloquiales y exigen el agente (叫人偷了)."
+      },
+      {
+        "with": "让/叫 causativos (兼语句)",
+        "difference": "妈妈让我买菜: 让 = «hacer/decir que», el sujeto es quien manda. 菜让我买回来了 (pasiva): el sujeto es lo que sufre la acción. El significado depende de qué papel tiene el sujeto."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "completion",
+        "prompt": "我的帽子叫风吹＿＿了。",
+        "answer": "走",
+        "accept": [
+          "跑",
+          "掉"
+        ],
+        "hint": "Complemento de resultado o dirección.",
+        "explanation": "La pasiva necesita un complemento: 吹走了."
+      },
+      {
+        "type": "ordering",
+        "tokens": [
+          "我的",
+          "自行车",
+          "让",
+          "人",
+          "骑走",
+          "了"
+        ],
+        "answer": "我的自行车让人骑走了",
+        "explanation": "Receptor + 让 + agente + verbo + complemento + 了."
+      },
+      {
+        "type": "translation",
+        "prompt": "El perro se comió mi pan.",
+        "answer": "我的面包叫狗吃了。",
+        "accept": [
+          "我的面包让狗吃了。",
+          "我的面包被狗吃了。",
+          "我的面包叫小狗吃了。",
+          "我的面包让狗吃完了。"
+        ],
+        "explanation": "Receptor + 叫/让 + agente + verbo + 了."
+      },
+      {
+        "type": "correction",
+        "prompt": "我的钥匙让拿走了。",
+        "answer": "我的钥匙让人拿走了。",
+        "explanation": "Con 让 hay que mencionar el agente; si es desconocido, 人."
+      },
+      {
+        "type": "choice",
+        "prompt": "杯子＿＿打破了。（sin mencionar quién）",
+        "options": [
+          "被",
+          "叫",
+          "让",
+          "给人"
+        ],
+        "answer": "被",
+        "explanation": "Solo 被 permite omitir el agente."
+      },
+      {
+        "type": "completion",
+        "prompt": "他的作业＿＿让老师看到，因为他藏起来了。",
+        "answer": "没",
+        "hint": "Negación en pasado.",
+        "explanation": "La negación va delante de 让."
+      },
+      {
+        "type": "construction",
+        "prompt": "Cuenta algo desagradable que te pasó usando 让 como pasiva (con agente).",
+        "keywords": [
+          "让"
+        ],
+        "sample": "昨天我的电动车让人骑走了。"
+      }
+    ]
+  },
+  {
+    "id": "g4-059",
+    "level": "4",
+    "official": "表爱憎义：主语+表扬/批评+宾语1+动词+宾语2",
+    "title": "Oraciones pivote 2: elogiar / criticar a alguien por hacer algo",
+    "structure": "主语 + 表扬/批评 + 宾语1 (persona) + 动词 + 宾语2",
+    "structurePinyin": "zhǔyǔ + biǎoyáng/pīpíng + bīnyǔ1 + dòngcí + bīnyǔ2",
+    "explanation": "Las oraciones pivote (兼语句) tienen un elemento que funciona a la vez como objeto del primer verbo y como sujeto del segundo. Ya se estudiaron con 让、叫、请 (妈妈让我买菜). En esta etapa aparece un tipo nuevo: las oraciones de valoración (爱憎义), en las que el primer verbo expresa elogio, crítica, agrado o desagrado, y la segunda parte explica el motivo.\n\nEstructura: sujeto + 表扬/批评 + persona + verbo + objeto: 老师表扬他学习努力 = «el profesor lo elogió por estudiar con empeño»; 经理批评小王上班迟到 = «el gerente criticó a Xiao Wang por llegar tarde al trabajo». La persona (宾语1) es quien recibe el elogio o la crítica y a la vez quien realiza la acción que se valora.\n\nOtros verbos que funcionan igual: 感谢 (感谢你帮助我), 喜欢 (我喜欢他做事认真), 讨厌 (我讨厌他说话不算数), 怪 (别怪他来晚了), 原谅 (原谅我说错话). La segunda parte puede ser una frase verbal (迟到了) o adjetival (做事认真). El español suele usar «por + infinitivo» («lo criticó por llegar tarde»), pero en chino no hace falta ninguna preposición: el motivo va directamente detrás de la persona.\n\nLa negación va delante del primer verbo: 老师没批评他. Los aspectos (了) suelen ir en el primer verbo o al final: 老师表扬了小明认真完成作业. Es una estructura frecuente en noticias escolares y laborales, y en narraciones del HSK 4.",
+    "whenToUse": "Para decir que alguien elogia, critica, agradece o detesta a una persona por una acción o cualidad concreta.",
+    "formula": [
+      "Sujeto + 表扬 + persona + verbo/adjetivo (motivo)",
+      "Sujeto + 批评 + persona + verbo + objeto (motivo)",
+      "Sujeto + 感谢/喜欢/讨厌/怪 + persona + motivo"
+    ],
+    "positive": [
+      {
+        "zh": "老师表扬小明上课认真听讲。",
+        "es": "El profesor elogió a Xiaoming por atender con atención en clase."
+      },
+      {
+        "zh": "经理批评他工作不认真。",
+        "es": "El gerente lo criticó por no trabajar con seriedad."
+      },
+      {
+        "zh": "我很感谢你那天帮我搬家。",
+        "es": "Te agradezco mucho que me ayudaras con la mudanza aquel día."
+      },
+      {
+        "zh": "大家都喜欢她说话幽默。",
+        "es": "A todos les gusta que hable con humor."
+      }
+    ],
+    "negative": [
+      {
+        "zh": "妈妈没批评我考得不好，反而鼓励了我。",
+        "es": "Mi madre no me criticó por haber hecho mal el examen; al contrario, me animó."
+      },
+      {
+        "zh": "你别怪他来晚了，路上堵车很厉害。",
+        "es": "No le eches la culpa por llegar tarde; había mucho atasco."
+      }
+    ],
+    "questions": [
+      {
+        "zh": "老师为什么表扬他帮助同学？",
+        "es": "¿Por qué elogió el profesor que ayudara a sus compañeros?"
+      },
+      {
+        "zh": "你是不是讨厌他总是不守时？",
+        "es": "¿Es que te molesta que nunca sea puntual?"
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "老师批评他为了迟到。",
+        "right": "老师批评他迟到。",
+        "why": "En chino no se usa preposición (como «por» en español) para el motivo: va directamente detrás de la persona."
+      },
+      {
+        "wrong": "老师他批评迟到。",
+        "right": "老师批评他迟到。",
+        "why": "La persona criticada va justo detrás de 批评 y antes del motivo: verbo1 + persona + verbo2."
+      },
+      {
+        "wrong": "老师表扬努力学习他。",
+        "right": "老师表扬他努力学习。",
+        "why": "La persona elogiada va justo detrás de 表扬 y el motivo después; no se coloca el motivo delante de la persona como un adjetivo."
+      }
+    ],
+    "compare": [
+      {
+        "with": "因为……批评……",
+        "difference": "老师因为他迟到批评了他 expresa lo mismo con una causa explícita. La oración pivote (老师批评他迟到) es más compacta y natural."
+      },
+      {
+        "with": "Pivote causativo (让/叫/请)",
+        "difference": "En 妈妈让我买菜 el primer verbo hace que alguien haga algo en el futuro. En 老师表扬他学习努力 el primer verbo valora una acción que ya ocurre o ha ocurrido."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "completion",
+        "prompt": "校长在大会上＿＿＿＿了小李拾到钱包交给警察。",
+        "answer": "表扬",
+        "hint": "Verbo de elogio.",
+        "explanation": "表扬 + persona + motivo."
+      },
+      {
+        "type": "ordering",
+        "tokens": [
+          "经理",
+          "批评",
+          "他",
+          "上班",
+          "迟到"
+        ],
+        "answer": "经理批评他上班迟到",
+        "explanation": "Sujeto + 批评 + persona + motivo."
+      },
+      {
+        "type": "translation",
+        "prompt": "Gracias por invitarme a tu fiesta.",
+        "answer": "感谢你邀请我参加你的聚会。",
+        "accept": [
+          "谢谢你邀请我参加你的聚会。",
+          "感谢你请我参加聚会。",
+          "谢谢你请我参加你的聚会。"
+        ],
+        "explanation": "感谢/谢谢 + persona + motivo."
+      },
+      {
+        "type": "correction",
+        "prompt": "妈妈批评我因为玩手机。",
+        "answer": "妈妈批评我玩手机。",
+        "explanation": "El motivo va directamente después de la persona, sin 因为 en ese lugar."
+      },
+      {
+        "type": "choice",
+        "prompt": "老师＿＿她作文写得好。",
+        "options": [
+          "表扬",
+          "批评",
+          "讨厌",
+          "怪"
+        ],
+        "answer": "表扬",
+        "explanation": "Escribir bien merece elogio: 表扬."
+      },
+      {
+        "type": "completion",
+        "prompt": "老师批评他上课＿＿手机。",
+        "answer": "玩",
+        "accept": [
+          "看"
+        ],
+        "hint": "Acción que motiva la crítica.",
+        "explanation": "批评 + persona + motivo (上课玩手机)."
+      },
+      {
+        "type": "construction",
+        "prompt": "Cuenta que un profesor o jefe criticó o elogió a alguien por algo, usando 表扬 en oración pivote.",
+        "keywords": [
+          "表扬"
+        ],
+        "sample": "老师表扬我们班这次考试成绩都很好。"
+      }
+    ]
+  },
+  {
+    "id": "g4-060",
+    "level": "4",
+    "official": "表称谓或认定义：主语+收/选+宾语1+做/当/为+宾语2",
+    "title": "Oraciones pivote 2: elegir / aceptar a alguien como…",
+    "structure": "主语 + 收/选/叫/认 + 宾语1 (persona) + 做/当/为 + 宾语2 (cargo/identidad)",
+    "structurePinyin": "zhǔyǔ + shōu/xuǎn + bīnyǔ1 + zuò/dāng/wéi + bīnyǔ2",
+    "explanation": "Este tipo de oración pivote expresa que alguien nombra, elige, acepta o considera a una persona como algo: «elegir a X como representante», «tomar a X como alumno/hija». La persona (宾语1) es objeto del primer verbo y a la vez «sujeto» de la identidad que se le asigna con 做/当/为.\n\nEstructura: sujeto + 收/选 + persona + 做/当/为 + cargo o identidad. Ejemplos: 大家选他当班长 = «todos lo eligieron delegado de clase»; 王师傅收他做徒弟 = «el maestro Wang lo aceptó como aprendiz»; 公司选她为优秀员工 = «la empresa la eligió empleada ejemplar».\n\nVerbos principales: 选 (elegir, votar), 收 (aceptar, acoger: alumno, aprendiz, hijo adoptivo), y también 叫 (llamar: 大家叫他小王), 认 (reconocer como: 认她做干女儿), 请 (invitar como: 请他当老师), 派 (enviar como).\n\nSegundo elemento: 做 y 当 son coloquiales y casi intercambiables (当班长、做学生); 为 (wéi) es formal y escrito, típico de noticias y documentos (被选为代表、选他为主席). Con 为 no se suele usar 了 entre medias.\n\nLa negación va delante del primer verbo: 大家没选他当队长. También se combina con la pasiva: 他被选为班长 = «fue elegido delegado» (muy frecuente). El aspecto 了 va normalmente tras el primer verbo o tras 做/当: 选了他当班长 / 选他当了班长.",
+    "whenToUse": "Para decir que alguien elige, nombra, acepta o considera a una persona como algo (cargo, alumno, representante).",
+    "formula": [
+      "Sujeto + 选 + persona + 当/做 + cargo",
+      "Sujeto + 收 + persona + 做 + 学生/徒弟",
+      "Sujeto + 选 + persona + 为 + cargo (formal)",
+      "Persona + 被选为 + cargo (pasiva)"
+    ],
+    "positive": [
+      {
+        "zh": "同学们选小李当班长。",
+        "es": "Los compañeros eligieron a Xiao Li como delegado de clase."
+      },
+      {
+        "zh": "那位有名的京剧演员收她做学生了。",
+        "es": "Aquel famoso actor de ópera de Pekín la aceptó como alumna."
+      },
+      {
+        "zh": "公司选他为今年的优秀员工。",
+        "es": "La empresa lo eligió empleado ejemplar del año."
+      },
+      {
+        "zh": "大家都叫他“老张”，其实他才三十岁。",
+        "es": "Todos lo llaman «el viejo Zhang», aunque en realidad solo tiene treinta años."
+      }
+    ],
+    "negative": [
+      {
+        "zh": "这次大家没选我当队长，我有点儿失望。",
+        "es": "Esta vez no me eligieron capitán y estoy un poco decepcionado."
+      },
+      {
+        "zh": "老师傅说他太年轻，不收他做徒弟。",
+        "es": "El viejo maestro dice que es demasiado joven y no lo acepta como aprendiz."
+      }
+    ],
+    "questions": [
+      {
+        "zh": "你们打算选谁当代表？",
+        "es": "¿A quién pensáis elegir como representante?"
+      },
+      {
+        "zh": "他是怎么被选为学生会主席的？",
+        "es": "¿Cómo fue elegido presidente del consejo de estudiantes?"
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "大家选当他班长。",
+        "right": "大家选他当班长。",
+        "why": "La persona elegida va entre 选 y 当: verbo1 + persona + 当 + cargo."
+      },
+      {
+        "wrong": "大家选他是班长。",
+        "right": "大家选他当班长。",
+        "why": "Para la identidad asignada se usa 当/做/为, no 是."
+      },
+      {
+        "wrong": "他被选为了班长。（en texto formal）",
+        "right": "他被选为班长。 / 他当上了班长。",
+        "why": "Con 为 formal no se suele insertar 了; si se quiere 了, se usa 当上了."
+      }
+    ],
+    "compare": [
+      {
+        "with": "当 / 做 / 为",
+        "difference": "当 y 做 son coloquiales (选他当班长、收他做学生). 为 es formal y escrito (被选为代表). El significado es prácticamente el mismo."
+      },
+      {
+        "with": "Pivote de valoración (表扬/批评, g4-059)",
+        "difference": "En 表扬他学习努力 la segunda parte es una acción del pivote. En 选他当班长 la segunda parte es la identidad o cargo que se le asigna."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "completion",
+        "prompt": "全班同学都选她＿＿班长。",
+        "answer": "当",
+        "accept": [
+          "做",
+          "为"
+        ],
+        "hint": "Verbo que asigna el cargo.",
+        "explanation": "选 + persona + 当/做/为 + cargo."
+      },
+      {
+        "type": "ordering",
+        "tokens": [
+          "王",
+          "师傅",
+          "收",
+          "他",
+          "做",
+          "徒弟"
+        ],
+        "answer": "王师傅收他做徒弟",
+        "explanation": "Sujeto + 收 + persona + 做 + identidad."
+      },
+      {
+        "type": "translation",
+        "prompt": "Lo eligieron representante de la empresa.",
+        "answer": "他被选为公司代表。",
+        "accept": [
+          "大家选他当公司代表。",
+          "大家选他为公司的代表。",
+          "他被选为公司的代表。"
+        ],
+        "explanation": "选……为/当…… o pasiva 被选为."
+      },
+      {
+        "type": "correction",
+        "prompt": "我们选是他队长。",
+        "answer": "我们选他当队长。",
+        "explanation": "选 + persona + 当 + cargo; no se usa 是."
+      },
+      {
+        "type": "choice",
+        "prompt": "在大会上，她被选＿＿学生代表。（estilo formal）",
+        "options": [
+          "为",
+          "是",
+          "成",
+          "得"
+        ],
+        "answer": "为",
+        "explanation": "En registro formal: 被选为."
+      },
+      {
+        "type": "completion",
+        "prompt": "那位老教授＿＿了他做研究生。",
+        "answer": "收",
+        "hint": "Aceptar como alumno.",
+        "explanation": "收 + persona + 做 + 学生/研究生."
+      },
+      {
+        "type": "construction",
+        "prompt": "Cuenta cómo tu clase o equipo eligió a alguien para un cargo, usando 选……当…….",
+        "keywords": [
+          "选",
+          "当"
+        ],
+        "sample": "我们公司的同事选老王当工会代表。"
+      }
+    ]
+  },
+  {
+    "id": "g4-061",
+    "level": "4",
+    "official": "表致使：主语+使/让+人称代词+动词短语",
+    "title": "Oraciones pivote 2: 使/让 + persona + estado (causa emocional o efecto)",
+    "structure": "主语 (causa) + 使/让 + 人称代词 + 动词短语/形容词短语",
+    "structurePinyin": "zhǔyǔ + shǐ/ràng + rénchēng dàicí + …",
+    "explanation": "Esta oración pivote expresa causación: algo (un hecho, una noticia, una experiencia) provoca en una persona un estado, un sentimiento o un cambio. Equivale a «hacer que alguien…», «dejar a alguien…»: 这个消息使我很难过 = «esta noticia me entristeció mucho»; 他的话让我明白了一个道理 = «sus palabras me hicieron entender algo».\n\nDiferencia con el 让 de órdenes visto antes (妈妈让我买菜 = «mamá me dice que compre»): aquí el sujeto no es normalmente una persona que manda, sino una causa —un hecho, una cosa, una experiencia—, y la segunda parte describe un estado o un cambio no voluntario (高兴、感动、紧张、明白、相信、认识到、印象深刻).\n\n使 (shǐ) es formal y escrito; 让 es neutro y se usa en la lengua oral y escrita. 叫 también es posible en el habla, pero menos común con este sentido. El pivote suele ser un pronombre personal (我、你、他、大家、人) o un sustantivo de persona. Frases muy frecuentes: 让人感动、使人难忘、让我吃惊、使他失去了信心、让大家很失望.\n\nEl orden es fijo: causa + 使/让 + persona + estado. La negación va delante de 使/让: 这件事没让我生气 / 不会使他改变主意. Con 使 no se puede usar la forma imperativa (no *使我去吧); para órdenes se usa 让/叫. Es una estructura clave para redacciones del HSK 4 que hablan de experiencias y sentimientos.",
+    "whenToUse": "Para expresar que un hecho, una noticia o una experiencia provoca un sentimiento o un cambio en alguien; 使 en estilo formal, 让 en general.",
+    "formula": [
+      "Causa + 使/让 + persona + (很) + adjetivo (sentimiento)",
+      "Causa + 使/让 + persona + verbo + objeto (cambio: 明白、认识到)",
+      "Causa + 没/不会 + 使/让 + persona + …"
+    ],
+    "positive": [
+      {
+        "zh": "这个好消息让我们非常兴奋。",
+        "es": "Esta buena noticia nos entusiasmó muchísimo."
+      },
+      {
+        "zh": "那次旅行使我认识到了环境保护的重要性。",
+        "es": "Aquel viaje me hizo darme cuenta de la importancia de proteger el medio ambiente."
+      },
+      {
+        "zh": "他的故事让人很感动。",
+        "es": "Su historia es muy conmovedora (conmueve a la gente)."
+      },
+      {
+        "zh": "老师的鼓励使他重新有了信心。",
+        "es": "El ánimo del profesor le hizo recuperar la confianza."
+      }
+    ],
+    "negative": [
+      {
+        "zh": "这次失败并没有使他放弃自己的梦想。",
+        "es": "Este fracaso no le hizo renunciar a su sueño."
+      },
+      {
+        "zh": "别担心，这点儿小问题不会让我生气的。",
+        "es": "No te preocupes; un problemilla así no va a hacer que me enfade."
+      }
+    ],
+    "questions": [
+      {
+        "zh": "什么事让你这么高兴？",
+        "es": "¿Qué te ha puesto tan contento?"
+      },
+      {
+        "zh": "这本书是不是使你改变了对中国的看法？",
+        "es": "¿Este libro te hizo cambiar tu opinión sobre China?"
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "这个消息使很难过我。",
+        "right": "这个消息使我很难过。",
+        "why": "La persona (pivote) va inmediatamente después de 使/让, antes del estado."
+      },
+      {
+        "wrong": "这个消息让我难过了很。",
+        "right": "这个消息让我很难过。",
+        "why": "El adverbio de grado 很 va delante del adjetivo, como en cualquier predicado adjetival."
+      },
+      {
+        "wrong": "他的话使我感动。→ 我被他的话使感动了。",
+        "right": "我被他的话感动了。",
+        "why": "No se mezcla 使 con la pasiva; si se quiere poner a la persona como sujeto se usa 被 sin 使."
+      },
+      {
+        "wrong": "使我去吧！",
+        "right": "让我去吧！",
+        "why": "使 no se usa en peticiones u órdenes; para «déjame ir» se usa 让."
+      }
+    ],
+    "compare": [
+      {
+        "with": "使 vs 让",
+        "difference": "使 es formal y escrito, solo causativo (efecto de un hecho). 让 es neutro y además puede expresar permiso u orden (让我去吧、妈妈让我买菜) y pasiva coloquial."
+      },
+      {
+        "with": "让 de orden (兼语句 básico)",
+        "difference": "妈妈让我买菜: una persona pide/ordena una acción voluntaria. 这件事让我很生气: una causa provoca un estado involuntario."
+      },
+      {
+        "with": "Complemento de grado (气得我……)",
+        "difference": "这件事让我很生气 presenta la causa como sujeto. 我气得说不出话 describe el grado del estado. Se pueden combinar en una narración."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "completion",
+        "prompt": "这部电影＿＿我想起了我的童年。",
+        "answer": "让",
+        "accept": [
+          "使"
+        ],
+        "hint": "Verbo causativo.",
+        "explanation": "Causa + 让/使 + persona + cambio."
+      },
+      {
+        "type": "ordering",
+        "tokens": [
+          "他",
+          "的",
+          "回答",
+          "让",
+          "大家",
+          "很",
+          "失望"
+        ],
+        "answer": "他的回答让大家很失望",
+        "explanation": "Causa + 让 + persona + 很 + adjetivo."
+      },
+      {
+        "type": "translation",
+        "prompt": "Esta experiencia me hizo madurar mucho.",
+        "answer": "这次经历使我成长了很多。",
+        "accept": [
+          "这次经历让我成长了很多。",
+          "这个经历让我成长了很多。",
+          "这段经历使我成长了很多。"
+        ],
+        "explanation": "Causa + 使/让 + persona + verbo de cambio."
+      },
+      {
+        "type": "correction",
+        "prompt": "这个消息使很吃惊我们。",
+        "answer": "这个消息使我们很吃惊。",
+        "explanation": "El pivote (我们) va justo después de 使."
+      },
+      {
+        "type": "choice",
+        "prompt": "（estilo formal escrito）科技的发展＿＿人们的生活更加方便。",
+        "options": [
+          "使",
+          "叫",
+          "被",
+          "把"
+        ],
+        "answer": "使",
+        "explanation": "En registro escrito formal se prefiere 使."
+      },
+      {
+        "type": "choice",
+        "prompt": "妈妈，＿＿我自己试试吧！",
+        "options": [
+          "让",
+          "使",
+          "被",
+          "把"
+        ],
+        "answer": "让",
+        "explanation": "Petición o permiso: solo 让, nunca 使."
+      },
+      {
+        "type": "construction",
+        "prompt": "Describe una experiencia que te cambió o emocionó usando 让 + persona + estado.",
+        "keywords": [
+          "让"
+        ],
+        "sample": "在中国留学的那一年让我更加了解中国文化。"
+      }
+    ]
+  },
+  {
+    "id": "g4-062",
+    "level": "4",
+    "official": "A不如B（+形容词）",
+    "title": "A不如B（+adjetivo） — «A no es tan … como B»",
+    "structure": "A + 不如 + B (+ 形容词/动词短语)",
+    "structurePinyin": "A + bùrú + B (+ xíngróngcí)",
+    "explanation": "A不如B significa «A no es tan bueno como B», «A no llega a B», y sirve para comparar dos elementos diciendo que A es inferior a B en algún aspecto. Es la tercera etapa de las comparaciones: antes se vieron A比B + adjetivo y A没有B + adjetivo.\n\nHay dos usos. (1) Sin adjetivo: A不如B significa por sí solo «A es peor que B» en sentido general: 我的汉语不如他 = «mi chino no es tan bueno como el suyo». (2) Con adjetivo: A不如B + adjetivo especifica el aspecto: 这家饭馆不如那家干净. En este caso el adjetivo suele ser positivo o deseable (好、快、方便、干净、便宜、漂亮); no se dice 不如……差.\n\nTambién puede compararse una acción o una opción: 坐公交车不如骑自行车快 = «el autobús no es tan rápido como la bici»; 与其……不如…… se verá en otro nivel, pero ya aquí 不如 + verbo puede sugerir «mejor sería…»: 在家看电视不如出去走走 («mejor que ver la tele en casa sería salir a dar una vuelta»).\n\nAl igual que con 比, no se usan 很/非常 delante del adjetivo. Pueden usarse 那么/这么 (不如他那么高) y adverbios como 远远 o 还 (还不如). Forma negativa: 不如 ya es negativo; para negar la comparación se usa A不比B差 o A并不比B…: 我的汉语不比他差 = «mi chino no es peor que el suyo». Pregunta: A不如B吗？ / A是不是不如B？. Registro neutro, muy frecuente tanto oral como escrito.",
+    "whenToUse": "Para decir que A es inferior a B en general o en un aspecto concreto, o para sugerir que una opción es mejor que otra.",
+    "formula": [
+      "A + 不如 + B (inferior en general)",
+      "A + 不如 + B + (那么) + adjetivo positivo",
+      "Acción A + 不如 + acción B (+ adjetivo) — B es mejor opción",
+      "Negar la comparación: A + 不比 + B + 差"
+    ],
+    "positive": [
+      {
+        "zh": "我的口语不如我妹妹好。",
+        "es": "Mi expresión oral no es tan buena como la de mi hermana."
+      },
+      {
+        "zh": "这个城市的交通不如北京方便。",
+        "es": "El transporte de esta ciudad no es tan cómodo como el de Pekín."
+      },
+      {
+        "zh": "论做饭，我远远不如我妈妈。",
+        "es": "En cuanto a cocinar, no le llego ni a la suela del zapato a mi madre."
+      },
+      {
+        "zh": "下班的时候开车不如坐地铁快。",
+        "es": "A la hora de salir del trabajo, ir en coche no es tan rápido como ir en metro."
+      },
+      {
+        "zh": "在家玩手机，还不如出去运动运动。",
+        "es": "Mejor que estar en casa con el móvil sería salir a hacer un poco de ejercicio."
+      }
+    ],
+    "negative": [
+      {
+        "zh": "你别小看自己，你的汉语一点儿也不比他差。",
+        "es": "No te subestimes; tu chino no es en absoluto peor que el suyo."
+      },
+      {
+        "zh": "这家店的东西并不比那家贵。",
+        "es": "Las cosas de esta tienda no son más caras que las de aquella."
+      }
+    ],
+    "questions": [
+      {
+        "zh": "你觉得网上买的衣服是不是不如商店里的好？",
+        "es": "¿Crees que la ropa comprada por internet no es tan buena como la de las tiendas?"
+      },
+      {
+        "zh": "这家饭馆的菜不如那家好吃吗？",
+        "es": "¿La comida de este restaurante no está tan buena como la de aquel?"
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "我的汉语不如他很好。",
+        "right": "我的汉语不如他好。",
+        "why": "En las comparaciones no se usa 很 delante del adjetivo."
+      },
+      {
+        "wrong": "这个房间不如那个差。",
+        "right": "这个房间不如那个好。 / 这个房间比那个差。",
+        "why": "Tras 不如 el adjetivo suele ser positivo; para decir «peor» se usa 比……差."
+      },
+      {
+        "wrong": "我不如他的汉语好。",
+        "right": "我的汉语不如他好。 / 我的汉语不如他的好。",
+        "why": "Hay que comparar elementos equivalentes: «mi chino» con «el suyo»."
+      }
+    ],
+    "compare": [
+      {
+        "with": "A没有B + adjetivo",
+        "difference": "我没有他高 y 我不如他高 son muy parecidos. 不如 puede usarse sin adjetivo (我不如他) para un juicio general, y suena algo más valorativo; 没有 necesita normalmente el adjetivo."
+      },
+      {
+        "with": "A比B + adjetivo",
+        "difference": "他比我好 = B es mejor, desde el punto de vista de 他. 我不如他 dice lo mismo desde el punto de vista de 我, que es inferior."
+      },
+      {
+        "with": "跟……相比",
+        "difference": "跟B相比，A…… introduce el término de comparación de forma más formal, sin decidir quién es mejor. 不如 ya contiene el juicio: A es inferior."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "completion",
+        "prompt": "坐火车＿＿＿＿坐飞机快。",
+        "answer": "不如",
+        "hint": "«no es tan… como»",
+        "explanation": "A不如B + adjetivo."
+      },
+      {
+        "type": "ordering",
+        "tokens": [
+          "这家",
+          "饭馆",
+          "不如",
+          "那家",
+          "干净"
+        ],
+        "answer": "这家饭馆不如那家干净",
+        "explanation": "A + 不如 + B + adjetivo."
+      },
+      {
+        "type": "translation",
+        "prompt": "Este móvil no es tan práctico como el anterior.",
+        "answer": "这个手机不如以前那个好用。",
+        "accept": [
+          "这个手机不如以前的好用。",
+          "这部手机不如以前那部好用。",
+          "这个手机不如原来那个方便。",
+          "这个手机不如以前那个方便。"
+        ],
+        "explanation": "A不如B + adjetivo positivo."
+      },
+      {
+        "type": "correction",
+        "prompt": "我的成绩不如他非常好。",
+        "answer": "我的成绩不如他好。",
+        "explanation": "No se usan adverbios de grado en la comparación."
+      },
+      {
+        "type": "choice",
+        "prompt": "这件衣服不如那件＿＿。",
+        "options": [
+          "好看",
+          "难看",
+          "很好看",
+          "非常好看"
+        ],
+        "answer": "好看",
+        "explanation": "Adjetivo positivo y sin adverbio de grado."
+      },
+      {
+        "type": "choice",
+        "prompt": "别担心，你的发音一点儿也＿＿他差。",
+        "options": [
+          "不比",
+          "不如",
+          "没有",
+          "比"
+        ],
+        "answer": "不比",
+        "explanation": "Para negar que A sea inferior se usa 不比……差."
+      },
+      {
+        "type": "construction",
+        "prompt": "Compara dos medios de transporte o dos ciudades usando 不如.",
+        "keywords": [
+          "不如"
+        ],
+        "sample": "在大城市，开车不如坐地铁方便。"
+      }
+    ]
+  }
+]

@@ -1,0 +1,2145 @@
+[
+  {
+    "id": "p-vocab-recognition-1-1",
+    "skill": "vocab-recognition",
+    "level": "1",
+    "type": "choice",
+    "prompt": "¿Qué significa esta palabra?",
+    "zh": "医院",
+    "options": [
+      "escuela",
+      "hospital",
+      "restaurante",
+      "tienda"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "p-vocab-recognition-1-2",
+    "skill": "vocab-recognition",
+    "level": "1",
+    "type": "choice",
+    "prompt": "¿Qué significa esta palabra?",
+    "zh": "便宜",
+    "options": [
+      "barato",
+      "caro",
+      "bonito",
+      "nuevo"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "p-vocab-recognition-1-3",
+    "skill": "vocab-recognition",
+    "level": "1",
+    "type": "choice",
+    "prompt": "¿Qué significa esta palabra?",
+    "zh": "认识",
+    "options": [
+      "saber",
+      "conocer (a alguien)",
+      "pensar",
+      "llamarse"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "p-vocab-recognition-1-4",
+    "skill": "vocab-recognition",
+    "level": "1",
+    "type": "choice",
+    "prompt": "¿Qué significa esta palabra?",
+    "zh": "昨天",
+    "options": [
+      "el año pasado",
+      "hoy",
+      "ayer",
+      "mañana (el día siguiente)"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "p-vocab-recognition-1-5",
+    "skill": "vocab-recognition",
+    "level": "1",
+    "type": "choice",
+    "prompt": "¿Qué significa esta palabra?",
+    "zh": "起床",
+    "options": [
+      "volver a casa",
+      "descansar",
+      "levantarse (de la cama)",
+      "acostarse"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "p-vocab-recall-1-1",
+    "skill": "vocab-recall",
+    "level": "1",
+    "type": "text",
+    "prompt": "Escribe en caracteres chinos la palabra que significa «agua».",
+    "zh": "",
+    "answer": "水",
+    "accept": []
+  },
+  {
+    "id": "p-vocab-recall-1-2",
+    "skill": "vocab-recall",
+    "level": "1",
+    "type": "text",
+    "prompt": "Escribe en caracteres chinos la palabra que significa «gracias».",
+    "zh": "",
+    "answer": "谢谢",
+    "accept": []
+  },
+  {
+    "id": "p-vocab-recall-1-3",
+    "skill": "vocab-recall",
+    "level": "1",
+    "type": "text",
+    "prompt": "Escribe en caracteres chinos la palabra que significa «teléfono móvil».",
+    "zh": "",
+    "answer": "手机",
+    "accept": []
+  },
+  {
+    "id": "p-vocab-recall-1-4",
+    "skill": "vocab-recall",
+    "level": "1",
+    "type": "text",
+    "prompt": "Escribe el pinyin de esta palabra con números de tono (ej.: pin1yin1; tono neutro = 5).",
+    "zh": "喜欢",
+    "answer": "xi3huan5",
+    "answerFormat": "pinyin",
+    "accept": [
+      "xi3 huan",
+      "xi3 huan5",
+      "xi3huan"
+    ]
+  },
+  {
+    "id": "p-vocab-recall-1-5",
+    "skill": "vocab-recall",
+    "level": "1",
+    "type": "text",
+    "prompt": "Escribe el pinyin de esta palabra con números de tono (ej.: pin1yin1; tono neutro = 5).",
+    "zh": "朋友",
+    "answer": "peng2you5",
+    "answerFormat": "pinyin",
+    "accept": [
+      "peng2 you",
+      "peng2 you5",
+      "peng2you"
+    ]
+  },
+  {
+    "id": "p-pinyin-1-1",
+    "skill": "pinyin",
+    "level": "1",
+    "type": "text",
+    "prompt": "Escucha y escribe el pinyin con números de tono (ej.: pin1yin1).",
+    "zh": "中国",
+    "audio": "中国",
+    "answer": "zhong1guo2",
+    "answerFormat": "pinyin",
+    "accept": [
+      "zhong1 guo2"
+    ]
+  },
+  {
+    "id": "p-pinyin-1-2",
+    "skill": "pinyin",
+    "level": "1",
+    "type": "text",
+    "prompt": "Escucha y escribe el pinyin con números de tono (ej.: pin1yin1).",
+    "zh": "学校",
+    "audio": "学校",
+    "answer": "xue2xiao4",
+    "answerFormat": "pinyin",
+    "accept": [
+      "xue2 xiao4"
+    ]
+  },
+  {
+    "id": "p-pinyin-1-3",
+    "skill": "pinyin",
+    "level": "1",
+    "type": "text",
+    "prompt": "Escucha y escribe el pinyin con números de tono (ej.: pin1yin1).",
+    "zh": "飞机",
+    "audio": "飞机",
+    "answer": "fei1ji1",
+    "answerFormat": "pinyin",
+    "accept": [
+      "fei1 ji1"
+    ]
+  },
+  {
+    "id": "p-pinyin-1-4",
+    "skill": "pinyin",
+    "level": "1",
+    "type": "text",
+    "prompt": "Escucha y escribe el pinyin con números de tono (ej.: pin1yin1).",
+    "zh": "电影",
+    "audio": "电影",
+    "answer": "dian4ying3",
+    "answerFormat": "pinyin",
+    "accept": [
+      "dian4 ying3"
+    ]
+  },
+  {
+    "id": "p-tones-1-1",
+    "skill": "tones",
+    "level": "1",
+    "type": "tone",
+    "prompt": "Escucha y marca el tono de cada sílaba (5 = neutro).",
+    "audio": "老师",
+    "zh": "老师",
+    "answer": [
+      3,
+      1
+    ]
+  },
+  {
+    "id": "p-tones-1-2",
+    "skill": "tones",
+    "level": "1",
+    "type": "tone",
+    "prompt": "Escucha y marca el tono de cada sílaba (5 = neutro).",
+    "audio": "苹果",
+    "zh": "苹果",
+    "answer": [
+      2,
+      3
+    ]
+  },
+  {
+    "id": "p-tones-1-3",
+    "skill": "tones",
+    "level": "1",
+    "type": "tone",
+    "prompt": "Escucha y marca el tono de cada sílaba (5 = neutro).",
+    "audio": "电视",
+    "zh": "电视",
+    "answer": [
+      4,
+      4
+    ]
+  },
+  {
+    "id": "p-tones-1-4",
+    "skill": "tones",
+    "level": "1",
+    "type": "tone",
+    "prompt": "Escucha y marca el tono de cada sílaba (5 = neutro).",
+    "audio": "朋友",
+    "zh": "朋友",
+    "answer": [
+      2,
+      5
+    ]
+  },
+  {
+    "id": "p-tones-1-5",
+    "skill": "tones",
+    "level": "1",
+    "type": "tone",
+    "prompt": "Escucha y marca el tono de cada sílaba (5 = neutro).",
+    "audio": "茶",
+    "zh": "茶",
+    "answer": [
+      2
+    ]
+  },
+  {
+    "id": "p-grammar-1-1",
+    "skill": "grammar",
+    "level": "1",
+    "type": "choice",
+    "prompt": "Elige la opción correcta para completar la frase.",
+    "zh": "你是中国人＿＿？",
+    "options": [
+      "吗",
+      "很",
+      "了",
+      "的"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "p-grammar-1-2",
+    "skill": "grammar",
+    "level": "1",
+    "type": "choice",
+    "prompt": "Elige la opción correcta para completar la frase.",
+    "zh": "他＿＿看电视呢。",
+    "options": [
+      "太",
+      "再",
+      "正在",
+      "都"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "p-grammar-1-3",
+    "skill": "grammar",
+    "level": "1",
+    "type": "choice",
+    "prompt": "Elige la opción correcta para completar la frase.",
+    "zh": "我有＿＿妹妹。",
+    "options": [
+      "一个",
+      "一件",
+      "一口",
+      "一本"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "p-grammar-1-4",
+    "skill": "grammar",
+    "level": "1",
+    "type": "choice",
+    "prompt": "Elige la opción correcta para completar la frase.",
+    "zh": "今天＿＿冷。",
+    "options": [
+      "是",
+      "有",
+      "的",
+      "很"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "p-grammar-1-5",
+    "skill": "grammar",
+    "level": "1",
+    "type": "choice",
+    "prompt": "Elige la opción correcta para completar la frase.",
+    "zh": "我昨天买＿＿两本书。",
+    "options": [
+      "的",
+      "吗",
+      "呢",
+      "了"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "p-reading-1-1",
+    "skill": "reading",
+    "level": "1",
+    "type": "choice",
+    "prompt": "Lee el texto y responde: ¿Qué trabajo tiene la madre?",
+    "passage": "我叫王小明，是大学生。我家有四口人：爸爸、妈妈、姐姐和我。爸爸是医生，妈妈是老师。我姐姐在一家公司工作。",
+    "options": [
+      "Es médica.",
+      "Es profesora.",
+      "Trabaja en una empresa.",
+      "Es estudiante."
+    ],
+    "answer": 1
+  },
+  {
+    "id": "p-reading-1-2",
+    "skill": "reading",
+    "level": "1",
+    "type": "choice",
+    "prompt": "Lee el texto y responde: ¿Qué comieron al mediodía?",
+    "passage": "今天星期六，天气很好。我和朋友去商店买衣服。衣服很漂亮，也不贵。中午我们在饭店吃饺子。",
+    "options": [
+      "arroz",
+      "jiaozi (empanadillas)",
+      "fideos",
+      "pan"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "p-reading-1-3",
+    "skill": "reading",
+    "level": "1",
+    "type": "choice",
+    "prompt": "Lee el texto y responde: ¿A qué hora vuelve a casa?",
+    "passage": "明天是星期一。我早上七点起床，八点去学校。下午四点下课，五点回家。",
+    "options": [
+      "a las cinco",
+      "a las siete",
+      "a las ocho",
+      "a las cuatro"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "p-reading-1-4",
+    "skill": "reading",
+    "level": "1",
+    "type": "choice",
+    "prompt": "Lee el texto y responde: ¿Dónde le gusta dormir al gato?",
+    "passage": "小李的猫很小，也很漂亮。它喜欢在椅子上睡觉。小李很爱它。",
+    "options": [
+      "en la mesa",
+      "en la cama",
+      "en la silla",
+      "en el coche"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "p-listening-1-1",
+    "skill": "listening",
+    "level": "1",
+    "type": "choice",
+    "prompt": "Escucha y responde: ¿Adónde va esta persona por la tarde?",
+    "audio": "我今天下午不去学校，我去医院看病。",
+    "options": [
+      "a la escuela",
+      "a la tienda",
+      "a casa",
+      "al hospital"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "p-listening-1-2",
+    "skill": "listening",
+    "level": "1",
+    "type": "choice",
+    "prompt": "Escucha y responde: ¿Cuánto cuesta el vaso?",
+    "audio": "这个杯子二十五块钱。",
+    "options": [
+      "25 yuanes",
+      "52 yuanes",
+      "15 yuanes",
+      "20 yuanes"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "p-listening-1-3",
+    "skill": "listening",
+    "level": "1",
+    "type": "choice",
+    "prompt": "Escucha y responde: ¿Cuántos años tiene la hermana menor?",
+    "audio": "我妹妹今年八岁，她是小学生。",
+    "options": [
+      "8",
+      "7",
+      "6",
+      "18"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "p-listening-1-4",
+    "skill": "listening",
+    "level": "1",
+    "type": "choice",
+    "prompt": "Escucha y responde: ¿Qué tiempo hace ahora?",
+    "audio": "现在下雨了，你开车去吧。",
+    "options": [
+      "Llueve.",
+      "Hace calor.",
+      "Nieva.",
+      "Hace buen tiempo."
+    ],
+    "answer": 0
+  },
+  {
+    "id": "p-char-recognition-1-1",
+    "skill": "char-recognition",
+    "level": "1",
+    "type": "choice",
+    "prompt": "¿Qué carácter significa «persona»?",
+    "options": [
+      "大",
+      "八",
+      "入",
+      "人"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "p-char-recognition-1-2",
+    "skill": "char-recognition",
+    "level": "1",
+    "type": "choice",
+    "prompt": "¿Qué significa este carácter?",
+    "zh": "水",
+    "options": [
+      "grande",
+      "pequeño",
+      "agua",
+      "fuego"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "p-char-recognition-1-3",
+    "skill": "char-recognition",
+    "level": "1",
+    "type": "choice",
+    "prompt": "¿Qué carácter significa «día; sol»?",
+    "options": [
+      "日",
+      "田",
+      "目",
+      "白"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "p-char-recognition-1-4",
+    "skill": "char-recognition",
+    "level": "1",
+    "type": "choice",
+    "prompt": "¿Qué carácter significa «comprar»?",
+    "options": [
+      "实",
+      "头",
+      "卖",
+      "买"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "p-char-writing-1-1",
+    "skill": "char-writing",
+    "level": "1",
+    "type": "write",
+    "prompt": "Escribe el carácter que significa «persona».",
+    "answer": "人"
+  },
+  {
+    "id": "p-char-writing-1-2",
+    "skill": "char-writing",
+    "level": "1",
+    "type": "write",
+    "prompt": "Escribe el carácter que significa «grande».",
+    "answer": "大"
+  },
+  {
+    "id": "p-char-writing-1-3",
+    "skill": "char-writing",
+    "level": "1",
+    "type": "write",
+    "prompt": "Escribe el carácter que significa «boca».",
+    "answer": "口"
+  },
+  {
+    "id": "p-char-writing-1-4",
+    "skill": "char-writing",
+    "level": "1",
+    "type": "write",
+    "prompt": "Escribe el carácter que significa «centro; medio».",
+    "answer": "中"
+  },
+  {
+    "id": "p-vocab-recognition-2-1",
+    "skill": "vocab-recognition",
+    "level": "2",
+    "type": "choice",
+    "prompt": "¿Qué significa esta palabra?",
+    "zh": "准备",
+    "options": [
+      "esperar",
+      "preparar(se)",
+      "terminar",
+      "empezar"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "p-vocab-recognition-2-2",
+    "skill": "vocab-recognition",
+    "level": "2",
+    "type": "choice",
+    "prompt": "¿Qué significa esta palabra?",
+    "zh": "已经",
+    "options": [
+      "ya",
+      "a menudo",
+      "pronto",
+      "todavía"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "p-vocab-recognition-2-3",
+    "skill": "vocab-recognition",
+    "level": "2",
+    "type": "choice",
+    "prompt": "¿Qué significa esta palabra?",
+    "zh": "舒服",
+    "options": [
+      "contento",
+      "cómodo; encontrarse bien",
+      "ocupado",
+      "cansado"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "p-vocab-recognition-2-4",
+    "skill": "vocab-recognition",
+    "level": "2",
+    "type": "choice",
+    "prompt": "¿Qué significa esta palabra?",
+    "zh": "旁边",
+    "options": [
+      "dentro",
+      "detrás",
+      "al lado",
+      "delante"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "p-vocab-recognition-2-5",
+    "skill": "vocab-recognition",
+    "level": "2",
+    "type": "choice",
+    "prompt": "¿Qué significa esta palabra?",
+    "zh": "告诉",
+    "options": [
+      "decir; contar (algo a alguien)",
+      "enseñar",
+      "presentar",
+      "preguntar"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "p-vocab-recall-2-1",
+    "skill": "vocab-recall",
+    "level": "2",
+    "type": "text",
+    "prompt": "Escribe en caracteres chinos la palabra que significa «aeropuerto».",
+    "zh": "",
+    "answer": "机场",
+    "accept": []
+  },
+  {
+    "id": "p-vocab-recall-2-2",
+    "skill": "vocab-recall",
+    "level": "2",
+    "type": "text",
+    "prompt": "Escribe en caracteres chinos la palabra que significa «ojo(s)».",
+    "zh": "",
+    "answer": "眼睛",
+    "accept": []
+  },
+  {
+    "id": "p-vocab-recall-2-3",
+    "skill": "vocab-recall",
+    "level": "2",
+    "type": "text",
+    "prompt": "Escribe en caracteres chinos la palabra que significa «cumpleaños».",
+    "zh": "",
+    "answer": "生日",
+    "accept": []
+  },
+  {
+    "id": "p-vocab-recall-2-4",
+    "skill": "vocab-recall",
+    "level": "2",
+    "type": "text",
+    "prompt": "Escribe el pinyin de esta palabra con números de tono (ej.: pin1yin1; tono neutro = 5).",
+    "zh": "考试",
+    "answer": "kao3shi4",
+    "answerFormat": "pinyin",
+    "accept": [
+      "kao3 shi4"
+    ]
+  },
+  {
+    "id": "p-vocab-recall-2-5",
+    "skill": "vocab-recall",
+    "level": "2",
+    "type": "text",
+    "prompt": "Escribe el pinyin de esta palabra con números de tono (ej.: pin1yin1; tono neutro = 5).",
+    "zh": "旅游",
+    "answer": "lü3you2",
+    "answerFormat": "pinyin",
+    "accept": [
+      "lv3 you2",
+      "lv3you2",
+      "lü3 you2"
+    ]
+  },
+  {
+    "id": "p-pinyin-2-1",
+    "skill": "pinyin",
+    "level": "2",
+    "type": "text",
+    "prompt": "Escucha y escribe el pinyin con números de tono (ej.: pin1yin1).",
+    "zh": "足球",
+    "audio": "足球",
+    "answer": "zu2qiu2",
+    "answerFormat": "pinyin",
+    "accept": [
+      "zu2 qiu2"
+    ]
+  },
+  {
+    "id": "p-pinyin-2-2",
+    "skill": "pinyin",
+    "level": "2",
+    "type": "text",
+    "prompt": "Escucha y escribe el pinyin con números de tono (ej.: pin1yin1).",
+    "zh": "地铁",
+    "audio": "地铁",
+    "answer": "di4tie3",
+    "answerFormat": "pinyin",
+    "accept": [
+      "di4 tie3"
+    ]
+  },
+  {
+    "id": "p-pinyin-2-3",
+    "skill": "pinyin",
+    "level": "2",
+    "type": "text",
+    "prompt": "Escucha y escribe el pinyin con números de tono (ej.: pin1yin1).",
+    "zh": "介绍",
+    "audio": "介绍",
+    "answer": "jie4shao4",
+    "answerFormat": "pinyin",
+    "accept": [
+      "jie4 shao4"
+    ]
+  },
+  {
+    "id": "p-pinyin-2-4",
+    "skill": "pinyin",
+    "level": "2",
+    "type": "text",
+    "prompt": "Escucha y escribe el pinyin con números de tono (ej.: pin1yin1).",
+    "zh": "车站",
+    "audio": "车站",
+    "answer": "che1zhan4",
+    "answerFormat": "pinyin",
+    "accept": [
+      "che1 zhan4"
+    ]
+  },
+  {
+    "id": "p-tones-2-1",
+    "skill": "tones",
+    "level": "2",
+    "type": "tone",
+    "prompt": "Escucha y marca el tono de cada sílaba (5 = neutro).",
+    "audio": "咖啡",
+    "zh": "咖啡",
+    "answer": [
+      1,
+      1
+    ]
+  },
+  {
+    "id": "p-tones-2-2",
+    "skill": "tones",
+    "level": "2",
+    "type": "tone",
+    "prompt": "Escucha y marca el tono de cada sílaba (5 = neutro).",
+    "audio": "跳舞",
+    "zh": "跳舞",
+    "answer": [
+      4,
+      3
+    ]
+  },
+  {
+    "id": "p-tones-2-3",
+    "skill": "tones",
+    "level": "2",
+    "type": "tone",
+    "prompt": "Escucha y marca el tono de cada sílaba (5 = neutro).",
+    "audio": "旁边",
+    "zh": "旁边",
+    "answer": [
+      2,
+      1
+    ]
+  },
+  {
+    "id": "p-tones-2-4",
+    "skill": "tones",
+    "level": "2",
+    "type": "tone",
+    "prompt": "Escucha y marca el tono de cada sílaba (5 = neutro).",
+    "audio": "眼睛",
+    "zh": "眼睛",
+    "answer": [
+      3,
+      5
+    ]
+  },
+  {
+    "id": "p-grammar-2-1",
+    "skill": "grammar",
+    "level": "2",
+    "type": "choice",
+    "prompt": "Elige la opción correcta para completar la frase.",
+    "zh": "他跑＿＿很快。",
+    "options": [
+      "了",
+      "地",
+      "得",
+      "的"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "p-grammar-2-2",
+    "skill": "grammar",
+    "level": "2",
+    "type": "choice",
+    "prompt": "Elige la opción correcta para completar la frase.",
+    "zh": "我去＿＿上海，那里很漂亮。",
+    "options": [
+      "得",
+      "过",
+      "着",
+      "地"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "p-grammar-2-3",
+    "skill": "grammar",
+    "level": "2",
+    "type": "choice",
+    "prompt": "Elige la opción correcta para completar la frase.",
+    "zh": "哥哥＿＿我高。",
+    "options": [
+      "比",
+      "往",
+      "跟",
+      "从"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "p-grammar-2-4",
+    "skill": "grammar",
+    "level": "2",
+    "type": "choice",
+    "prompt": "Elige la opción correcta para completar la frase.",
+    "zh": "你喝红茶＿＿喝咖啡？",
+    "options": [
+      "或者",
+      "还是",
+      "也",
+      "和"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "p-grammar-2-5",
+    "skill": "grammar",
+    "level": "2",
+    "type": "choice",
+    "prompt": "Elige la opción correcta para completar la frase.",
+    "zh": "虽然今天很累，＿＿我很快乐。",
+    "options": [
+      "但是",
+      "就",
+      "因为",
+      "所以"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "p-reading-2-1",
+    "skill": "reading",
+    "level": "2",
+    "type": "choice",
+    "prompt": "Lee el texto y responde: ¿Qué hace después de correr?",
+    "passage": "我每天早上都去公园跑步。跑步以后，我在旁边的饭馆吃早饭。我觉得跑步对身体很好，所以每天都去。",
+    "options": [
+      "Desayuna en un restaurante cercano.",
+      "Nada en la piscina.",
+      "Va a trabajar.",
+      "Vuelve a dormir."
+    ],
+    "answer": 0
+  },
+  {
+    "id": "p-reading-2-2",
+    "skill": "reading",
+    "level": "2",
+    "type": "choice",
+    "prompt": "Lee el texto y responde: ¿Dónde han quedado?",
+    "passage": "小王，我们晚上七点在电影院门口见吧。我已经买好票了，你别忘了带手机。",
+    "options": [
+      "en el aeropuerto",
+      "en un restaurante",
+      "en la puerta del cine",
+      "en la estación de metro"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "p-reading-2-3",
+    "skill": "reading",
+    "level": "2",
+    "type": "choice",
+    "prompt": "Lee el texto y responde: ¿Qué compró al final?",
+    "passage": "妈妈让我去商店买两条鱼和一些水果。可是商店里没有鱼了，所以我买了苹果就回家了。",
+    "options": [
+      "solo pescado",
+      "pescado y fruta",
+      "carne",
+      "manzanas"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "p-reading-2-4",
+    "skill": "reading",
+    "level": "2",
+    "type": "choice",
+    "prompt": "Lee el texto y responde: ¿Cuándo es más feliz la hermana?",
+    "passage": "我姐姐个子很高，眼睛很大。她喜欢打篮球，也喜欢游泳。她说运动的时候最快乐。",
+    "options": [
+      "cuando duerme",
+      "cuando come",
+      "cuando viaja",
+      "cuando hace deporte"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "p-listening-2-1",
+    "skill": "listening",
+    "level": "2",
+    "type": "choice",
+    "prompt": "Escucha y responde: ¿Cuánto tarda en llegar al aeropuerto?",
+    "audio": "我坐地铁去机场，从这儿到机场要一个小时。",
+    "options": [
+      "dos horas",
+      "diez minutos",
+      "una hora",
+      "media hora"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "p-listening-2-2",
+    "skill": "listening",
+    "level": "2",
+    "type": "choice",
+    "prompt": "Escucha y responde: ¿Qué pide el hablante?",
+    "audio": "你们先走吧，别等我了，我一会儿就来。",
+    "options": [
+      "Que no vayan.",
+      "Que se vayan sin esperarle.",
+      "Que vengan a buscarle.",
+      "Que le esperen en la puerta."
+    ],
+    "answer": 1
+  },
+  {
+    "id": "p-listening-2-3",
+    "skill": "listening",
+    "level": "2",
+    "type": "choice",
+    "prompt": "Escucha y responde: ¿De qué color es su reloj?",
+    "audio": "我的手表是红色的，不是黑色的。",
+    "options": [
+      "blanco",
+      "negro",
+      "rojo",
+      "verde"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "p-listening-2-4",
+    "skill": "listening",
+    "level": "2",
+    "type": "choice",
+    "prompt": "Escucha y responde: ¿Por qué van al restaurante?",
+    "audio": "今天是我奶奶的生日，我们一家人一起去饭馆吃饭。",
+    "options": [
+      "Celebran un examen.",
+      "Es Año Nuevo.",
+      "Llega un amigo del extranjero.",
+      "Es el cumpleaños de la abuela."
+    ],
+    "answer": 3
+  },
+  {
+    "id": "p-char-recognition-2-1",
+    "skill": "char-recognition",
+    "level": "2",
+    "type": "choice",
+    "prompt": "¿Qué significa este carácter?",
+    "zh": "左",
+    "options": [
+      "izquierda",
+      "derecha",
+      "abajo",
+      "arriba"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "p-char-recognition-2-2",
+    "skill": "char-recognition",
+    "level": "2",
+    "type": "choice",
+    "prompt": "¿Qué carácter significa «pez; pescado»?",
+    "options": [
+      "牛",
+      "马",
+      "鱼",
+      "鸟"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "p-char-recognition-2-3",
+    "skill": "char-recognition",
+    "level": "2",
+    "type": "choice",
+    "prompt": "¿Qué carácter significa «andar; irse»?",
+    "options": [
+      "起",
+      "走",
+      "足",
+      "是"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "p-char-recognition-2-4",
+    "skill": "char-recognition",
+    "level": "2",
+    "type": "choice",
+    "prompt": "¿Qué significa este carácter?",
+    "zh": "笑",
+    "options": [
+      "hablar",
+      "reír; sonreír",
+      "llorar",
+      "cantar"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "p-char-writing-2-1",
+    "skill": "char-writing",
+    "level": "2",
+    "type": "write",
+    "prompt": "Escribe el carácter que significa «izquierda».",
+    "answer": "左"
+  },
+  {
+    "id": "p-char-writing-2-2",
+    "skill": "char-writing",
+    "level": "2",
+    "type": "write",
+    "prompt": "Escribe el carácter que significa «puerta».",
+    "answer": "门"
+  },
+  {
+    "id": "p-char-writing-2-3",
+    "skill": "char-writing",
+    "level": "2",
+    "type": "write",
+    "prompt": "Escribe el carácter que significa «pájaro».",
+    "answer": "鸟"
+  },
+  {
+    "id": "p-char-writing-2-4",
+    "skill": "char-writing",
+    "level": "2",
+    "type": "write",
+    "prompt": "Escribe el carácter que significa «lejos».",
+    "answer": "远"
+  },
+  {
+    "id": "p-vocab-recognition-3-1",
+    "skill": "vocab-recognition",
+    "level": "3",
+    "type": "choice",
+    "prompt": "¿Qué significa esta palabra?",
+    "zh": "担心",
+    "options": [
+      "preocuparse",
+      "enfadarse",
+      "sorprenderse",
+      "alegrarse"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "p-vocab-recognition-3-2",
+    "skill": "vocab-recognition",
+    "level": "3",
+    "type": "choice",
+    "prompt": "¿Qué significa esta palabra?",
+    "zh": "环境",
+    "options": [
+      "entorno; medio ambiente",
+      "cultura",
+      "historia",
+      "costumbre"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "p-vocab-recognition-3-3",
+    "skill": "vocab-recognition",
+    "level": "3",
+    "type": "choice",
+    "prompt": "¿Qué significa esta palabra?",
+    "zh": "终于",
+    "options": [
+      "siempre",
+      "de repente",
+      "por fin; finalmente",
+      "casi"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "p-vocab-recognition-3-4",
+    "skill": "vocab-recognition",
+    "level": "3",
+    "type": "choice",
+    "prompt": "¿Qué significa esta palabra?",
+    "zh": "检查",
+    "options": [
+      "decidir",
+      "revisar; examinar",
+      "resolver",
+      "practicar"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "p-vocab-recognition-3-5",
+    "skill": "vocab-recognition",
+    "level": "3",
+    "type": "choice",
+    "prompt": "¿Qué significa esta palabra?",
+    "zh": "坚持",
+    "options": [
+      "terminar",
+      "insistir; perseverar",
+      "participar",
+      "elegir"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "p-vocab-recall-3-1",
+    "skill": "vocab-recall",
+    "level": "3",
+    "type": "text",
+    "prompt": "Escribe en caracteres chinos la palabra que significa «llegar tarde».",
+    "zh": "",
+    "answer": "迟到",
+    "accept": []
+  },
+  {
+    "id": "p-vocab-recall-3-2",
+    "skill": "vocab-recall",
+    "level": "3",
+    "type": "text",
+    "prompt": "Escribe en caracteres chinos la palabra que significa «nevera; frigorífico».",
+    "zh": "",
+    "answer": "冰箱",
+    "accept": []
+  },
+  {
+    "id": "p-vocab-recall-3-3",
+    "skill": "vocab-recall",
+    "level": "3",
+    "type": "text",
+    "prompt": "Escribe en caracteres chinos la palabra que significa «pasaporte».",
+    "zh": "",
+    "answer": "护照",
+    "accept": []
+  },
+  {
+    "id": "p-vocab-recall-3-4",
+    "skill": "vocab-recall",
+    "level": "3",
+    "type": "text",
+    "prompt": "Escribe el pinyin de esta palabra con números de tono (ej.: pin1yin1; tono neutro = 5).",
+    "zh": "锻炼",
+    "answer": "duan4lian4",
+    "answerFormat": "pinyin",
+    "accept": [
+      "duan4 lian4"
+    ]
+  },
+  {
+    "id": "p-vocab-recall-3-5",
+    "skill": "vocab-recall",
+    "level": "3",
+    "type": "text",
+    "prompt": "Escribe el pinyin de esta palabra con números de tono (ej.: pin1yin1; tono neutro = 5).",
+    "zh": "选择",
+    "answer": "xuan3ze2",
+    "answerFormat": "pinyin",
+    "accept": [
+      "xuan3 ze2"
+    ]
+  },
+  {
+    "id": "p-pinyin-3-1",
+    "skill": "pinyin",
+    "level": "3",
+    "type": "text",
+    "prompt": "Escucha y escribe el pinyin con números de tono (ej.: pin1yin1).",
+    "zh": "聪明",
+    "audio": "聪明",
+    "answer": "cong1ming2",
+    "answerFormat": "pinyin",
+    "accept": [
+      "cong1 ming2"
+    ]
+  },
+  {
+    "id": "p-pinyin-3-2",
+    "skill": "pinyin",
+    "level": "3",
+    "type": "text",
+    "prompt": "Escucha y escribe el pinyin con números de tono (ej.: pin1yin1).",
+    "zh": "节日",
+    "audio": "节日",
+    "answer": "jie2ri4",
+    "answerFormat": "pinyin",
+    "accept": [
+      "jie2 ri4"
+    ]
+  },
+  {
+    "id": "p-pinyin-3-3",
+    "skill": "pinyin",
+    "level": "3",
+    "type": "text",
+    "prompt": "Escucha y escribe el pinyin con números de tono (ej.: pin1yin1).",
+    "zh": "着急",
+    "audio": "着急",
+    "answer": "zhao2ji2",
+    "answerFormat": "pinyin",
+    "accept": [
+      "zhao2 ji2"
+    ]
+  },
+  {
+    "id": "p-pinyin-3-4",
+    "skill": "pinyin",
+    "level": "3",
+    "type": "text",
+    "prompt": "Escucha y escribe el pinyin con números de tono (ej.: pin1yin1).",
+    "zh": "城市",
+    "audio": "城市",
+    "answer": "cheng2shi4",
+    "answerFormat": "pinyin",
+    "accept": [
+      "cheng2 shi4"
+    ]
+  },
+  {
+    "id": "p-tones-3-1",
+    "skill": "tones",
+    "level": "3",
+    "type": "tone",
+    "prompt": "Escucha y marca el tono de cada sílaba (5 = neutro).",
+    "audio": "冰箱",
+    "zh": "冰箱",
+    "answer": [
+      1,
+      1
+    ]
+  },
+  {
+    "id": "p-tones-3-2",
+    "skill": "tones",
+    "level": "3",
+    "type": "tone",
+    "prompt": "Escucha y marca el tono de cada sílaba (5 = neutro).",
+    "audio": "健康",
+    "zh": "健康",
+    "answer": [
+      4,
+      1
+    ]
+  },
+  {
+    "id": "p-tones-3-3",
+    "skill": "tones",
+    "level": "3",
+    "type": "tone",
+    "prompt": "Escucha y marca el tono de cada sílaba (5 = neutro).",
+    "audio": "迟到",
+    "zh": "迟到",
+    "answer": [
+      2,
+      4
+    ]
+  },
+  {
+    "id": "p-tones-3-4",
+    "skill": "tones",
+    "level": "3",
+    "type": "tone",
+    "prompt": "Escucha y marca el tono de cada sílaba (5 = neutro).",
+    "audio": "简单",
+    "zh": "简单",
+    "answer": [
+      3,
+      1
+    ]
+  },
+  {
+    "id": "p-grammar-3-1",
+    "skill": "grammar",
+    "level": "3",
+    "type": "choice",
+    "prompt": "Elige la opción correcta para completar la frase.",
+    "zh": "我已经＿＿作业写完了。",
+    "options": [
+      "让",
+      "给",
+      "被",
+      "把"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "p-grammar-3-2",
+    "skill": "grammar",
+    "level": "3",
+    "type": "choice",
+    "prompt": "Elige la opción correcta para completar la frase.",
+    "zh": "我的自行车＿＿弟弟骑走了。",
+    "options": [
+      "对",
+      "向",
+      "把",
+      "被"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "p-grammar-3-3",
+    "skill": "grammar",
+    "level": "3",
+    "type": "choice",
+    "prompt": "Elige la opción correcta para completar la frase.",
+    "zh": "只要你每天练习，＿＿能学好汉语。",
+    "options": [
+      "又",
+      "再",
+      "就",
+      "才"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "p-grammar-3-4",
+    "skill": "grammar",
+    "level": "3",
+    "type": "choice",
+    "prompt": "Elige la opción correcta para completar la frase.",
+    "zh": "除了游泳，他＿＿喜欢打篮球。",
+    "options": [
+      "才",
+      "再",
+      "还",
+      "就"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "p-grammar-3-5",
+    "skill": "grammar",
+    "level": "3",
+    "type": "choice",
+    "prompt": "Elige la opción correcta para completar la frase.",
+    "zh": "这个箱子太重了，我一个人搬＿＿动。",
+    "options": [
+      "不",
+      "得",
+      "没",
+      "也"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "p-grammar-3-6",
+    "skill": "grammar",
+    "level": "3",
+    "type": "choice",
+    "prompt": "Elige la opción correcta para completar la frase.",
+    "zh": "只有多听多说，你的汉语水平＿＿会提高。",
+    "options": [
+      "才",
+      "就",
+      "都",
+      "再"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "p-reading-3-1",
+    "skill": "reading",
+    "level": "3",
+    "type": "choice",
+    "prompt": "Lee el texto y responde: ¿Qué inconveniente tiene la casa nueva?",
+    "passage": "上个周末我搬家了。新房子离公司很近，走路只要十分钟，所以以后上班不用坐地铁了。不过，新房子附近没有超市，买东西不太方便。",
+    "options": [
+      "No hay supermercado cerca.",
+      "Está lejos de la oficina.",
+      "Es demasiado pequeña.",
+      "Es muy cara."
+    ],
+    "answer": 0
+  },
+  {
+    "id": "p-reading-3-2",
+    "skill": "reading",
+    "level": "3",
+    "type": "choice",
+    "prompt": "Lee el texto y responde: ¿Por qué les gusta la profesora a los alumnos?",
+    "passage": "李老师对学生要求很高，作业必须认真完成。虽然有的学生觉得她要求太高，但是大家都很喜欢她，因为她上课很有意思，也很关心学生。",
+    "options": [
+      "Es muy joven.",
+      "Sus clases son interesantes y se preocupa por ellos.",
+      "Nunca les pide nada.",
+      "Pone pocos deberes."
+    ],
+    "answer": 1
+  },
+  {
+    "id": "p-reading-3-3",
+    "skill": "reading",
+    "level": "3",
+    "type": "choice",
+    "prompt": "Lee el texto y responde: ¿Qué ha cambiado para María?",
+    "passage": "为了提高汉语水平，玛丽每天晚上都看一个小时的中文节目。刚开始的时候她几乎听不懂，现在她已经能听懂一半以上了。",
+    "options": [
+      "Ha dejado de ver programas.",
+      "Ahora entiende más de la mitad.",
+      "Ahora no entiende casi nada.",
+      "Ahora ve dos horas al día."
+    ],
+    "answer": 1
+  },
+  {
+    "id": "p-reading-3-4",
+    "skill": "reading",
+    "level": "3",
+    "type": "choice",
+    "prompt": "Lee el texto y responde: ¿Dónde encontró la cartera?",
+    "passage": "昨天我在路口等红绿灯的时候，突然发现钱包丢了。我很着急，马上回去找。最后在一家咖啡店的桌子上找到了，里面的东西一样也没少。",
+    "options": [
+      "en el cruce",
+      "en el metro",
+      "en la mesa de una cafetería",
+      "en la oficina"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "p-listening-3-1",
+    "skill": "listening",
+    "level": "3",
+    "type": "choice",
+    "prompt": "Escucha y responde: ¿Qué hará el fin de semana?",
+    "audio": "下个星期就要考试了，我这个周末不出去玩了，在家复习。",
+    "options": [
+      "Salir a divertirse.",
+      "Repasar en casa.",
+      "Trabajar en la oficina.",
+      "Viajar con amigos."
+    ],
+    "answer": 1
+  },
+  {
+    "id": "p-listening-3-2",
+    "skill": "listening",
+    "level": "3",
+    "type": "choice",
+    "prompt": "Escucha y responde: ¿Dónde se oye probablemente este aviso?",
+    "audio": "请大家注意，飞机马上就要起飞了，请把手机关上。",
+    "options": [
+      "en un hospital",
+      "en un tren",
+      "en una escuela",
+      "en un avión"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "p-listening-3-3",
+    "skill": "listening",
+    "level": "3",
+    "type": "choice",
+    "prompt": "Escucha y responde: ¿Qué problema tiene la camisa?",
+    "audio": "我觉得这件衬衫颜色不错，就是有点儿大，有没有小一点儿的？",
+    "options": [
+      "Le queda un poco grande.",
+      "Está sucia.",
+      "Es cara.",
+      "No le gusta el color."
+    ],
+    "answer": 0
+  },
+  {
+    "id": "p-listening-3-4",
+    "skill": "listening",
+    "level": "3",
+    "type": "choice",
+    "prompt": "Escucha y responde: ¿Cuántos kilos ha adelgazado Xiao Zhang?",
+    "audio": "小张以前很胖，后来他每天坚持锻炼，现在瘦了十公斤。",
+    "options": [
+      "10",
+      "5",
+      "15",
+      "20"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "p-char-recognition-3-1",
+    "skill": "char-recognition",
+    "level": "3",
+    "type": "choice",
+    "prompt": "¿Qué carácter significa «hambriento»?",
+    "options": [
+      "饿",
+      "渴",
+      "饭",
+      "饱"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "p-char-recognition-3-2",
+    "skill": "char-recognition",
+    "level": "3",
+    "type": "choice",
+    "prompt": "¿Qué significa este carácter?",
+    "zh": "脸",
+    "options": [
+      "cara",
+      "oreja",
+      "pierna",
+      "boca"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "p-char-recognition-3-3",
+    "skill": "char-recognition",
+    "level": "3",
+    "type": "choice",
+    "prompt": "¿Qué carácter significa «hielo»?",
+    "options": [
+      "水",
+      "冰",
+      "永",
+      "冷"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "p-char-recognition-3-4",
+    "skill": "char-recognition",
+    "level": "3",
+    "type": "choice",
+    "prompt": "¿Qué significa este carácter?",
+    "zh": "借",
+    "options": [
+      "enviar",
+      "comprar",
+      "devolver",
+      "prestar; pedir prestado"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "p-char-writing-3-1",
+    "skill": "char-writing",
+    "level": "3",
+    "type": "write",
+    "prompt": "Escribe el carácter que significa «lleno, saciado (de comida)».",
+    "answer": "饱"
+  },
+  {
+    "id": "p-char-writing-3-2",
+    "skill": "char-writing",
+    "level": "3",
+    "type": "write",
+    "prompt": "Escribe el carácter que significa «hielo».",
+    "answer": "冰"
+  },
+  {
+    "id": "p-char-writing-3-3",
+    "skill": "char-writing",
+    "level": "3",
+    "type": "write",
+    "prompt": "Escribe el carácter que significa «pie».",
+    "answer": "脚"
+  },
+  {
+    "id": "p-char-writing-3-4",
+    "skill": "char-writing",
+    "level": "3",
+    "type": "write",
+    "prompt": "Escribe el carácter que significa «paraguas».",
+    "answer": "伞"
+  },
+  {
+    "id": "p-vocab-recognition-4-1",
+    "skill": "vocab-recognition",
+    "level": "4",
+    "type": "choice",
+    "prompt": "¿Qué significa esta palabra?",
+    "zh": "羡慕",
+    "options": [
+      "odiar",
+      "perdonar",
+      "envidiar (sanamente); admirar",
+      "sospechar"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "p-vocab-recognition-4-2",
+    "skill": "vocab-recognition",
+    "level": "4",
+    "type": "choice",
+    "prompt": "¿Qué significa esta palabra?",
+    "zh": "拒绝",
+    "options": [
+      "discutir",
+      "prometer",
+      "rechazar",
+      "aceptar"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "p-vocab-recognition-4-3",
+    "skill": "vocab-recognition",
+    "level": "4",
+    "type": "choice",
+    "prompt": "¿Qué significa esta palabra?",
+    "zh": "尽管",
+    "options": [
+      "aunque; a pesar de que",
+      "además",
+      "por lo tanto",
+      "en cuanto a"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "p-vocab-recognition-4-4",
+    "skill": "vocab-recognition",
+    "level": "4",
+    "type": "choice",
+    "prompt": "¿Qué significa esta palabra?",
+    "zh": "浪费",
+    "options": [
+      "desperdiciar; malgastar",
+      "ahorrar",
+      "reducir",
+      "aumentar"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "p-vocab-recognition-4-5",
+    "skill": "vocab-recognition",
+    "level": "4",
+    "type": "choice",
+    "prompt": "¿Qué significa esta palabra?",
+    "zh": "推迟",
+    "options": [
+      "cancelar",
+      "posponer; aplazar",
+      "organizar",
+      "adelantar"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "p-vocab-recall-4-1",
+    "skill": "vocab-recall",
+    "level": "4",
+    "type": "text",
+    "prompt": "Escribe en caracteres chinos la palabra que significa «paciencia; paciente».",
+    "zh": "",
+    "answer": "耐心",
+    "accept": []
+  },
+  {
+    "id": "p-vocab-recall-4-2",
+    "skill": "vocab-recall",
+    "level": "4",
+    "type": "text",
+    "prompt": "Escribe en caracteres chinos la palabra que significa «contaminación; contaminar».",
+    "zh": "",
+    "answer": "污染",
+    "accept": []
+  },
+  {
+    "id": "p-vocab-recall-4-3",
+    "skill": "vocab-recall",
+    "level": "4",
+    "type": "text",
+    "prompt": "Escribe en caracteres chinos la palabra que significa «experiencia (adquirida)».",
+    "zh": "",
+    "answer": "经验",
+    "accept": []
+  },
+  {
+    "id": "p-vocab-recall-4-4",
+    "skill": "vocab-recall",
+    "level": "4",
+    "type": "text",
+    "prompt": "Escribe el pinyin de esta palabra con números de tono (ej.: pin1yin1; tono neutro = 5).",
+    "zh": "幽默",
+    "answer": "you1mo4",
+    "answerFormat": "pinyin",
+    "accept": [
+      "you1 mo4"
+    ]
+  },
+  {
+    "id": "p-vocab-recall-4-5",
+    "skill": "vocab-recall",
+    "level": "4",
+    "type": "text",
+    "prompt": "Escribe el pinyin de esta palabra con números de tono (ej.: pin1yin1; tono neutro = 5).",
+    "zh": "竞争",
+    "answer": "jing4zheng1",
+    "answerFormat": "pinyin",
+    "accept": [
+      "jing4 zheng1"
+    ]
+  },
+  {
+    "id": "p-pinyin-4-1",
+    "skill": "pinyin",
+    "level": "4",
+    "type": "text",
+    "prompt": "Escucha y escribe el pinyin con números de tono (ej.: pin1yin1).",
+    "zh": "尊重",
+    "audio": "尊重",
+    "answer": "zun1zhong4",
+    "answerFormat": "pinyin",
+    "accept": [
+      "zun1 zhong4"
+    ]
+  },
+  {
+    "id": "p-pinyin-4-2",
+    "skill": "pinyin",
+    "level": "4",
+    "type": "text",
+    "prompt": "Escucha y escribe el pinyin con números de tono (ej.: pin1yin1).",
+    "zh": "积累",
+    "audio": "积累",
+    "answer": "ji1lei3",
+    "answerFormat": "pinyin",
+    "accept": [
+      "ji1 lei3"
+    ]
+  },
+  {
+    "id": "p-pinyin-4-3",
+    "skill": "pinyin",
+    "level": "4",
+    "type": "text",
+    "prompt": "Escucha y escribe el pinyin con números de tono (ej.: pin1yin1).",
+    "zh": "详细",
+    "audio": "详细",
+    "answer": "xiang2xi4",
+    "answerFormat": "pinyin",
+    "accept": [
+      "xiang2 xi4"
+    ]
+  },
+  {
+    "id": "p-pinyin-4-4",
+    "skill": "pinyin",
+    "level": "4",
+    "type": "text",
+    "prompt": "Escucha y escribe el pinyin con números de tono (ej.: pin1yin1).",
+    "zh": "速度",
+    "audio": "速度",
+    "answer": "su4du4",
+    "answerFormat": "pinyin",
+    "accept": [
+      "su4 du4"
+    ]
+  },
+  {
+    "id": "p-tones-4-1",
+    "skill": "tones",
+    "level": "4",
+    "type": "tone",
+    "prompt": "Escucha y marca el tono de cada sílaba (5 = neutro).",
+    "audio": "浪漫",
+    "zh": "浪漫",
+    "answer": [
+      4,
+      4
+    ]
+  },
+  {
+    "id": "p-tones-4-2",
+    "skill": "tones",
+    "level": "4",
+    "type": "tone",
+    "prompt": "Escucha y marca el tono de cada sílaba (5 = neutro).",
+    "audio": "骄傲",
+    "zh": "骄傲",
+    "answer": [
+      1,
+      4
+    ]
+  },
+  {
+    "id": "p-tones-4-3",
+    "skill": "tones",
+    "level": "4",
+    "type": "tone",
+    "prompt": "Escucha y marca el tono de cada sílaba (5 = neutro).",
+    "audio": "森林",
+    "zh": "森林",
+    "answer": [
+      1,
+      2
+    ]
+  },
+  {
+    "id": "p-tones-4-4",
+    "skill": "tones",
+    "level": "4",
+    "type": "tone",
+    "prompt": "Escucha y marca el tono de cada sílaba (5 = neutro).",
+    "audio": "拒绝",
+    "zh": "拒绝",
+    "answer": [
+      4,
+      2
+    ]
+  },
+  {
+    "id": "p-grammar-4-1",
+    "skill": "grammar",
+    "level": "4",
+    "type": "choice",
+    "prompt": "Elige la opción correcta para completar la frase.",
+    "zh": "＿＿明天下雨，我们也要去爬山。",
+    "options": [
+      "因为",
+      "即使",
+      "既然",
+      "只有"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "p-grammar-4-2",
+    "skill": "grammar",
+    "level": "4",
+    "type": "choice",
+    "prompt": "Elige la opción correcta para completar la frase.",
+    "zh": "既然你已经决定了，我＿＿不说什么了。",
+    "options": [
+      "就",
+      "才",
+      "而",
+      "却"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "p-grammar-4-3",
+    "skill": "grammar",
+    "level": "4",
+    "type": "choice",
+    "prompt": "Elige la opción correcta para completar la frase.",
+    "zh": "你误会了，我＿＿没有那个意思。",
+    "options": [
+      "并",
+      "再",
+      "才",
+      "越"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "p-grammar-4-4",
+    "skill": "grammar",
+    "level": "4",
+    "type": "choice",
+    "prompt": "Elige la opción correcta para completar la frase.",
+    "zh": "＿＿遇到什么困难，他都不放弃。",
+    "options": [
+      "尽管",
+      "虽然",
+      "即使",
+      "不管"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "p-grammar-4-5",
+    "skill": "grammar",
+    "level": "4",
+    "type": "choice",
+    "prompt": "Elige la opción correcta para completar la frase.",
+    "zh": "这家饭馆的菜不＿＿那家好吃。",
+    "options": [
+      "向",
+      "如",
+      "和",
+      "对"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "p-grammar-4-6",
+    "skill": "grammar",
+    "level": "4",
+    "type": "choice",
+    "prompt": "Elige la opción correcta para completar la frase.",
+    "zh": "他忙得＿＿吃饭的时间都没有。",
+    "options": [
+      "就",
+      "并",
+      "却",
+      "连"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "p-reading-4-1",
+    "skill": "reading",
+    "level": "4",
+    "type": "choice",
+    "prompt": "Lee el texto y responde: Según el texto, ¿por qué algunos jóvenes vuelven a su ciudad natal?",
+    "passage": "很多年轻人毕业以后选择留在大城市工作。他们认为大城市机会多，收入也高。然而，大城市的房租十分贵，交通也经常堵车，生活压力很大。因此，最近几年，也有不少人决定回到家乡发展。",
+    "options": [
+      "Porque quieren estudiar un máster.",
+      "Porque la vida en la gran ciudad es cara y estresante.",
+      "Porque sus padres se lo exigen.",
+      "Porque no encuentran trabajo en ninguna parte."
+    ],
+    "answer": 1
+  },
+  {
+    "id": "p-reading-4-2",
+    "skill": "reading",
+    "level": "4",
+    "type": "choice",
+    "prompt": "Lee el texto y responde: ¿Cuándo será la reunión?",
+    "passage": "王经理通知大家：由于下周一是节假日，原来安排在周一的会议推迟到周三下午两点举行。请各位按时参加，并提前准备好需要的材料。",
+    "options": [
+      "el martes por la tarde",
+      "el lunes a las dos de la tarde",
+      "el miércoles por la mañana",
+      "el miércoles a las dos de la tarde"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "p-reading-4-3",
+    "skill": "reading",
+    "level": "4",
+    "type": "choice",
+    "prompt": "Lee el texto y responde: ¿Qué idea defiende el texto?",
+    "passage": "有人说，读书是最便宜的旅行。即使不出门，我们也能通过阅读了解不同国家的文化和历史。另外，阅读还能帮助我们积累知识，提高语言能力。",
+    "options": [
+      "Hay que viajar para aprender historia.",
+      "Viajar es más barato que leer.",
+      "La lectura permite conocer el mundo sin salir de casa.",
+      "Los libros son demasiado caros."
+    ],
+    "answer": 2
+  },
+  {
+    "id": "p-reading-4-4",
+    "skill": "reading",
+    "level": "4",
+    "type": "choice",
+    "prompt": "Lee el texto y responde: ¿Qué hizo Xiao Lin después de fracasar?",
+    "passage": "小林第一次去面试的时候特别紧张，回答问题时说话都不流利，结果没有通过。后来他总结了经验，每次面试前都认真准备，还请朋友帮他练习。最终，他获得了一家著名公司的工作。",
+    "options": [
+      "Se mudó a otra ciudad.",
+      "Empezó un doctorado.",
+      "Se preparó a fondo y practicó con amigos.",
+      "Dejó de buscar trabajo."
+    ],
+    "answer": 2
+  },
+  {
+    "id": "p-listening-4-1",
+    "skill": "listening",
+    "level": "4",
+    "type": "choice",
+    "prompt": "Escucha y responde: ¿Qué le pasa al hablante?",
+    "audio": "真抱歉，路上堵车堵得厉害，我恐怕要晚到二十分钟，你们先开始吧。",
+    "options": [
+      "No podrá venir.",
+      "Llegará veinte minutos antes.",
+      "Ya ha llegado.",
+      "Llegará unos veinte minutos tarde por el tráfico."
+    ],
+    "answer": 3
+  },
+  {
+    "id": "p-listening-4-2",
+    "skill": "listening",
+    "level": "4",
+    "type": "choice",
+    "prompt": "Escucha y responde: ¿Qué defecto tiene el ordenador?",
+    "audio": "这台电脑价格不算高，质量也不错，就是有点儿重，不方便带出门。",
+    "options": [
+      "Pesa un poco.",
+      "Es caro.",
+      "Es de mala calidad.",
+      "Es lento."
+    ],
+    "answer": 0
+  },
+  {
+    "id": "p-listening-4-3",
+    "skill": "listening",
+    "level": "4",
+    "type": "choice",
+    "prompt": "Escucha y responde: ¿Por qué se retrasa el vuelo?",
+    "audio": "各位乘客，由于天气原因，飞往上海的航班将推迟起飞，起飞时间请注意广播通知。",
+    "options": [
+      "porque el piloto está enfermo",
+      "porque faltan pasajeros",
+      "por un problema técnico",
+      "por el tiempo meteorológico"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "p-listening-4-4",
+    "skill": "listening",
+    "level": "4",
+    "type": "choice",
+    "prompt": "Escucha y responde: ¿Por qué no va a la montaña este fin de semana?",
+    "audio": "我本来打算周末去爬山，结果朋友邀请我去参加她的生日聚会，我只好改天再去了。",
+    "options": [
+      "Va a llover.",
+      "Tiene que trabajar.",
+      "Va a la fiesta de cumpleaños de una amiga.",
+      "Está enfermo."
+    ],
+    "answer": 2
+  },
+  {
+    "id": "p-char-recognition-4-1",
+    "skill": "char-recognition",
+    "level": "4",
+    "type": "choice",
+    "prompt": "¿Qué carácter significa «atreverse»?",
+    "options": [
+      "敢",
+      "取",
+      "敬",
+      "散"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "p-char-recognition-4-2",
+    "skill": "char-recognition",
+    "level": "4",
+    "type": "choice",
+    "prompt": "¿Qué significa este carácter?",
+    "zh": "寄",
+    "options": [
+      "enviar por correo",
+      "vivir; alojarse",
+      "guardar",
+      "esperar"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "p-char-recognition-4-3",
+    "skill": "char-recognition",
+    "level": "4",
+    "type": "choice",
+    "prompt": "¿Qué carácter significa «salado»?",
+    "options": [
+      "酸",
+      "感",
+      "咸",
+      "减"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "p-char-recognition-4-4",
+    "skill": "char-recognition",
+    "level": "4",
+    "type": "choice",
+    "prompt": "¿Qué significa este carácter?",
+    "zh": "梦",
+    "options": [
+      "bosque",
+      "noche",
+      "nube",
+      "sueño (al dormir)"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "p-char-writing-4-1",
+    "skill": "char-writing",
+    "level": "4",
+    "type": "write",
+    "prompt": "Escribe el carácter que significa «atreverse».",
+    "answer": "敢"
+  },
+  {
+    "id": "p-char-writing-4-2",
+    "skill": "char-writing",
+    "level": "4",
+    "type": "write",
+    "prompt": "Escribe el carácter que significa «fragante; que huele bien».",
+    "answer": "香"
+  },
+  {
+    "id": "p-char-writing-4-3",
+    "skill": "char-writing",
+    "level": "4",
+    "type": "write",
+    "prompt": "Escribe el carácter que significa «torpe; tonto».",
+    "answer": "笨"
+  },
+  {
+    "id": "p-char-writing-4-4",
+    "skill": "char-writing",
+    "level": "4",
+    "type": "write",
+    "prompt": "Escribe el carácter que significa «sudor».",
+    "answer": "汗"
+  }
+]

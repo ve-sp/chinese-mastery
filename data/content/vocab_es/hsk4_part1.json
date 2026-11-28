@@ -1,0 +1,9777 @@
+[
+ {
+  "seq": 1001,
+  "es": "¡ah!; ¡oh!",
+  "esAlt": [
+   "¡vaya!"
+  ],
+  "theme": "gramatica-funcion",
+  "examples": [
+   {
+    "zh": "啊，原来你也在这里！",
+    "es": "¡Ah, así que tú también estás aquí!"
+   },
+   {
+    "zh": "啊，这个消息太好了！",
+    "es": "¡Oh, qué buena noticia!"
+   }
+  ],
+  "mnemonic": ""
+ },
+ {
+  "seq": 1002,
+  "es": "amor (romántico)",
+  "esAlt": [
+   "amor de pareja",
+   "romance"
+  ],
+  "theme": "relaciones",
+  "examples": [
+   {
+    "zh": "他们的爱情故事很感人。",
+    "es": "Su historia de amor es muy conmovedora."
+   },
+   {
+    "zh": "爱情需要两个人一起努力。",
+    "es": "El amor necesita el esfuerzo de dos personas."
+   }
+  ],
+  "mnemonic": "爱 (amar) + 情 (sentimiento): el sentimiento de amar."
+ },
+ {
+  "seq": 1003,
+  "es": "compasión; bondad",
+  "esAlt": [
+   "cariño",
+   "amabilidad",
+   "solidaridad"
+  ],
+  "theme": "emociones-caracter",
+  "examples": [
+   {
+    "zh": "她是一个很有爱心的人。",
+    "es": "Ella es una persona muy bondadosa."
+   },
+   {
+    "zh": "请大家多献一点爱心。",
+    "es": "Por favor, mostrad un poco más de solidaridad."
+   }
+  ],
+  "mnemonic": "爱 (amar) + 心 (corazón): un corazón que ama."
+ },
+ {
+  "seq": 1004,
+  "es": "control de seguridad; pasar el control de seguridad",
+  "esAlt": [
+   "inspección de seguridad"
+  ],
+  "theme": "viajes-transporte",
+  "examples": [
+   {
+    "zh": "进机场要先过安检。",
+    "es": "Para entrar al aeropuerto primero hay que pasar el control de seguridad."
+   },
+   {
+    "zh": "安检的人很多，我们排了半个小时。",
+    "es": "Había mucha gente en el control de seguridad y hicimos media hora de cola."
+   }
+  ],
+  "mnemonic": "安 (seguro) + 检 (inspeccionar): inspección de seguridad."
+ },
+ {
+  "seq": 1005,
+  "es": "organizar; planear; disposición",
+  "esAlt": [
+   "arreglar",
+   "programar",
+   "plan"
+  ],
+  "theme": "vida-diaria",
+  "examples": [
+   {
+    "zh": "公司安排我下周去出差。",
+    "es": "La empresa me ha organizado un viaje de trabajo la semana que viene."
+   },
+   {
+    "zh": "你把明天的时间安排好了吗？",
+    "es": "¿Ya has planificado tu tiempo de mañana?"
+   }
+  ],
+  "mnemonic": "安 (tranquilo, en su sitio) + 排 (alinear): poner las cosas en orden."
+ },
+ {
+  "seq": 1006,
+  "es": "presionar; apretar; según",
+  "esAlt": [
+   "pulsar",
+   "empujar",
+   "conforme a"
+  ],
+  "theme": "vida-diaria",
+  "examples": [
+   {
+    "zh": "请按一下这个红色的按钮。",
+    "es": "Por favor, pulsa este botón rojo."
+   },
+   {
+    "zh": "你按我说的做就可以了。",
+    "es": "Hazlo como yo te digo y ya está."
+   }
+  ],
+  "mnemonic": "按 lleva la mano 扌: presionar con la mano."
+ },
+ {
+  "seq": 1007,
+  "es": "a tiempo; puntualmente",
+  "esAlt": [
+   "puntual",
+   "en el plazo"
+  ],
+  "theme": "gramatica-funcion",
+  "examples": [
+   {
+    "zh": "请大家按时完成作业。",
+    "es": "Por favor, terminad la tarea a tiempo."
+   },
+   {
+    "zh": "他每天按时吃药。",
+    "es": "Él toma la medicina puntualmente cada día."
+   }
+  ],
+  "mnemonic": "按 (según) + 时 (hora): según el horario."
+ },
+ {
+  "seq": 1008,
+  "es": "según; de acuerdo con",
+  "esAlt": [
+   "conforme a",
+   "siguiendo"
+  ],
+  "theme": "gramatica-funcion",
+  "examples": [
+   {
+    "zh": "请按照老师的要求写文章。",
+    "es": "Escribe el texto según lo que pide el profesor."
+   },
+   {
+    "zh": "我们按照计划一步一步做。",
+    "es": "Lo hacemos paso a paso de acuerdo con el plan."
+   }
+  ],
+  "mnemonic": "按 (según) + 照 (iluminar, guiarse): guiarse por algo."
+ },
+ {
+  "seq": 1009,
+  "es": "baijiu (licor chino de sorgo)",
+  "esAlt": [
+   "licor chino",
+   "aguardiente chino"
+  ],
+  "theme": "comida",
+  "examples": [
+   {
+    "zh": "白酒的味道很浓，我喝不惯。",
+    "es": "El baijiu tiene un sabor muy fuerte y no estoy acostumbrado."
+   },
+   {
+    "zh": "他们喝了很多白酒。",
+    "es": "Bebieron mucho baijiu."
+   }
+  ],
+  "mnemonic": "白 (blanco, transparente) + 酒 (licor): licor incoloro."
+ },
+ {
+  "seq": 1010,
+  "es": "trabajar en la oficina; despachar asuntos oficiales",
+  "esAlt": [
+   "trabajar de oficina"
+  ],
+  "theme": "trabajo",
+  "examples": [
+   {
+    "zh": "他每天在办公室办公。",
+    "es": "Él trabaja en la oficina todos los días."
+   },
+   {
+    "zh": "公司的人现在在家办公。",
+    "es": "La gente de la empresa trabaja ahora desde casa."
+   }
+  ],
+  "mnemonic": "办 (gestionar) + 公 (público/oficial): gestionar asuntos oficiales."
+ },
+ {
+  "seq": 1011,
+  "es": "tramitar; gestionar",
+  "esAlt": [
+   "encargarse de",
+   "realizar trámites"
+  ],
+  "theme": "trabajo",
+  "examples": [
+   {
+    "zh": "我去银行办理一张新卡。",
+    "es": "Voy al banco a tramitar una tarjeta nueva."
+   },
+   {
+    "zh": "这个手续在哪里办理？",
+    "es": "¿Dónde se realiza este trámite?"
+   }
+  ],
+  "mnemonic": "办 (gestionar) + 理 (ordenar): llevar un asunto a su término."
+ },
+ {
+  "seq": 1012,
+  "es": "ocuparse de asuntos; hacer gestiones",
+  "esAlt": [
+   "trabajar",
+   "hacer trámites"
+  ],
+  "theme": "trabajo",
+  "examples": [
+   {
+    "zh": "他在政府部门办事。",
+    "es": "Él trabaja en un departamento del gobierno."
+   },
+   {
+    "zh": "你放心，他办事很认真。",
+    "es": "Tranquilo, él es muy serio en su trabajo."
+   }
+  ],
+  "mnemonic": "办 (gestionar) + 事 (asunto): gestionar asuntos."
+ },
+ {
+  "seq": 1013,
+  "es": "genial; estupendo; fuerte",
+  "esAlt": [
+   "excelente",
+   "bueno",
+   "capaz"
+  ],
+  "theme": "opiniones-abstracto",
+  "examples": [
+   {
+    "zh": "你的汉语说得真棒！",
+    "es": "¡Hablas chino genial!"
+   },
+   {
+    "zh": "这个孩子身体很棒。",
+    "es": "Este niño tiene muy buena salud."
+   }
+  ],
+  "mnemonic": "棒 lleva 木 (madera): primero era un palo; después, «fuerte, genial»."
+ },
+ {
+  "seq": 1014,
+  "es": "proteger; protección",
+  "esAlt": [
+   "cuidar",
+   "defender",
+   "amparar"
+  ],
+  "theme": "naturaleza-medio-ambiente",
+  "examples": [
+   {
+    "zh": "我们应该保护环境。",
+    "es": "Debemos proteger el medio ambiente."
+   },
+   {
+    "zh": "妈妈总是想保护自己的孩子。",
+    "es": "La madre siempre quiere proteger a su hijo."
+   }
+  ],
+  "mnemonic": "保 (mantener a salvo) + 护 (guardar): cuidar y resguardar."
+ },
+ {
+  "seq": 1015,
+  "es": "garantizar; asegurar; garantía",
+  "esAlt": [
+   "prometer",
+   "asegurar"
+  ],
+  "theme": "opiniones-abstracto",
+  "examples": [
+   {
+    "zh": "我保证明天一定来。",
+    "es": "Te garantizo que mañana vendré sin falta."
+   },
+   {
+    "zh": "公司保证产品的质量。",
+    "es": "La empresa garantiza la calidad del producto."
+   }
+  ],
+  "mnemonic": "保 (proteger) + 证 (prueba): proteger con una prueba o promesa."
+ },
+ {
+  "seq": 1016,
+  "es": "abrazar; llevar en brazos",
+  "esAlt": [
+   "cargar en brazos",
+   "sostener"
+  ],
+  "theme": "vida-diaria",
+  "examples": [
+   {
+    "zh": "妈妈抱着孩子上楼。",
+    "es": "La madre sube las escaleras con el niño en brazos."
+   },
+   {
+    "zh": "他抱了抱朋友，说再见。",
+    "es": "Abrazó a su amigo y se despidió."
+   }
+  ],
+  "mnemonic": "抱 lleva la mano 扌: rodear algo con los brazos."
+ },
+ {
+  "seq": 1017,
+  "es": "inscribirse a un examen",
+  "esAlt": [
+   "presentarse a un examen",
+   "solicitar examen"
+  ],
+  "theme": "educacion",
+  "examples": [
+   {
+    "zh": "他报考了北京大学。",
+    "es": "Se ha inscrito para examinarse en la Universidad de Pekín."
+   },
+   {
+    "zh": "很多学生报考这所学校。",
+    "es": "Muchos estudiantes se presentan a las pruebas de esta escuela."
+   }
+  ],
+  "mnemonic": "报 (informar, apuntarse) + 考 (examen): apuntarse a un examen."
+ },
+ {
+  "seq": 1018,
+  "es": "inscribirse; apuntarse",
+  "esAlt": [
+   "matricularse",
+   "registrarse"
+  ],
+  "theme": "educacion",
+  "examples": [
+   {
+    "zh": "我想报名参加汉语班。",
+    "es": "Quiero inscribirme en la clase de chino."
+   },
+   {
+    "zh": "报名的时间到下周五。",
+    "es": "El plazo de inscripción llega hasta el próximo viernes."
+   }
+  ],
+  "mnemonic": "报 (informar) + 名 (nombre): dar el nombre."
+ },
+ {
+  "seq": 1019,
+  "es": "lo siento; sentirse apenado",
+  "esAlt": [
+   "disculpa",
+   "perdón"
+  ],
+  "theme": "emociones-caracter",
+  "examples": [
+   {
+    "zh": "真抱歉，我来晚了。",
+    "es": "Lo siento mucho, he llegado tarde."
+   },
+   {
+    "zh": "对不起，让你久等了，很抱歉。",
+    "es": "Perdona por haberte hecho esperar, lo lamento."
+   }
+  ],
+  "mnemonic": "抱 (llevar en el pecho) + 歉 (disculpa): llevar una disculpa dentro."
+ },
+ {
+  "seq": 1020,
+  "es": "llevar a la espalda; cargar",
+  "esAlt": [
+   "soportar",
+   "cargar con"
+  ],
+  "theme": "vida-diaria",
+  "examples": [
+   {
+    "zh": "他背着一个大书包。",
+    "es": "Lleva a la espalda una mochila grande."
+   },
+   {
+    "zh": "这个责任我一个人背不起。",
+    "es": "No puedo cargar yo solo con esta responsabilidad."
+   }
+  ],
+  "mnemonic": "背 contiene 北 (dos personas espalda con espalda) + 月/肉 (cuerpo): la espalda."
+ },
+ {
+  "seq": 1021,
+  "es": "mochila",
+  "esAlt": [
+   "morral"
+  ],
+  "theme": "vida-diaria",
+  "examples": [
+   {
+    "zh": "我的背包里有一本书和一瓶水。",
+    "es": "En mi mochila hay un libro y una botella de agua."
+   },
+   {
+    "zh": "出去玩的时候，他总是背着背包。",
+    "es": "Cuando sale de paseo siempre lleva mochila."
+   }
+  ],
+  "mnemonic": "背 (espalda) + 包 (bolsa): bolsa de la espalda."
+ },
+ {
+  "seq": 1022,
+  "es": "zona norte; parte norte",
+  "esAlt": [
+   "norte",
+   "región septentrional"
+  ],
+  "theme": "viajes-transporte",
+  "examples": [
+   {
+    "zh": "中国的北部冬天很冷。",
+    "es": "En el norte de China el invierno es muy frío."
+   },
+   {
+    "zh": "他家在城市的北部。",
+    "es": "Su casa está en la parte norte de la ciudad."
+   }
+  ],
+  "mnemonic": "北 (norte) + 部 (parte): la parte norte."
+ },
+ {
+  "seq": 1023,
+  "es": "veces (multiplicador); doble",
+  "esAlt": [
+   "-fold",
+   "vez"
+  ],
+  "theme": "gramatica-funcion",
+  "examples": [
+   {
+    "zh": "今年的价格是去年的两倍。",
+    "es": "El precio de este año es el doble que el del año pasado."
+   },
+   {
+    "zh": "他的收入增加了三倍。",
+    "es": "Sus ingresos se han multiplicado por tres."
+   }
+  ],
+  "mnemonic": "倍 lleva 亻 (persona): originalmente «duplicar, el doble»."
+ },
+ {
+  "seq": 1024,
+  "es": "estudios de grado; licenciatura",
+  "esAlt": [
+   "grado universitario"
+  ],
+  "theme": "educacion",
+  "examples": [
+   {
+    "zh": "他是北京大学的本科生。",
+    "es": "Es estudiante de grado de la Universidad de Pekín."
+   },
+   {
+    "zh": "本科毕业以后，她想继续读研究生。",
+    "es": "Tras terminar el grado, ella quiere seguir con el posgrado."
+   }
+  ],
+  "mnemonic": "本 (base) + 科 (disciplina): estudios básicos universitarios."
+ },
+ {
+  "seq": 1025,
+  "es": "originalmente; en principio; por supuesto",
+  "esAlt": [
+   "al principio",
+   "de por sí"
+  ],
+  "theme": "gramatica-funcion",
+  "examples": [
+   {
+    "zh": "我本来想去，可是太忙了。",
+    "es": "En principio quería ir, pero estaba demasiado ocupado."
+   },
+   {
+    "zh": "这本来就是你的错。",
+    "es": "Esto, de por sí, es culpa tuya."
+   }
+  ],
+  "mnemonic": "本 (raíz, origen) + 来 (venir): desde el origen."
+ },
+ {
+  "seq": 1026,
+  "es": "torpe; tonto; lento",
+  "esAlt": [
+   "necio",
+   "burdo"
+  ],
+  "theme": "emociones-caracter",
+  "examples": [
+   {
+    "zh": "我真笨，这么简单的题也不会。",
+    "es": "Soy tan torpe que no sé hacer ni un problema tan sencillo."
+   },
+   {
+    "zh": "他不笨，只是有点儿慢。",
+    "es": "No es tonto, solo es un poco lento."
+   }
+  ],
+  "mnemonic": "笨 lleva 竹 (bambú) + 本: algo tosco, de poca habilidad."
+ },
+ {
+  "seq": 1027,
+  "es": "nariz",
+  "esAlt": [
+   "napia"
+  ],
+  "theme": "salud-cuerpo",
+  "examples": [
+   {
+    "zh": "他的鼻子很高。",
+    "es": "Tiene la nariz alta."
+   },
+   {
+    "zh": "我感冒了，鼻子不通气。",
+    "es": "Estoy resfriado y tengo la nariz taponada."
+   }
+  ],
+  "mnemonic": "鼻 (nariz) + 子 (sufijo nominal): la nariz."
+ },
+ {
+  "seq": 1028,
+  "es": "examen escrito",
+  "esAlt": [
+   "prueba escrita"
+  ],
+  "theme": "educacion",
+  "examples": [
+   {
+    "zh": "笔试以后还有面试。",
+    "es": "Después del examen escrito hay una entrevista."
+   },
+   {
+    "zh": "这次笔试的题目不难。",
+    "es": "Las preguntas del examen escrito de esta vez no son difíciles."
+   }
+  ],
+  "mnemonic": "笔 (pincel) + 试 (examen): examen hecho con pluma."
+ },
+ {
+  "seq": 1029,
+  "es": "graduarse; graduación",
+  "esAlt": [
+   "terminar los estudios"
+  ],
+  "theme": "educacion",
+  "examples": [
+   {
+    "zh": "他明年大学毕业。",
+    "es": "Él se gradúa de la universidad el año que viene."
+   },
+   {
+    "zh": "毕业以后你想做什么？",
+    "es": "Después de graduarte, ¿qué quieres hacer?"
+   }
+  ],
+  "mnemonic": "毕 (terminar) + 业 (estudios): terminar los estudios."
+ },
+ {
+  "seq": 1030,
+  "es": "graduado; recién graduado",
+  "esAlt": [
+   "egresado"
+  ],
+  "theme": "educacion",
+  "examples": [
+   {
+    "zh": "今年的毕业生很难找工作。",
+    "es": "A los graduados de este año les cuesta encontrar trabajo."
+   },
+   {
+    "zh": "公司招了几个大学毕业生。",
+    "es": "La empresa contrató a varios graduados universitarios."
+   }
+  ],
+  "mnemonic": "毕业 (graduarse) + 生 (alumno): quien se gradúa."
+ },
+ {
+  "seq": 1031,
+  "es": "facilitar; ser conveniente para",
+  "esAlt": [
+   "para facilitar",
+   "resultar cómodo"
+  ],
+  "theme": "gramatica-funcion",
+  "examples": [
+   {
+    "zh": "这样做便于大家使用。",
+    "es": "Hacerlo así facilita el uso a todos."
+   },
+   {
+    "zh": "桌子放在门口，便于出入。",
+    "es": "La mesa está en la entrada para que sea cómodo entrar y salir."
+   }
+  ],
+  "mnemonic": "便 (cómodo) + 于 (para): cómodo para."
+ },
+ {
+  "seq": 1032,
+  "es": "estándar; criterio; normalizado",
+  "esAlt": [
+   "norma",
+   "regla",
+   "correcto"
+  ],
+  "theme": "opiniones-abstracto",
+  "examples": [
+   {
+    "zh": "他的普通话很标准。",
+    "es": "Su mandarín es muy estándar."
+   },
+   {
+    "zh": "这个标准对所有人都一样。",
+    "es": "Este criterio es igual para todos."
+   }
+  ],
+  "mnemonic": "标 (marca) + 准 (norma): la marca de referencia."
+ },
+ {
+  "seq": 1033,
+  "es": "tabla; reloj de pulsera; mostrar",
+  "esAlt": [
+   "reloj",
+   "superficie"
+  ],
+  "theme": "vida-diaria",
+  "examples": [
+   {
+    "zh": "我的表慢了五分钟。",
+    "es": "Mi reloj va cinco minutos atrasado."
+   },
+   {
+    "zh": "他戴着一块新表。",
+    "es": "Lleva un reloj nuevo."
+   }
+  ],
+  "mnemonic": "表 contiene 衣 (ropa): originalmente la «capa exterior», de ahí «superficie, mostrar»."
+ },
+ {
+  "seq": 1034,
+  "es": "formulario; tabla",
+  "esAlt": [
+   "ficha",
+   "planilla"
+  ],
+  "theme": "trabajo",
+  "examples": [
+   {
+    "zh": "请先填写这张表格。",
+    "es": "Por favor, rellene primero este formulario."
+   },
+   {
+    "zh": "我把数据做成了一个表格。",
+    "es": "He puesto los datos en una tabla."
+   }
+  ],
+  "mnemonic": "表 (cuadro) + 格 (casilla): cuadro de casillas."
+ },
+ {
+  "seq": 1035,
+  "es": "expresar; indicar; mostrar",
+  "esAlt": [
+   "manifestar",
+   "significar"
+  ],
+  "theme": "opiniones-abstracto",
+  "examples": [
+   {
+    "zh": "他对我们的帮助表示感谢。",
+    "es": "Él expresó su agradecimiento por nuestra ayuda."
+   },
+   {
+    "zh": "红灯表示不能走。",
+    "es": "La luz roja indica que no se puede pasar."
+   }
+  ],
+  "mnemonic": "表 (mostrar) + 示 (indicar): dejar ver algo."
+ },
+ {
+  "seq": 1036,
+  "es": "mostrar; comportamiento; actuación",
+  "esAlt": [
+   "desempeño",
+   "lucirse"
+  ],
+  "theme": "trabajo",
+  "examples": [
+   {
+    "zh": "他今天的表现非常好。",
+    "es": "Hoy su comportamiento ha sido muy bueno."
+   },
+   {
+    "zh": "在会上，她表现得很自信。",
+    "es": "En la reunión, ella se mostró muy segura de sí misma."
+   }
+  ],
+  "mnemonic": "表 (exterior) + 现 (aparecer): aparecer hacia fuera."
+ },
+ {
+  "seq": 1037,
+  "es": "elogiar; felicitar",
+  "esAlt": [
+   "alabar",
+   "reconocer"
+  ],
+  "theme": "educacion",
+  "examples": [
+   {
+    "zh": "老师表扬了他的作业。",
+    "es": "El profesor elogió su tarea."
+   },
+   {
+    "zh": "他因为帮助别人而受到表扬。",
+    "es": "Fue elogiado por ayudar a los demás."
+   }
+  ],
+  "mnemonic": "表 (mostrar) + 扬 (levantar): destacar públicamente."
+ },
+ {
+  "seq": 1038,
+  "es": "galleta",
+  "esAlt": [
+   "galleta salada",
+   "cracker"
+  ],
+  "theme": "comida",
+  "examples": [
+   {
+    "zh": "我早饭吃了几块饼干。",
+    "es": "En el desayuno comí unas galletas."
+   },
+   {
+    "zh": "这包饼干很好吃。",
+    "es": "Este paquete de galletas está muy rico."
+   }
+  ],
+  "mnemonic": "饼 (torta) + 干 (seco): torta seca."
+ },
+ {
+  "seq": 1039,
+  "es": "y además; (no) en absoluto; juntos",
+  "esAlt": [
+   "también",
+   "de hecho"
+  ],
+  "theme": "gramatica-funcion",
+  "examples": [
+   {
+    "zh": "这件事并不难。",
+    "es": "Este asunto no es nada difícil."
+   },
+   {
+    "zh": "我们并没有生气。",
+    "es": "En realidad no nos hemos enfadado."
+   }
+  ],
+  "mnemonic": "并 muestra dos personas lado a lado: «juntos», de ahí «además» y refuerzo negativo."
+ },
+ {
+  "seq": 1040,
+  "es": "y además; asimismo",
+  "esAlt": [
+   "además",
+   "también"
+  ],
+  "theme": "gramatica-funcion",
+  "examples": [
+   {
+    "zh": "他会说英语，并且说得很好。",
+    "es": "Sabe hablar inglés, y además lo habla muy bien."
+   },
+   {
+    "zh": "这里很安静，并且很干净。",
+    "es": "Este lugar es tranquilo y, además, muy limpio."
+   }
+  ],
+  "mnemonic": "并 (además) + 且 (y además): doble refuerzo de adición."
+ },
+ {
+  "seq": 1041,
+  "es": "emitir; reproducir; difundir",
+  "esAlt": [
+   "poner",
+   "transmitir"
+  ],
+  "theme": "tecnologia-comunicacion",
+  "examples": [
+   {
+    "zh": "电视台正在播放新闻。",
+    "es": "La televisión está emitiendo las noticias."
+   },
+   {
+    "zh": "你可以用手机播放这个视频。",
+    "es": "Puedes reproducir este vídeo con el móvil."
+   }
+  ],
+  "mnemonic": "播 (difundir) + 放 (soltar): soltar al aire."
+ },
+ {
+  "seq": 1042,
+  "es": "doctor (grado académico)",
+  "esAlt": [
+   "doctorado",
+   "Dr."
+  ],
+  "theme": "educacion",
+  "examples": [
+   {
+    "zh": "他是一位经济学博士。",
+    "es": "Es doctor en economía."
+   },
+   {
+    "zh": "她读博士读了五年。",
+    "es": "Ella hizo el doctorado durante cinco años."
+   }
+  ],
+  "mnemonic": "博 (amplio) + 士 (erudito): erudito de amplio saber."
+ },
+ {
+  "seq": 1043,
+  "es": "no hace falta; no es necesario",
+  "esAlt": [
+   "no tener que"
+  ],
+  "theme": "gramatica-funcion",
+  "examples": [
+   {
+    "zh": "你不必等我，先走吧。",
+    "es": "No hace falta que me esperes, vete ya."
+   },
+   {
+    "zh": "这件事不必告诉他。",
+    "es": "No es necesario contárselo a él."
+   }
+  ],
+  "mnemonic": "不 (no) + 必 (necesario): no necesario."
+ },
+ {
+  "seq": 1044,
+  "es": "inconveniente; poco apropiado",
+  "esAlt": [
+   "molesto",
+   "incómodo"
+  ],
+  "theme": "opiniones-abstracto",
+  "examples": [
+   {
+    "zh": "对不起，现在我不便说话。",
+    "es": "Lo siento, ahora no me es oportuno hablar."
+   },
+   {
+    "zh": "他的腿不好，出门不便。",
+    "es": "Tiene mala la pierna y salir le resulta incómodo."
+   }
+  ],
+  "mnemonic": "不 (no) + 便 (cómodo): no cómodo."
+ },
+ {
+  "seq": 1045,
+  "es": "continuamente; sin cesar",
+  "esAlt": [
+   "constantemente",
+   "sin parar"
+  ],
+  "theme": "gramatica-funcion",
+  "examples": [
+   {
+    "zh": "游客不断地来到这里。",
+    "es": "Los turistas llegan aquí sin cesar."
+   },
+   {
+    "zh": "他不断努力，终于成功了。",
+    "es": "Se esforzó continuamente y por fin tuvo éxito."
+   }
+  ],
+  "mnemonic": "不 (no) + 断 (cortar): no se corta."
+ },
+ {
+  "seq": 1046,
+  "es": "no ser suficiente; insuficiente",
+  "esAlt": [
+   "no alcanzar",
+   "escaso"
+  ],
+  "theme": "opiniones-abstracto",
+  "examples": [
+   {
+    "zh": "我的钱不够买这个。",
+    "es": "Mi dinero no alcanza para comprar esto."
+   },
+   {
+    "zh": "时间不够，我们明天再说吧。",
+    "es": "No hay tiempo suficiente, hablemos mañana."
+   }
+  ],
+  "mnemonic": "不 (no) + 够 (bastar): no basta."
+ },
+ {
+  "seq": 1047,
+  "es": "pero; solo; no es más que",
+  "esAlt": [
+   "sin embargo",
+   "solamente"
+  ],
+  "theme": "gramatica-funcion",
+  "examples": [
+   {
+    "zh": "这件衣服很好，不过有点儿贵。",
+    "es": "Esta prenda es buena, pero un poco cara."
+   },
+   {
+    "zh": "他不过是个孩子，别怪他。",
+    "es": "No es más que un niño, no se lo reproches."
+   }
+  ],
+  "mnemonic": "不 (no) + 过 (pasar): no pasa de ahí."
+ },
+ {
+  "seq": 1048,
+  "es": "no importa; sea cual sea",
+  "esAlt": [
+   "independientemente de",
+   "cualquiera que"
+  ],
+  "theme": "gramatica-funcion",
+  "examples": [
+   {
+    "zh": "不论天气怎么样，我们都去。",
+    "es": "Sea como sea el tiempo, iremos."
+   },
+   {
+    "zh": "不论是谁，都要遵守规则。",
+    "es": "Sea quien sea, todos deben cumplir las normas."
+   }
+  ],
+  "mnemonic": "不 (no) + 论 (discutir): sin entrar a discutir."
+ },
+ {
+  "seq": 1049,
+  "es": "paso; etapa; Bu (apellido)",
+  "esAlt": [
+   "pisada",
+   "fase"
+  ],
+  "theme": "vida-diaria",
+  "examples": [
+   {
+    "zh": "他向前走了一步。",
+    "es": "Dio un paso hacia delante."
+   },
+   {
+    "zh": "我们先做第一步。",
+    "es": "Hagamos primero el primer paso."
+   }
+  ],
+  "mnemonic": "步 está formado por 止 (pie) repetido: pasos."
+ },
+ {
+  "seq": 1050,
+  "es": "ministerio; sección; parte; clasificador de películas y libros",
+  "esAlt": [
+   "departamento",
+   "unidad"
+  ],
+  "theme": "trabajo",
+  "examples": [
+   {
+    "zh": "这部电影很有意思。",
+    "es": "Esta película es muy interesante."
+   },
+   {
+    "zh": "他在外交部工作。",
+    "es": "Trabaja en el Ministerio de Asuntos Exteriores."
+   }
+  ],
+  "mnemonic": "部 lleva 阝 (ciudad, territorio): una unidad administrativa."
+ },
+ {
+  "seq": 1051,
+  "es": "no tener más remedio que; verse obligado a",
+  "esAlt": [
+   "tener que",
+   "forzosamente"
+  ],
+  "theme": "gramatica-funcion",
+  "examples": [
+   {
+    "zh": "下雨了，我们不得不回家。",
+    "es": "Está lloviendo, no tenemos más remedio que volver a casa."
+   },
+   {
+    "zh": "他不得不换一份工作。",
+    "es": "Se vio obligado a cambiar de trabajo."
+   }
+  ],
+  "mnemonic": "不 (no) + 得 (poder) + 不 (no): no poder no hacerlo."
+ },
+ {
+  "seq": 1052,
+  "es": "parte; porción",
+  "esAlt": [
+   "trozo",
+   "sección"
+  ],
+  "theme": "gramatica-funcion",
+  "examples": [
+   {
+    "zh": "这本书的大部分内容我都看懂了。",
+    "es": "He entendido la mayor parte del contenido de este libro."
+   },
+   {
+    "zh": "请把这一部分再读一遍。",
+    "es": "Por favor, lee otra vez esta parte."
+   }
+  ],
+  "mnemonic": "部 (sección) + 分 (dividir): una sección dividida."
+ },
+ {
+  "seq": 1053,
+  "es": "no importa; sin tener en cuenta",
+  "esAlt": [
+   "sea como sea",
+   "da igual"
+  ],
+  "theme": "gramatica-funcion",
+  "examples": [
+   {
+    "zh": "不管多难，我都要试一试。",
+    "es": "No importa lo difícil que sea, quiero intentarlo."
+   },
+   {
+    "zh": "不管你同意不同意，我都要去。",
+    "es": "Estés de acuerdo o no, yo voy a ir."
+   }
+  ],
+  "mnemonic": "不 (no) + 管 (ocuparse): sin ocuparse de cuál sea el caso."
+ },
+ {
+  "seq": 1054,
+  "es": "no solo",
+  "esAlt": [
+   "además de",
+   "no sólo"
+  ],
+  "theme": "gramatica-funcion",
+  "examples": [
+   {
+    "zh": "他不光会唱歌，还会跳舞。",
+    "es": "No solo sabe cantar, también sabe bailar."
+   },
+   {
+    "zh": "不光我，大家都累了。",
+    "es": "No solo yo, todos estamos cansados."
+   }
+  ],
+  "mnemonic": "不 (no) + 光 (solo, luz): no solamente."
+ },
+ {
+  "seq": 1055,
+  "es": "no solo; no únicamente",
+  "esAlt": [
+   "no sólo"
+  ],
+  "theme": "gramatica-funcion",
+  "examples": [
+   {
+    "zh": "他不仅聪明，而且很努力。",
+    "es": "No solo es inteligente, sino también muy trabajador."
+   },
+   {
+    "zh": "不仅孩子喜欢，大人也喜欢。",
+    "es": "No solo les gusta a los niños, también a los adultos."
+   }
+  ],
+  "mnemonic": "不 (no) + 仅 (solo): no solamente."
+ },
+ {
+  "seq": 1056,
+  "es": "insatisfecho; descontento",
+  "esAlt": [
+   "disconforme",
+   "menos de"
+  ],
+  "theme": "emociones-caracter",
+  "examples": [
+   {
+    "zh": "他对这份工作很不满。",
+    "es": "Está muy insatisfecho con este trabajo."
+   },
+   {
+    "zh": "顾客对服务不满。",
+    "es": "Los clientes están descontentos con el servicio."
+   }
+  ],
+  "mnemonic": "不 (no) + 满 (lleno, satisfecho): no satisfecho."
+ },
+ {
+  "seq": 1057,
+  "es": "departamento; sección",
+  "esAlt": [
+   "área",
+   "unidad"
+  ],
+  "theme": "trabajo",
+  "examples": [
+   {
+    "zh": "他在销售部门工作。",
+    "es": "Trabaja en el departamento de ventas."
+   },
+   {
+    "zh": "你们部门有多少人？",
+    "es": "¿Cuánta gente hay en vuestro departamento?"
+   }
+  ],
+  "mnemonic": "部 (sección) + 门 (puerta): puerta de una sección."
+ },
+ {
+  "seq": 1058,
+  "es": "ser mejor que; no igualar a",
+  "esAlt": [
+   "más vale",
+   "no llegar a"
+  ],
+  "theme": "opiniones-abstracto",
+  "examples": [
+   {
+    "zh": "与其在家等，不如出去走走。",
+    "es": "En vez de esperar en casa, más vale salir a pasear."
+   },
+   {
+    "zh": "我的汉语不如他。",
+    "es": "Mi chino no es tan bueno como el suyo."
+   }
+  ],
+  "mnemonic": "不 (no) + 如 (igual a): no igual."
+ },
+ {
+  "seq": 1059,
+  "es": "frotar; limpiar; pasar",
+  "esAlt": [
+   "secar",
+   "restregar"
+  ],
+  "theme": "casa",
+  "examples": [
+   {
+    "zh": "请把桌子擦干净。",
+    "es": "Por favor, limpia bien la mesa."
+   },
+   {
+    "zh": "他用手擦了擦汗。",
+    "es": "Se secó el sudor con la mano."
+   }
+  ],
+  "mnemonic": "擦 lleva 扌 (mano): acción de la mano."
+ },
+ {
+  "seq": 1060,
+  "es": "adivinar",
+  "esAlt": [
+   "suponer",
+   "conjeturar"
+  ],
+  "theme": "vida-diaria",
+  "examples": [
+   {
+    "zh": "你猜他今年多大？",
+    "es": "¿A que no adivinas cuántos años tiene este año?"
+   },
+   {
+    "zh": "我猜他不会来了。",
+    "es": "Supongo que ya no va a venir."
+   }
+  ],
+  "mnemonic": "猜 lleva 犭 (animal) + 青: el olfato de un animal que adivina."
+ },
+ {
+  "seq": 1061,
+  "es": "material; materiales; datos",
+  "esAlt": [
+   "información",
+   "documentos"
+  ],
+  "theme": "trabajo",
+  "examples": [
+   {
+    "zh": "这些材料你准备好了吗？",
+    "es": "¿Has preparado ya estos materiales?"
+   },
+   {
+    "zh": "做衣服的材料很重要。",
+    "es": "El material con el que se hace la ropa es importante."
+   }
+  ],
+  "mnemonic": "材 (madera, materia) + 料 (materia prima): materia prima."
+ },
+ {
+  "seq": 1062,
+  "es": "visitar; hacer una visita",
+  "esAlt": [
+   "recorrer",
+   "conocer un lugar"
+  ],
+  "theme": "cultura-ocio",
+  "examples": [
+   {
+    "zh": "我们明天去参观博物馆。",
+    "es": "Mañana vamos a visitar el museo."
+   },
+   {
+    "zh": "欢迎你来我们公司参观。",
+    "es": "Te damos la bienvenida a visitar nuestra empresa."
+   }
+  ],
+  "mnemonic": "参 (participar) + 观 (mirar): ir a ver."
+ },
+ {
+  "seq": 1063,
+  "es": "participar en una competición",
+  "esAlt": [
+   "competir",
+   "concursar"
+  ],
+  "theme": "deporte",
+  "examples": [
+   {
+    "zh": "他参赛的成绩很好。",
+    "es": "Sus resultados en la competición fueron muy buenos."
+   },
+   {
+    "zh": "有两百人报名参赛。",
+    "es": "Doscientas personas se inscribieron para competir."
+   }
+  ],
+  "mnemonic": "参 (participar) + 赛 (competición): participar en el concurso."
+ },
+ {
+  "seq": 1064,
+  "es": "restaurante; comedor",
+  "esAlt": [
+   "salón comedor"
+  ],
+  "theme": "comida",
+  "examples": [
+   {
+    "zh": "我们去学校的餐厅吃饭吧。",
+    "es": "Vamos a comer al comedor de la escuela."
+   },
+   {
+    "zh": "这家餐厅的菜很好吃。",
+    "es": "La comida de este restaurante está muy rica."
+   }
+  ],
+  "mnemonic": "餐 (comida) + 厅 (sala): sala de comidas."
+ },
+ {
+  "seq": 1065,
+  "es": "campo deportivo; patio de recreo",
+  "esAlt": [
+   "patio",
+   "pista"
+  ],
+  "theme": "educacion",
+  "examples": [
+   {
+    "zh": "学生们在操场上跑步。",
+    "es": "Los alumnos corren en el campo deportivo."
+   },
+   {
+    "zh": "操场很大，可以踢足球。",
+    "es": "El campo es grande y se puede jugar al fútbol."
+   }
+  ],
+  "mnemonic": "操 (ejercitar) + 场 (lugar): lugar de ejercicio."
+ },
+ {
+  "seq": 1066,
+  "es": "baño; servicio; aseo",
+  "esAlt": [
+   "lavabo",
+   "retrete"
+  ],
+  "theme": "casa",
+  "examples": [
+   {
+    "zh": "请问，厕所在哪儿？",
+    "es": "Perdone, ¿dónde está el baño?"
+   },
+   {
+    "zh": "这里的厕所很干净。",
+    "es": "El baño de aquí está muy limpio."
+   }
+  ],
+  "mnemonic": "厕 (aseo) + 所 (lugar): lugar de aseo."
+ },
+ {
+  "seq": 1067,
+  "es": "consultar; revisar; ver",
+  "esAlt": [
+   "comprobar",
+   "examinar"
+  ],
+  "theme": "tecnologia-comunicacion",
+  "examples": [
+   {
+    "zh": "你可以在手机上查看信息。",
+    "es": "Puedes consultar la información en el móvil."
+   },
+   {
+    "zh": "医生仔细查看了他的病。",
+    "es": "El médico examinó con cuidado su enfermedad."
+   }
+  ],
+  "mnemonic": "查 (revisar) + 看 (mirar): revisar mirando."
+ },
+ {
+  "seq": 1068,
+  "es": "hojas de té; té",
+  "esAlt": [
+   "té (seco)"
+  ],
+  "theme": "comida",
+  "examples": [
+   {
+    "zh": "这是新买的茶叶。",
+    "es": "Este es el té que acabo de comprar."
+   },
+   {
+    "zh": "茶叶放在柜子里。",
+    "es": "Las hojas de té están en el armario."
+   }
+  ],
+  "mnemonic": "茶 (té) + 叶 (hoja): hoja de té."
+ },
+ {
+  "seq": 1069,
+  "es": "buscar; localizar",
+  "esAlt": [
+   "consultar",
+   "rastrear"
+  ],
+  "theme": "tecnologia-comunicacion",
+  "examples": [
+   {
+    "zh": "你可以查找这个词的意思。",
+    "es": "Puedes buscar el significado de esta palabra."
+   },
+   {
+    "zh": "我在电脑上查找了那个文件。",
+    "es": "Busqué ese archivo en el ordenador."
+   }
+  ],
+  "mnemonic": "查 (revisar) + 找 (buscar): buscar con revisión."
+ },
+ {
+  "seq": 1070,
+  "es": "por poco; casi",
+  "esAlt": [
+   "por un pelo",
+   "casi casi"
+  ],
+  "theme": "gramatica-funcion",
+  "examples": [
+   {
+    "zh": "我差点儿迟到。",
+    "es": "Por poco llego tarde."
+   },
+   {
+    "zh": "他差点儿摔倒了。",
+    "es": "Casi se cae."
+   }
+  ],
+  "mnemonic": "差 (faltar) + 点儿 (un poco): faltó un poquito."
+ },
+ {
+  "seq": 1071,
+  "es": "surgir; producir; generar",
+  "esAlt": [
+   "originarse",
+   "dar lugar a"
+  ],
+  "theme": "opiniones-abstracto",
+  "examples": [
+   {
+    "zh": "他们之间产生了误会。",
+    "es": "Entre ellos surgió un malentendido."
+   },
+   {
+    "zh": "这个问题是怎么产生的？",
+    "es": "¿Cómo surgió este problema?"
+   }
+  ],
+  "mnemonic": "产 (producir) + 生 (nacer): nacer algo nuevo."
+ },
+ {
+  "seq": 1072,
+  "es": "fábrica",
+  "esAlt": [
+   "planta",
+   "taller"
+  ],
+  "theme": "trabajo",
+  "examples": [
+   {
+    "zh": "他在一家工厂工作。",
+    "es": "Trabaja en una fábrica."
+   },
+   {
+    "zh": "这个厂生产汽车。",
+    "es": "Esta fábrica produce coches."
+   }
+  ],
+  "mnemonic": "厂 es un techo inclinado: nave industrial o cobertizo."
+ },
+ {
+  "seq": 1073,
+  "es": "clasificador de funciones y partidos",
+  "esAlt": [
+   "escena",
+   "sesión"
+  ],
+  "theme": "gramatica-funcion",
+  "examples": [
+   {
+    "zh": "昨晚的足球赛是一场好比赛。",
+    "es": "El partido de fútbol de anoche fue estupendo."
+   },
+   {
+    "zh": "今天下午有一场雨。",
+    "es": "Esta tarde hay un chaparrón."
+   }
+  ],
+  "mnemonic": "场 lleva 土 (tierra): un terreno donde ocurre algo."
+ },
+ {
+  "seq": 1074,
+  "es": "superar; sobrepasar",
+  "esAlt": [
+   "exceder",
+   "adelantar"
+  ],
+  "theme": "opiniones-abstracto",
+  "examples": [
+   {
+    "zh": "这辆车的速度超过了一百公里。",
+    "es": "La velocidad de este coche superó los cien kilómetros."
+   },
+   {
+    "zh": "他的成绩超过了所有人。",
+    "es": "Sus resultados superaron a los de todos."
+   }
+  ],
+  "mnemonic": "超 (pasar por encima) + 过 (pasar): rebasar."
+ },
+ {
+  "seq": 1075,
+  "es": "velocidad del vehículo",
+  "esAlt": [
+   "velocidad del coche"
+  ],
+  "theme": "viajes-transporte",
+  "examples": [
+   {
+    "zh": "请注意车速，不要太快。",
+    "es": "Cuidado con la velocidad, no vayas demasiado rápido."
+   },
+   {
+    "zh": "这里的车速限制是每小时六十公里。",
+    "es": "El límite de velocidad aquí es de sesenta kilómetros por hora."
+   }
+  ],
+  "mnemonic": "车 (vehículo) + 速 (velocidad): velocidad del vehículo."
+ },
+ {
+  "seq": 1076,
+  "es": "plaza de aparcamiento",
+  "esAlt": [
+   "aparcamiento"
+  ],
+  "theme": "viajes-transporte",
+  "examples": [
+   {
+    "zh": "这里没有空的车位了。",
+    "es": "Aquí ya no hay plazas de aparcamiento libres."
+   },
+   {
+    "zh": "我在楼下租了一个车位。",
+    "es": "He alquilado una plaza de aparcamiento abajo."
+   }
+  ],
+  "mnemonic": "车 (vehículo) + 位 (lugar): lugar para el coche."
+ },
+ {
+  "seq": 1077,
+  "es": "ciudad; muralla",
+  "esAlt": [
+   "población",
+   "urbe"
+  ],
+  "theme": "sociedad",
+  "examples": [
+   {
+    "zh": "这座城很古老。",
+    "es": "Esta ciudad es muy antigua."
+   },
+   {
+    "zh": "他们住在城里。",
+    "es": "Viven en la ciudad."
+   }
+  ],
+  "mnemonic": "城 lleva 土 (tierra): originalmente la muralla de tierra que rodeaba la ciudad."
+ },
+ {
+  "seq": 1078,
+  "es": "montar; subir a; aprovechar",
+  "esAlt": [
+   "tomar (un vehículo)",
+   "aprovechar"
+  ],
+  "theme": "viajes-transporte",
+  "examples": [
+   {
+    "zh": "我们乘飞机去上海。",
+    "es": "Vamos a Shanghái en avión."
+   },
+   {
+    "zh": "乘这个机会，我想谢谢大家。",
+    "es": "Aprovechando la ocasión, quiero dar las gracias a todos."
+   }
+  ],
+  "mnemonic": "乘 muestra a una persona sobre un árbol: subirse a algo."
+ },
+ {
+  "seq": 1079,
+  "es": "tener éxito; éxito; exitoso",
+  "esAlt": [
+   "triunfar",
+   "lograr"
+  ],
+  "theme": "opiniones-abstracto",
+  "examples": [
+   {
+    "zh": "他的第一次试验成功了。",
+    "es": "Su primer experimento tuvo éxito."
+   },
+   {
+    "zh": "祝你成功！",
+    "es": "¡Te deseo éxito!"
+   }
+  ],
+  "mnemonic": "成 (lograr) + 功 (mérito): lograr un mérito."
+ },
+ {
+  "seq": 1080,
+  "es": "pasajero",
+  "esAlt": [
+   "viajero"
+  ],
+  "theme": "viajes-transporte",
+  "examples": [
+   {
+    "zh": "乘客请坐好。",
+    "es": "Pasajeros, por favor siéntense bien."
+   },
+   {
+    "zh": "这辆公共汽车上有很多乘客。",
+    "es": "En este autobús hay muchos pasajeros."
+   }
+  ],
+  "mnemonic": "乘 (viajar en) + 客 (invitado): quien viaja en el vehículo."
+ },
+ {
+  "seq": 1081,
+  "es": "honesto; sincero",
+  "esAlt": [
+   "sincero",
+   "honrado"
+  ],
+  "theme": "emociones-caracter",
+  "examples": [
+   {
+    "zh": "他是一个诚实的孩子。",
+    "es": "Es un niño honesto."
+   },
+   {
+    "zh": "做人要诚实。",
+    "es": "Hay que ser honesto en la vida."
+   }
+  ],
+  "mnemonic": "诚 (sincero) + 实 (real): sincero y verdadero."
+ },
+ {
+  "seq": 1082,
+  "es": "convertirse en; llegar a ser",
+  "esAlt": [
+   "hacerse",
+   "transformarse en"
+  ],
+  "theme": "opiniones-abstracto",
+  "examples": [
+   {
+    "zh": "他成为了一名医生。",
+    "es": "Se convirtió en médico."
+   },
+   {
+    "zh": "你想成为什么样的人？",
+    "es": "¿Qué tipo de persona quieres llegar a ser?"
+   }
+  ],
+  "mnemonic": "成 (lograr) + 为 (ser): llegar a ser."
+ },
+ {
+  "seq": 1083,
+  "es": "viajar en; tomar (un vehículo)",
+  "esAlt": [
+   "ir en",
+   "subir a"
+  ],
+  "theme": "viajes-transporte",
+  "examples": [
+   {
+    "zh": "请乘坐一号线地铁。",
+    "es": "Por favor, tome la línea 1 del metro."
+   },
+   {
+    "zh": "我们乘坐飞机到了北京。",
+    "es": "Llegamos a Pekín en avión."
+   }
+  ],
+  "mnemonic": "乘 (montar) + 坐 (sentarse): subirse y sentarse."
+ },
+ {
+  "seq": 1084,
+  "es": "asustarse; sorprenderse",
+  "esAlt": [
+   "quedarse atónito",
+   "llevarse un susto"
+  ],
+  "theme": "emociones-caracter",
+  "examples": [
+   {
+    "zh": "听到这个消息，大家都很吃惊。",
+    "es": "Al oír la noticia, todos se quedaron atónitos."
+   },
+   {
+    "zh": "他吃惊地看着我。",
+    "es": "Me miró sorprendido."
+   }
+  ],
+  "mnemonic": "吃 (comer, aquí «recibir») + 惊 (susto): recibir un susto."
+ },
+ {
+  "seq": 1085,
+  "es": "tarde; retrasado; lento",
+  "esAlt": [
+   "tardío",
+   "demorado"
+  ],
+  "theme": "tiempo-clima",
+  "examples": [
+   {
+    "zh": "对不起，我迟到了。",
+    "es": "Lo siento, he llegado tarde."
+   },
+   {
+    "zh": "现在去已经太迟了。",
+    "es": "Ir ahora ya es demasiado tarde."
+   }
+  ],
+  "mnemonic": "迟 lleva 辶 (andar): avanzar despacio."
+ },
+ {
+  "seq": 1086,
+  "es": "de nuevo; repetir",
+  "esAlt": [
+   "repetir",
+   "capa"
+  ],
+  "theme": "gramatica-funcion",
+  "examples": [
+   {
+    "zh": "请你把这句话重说一遍。",
+    "es": "Por favor, repite esta frase."
+   },
+   {
+    "zh": "这座山有三重门。",
+    "es": "Esta montaña tiene tres capas de puertas."
+   }
+  ],
+  "mnemonic": "重 (chóng) indica repetición, «una capa más»."
+ },
+ {
+  "seq": 1087,
+  "es": "de nuevo; otra vez",
+  "esAlt": [
+   "volver a empezar",
+   "otra vez"
+  ],
+  "theme": "gramatica-funcion",
+  "examples": [
+   {
+    "zh": "这次不行，我们重新开始吧。",
+    "es": "Esta vez no ha salido, empecemos de nuevo."
+   },
+   {
+    "zh": "电脑坏了，我要重新安装。",
+    "es": "El ordenador se ha estropeado y tengo que reinstalarlo."
+   }
+  ],
+  "mnemonic": "重 (de nuevo) + 新 (nuevo): hacerlo nuevo otra vez."
+ },
+ {
+  "seq": 1088,
+  "es": "ir en viaje de trabajo",
+  "esAlt": [
+   "viaje de negocios",
+   "viaje oficial"
+  ],
+  "theme": "trabajo",
+  "examples": [
+   {
+    "zh": "他下个星期要去上海出差。",
+    "es": "La semana que viene tiene que ir a Shanghái en viaje de trabajo."
+   },
+   {
+    "zh": "我经常出差，很少在家。",
+    "es": "Viajo mucho por trabajo y paro poco en casa."
+   }
+  ],
+  "mnemonic": "出 (salir) + 差 (encargo): salir a cumplir un encargo."
+ },
+ {
+  "seq": 1089,
+  "es": "salida; exportar",
+  "esAlt": [
+   "puerta de salida"
+  ],
+  "theme": "viajes-transporte",
+  "examples": [
+   {
+    "zh": "请从这个出口出去。",
+    "es": "Por favor, salga por esta salida."
+   },
+   {
+    "zh": "出口在左边。",
+    "es": "La salida está a la izquierda."
+   }
+  ],
+  "mnemonic": "出 (salir) + 口 (boca, abertura): abertura de salida."
+ },
+ {
+  "seq": 1090,
+  "es": "aparecer; surgir",
+  "esAlt": [
+   "salir a la luz",
+   "presentarse"
+  ],
+  "theme": "vida-diaria",
+  "examples": [
+   {
+    "zh": "天空中出现了一道彩虹。",
+    "es": "En el cielo apareció un arcoíris."
+   },
+   {
+    "zh": "他突然出现在门口。",
+    "es": "Apareció de repente en la puerta."
+   }
+  ],
+  "mnemonic": "出 (salir) + 现 (mostrar): salir y mostrarse."
+ },
+ {
+  "seq": 1091,
+  "es": "salir de viaje; desplazarse",
+  "esAlt": [
+   "salir",
+   "viajar"
+  ],
+  "theme": "viajes-transporte",
+  "examples": [
+   {
+    "zh": "节日出行的人很多。",
+    "es": "En las fiestas hay mucha gente que se desplaza."
+   },
+   {
+    "zh": "现在出行很方便。",
+    "es": "Hoy en día desplazarse es muy cómodo."
+   }
+  ],
+  "mnemonic": "出 (salir) + 行 (ir): salir a caminar."
+ },
+ {
+  "seq": 1092,
+  "es": "alquilar (dar en alquiler)",
+  "esAlt": [
+   "arrendar"
+  ],
+  "theme": "dinero-compras",
+  "examples": [
+   {
+    "zh": "他的房子出租了。",
+    "es": "Su casa está en alquiler."
+   },
+   {
+    "zh": "这家店出租自行车。",
+    "es": "Esta tienda alquila bicicletas."
+   }
+  ],
+  "mnemonic": "出 (sacar) + 租 (alquiler): sacar algo en alquiler."
+ },
+ {
+  "seq": 1093,
+  "es": "cocina",
+  "esAlt": [
+   "cuarto de cocina"
+  ],
+  "theme": "casa",
+  "examples": [
+   {
+    "zh": "妈妈正在厨房做饭。",
+    "es": "Mamá está cocinando en la cocina."
+   },
+   {
+    "zh": "这个厨房很干净。",
+    "es": "Esta cocina está muy limpia."
+   }
+  ],
+  "mnemonic": "厨 (cocina) + 房 (habitación): habitación de cocinar."
+ },
+ {
+  "seq": 1094,
+  "es": "cocinero; chef",
+  "esAlt": [
+   "cocinero profesional"
+  ],
+  "theme": "trabajo",
+  "examples": [
+   {
+    "zh": "他是一家饭店的厨师。",
+    "es": "Es cocinero de un restaurante."
+   },
+   {
+    "zh": "这位厨师做的菜很好吃。",
+    "es": "La comida que prepara este cocinero está muy rica."
+   }
+  ],
+  "mnemonic": "厨 (cocina) + 师 (maestro): maestro de cocina."
+ },
+ {
+  "seq": 1095,
+  "es": "ventana",
+  "esAlt": [
+   "cristal"
+  ],
+  "theme": "casa",
+  "examples": [
+   {
+    "zh": "请你把窗打开。",
+    "es": "Por favor, abre la ventana."
+   },
+   {
+    "zh": "窗外下着雨。",
+    "es": "Fuera de la ventana está lloviendo."
+   }
+  ],
+  "mnemonic": "窗 lleva 穴 (agujero) y un elemento fonético: abertura en la pared."
+ },
+ {
+  "seq": 1096,
+  "es": "ventana",
+  "esAlt": [
+   "cristal"
+  ],
+  "theme": "casa",
+  "examples": [
+   {
+    "zh": "他把窗户关上了。",
+    "es": "Cerró la ventana."
+   },
+   {
+    "zh": "窗户外面有一棵大树。",
+    "es": "Fuera de la ventana hay un árbol grande."
+   }
+  ],
+  "mnemonic": "窗 (ventana) + 户 (puerta de una hoja): abertura de la casa."
+ },
+ {
+  "seq": 1097,
+  "es": "soplar; tocar (instrumento de viento); fanfarronear",
+  "esAlt": [
+   "echar aire",
+   "presumir"
+  ],
+  "theme": "vida-diaria",
+  "examples": [
+   {
+    "zh": "风吹得很大。",
+    "es": "Sopla un viento muy fuerte."
+   },
+   {
+    "zh": "他会吹笛子。",
+    "es": "Sabe tocar la flauta."
+   }
+  ],
+  "mnemonic": "吹 muestra una boca 口 con un elemento «hacia abajo»: soplar."
+ },
+ {
+  "seq": 1098,
+  "es": "palabra; vocablo",
+  "esAlt": [
+   "término",
+   "expresión"
+  ],
+  "theme": "educacion",
+  "examples": [
+   {
+    "zh": "这个词语是什么意思？",
+    "es": "¿Qué significa esta palabra?"
+   },
+   {
+    "zh": "请用这个词语造一个句子。",
+    "es": "Por favor, haz una frase con esta palabra."
+   }
+  ],
+  "mnemonic": "词 (palabra) + 语 (lengua): palabras de la lengua."
+ },
+ {
+  "seq": 1099,
+  "es": "este; esto",
+  "esAlt": [
+   "aquí (formal)"
+  ],
+  "theme": "gramatica-funcion",
+  "examples": [
+   {
+    "zh": "此人我不认识。",
+    "es": "No conozco a esta persona."
+   },
+   {
+    "zh": "此时此刻，我很高兴。",
+    "es": "En este momento estoy muy contento."
+   }
+  ],
+  "mnemonic": "此 (este) forma parte de 这 y 那 en la lengua escrita; es un demostrativo formal."
+ },
+ {
+  "seq": 1100,
+  "es": "esta vez; en esta ocasión",
+  "esAlt": [
+   "la vez actual"
+  ],
+  "theme": "gramatica-funcion",
+  "examples": [
+   {
+    "zh": "此次会议在北京举行。",
+    "es": "Esta reunión se celebra en Pekín."
+   },
+   {
+    "zh": "此次旅行我很难忘。",
+    "es": "Este viaje no lo olvidaré fácilmente."
+   }
+  ],
+  "mnemonic": "此 (este) + 次 (vez): esta vez."
+ },
+ {
+  "seq": 1101,
+  "es": "además; aparte de esto",
+  "esAlt": [
+   "asimismo"
+  ],
+  "theme": "gramatica-funcion",
+  "examples": [
+   {
+    "zh": "此外，我还想买一本词典。",
+    "es": "Además, quiero comprar un diccionario."
+   },
+   {
+    "zh": "他会说英语，此外还会说法语。",
+    "es": "Habla inglés y, además, también francés."
+   }
+  ],
+  "mnemonic": "此 (esto) + 外 (fuera): fuera de esto."
+ },
+ {
+  "seq": 1102,
+  "es": "a partir de ahora; desde entonces",
+  "esAlt": [
+   "desde aquí",
+   "de ahora en adelante"
+  ],
+  "theme": "gramatica-funcion",
+  "examples": [
+   {
+    "zh": "从此，我再也没见过他。",
+    "es": "Desde entonces no lo he vuelto a ver."
+   },
+   {
+    "zh": "他决定从此努力学习。",
+    "es": "Decidió estudiar con empeño de ahora en adelante."
+   }
+  ],
+  "mnemonic": "从 (desde) + 此 (este punto): desde este momento."
+ },
+ {
+  "seq": 1103,
+  "es": "siempre; nunca (con negación)",
+  "esAlt": [
+   "jamás",
+   "en todo momento"
+  ],
+  "theme": "gramatica-funcion",
+  "examples": [
+   {
+    "zh": "我从来没去过中国。",
+    "es": "Nunca he estado en China."
+   },
+   {
+    "zh": "他从来都很准时。",
+    "es": "Él siempre ha sido puntual."
+   }
+  ],
+  "mnemonic": "从 (desde) + 来 (venir): desde siempre hasta ahora."
+ },
+ {
+  "seq": 1104,
+  "es": "de entre ellos; a partir de ello",
+  "esAlt": [
+   "de ahí"
+  ],
+  "theme": "gramatica-funcion",
+  "examples": [
+   {
+    "zh": "我们从中学到了很多东西。",
+    "es": "Aprendimos muchas cosas de ello."
+   },
+   {
+    "zh": "从中选一个你喜欢的吧。",
+    "es": "Elige de entre ellos el que te guste."
+   }
+  ],
+  "mnemonic": "从 (desde) + 中 (dentro): desde dentro."
+ },
+ {
+  "seq": 1105,
+  "es": "grueso; ancho; tosco; áspero",
+  "esAlt": [
+   "basto",
+   "burdo"
+  ],
+  "theme": "vida-diaria",
+  "examples": [
+   {
+    "zh": "这根绳子很粗。",
+    "es": "Esta cuerda es muy gruesa."
+   },
+   {
+    "zh": "他的声音又粗又大。",
+    "es": "Su voz es áspera y fuerte."
+   }
+  ],
+  "mnemonic": ""
+ },
+ {
+  "seq": 1106,
+  "es": "descuidado; despistado",
+  "esAlt": [
+   "distraído",
+   "atolondrado"
+  ],
+  "theme": "emociones-caracter",
+  "examples": [
+   {
+    "zh": "他太粗心了，又写错了。",
+    "es": "Es tan descuidado que ha vuelto a escribir mal."
+   },
+   {
+    "zh": "粗心的人常常丢东西。",
+    "es": "Las personas despistadas pierden cosas con frecuencia."
+   }
+  ],
+  "mnemonic": "粗 (tosco) + 心 (corazón/atención): atención tosca."
+ },
+ {
+  "seq": 1107,
+  "es": "pueblo; aldea",
+  "esAlt": [
+   "villa rural"
+  ],
+  "theme": "sociedad",
+  "examples": [
+   {
+    "zh": "他在一个小村里长大。",
+    "es": "Se crió en un pueblecito."
+   },
+   {
+    "zh": "这个村有一百多户人家。",
+    "es": "Este pueblo tiene más de cien familias."
+   }
+  ],
+  "mnemonic": ""
+ },
+ {
+  "seq": 1108,
+  "es": "guardar; depositar; almacenar",
+  "esAlt": [
+   "ahorrar",
+   "conservar"
+  ],
+  "theme": "dinero-compras",
+  "examples": [
+   {
+    "zh": "我把钱存在银行里。",
+    "es": "Guardo mi dinero en el banco."
+   },
+   {
+    "zh": "这个文件存在电脑里了。",
+    "es": "Este archivo está guardado en el ordenador."
+   }
+  ],
+  "mnemonic": ""
+ },
+ {
+  "seq": 1109,
+  "es": "perder (una oportunidad); no llegar a tiempo",
+  "esAlt": [
+   "dejar pasar"
+  ],
+  "theme": "vida-diaria",
+  "examples": [
+   {
+    "zh": "我错过了最后一班地铁。",
+    "es": "Perdí el último metro."
+   },
+   {
+    "zh": "别错过这次机会。",
+    "es": "No dejes pasar esta oportunidad."
+   }
+  ],
+  "mnemonic": "错 (error) + 过 (pasar): pasar de largo por error."
+ },
+ {
+  "seq": 1110,
+  "es": "error; equivocado",
+  "esAlt": [
+   "fallo",
+   "incorrecto"
+  ],
+  "theme": "opiniones-abstracto",
+  "examples": [
+   {
+    "zh": "这是一个很大的错误。",
+    "es": "Es un error muy grande."
+   },
+   {
+    "zh": "你的想法是错误的。",
+    "es": "Tu idea es equivocada."
+   }
+  ],
+  "mnemonic": "错 (equivocado) + 误 (fallo): error."
+ },
+ {
+  "seq": 1111,
+  "es": "aceptar; prometer; responder",
+  "esAlt": [
+   "acceder",
+   "consentir"
+  ],
+  "theme": "relaciones",
+  "examples": [
+   {
+    "zh": "他答应明天来帮我。",
+    "es": "Prometió venir a ayudarme mañana."
+   },
+   {
+    "zh": "妈妈不答应我去旅行。",
+    "es": "Mamá no me permite ir de viaje."
+   }
+  ],
+  "mnemonic": "答 (responder) + 应 (corresponder): responder afirmando."
+ },
+ {
+  "seq": 1112,
+  "es": "responder; contestar",
+  "esAlt": [
+   "replicar"
+  ],
+  "theme": "educacion",
+  "examples": [
+   {
+    "zh": "这个问题谁能回答？",
+    "es": "¿Quién puede contestar esta pregunta?"
+   },
+   {
+    "zh": "他答得很对。",
+    "es": "Respondió muy bien."
+   }
+  ],
+  "mnemonic": "答 lleva 竹 (bambú) + 合: originalmente «responder», relacionado con textos en tablillas."
+ },
+ {
+  "seq": 1113,
+  "es": "respuesta; solución",
+  "esAlt": [
+   "clave"
+  ],
+  "theme": "educacion",
+  "examples": [
+   {
+    "zh": "这道题的答案是什么？",
+    "es": "¿Cuál es la respuesta de este problema?"
+   },
+   {
+    "zh": "你可以看看后面的答案。",
+    "es": "Puedes mirar las respuestas del final."
+   }
+  ],
+  "mnemonic": "答 (responder) + 案 (caso/documento): la respuesta a un caso."
+ },
+ {
+  "seq": 1114,
+  "es": "alcanzar; lograr",
+  "esAlt": [
+   "llegar a",
+   "conseguir"
+  ],
+  "theme": "opiniones-abstracto",
+  "examples": [
+   {
+    "zh": "他们的目标已经达到了。",
+    "es": "Ya han alcanzado su objetivo."
+   },
+   {
+    "zh": "这里的温度达到了四十度。",
+    "es": "La temperatura de aquí ha llegado a cuarenta grados."
+   }
+  ],
+  "mnemonic": "达 (llegar) + 到 (llegar a): alcanzar."
+ },
+ {
+  "seq": 1115,
+  "es": "saludar; avisar de antemano",
+  "esAlt": [
+   "hacer una señal de saludo"
+  ],
+  "theme": "relaciones",
+  "examples": [
+   {
+    "zh": "他看见老师，就打招呼。",
+    "es": "Al ver a la profesora, la saludó."
+   },
+   {
+    "zh": "有事请先跟我打招呼。",
+    "es": "Si hay algo, avísame primero."
+   }
+  ],
+  "mnemonic": "打 (hacer) + 招呼 (llamar): hacer un llamado de saludo."
+ },
+ {
+  "seq": 1116,
+  "es": "derrotar; vencer",
+  "esAlt": [
+   "ganar a",
+   "superar"
+  ],
+  "theme": "deporte",
+  "examples": [
+   {
+    "zh": "中国队打败了对手。",
+    "es": "El equipo chino derrotó a su rival."
+   },
+   {
+    "zh": "我们被他们打败了。",
+    "es": "Hemos sido derrotados por ellos."
+   }
+  ],
+  "mnemonic": "打 (golpear) + 败 (fracasar): hacer fracasar al otro."
+ },
+ {
+  "seq": 1117,
+  "es": "trabajar a tiempo parcial; trabajar (como empleado temporal)",
+  "esAlt": [
+   "trabajillo",
+   "hacer trabajos temporales"
+  ],
+  "theme": "trabajo",
+  "examples": [
+   {
+    "zh": "他在假期里打工。",
+    "es": "Trabaja de forma temporal en las vacaciones."
+   },
+   {
+    "zh": "很多大学生打工挣钱。",
+    "es": "Muchos universitarios trabajan para ganar dinero."
+   }
+  ],
+  "mnemonic": "打 (hacer) + 工 (trabajo): hacer trabajo."
+ },
+ {
+  "seq": 1118,
+  "es": "molestar; interrumpir",
+  "esAlt": [
+   "importunar"
+  ],
+  "theme": "relaciones",
+  "examples": [
+   {
+    "zh": "对不起，打扰你了。",
+    "es": "Perdona la molestia."
+   },
+   {
+    "zh": "请不要打扰他睡觉。",
+    "es": "Por favor, no le molestes mientras duerme."
+   }
+  ],
+  "mnemonic": "打 (golpear) + 扰 (perturbar): perturbar."
+ },
+ {
+  "seq": 1119,
+  "es": "imprimir",
+  "esAlt": [
+   "sacar copia"
+  ],
+  "theme": "tecnologia-comunicacion",
+  "examples": [
+   {
+    "zh": "请把这份文件打印一下。",
+    "es": "Por favor, imprime este documento."
+   },
+   {
+    "zh": "我要打印十张照片。",
+    "es": "Quiero imprimir diez fotos."
+   }
+  ],
+  "mnemonic": "打 (hacer) + 印 (imprimir): hacer una impresión."
+ },
+ {
+  "seq": 1120,
+  "es": "impresora",
+  "esAlt": [
+   "aparato impresor"
+  ],
+  "theme": "tecnologia-comunicacion",
+  "examples": [
+   {
+    "zh": "办公室的打印机坏了。",
+    "es": "La impresora de la oficina está rota."
+   },
+   {
+    "zh": "这台打印机很好用。",
+    "es": "Esta impresora funciona muy bien."
+   }
+  ],
+  "mnemonic": "打印 (imprimir) + 机 (máquina): máquina de imprimir."
+ },
+ {
+  "seq": 1121,
+  "es": "hacer descuento; rebajar",
+  "esAlt": [
+   "descuento"
+  ],
+  "theme": "dinero-compras",
+  "examples": [
+   {
+    "zh": "这件衣服可以打折吗？",
+    "es": "¿Se puede hacer descuento en esta prenda?"
+   },
+   {
+    "zh": "商店今天全部打折。",
+    "es": "Hoy la tienda tiene todo rebajado."
+   }
+  ],
+  "mnemonic": "打 (hacer) + 折 (descuento): aplicar un descuento."
+ },
+ {
+  "seq": 1122,
+  "es": "poner una inyección; ponerse una inyección",
+  "esAlt": [
+   "pinchar"
+  ],
+  "theme": "salud-cuerpo",
+  "examples": [
+   {
+    "zh": "医生给他打针了。",
+    "es": "El médico le puso una inyección."
+   },
+   {
+    "zh": "孩子不喜欢打针。",
+    "es": "A los niños no les gusta que les pongan inyecciones."
+   }
+  ],
+  "mnemonic": "打 (dar) + 针 (aguja): dar con la aguja."
+ },
+ {
+  "seq": 1123,
+  "es": "autocar; autobús grande",
+  "esAlt": [
+   "bus grande"
+  ],
+  "theme": "viajes-transporte",
+  "examples": [
+   {
+    "zh": "我们坐大巴去机场。",
+    "es": "Vamos al aeropuerto en autocar."
+   },
+   {
+    "zh": "大巴上有二十多个人。",
+    "es": "En el autocar hay más de veinte personas."
+   }
+  ],
+  "mnemonic": "大 (grande) + 巴 (de «bus»): autobús grande."
+ },
+ {
+  "seq": 1124,
+  "es": "enormemente; considerablemente",
+  "esAlt": [
+   "muchísimo",
+   "en gran medida"
+  ],
+  "theme": "gramatica-funcion",
+  "examples": [
+   {
+    "zh": "这个办法大大提高了效率。",
+    "es": "Este método ha aumentado enormemente la eficiencia."
+   },
+   {
+    "zh": "天气大大改善了。",
+    "es": "El tiempo ha mejorado considerablemente."
+   }
+  ],
+  "mnemonic": "大 (grande) repetido: refuerza el grado."
+ },
+ {
+  "seq": 1125,
+  "es": "médico; doctor",
+  "esAlt": [
+   "facultativo"
+  ],
+  "theme": "salud-cuerpo",
+  "examples": [
+   {
+    "zh": "大夫说我需要休息。",
+    "es": "El médico dice que necesito descansar."
+   },
+   {
+    "zh": "请大夫给我看看。",
+    "es": "Por favor, doctor, échele un vistazo a esto."
+   }
+  ],
+  "mnemonic": ""
+ },
+ {
+  "seq": 1126,
+  "es": "gran cantidad; abundante",
+  "esAlt": [
+   "mucho",
+   "cantidad elevada"
+  ],
+  "theme": "gramatica-funcion",
+  "examples": [
+   {
+    "zh": "他买了大量的书。",
+    "es": "Compró una gran cantidad de libros."
+   },
+   {
+    "zh": "这里需要大量的水。",
+    "es": "Aquí se necesita mucha agua."
+   }
+  ],
+  "mnemonic": "大 (grande) + 量 (cantidad): gran cantidad."
+ },
+ {
+  "seq": 1127,
+  "es": "gran concurso; competición",
+  "esAlt": [
+   "certamen"
+  ],
+  "theme": "cultura-ocio",
+  "examples": [
+   {
+    "zh": "他参加了全国汉语大赛。",
+    "es": "Participó en el gran concurso nacional de chino."
+   },
+   {
+    "zh": "这次大赛有很多人参加。",
+    "es": "En este certamen participa mucha gente."
+   }
+  ],
+  "mnemonic": "大 (grande) + 赛 (competición): gran competición."
+ },
+ {
+  "seq": 1128,
+  "es": "vestíbulo; sala grande",
+  "esAlt": [
+   "lobby",
+   "hall"
+  ],
+  "theme": "viajes-transporte",
+  "examples": [
+   {
+    "zh": "我们在酒店大厅见面。",
+    "es": "Quedamos en el vestíbulo del hotel."
+   },
+   {
+    "zh": "机场大厅里人很多。",
+    "es": "Hay mucha gente en el vestíbulo del aeropuerto."
+   }
+  ],
+  "mnemonic": "大 (grande) + 厅 (sala): sala grande."
+ },
+ {
+  "seq": 1129,
+  "es": "aproximadamente; probablemente",
+  "esAlt": [
+   "más o menos",
+   "seguramente"
+  ],
+  "theme": "gramatica-funcion",
+  "examples": [
+   {
+    "zh": "他大约三十岁。",
+    "es": "Tiene aproximadamente treinta años."
+   },
+   {
+    "zh": "大约十分钟后他就到了。",
+    "es": "Llegará dentro de unos diez minutos."
+   }
+  ],
+  "mnemonic": "大 (grande) + 约 (aprox.): a grandes rasgos."
+ },
+ {
+  "seq": 1130,
+  "es": "naturaleza",
+  "esAlt": [
+   "mundo natural"
+  ],
+  "theme": "naturaleza-medio-ambiente",
+  "examples": [
+   {
+    "zh": "我们应该热爱大自然。",
+    "es": "Debemos amar la naturaleza."
+   },
+   {
+    "zh": "周末我喜欢去亲近大自然。",
+    "es": "Los fines de semana me gusta acercarme a la naturaleza."
+   }
+  ],
+  "mnemonic": "大 (grande) + 自然 (natural): la gran naturaleza."
+ },
+ {
+  "seq": 1131,
+  "es": "quedarse; permanecer",
+  "esAlt": [
+   "estarse",
+   "aguardar"
+  ],
+  "theme": "vida-diaria",
+  "examples": [
+   {
+    "zh": "你在这儿待一会儿吧。",
+    "es": "Quédate aquí un rato."
+   },
+   {
+    "zh": "我今天想待在家里。",
+    "es": "Hoy quiero quedarme en casa."
+   }
+  ],
+  "mnemonic": ""
+ },
+ {
+  "seq": 1132,
+  "es": "llevar puesto; ponerse (gafas, sombrero)",
+  "esAlt": [
+   "usar (accesorios)"
+  ],
+  "theme": "vida-diaria",
+  "examples": [
+   {
+    "zh": "他戴着一副眼镜。",
+    "es": "Lleva unas gafas."
+   },
+   {
+    "zh": "冬天要戴帽子和手套。",
+    "es": "En invierno hay que llevar gorro y guantes."
+   }
+  ],
+  "mnemonic": ""
+ },
+ {
+  "seq": 1133,
+  "es": "bolsa",
+  "esAlt": [
+   "saco"
+  ],
+  "theme": "vida-diaria",
+  "examples": [
+   {
+    "zh": "请给我一个袋子。",
+    "es": "Deme una bolsa, por favor."
+   },
+   {
+    "zh": "袋子里有很多苹果。",
+    "es": "En la bolsa hay muchas manzanas."
+   }
+  ],
+  "mnemonic": "袋 (bolsa) + 子 (sufijo nominal): bolsa."
+ },
+ {
+  "seq": 1134,
+  "es": "unidad (de trabajo); organización",
+  "esAlt": [
+   "centro de trabajo",
+   "entidad"
+  ],
+  "theme": "trabajo",
+  "examples": [
+   {
+    "zh": "你在哪个单位工作？",
+    "es": "¿En qué organización trabajas?"
+   },
+   {
+    "zh": "这个单位有三百个人。",
+    "es": "Esta unidad tiene trescientas personas."
+   }
+  ],
+  "mnemonic": "单 (único) + 位 (puesto): una unidad."
+ },
+ {
+  "seq": 1135,
+  "es": "ser; hacer de; cuando",
+  "esAlt": [
+   "actuar como",
+   "en el momento de"
+  ],
+  "theme": "gramatica-funcion",
+  "examples": [
+   {
+    "zh": "他长大后想当医生。",
+    "es": "De mayor quiere ser médico."
+   },
+   {
+    "zh": "当我到家的时候，天已经黑了。",
+    "es": "Cuando llegué a casa, ya había oscurecido."
+   }
+  ],
+  "mnemonic": ""
+ },
+ {
+  "seq": 1136,
+  "es": "en aquel momento; entonces",
+  "esAlt": [
+   "por entonces"
+  ],
+  "theme": "tiempo-clima",
+  "examples": [
+   {
+    "zh": "当时我不知道这件事。",
+    "es": "En aquel momento yo no sabía esto."
+   },
+   {
+    "zh": "他当时只有十岁。",
+    "es": "Entonces solo tenía diez años."
+   }
+  ],
+  "mnemonic": "当 (en el momento de) + 时 (tiempo): en ese tiempo."
+ },
+ {
+  "seq": 1137,
+  "es": "cuchillo",
+  "esAlt": [
+   "cuchilla"
+  ],
+  "theme": "casa",
+  "examples": [
+   {
+    "zh": "这把刀很快。",
+    "es": "Este cuchillo está muy afilado."
+   },
+   {
+    "zh": "请用刀切开苹果。",
+    "es": "Por favor, corta la manzana con un cuchillo."
+   }
+  ],
+  "mnemonic": "刀 es un pictograma de un cuchillo."
+ },
+ {
+  "seq": 1138,
+  "es": "guía turístico; guiar turistas",
+  "esAlt": [
+   "guía",
+   "acompañante"
+  ],
+  "theme": "viajes-transporte",
+  "examples": [
+   {
+    "zh": "导游给我们介绍了这座城市。",
+    "es": "El guía nos presentó esta ciudad."
+   },
+   {
+    "zh": "我们跟着导游参观了博物馆。",
+    "es": "Seguimos al guía y visitamos el museo."
+   }
+  ],
+  "mnemonic": "导 (guiar) + 游 (viajar): quien guía en el viaje."
+ },
+ {
+  "seq": 1139,
+  "es": "volcar; derramar; al contrario",
+  "esAlt": [
+   "poner al revés",
+   "echar"
+  ],
+  "theme": "vida-diaria",
+  "examples": [
+   {
+    "zh": "他把杯子里的水倒了。",
+    "es": "Tiró el agua del vaso."
+   },
+   {
+    "zh": "你倒是说说看。",
+    "es": "Anda, dime algo, a ver."
+   }
+  ],
+  "mnemonic": "倒 lleva 亻 (persona): una persona que se cae o se vuelca."
+ },
+ {
+  "seq": 1140,
+  "es": "camino; vía; clasificador de platos y problemas; principio",
+  "esAlt": [
+   "carretera",
+   "senda"
+  ],
+  "theme": "vida-diaria",
+  "examples": [
+   {
+    "zh": "我们一起走这条道。",
+    "es": "Vayamos juntos por este camino."
+   },
+   {
+    "zh": "老师出了五道题。",
+    "es": "El profesor puso cinco problemas."
+   }
+  ],
+  "mnemonic": "道 (辶 andar + 首 cabeza): el camino que se sigue."
+ },
+ {
+  "seq": 1141,
+  "es": "al fin y al cabo; en definitiva",
+  "esAlt": [
+   "de una vez por todas",
+   "realmente"
+  ],
+  "theme": "gramatica-funcion",
+  "examples": [
+   {
+    "zh": "你到底想说什么？",
+    "es": "¿Qué quieres decir en realidad?"
+   },
+   {
+    "zh": "到底是谁拿了我的书？",
+    "es": "¿Quién demonios ha cogido mi libro?"
+   }
+  ],
+  "mnemonic": "到 (llegar) + 底 (fondo): llegar hasta el fondo."
+ },
+ {
+  "seq": 1142,
+  "es": "llegada; llegar",
+  "esAlt": [
+   "advenimiento",
+   "venida"
+  ],
+  "theme": "tiempo-clima",
+  "examples": [
+   {
+    "zh": "新年的到来让大家很高兴。",
+    "es": "La llegada del Año Nuevo alegra a todos."
+   },
+   {
+    "zh": "春天到来了。",
+    "es": "Ha llegado la primavera."
+   }
+  ],
+  "mnemonic": "到 (llegar) + 来 (venir): llegar."
+ },
+ {
+  "seq": 1143,
+  "es": "camino; carretera",
+  "esAlt": [
+   "vía",
+   "ruta"
+  ],
+  "theme": "viajes-transporte",
+  "examples": [
+   {
+    "zh": "这条道路很宽。",
+    "es": "Esta carretera es muy ancha."
+   },
+   {
+    "zh": "我们在回家的道路上遇到了雨。",
+    "es": "En el camino de vuelta a casa nos llovió."
+   }
+  ],
+  "mnemonic": "道 (camino) + 路 (vía): camino."
+ },
+ {
+  "seq": 1144,
+  "es": "pedir disculpas",
+  "esAlt": [
+   "disculparse"
+  ],
+  "theme": "relaciones",
+  "examples": [
+   {
+    "zh": "你应该向他道歉。",
+    "es": "Deberías pedirle disculpas."
+   },
+   {
+    "zh": "做错了事就要道歉。",
+    "es": "Si haces algo mal, hay que pedir disculpas."
+   }
+  ],
+  "mnemonic": "道 (decir) + 歉 (disculpa): decir una disculpa."
+ },
+ {
+  "seq": 1145,
+  "es": "satisfecho de sí mismo; orgulloso",
+  "esAlt": [
+   "ufano",
+   "engreído"
+  ],
+  "theme": "emociones-caracter",
+  "examples": [
+   {
+    "zh": "他得意地笑了。",
+    "es": "Sonrió satisfecho de sí mismo."
+   },
+   {
+    "zh": "考了第一名，她很得意。",
+    "es": "Sacó el primer puesto y está muy orgullosa."
+   }
+  ],
+  "mnemonic": "得 (conseguir) + 意 (deseo): salirse con la suya."
+ },
+ {
+  "seq": 1146,
+  "es": "embarcar (avión)",
+  "esAlt": [
+   "subir al avión"
+  ],
+  "theme": "viajes-transporte",
+  "examples": [
+   {
+    "zh": "请到十二号门登机。",
+    "es": "Por favor, embarque por la puerta 12."
+   },
+   {
+    "zh": "我们九点开始登机。",
+    "es": "Empezamos el embarque a las nueve."
+   }
+  ],
+  "mnemonic": "登 (subir) + 机 (avión): subir al avión."
+ },
+ {
+  "seq": 1147,
+  "es": "esperar; etcétera; cuando",
+  "esAlt": [
+   "aguardar",
+   "y demás"
+  ],
+  "theme": "gramatica-funcion",
+  "examples": [
+   {
+    "zh": "请等一下，我马上来。",
+    "es": "Espera un momento, enseguida vengo."
+   },
+   {
+    "zh": "他买了苹果、香蕉等水果。",
+    "es": "Compró manzanas, plátanos y otras frutas."
+   }
+  ],
+  "mnemonic": ""
+ },
+ {
+  "seq": 1148,
+  "es": "hasta que; para cuando",
+  "esAlt": [
+   "cuando ya"
+  ],
+  "theme": "gramatica-funcion",
+  "examples": [
+   {
+    "zh": "等到你到家，天就黑了。",
+    "es": "Para cuando llegues a casa, ya habrá oscurecido."
+   },
+   {
+    "zh": "等到下个月，我再告诉你。",
+    "es": "Hasta el mes que viene no te lo diré."
+   }
+  ],
+  "mnemonic": "等 (esperar) + 到 (llegar): esperar hasta que llegue."
+ },
+ {
+  "seq": 1149,
+  "es": "bajo; inclinar; agachar",
+  "esAlt": [
+   "poco elevado"
+  ],
+  "theme": "gramatica-funcion",
+  "examples": [
+   {
+    "zh": "这里的房价很低。",
+    "es": "El precio de la vivienda aquí es bajo."
+   },
+   {
+    "zh": "他低着头不说话。",
+    "es": "Mantiene la cabeza gacha y no habla."
+   }
+  ],
+  "mnemonic": ""
+ },
+ {
+  "seq": 1150,
+  "es": "precio bajo",
+  "esAlt": [
+   "bajo precio",
+   "oferta"
+  ],
+  "theme": "dinero-compras",
+  "examples": [
+   {
+    "zh": "这家商店卖低价的衣服。",
+    "es": "Esta tienda vende ropa a precios bajos."
+   },
+   {
+    "zh": "低价不一定就好。",
+    "es": "Un precio bajo no siempre es bueno."
+   }
+  ],
+  "mnemonic": "低 (bajo) + 价 (precio): precio bajo."
+ },
+ {
+  "seq": 1151,
+  "es": "temperatura baja",
+  "esAlt": [
+   "frío",
+   "baja temperatura"
+  ],
+  "theme": "tiempo-clima",
+  "examples": [
+   {
+    "zh": "冬天的低温让大家都不想出门。",
+    "es": "Las bajas temperaturas del invierno hacen que nadie quiera salir."
+   },
+   {
+    "zh": "这个药要低温保存。",
+    "es": "Este medicamento se conserva a baja temperatura."
+   }
+  ],
+  "mnemonic": "低 (bajo) + 温 (temperatura): temperatura baja."
+ },
+ {
+  "seq": 1152,
+  "es": "ser inferior a",
+  "esAlt": [
+   "quedar por debajo de"
+  ],
+  "theme": "opiniones-abstracto",
+  "examples": [
+   {
+    "zh": "今天的温度低于零度。",
+    "es": "La temperatura de hoy es inferior a cero grados."
+   },
+   {
+    "zh": "他的成绩低于平均水平。",
+    "es": "Sus resultados están por debajo de la media."
+   }
+  ],
+  "mnemonic": "低 (bajo) + 于 (que): más bajo que."
+ },
+ {
+  "seq": 1153,
+  "es": "fondo; base",
+  "esAlt": [
+   "parte inferior"
+  ],
+  "theme": "vida-diaria",
+  "examples": [
+   {
+    "zh": "杯子底有一点儿水。",
+    "es": "En el fondo del vaso hay un poco de agua."
+   },
+   {
+    "zh": "他的数学底子很好。",
+    "es": "Tiene muy buena base de matemáticas."
+   }
+  ],
+  "mnemonic": "底 lleva 广 (cobertizo) y un fonético: el fondo."
+ },
+ {
+  "seq": 1154,
+  "es": "debajo; abajo",
+  "esAlt": [
+   "bajo"
+  ],
+  "theme": "vida-diaria",
+  "examples": [
+   {
+    "zh": "书在桌子底下。",
+    "es": "El libro está debajo de la mesa."
+   },
+   {
+    "zh": "床底下有一只猫。",
+    "es": "Debajo de la cama hay un gato."
+   }
+  ],
+  "mnemonic": "底 (fondo) + 下 (bajo): en la parte inferior."
+ },
+ {
+  "seq": 1155,
+  "es": "la Tierra; el planeta",
+  "esAlt": [
+   "globo terráqueo"
+  ],
+  "theme": "naturaleza-medio-ambiente",
+  "examples": [
+   {
+    "zh": "地球是我们的家。",
+    "es": "La Tierra es nuestro hogar."
+   },
+   {
+    "zh": "地球绕着太阳转。",
+    "es": "La Tierra gira alrededor del Sol."
+   }
+  ],
+  "mnemonic": "地 (tierra) + 球 (esfera): esfera de tierra."
+ },
+ {
+  "seq": 1156,
+  "es": "dirección (postal)",
+  "esAlt": [
+   "domicilio",
+   "señas"
+  ],
+  "theme": "vida-diaria",
+  "examples": [
+   {
+    "zh": "你的地址是什么？",
+    "es": "¿Cuál es tu dirección?"
+   },
+   {
+    "zh": "请把地址写在这儿。",
+    "es": "Escribe aquí la dirección, por favor."
+   }
+  ],
+  "mnemonic": "地 (lugar) + 址 (sitio): lugar donde se está."
+ },
+ {
+  "seq": 1157,
+  "es": "pasar lista; nombrar a alguien",
+  "esAlt": [
+   "llamar por el nombre"
+  ],
+  "theme": "educacion",
+  "examples": [
+   {
+    "zh": "老师每天上课都点名。",
+    "es": "El profesor pasa lista todos los días en clase."
+   },
+   {
+    "zh": "他被老师点名了。",
+    "es": "El profesor lo llamó por su nombre."
+   }
+  ],
+  "mnemonic": "点 (marcar) + 名 (nombre): marcar los nombres."
+ },
+ {
+  "seq": 1158,
+  "es": "asentir con la cabeza",
+  "esAlt": [
+   "cabecear (sí)"
+  ],
+  "theme": "relaciones",
+  "examples": [
+   {
+    "zh": "听了我的话，他点点头。",
+    "es": "Al oír mis palabras, asintió con la cabeza."
+   },
+   {
+    "zh": "她笑着点了点头。",
+    "es": "Ella asintió sonriendo."
+   }
+  ],
+  "mnemonic": "点 (marcar) + 头 (cabeza): marcar con la cabeza."
+ },
+ {
+  "seq": 1159,
+  "es": "vehículo eléctrico; moto eléctrica",
+  "esAlt": [
+   "bici eléctrica",
+   "scooter eléctrico"
+  ],
+  "theme": "viajes-transporte",
+  "examples": [
+   {
+    "zh": "他骑电动车上班。",
+    "es": "Va al trabajo en un vehículo eléctrico."
+   },
+   {
+    "zh": "电动车需要每天充电。",
+    "es": "El vehículo eléctrico necesita cargarse todos los días."
+   }
+  ],
+  "mnemonic": "电 (electricidad) + 动 (mover) + 车 (vehículo): vehículo movido por electricidad."
+ },
+ {
+  "seq": 1160,
+  "es": "serie de televisión",
+  "esAlt": [
+   "teleserie"
+  ],
+  "theme": "cultura-ocio",
+  "examples": [
+   {
+    "zh": "我最近在看一部电视剧。",
+    "es": "Últimamente estoy viendo una serie de televisión."
+   },
+   {
+    "zh": "这个电视剧很有名。",
+    "es": "Esta serie de televisión es muy famosa."
+   }
+  ],
+  "mnemonic": "电视 (televisión) + 剧 (drama): drama de televisión."
+ },
+ {
+  "seq": 1161,
+  "es": "caer; perder",
+  "esAlt": [
+   "dejar caer",
+   "perderse"
+  ],
+  "theme": "vida-diaria",
+  "examples": [
+   {
+    "zh": "他的手机掉在地上了。",
+    "es": "Su móvil se cayó al suelo."
+   },
+   {
+    "zh": "我的钥匙掉了。",
+    "es": "Se me ha perdido la llave."
+   }
+  ],
+  "mnemonic": ""
+ },
+ {
+  "seq": 1162,
+  "es": "investigar; investigación; encuesta",
+  "esAlt": [
+   "sondear",
+   "indagar"
+  ],
+  "theme": "sociedad",
+  "examples": [
+   {
+    "zh": "警察正在调查这件事。",
+    "es": "La policía está investigando este asunto."
+   },
+   {
+    "zh": "这个调查很有意思。",
+    "es": "Esta encuesta es muy interesante."
+   }
+  ],
+  "mnemonic": "调 (indagar) + 查 (revisar): indagar y revisar."
+ },
+ {
+  "seq": 1163,
+  "es": "reservar; suscribirse; acordar",
+  "esAlt": [
+   "encargar",
+   "pedir con antelación"
+  ],
+  "theme": "viajes-transporte",
+  "examples": [
+   {
+    "zh": "我想订两张火车票。",
+    "es": "Quiero reservar dos billetes de tren."
+   },
+   {
+    "zh": "他订了一份报纸。",
+    "es": "Se ha suscrito a un periódico."
+   }
+  ],
+  "mnemonic": ""
+ },
+ {
+  "seq": 1164,
+  "es": "fijar; determinar; reservar",
+  "esAlt": [
+   "establecer",
+   "decidir"
+  ],
+  "theme": "opiniones-abstracto",
+  "examples": [
+   {
+    "zh": "我们把时间定在明天。",
+    "es": "Fijamos la hora para mañana."
+   },
+   {
+    "zh": "你定好房间了吗？",
+    "es": "¿Has reservado ya la habitación?"
+   }
+  ],
+  "mnemonic": "定 (fijar) muestra un techo 宀 sobre algo: dejarlo asentado."
+ },
+ {
+  "seq": 1165,
+  "es": "zona este; parte oriental",
+  "esAlt": [
+   "este",
+   "oriente"
+  ],
+  "theme": "viajes-transporte",
+  "examples": [
+   {
+    "zh": "中国的东部有很多大城市。",
+    "es": "En el este de China hay muchas grandes ciudades."
+   },
+   {
+    "zh": "他住在城市的东部。",
+    "es": "Vive en la parte este de la ciudad."
+   }
+  ],
+  "mnemonic": "东 (este) + 部 (zona): zona este."
+ },
+ {
+  "seq": 1166,
+  "es": "tren de alta velocidad serie D",
+  "esAlt": [
+   "tren rápido",
+   "dongche"
+  ],
+  "theme": "viajes-transporte",
+  "examples": [
+   {
+    "zh": "我们坐动车去上海。",
+    "es": "Vamos a Shanghái en tren de alta velocidad."
+   },
+   {
+    "zh": "动车比普通火车快。",
+    "es": "El tren de alta velocidad es más rápido que el ordinario."
+   }
+  ],
+  "mnemonic": "动 (mover) + 车 (vehículo): vehículo de potencia propia."
+ },
+ {
+  "seq": 1167,
+  "es": "movimiento; gesto",
+  "esAlt": [
+   "acción",
+   "ademán"
+  ],
+  "theme": "vida-diaria",
+  "examples": [
+   {
+    "zh": "他的动作很快。",
+    "es": "Sus movimientos son muy rápidos."
+   },
+   {
+    "zh": "请跟着老师做这个动作。",
+    "es": "Haz este movimiento siguiendo al profesor."
+   }
+  ],
+  "mnemonic": "动 (mover) + 作 (hacer): hacer un movimiento."
+ },
+ {
+  "seq": 1168,
+  "es": "lector",
+  "esAlt": [
+   "público lector"
+  ],
+  "theme": "cultura-ocio",
+  "examples": [
+   {
+    "zh": "这本书有很多读者。",
+    "es": "Este libro tiene muchos lectores."
+   },
+   {
+    "zh": "读者来信可以寄到这里。",
+    "es": "Las cartas de los lectores pueden enviarse aquí."
+   }
+  ],
+  "mnemonic": "读 (leer) + 者 (persona): quien lee."
+ },
+ {
+  "seq": 1169,
+  "es": "atasco; haber atasco",
+  "esAlt": [
+   "retención",
+   "estar en un atasco"
+  ],
+  "theme": "viajes-transporte",
+  "examples": [
+   {
+    "zh": "早上上班的时候经常堵车。",
+    "es": "Por la mañana, camino al trabajo, suele haber atascos."
+   },
+   {
+    "zh": "我今天被堵车了，所以迟到了。",
+    "es": "Hoy me pilló un atasco, por eso llegué tarde."
+   }
+  ],
+  "mnemonic": "堵 (bloquear) + 车 (coche): coches bloqueados."
+ },
+ {
+  "seq": 1170,
+  "es": "ir de vacaciones; pasar las vacaciones",
+  "esAlt": [
+   "veranear"
+  ],
+  "theme": "viajes-transporte",
+  "examples": [
+   {
+    "zh": "我们打算去海边度假。",
+    "es": "Pensamos ir de vacaciones a la playa."
+   },
+   {
+    "zh": "他在国外度假。",
+    "es": "Pasa sus vacaciones en el extranjero."
+   }
+  ],
+  "mnemonic": "度 (pasar) + 假 (vacaciones): pasar las vacaciones."
+ },
+ {
+  "seq": 1171,
+  "es": "barriga; vientre",
+  "esAlt": [
+   "estómago"
+  ],
+  "theme": "salud-cuerpo",
+  "examples": [
+   {
+    "zh": "我肚子很饿。",
+    "es": "Tengo mucha hambre."
+   },
+   {
+    "zh": "他的肚子有点儿疼。",
+    "es": "Le duele un poco el estómago."
+   }
+  ],
+  "mnemonic": "肚 lleva 月 (carne/cuerpo): una parte del cuerpo."
+ },
+ {
+  "seq": 1172,
+  "es": "mensaje de texto; SMS",
+  "esAlt": [
+   "mensajito"
+  ],
+  "theme": "tecnologia-comunicacion",
+  "examples": [
+   {
+    "zh": "他给我发了一条短信。",
+    "es": "Me envió un mensaje de texto."
+   },
+   {
+    "zh": "我没有收到你的短信。",
+    "es": "No he recibido tu mensaje."
+   }
+  ],
+  "mnemonic": "短 (corto) + 信 (mensaje): mensaje corto."
+ },
+ {
+  "seq": 1173,
+  "es": "equipo; fila",
+  "esAlt": [
+   "grupo",
+   "escuadra"
+  ],
+  "theme": "deporte",
+  "examples": [
+   {
+    "zh": "我们队今天赢了。",
+    "es": "Nuestro equipo ganó hoy."
+   },
+   {
+    "zh": "同学们排成一队。",
+    "es": "Los compañeros se pusieron en fila."
+   }
+  ],
+  "mnemonic": ""
+ },
+ {
+  "seq": 1174,
+  "es": "la otra parte; la otra persona",
+  "esAlt": [
+   "contrario",
+   "interlocutor"
+  ],
+  "theme": "relaciones",
+  "examples": [
+   {
+    "zh": "你要听听对方的意见。",
+    "es": "Debes escuchar la opinión de la otra parte."
+   },
+   {
+    "zh": "对方不同意我们的办法。",
+    "es": "La otra parte no está de acuerdo con nuestro método."
+   }
+  ],
+  "mnemonic": "对 (frente a) + 方 (lado): el lado de enfrente."
+ },
+ {
+  "seq": 1175,
+  "es": "enfrente; de enfrente",
+  "esAlt": [
+   "frente",
+   "al otro lado"
+  ],
+  "theme": "casa",
+  "examples": [
+   {
+    "zh": "银行就在学校对面。",
+    "es": "El banco está justo enfrente de la escuela."
+   },
+   {
+    "zh": "对面的人是谁？",
+    "es": "¿Quién es la persona de enfrente?"
+   }
+  ],
+  "mnemonic": "对 (frente a) + 面 (lado): lado opuesto."
+ },
+ {
+  "seq": 1176,
+  "es": "en cuanto a; con respecto a",
+  "esAlt": [
+   "acerca de",
+   "para"
+  ],
+  "theme": "gramatica-funcion",
+  "examples": [
+   {
+    "zh": "对于这个问题，我没有意见。",
+    "es": "Con respecto a este asunto, no tengo objeciones."
+   },
+   {
+    "zh": "他对于音乐很感兴趣。",
+    "es": "Él se interesa mucho por la música."
+   }
+  ],
+  "mnemonic": "对 (hacia) + 于 (en): con respecto a."
+ },
+ {
+  "seq": 1177,
+  "es": "miembro del equipo; jugador",
+  "esAlt": [
+   "integrante"
+  ],
+  "theme": "deporte",
+  "examples": [
+   {
+    "zh": "每个队员都很努力。",
+    "es": "Cada miembro del equipo se esfuerza mucho."
+   },
+   {
+    "zh": "新队员今天来了。",
+    "es": "Hoy ha venido el nuevo miembro del equipo."
+   }
+  ],
+  "mnemonic": "队 (equipo) + 员 (miembro): miembro de un equipo."
+ },
+ {
+  "seq": 1178,
+  "es": "capitán; jefe de equipo",
+  "esAlt": [
+   "líder del equipo"
+  ],
+  "theme": "deporte",
+  "examples": [
+   {
+    "zh": "他是我们的队长。",
+    "es": "Él es nuestro capitán."
+   },
+   {
+    "zh": "队长说明天比赛。",
+    "es": "El capitán dice que mañana hay partido."
+   }
+  ],
+  "mnemonic": "队 (equipo) + 长 (jefe): jefe del equipo."
+ },
+ {
+  "seq": 1179,
+  "es": "vez (comidas, reprimendas); detenerse",
+  "esAlt": [
+   "comida",
+   "ración"
+  ],
+  "theme": "gramatica-funcion",
+  "examples": [
+   {
+    "zh": "我们一天吃三顿饭。",
+    "es": "Comemos tres veces al día."
+   },
+   {
+    "zh": "他被老师说了一顿。",
+    "es": "El profesor lo regañó."
+   }
+  ],
+  "mnemonic": ""
+ },
+ {
+  "seq": 1180,
+  "es": "qué... (exclamación); cuán",
+  "esAlt": [
+   "cuánto",
+   "qué tan"
+  ],
+  "theme": "gramatica-funcion",
+  "examples": [
+   {
+    "zh": "这里的风景多么美啊！",
+    "es": "¡Qué hermoso es el paisaje aquí!"
+   },
+   {
+    "zh": "你多么希望他能回来！",
+    "es": "¡Cuánto desearías que él pudiera volver!"
+   }
+  ],
+  "mnemonic": "多 (mucho) + 么 (sufijo): cuán, hasta qué punto."
+ },
+ {
+  "seq": 1181,
+  "es": "mayoría; la mayor parte",
+  "esAlt": [
+   "la mayor parte de"
+  ],
+  "theme": "gramatica-funcion",
+  "examples": [
+   {
+    "zh": "大多数人都同意这个办法。",
+    "es": "La mayoría de la gente está de acuerdo con este método."
+   },
+   {
+    "zh": "这里的多数学生是中国人。",
+    "es": "La mayoría de los estudiantes de aquí son chinos."
+   }
+  ],
+  "mnemonic": "多 (mucho) + 数 (cantidad): gran número."
+ },
+ {
+  "seq": 1182,
+  "es": "diverso; variado",
+  "esAlt": [
+   "variado",
+   "múltiple"
+  ],
+  "theme": "opiniones-abstracto",
+  "examples": [
+   {
+    "zh": "这家餐厅的菜很多样。",
+    "es": "Los platos de este restaurante son muy variados."
+   },
+   {
+    "zh": "人们的生活越来越多样。",
+    "es": "La vida de la gente es cada vez más diversa."
+   }
+  ],
+  "mnemonic": "多 (muchos) + 样 (tipos): muchos tipos."
+ },
+ {
+  "seq": 1183,
+  "es": "y; pero; sin embargo",
+  "esAlt": [
+   "aunque",
+   "y a la vez"
+  ],
+  "theme": "gramatica-funcion",
+  "examples": [
+   {
+    "zh": "他聪明而努力。",
+    "es": "Es inteligente y trabajador."
+   },
+   {
+    "zh": "这件衣服好看而不贵。",
+    "es": "Esta prenda es bonita pero no cara."
+   }
+  ],
+  "mnemonic": ""
+ },
+ {
+  "seq": 1184,
+  "es": "niño; infancia",
+  "esAlt": [
+   "chiquillo",
+   "menor"
+  ],
+  "theme": "familia",
+  "examples": [
+   {
+    "zh": "儿童节我们去公园玩。",
+    "es": "En el Día del Niño vamos a jugar al parque."
+   },
+   {
+    "zh": "这个游乐场适合儿童。",
+    "es": "Este parque de atracciones es adecuado para niños."
+   }
+  ],
+  "mnemonic": "儿 (niño) + 童 (niño): niño."
+ },
+ {
+  "seq": 1185,
+  "es": "emitir; enviar; lanzar",
+  "esAlt": [
+   "expedir",
+   "soltar"
+  ],
+  "theme": "vida-diaria",
+  "examples": [
+   {
+    "zh": "他发出了一条信息。",
+    "es": "Envió un mensaje."
+   },
+   {
+    "zh": "会议发出了通知。",
+    "es": "La reunión emitió un aviso."
+   }
+  ],
+  "mnemonic": "发 (enviar) + 出 (afuera): enviar hacia fuera."
+ },
+ {
+  "seq": 1186,
+  "es": "enviar; transmitir",
+  "esAlt": [
+   "mandar",
+   "remitir"
+  ],
+  "theme": "tecnologia-comunicacion",
+  "examples": [
+   {
+    "zh": "请把文件发送给我。",
+    "es": "Envíame el archivo, por favor."
+   },
+   {
+    "zh": "信息已经发送成功。",
+    "es": "El mensaje se ha enviado con éxito."
+   }
+  ],
+  "mnemonic": "发 (enviar) + 送 (entregar): enviar y entregar."
+ },
+ {
+  "seq": 1187,
+  "es": "Francia; ley; método",
+  "esAlt": [
+   "francés",
+   "norma"
+  ],
+  "theme": "gramatica-funcion",
+  "examples": [
+   {
+    "zh": "他在法国留学。",
+    "es": "Estudia en el extranjero en Francia."
+   },
+   {
+    "zh": "学汉语有什么好办法？",
+    "es": "¿Qué buen método hay para aprender chino?"
+   }
+  ],
+  "mnemonic": ""
+ },
+ {
+  "seq": 1188,
+  "es": "ley; derecho",
+  "esAlt": [
+   "legislación"
+  ],
+  "theme": "sociedad",
+  "examples": [
+   {
+    "zh": "每个人都要遵守法律。",
+    "es": "Todos deben cumplir la ley."
+   },
+   {
+    "zh": "他在大学学法律。",
+    "es": "Estudia derecho en la universidad."
+   }
+  ],
+  "mnemonic": "法 (norma) + 律 (regla): normas y reglas."
+ },
+ {
+  "seq": 1189,
+  "es": "traducir; interpretar; traductor",
+  "esAlt": [
+   "intérprete"
+  ],
+  "theme": "trabajo",
+  "examples": [
+   {
+    "zh": "你能帮我翻译这句话吗？",
+    "es": "¿Puedes ayudarme a traducir esta frase?"
+   },
+   {
+    "zh": "她是一位英语翻译。",
+    "es": "Ella es traductora de inglés."
+   }
+  ],
+  "mnemonic": "翻 (voltear) + 译 (traducir): pasar de una lengua a otra."
+ },
+ {
+  "seq": 1190,
+  "es": "molesto; fastidiado; molestar",
+  "esAlt": [
+   "cansino",
+   "importunar"
+  ],
+  "theme": "emociones-caracter",
+  "examples": [
+   {
+    "zh": "我最近很烦。",
+    "es": "Últimamente estoy muy agobiado."
+   },
+   {
+    "zh": "别烦我，我在工作。",
+    "es": "No me molestes, estoy trabajando."
+   }
+  ],
+  "mnemonic": "烦 lleva 火 (fuego) + 页 (cabeza): cabeza ardiendo, fastidio."
+ },
+ {
+  "seq": 1191,
+  "es": "preocupación; inquieto",
+  "esAlt": [
+   "problemas",
+   "angustia"
+  ],
+  "theme": "emociones-caracter",
+  "examples": [
+   {
+    "zh": "生活中有很多烦恼。",
+    "es": "En la vida hay muchas preocupaciones."
+   },
+   {
+    "zh": "你别为这点小事烦恼。",
+    "es": "No te agobies por una cosa tan pequeña."
+   }
+  ],
+  "mnemonic": "烦 (fastidio) + 恼 (enfadarse): disgusto."
+ },
+ {
+  "seq": 1192,
+  "es": "oponerse; estar en contra",
+  "esAlt": [
+   "rechazar",
+   "objetar"
+  ],
+  "theme": "opiniones-abstracto",
+  "examples": [
+   {
+    "zh": "他反对这个计划。",
+    "es": "Se opone a este plan."
+   },
+   {
+    "zh": "没有人反对你的意见。",
+    "es": "Nadie se opone a tu opinión."
+   }
+  ],
+  "mnemonic": "反 (contra) + 对 (frente a): estar en contra."
+ },
+ {
+  "seq": 1193,
+  "es": "aspecto; campo; lado",
+  "esAlt": [
+   "ámbito",
+   "vertiente"
+  ],
+  "theme": "opiniones-abstracto",
+  "examples": [
+   {
+    "zh": "在学习方面，他很努力。",
+    "es": "En lo que respecta al estudio, se esfuerza mucho."
+   },
+   {
+    "zh": "这个问题有两个方面。",
+    "es": "Este problema tiene dos aspectos."
+   }
+  ],
+  "mnemonic": "方 (lado) + 面 (cara): un lado o cara de algo."
+ },
+ {
+  "seq": 1194,
+  "es": "manera; forma; modo",
+  "esAlt": [
+   "método",
+   "estilo"
+  ],
+  "theme": "opiniones-abstracto",
+  "examples": [
+   {
+    "zh": "每个人的生活方式不一样。",
+    "es": "Cada persona tiene un estilo de vida distinto."
+   },
+   {
+    "zh": "你可以用这种方式学汉字。",
+    "es": "Puedes aprender caracteres de esta manera."
+   }
+  ],
+  "mnemonic": "方 (modo) + 式 (estilo): estilo de hacerlo."
+ },
+ {
+  "seq": 1195,
+  "es": "casero; dueño de la vivienda",
+  "esAlt": [
+   "arrendador"
+  ],
+  "theme": "casa",
+  "examples": [
+   {
+    "zh": "房东今天来收房租。",
+    "es": "El casero viene hoy a cobrar el alquiler."
+   },
+   {
+    "zh": "我的房东人很好。",
+    "es": "Mi casero es muy buena persona."
+   }
+  ],
+  "mnemonic": "房 (casa) + 东 (dueño): dueño de la casa."
+ },
+ {
+  "seq": 1196,
+  "es": "alquiler (de vivienda)",
+  "esAlt": [
+   "renta"
+  ],
+  "theme": "dinero-compras",
+  "examples": [
+   {
+    "zh": "这个月的房租很贵。",
+    "es": "El alquiler de este mes es caro."
+   },
+   {
+    "zh": "你一个月付多少房租？",
+    "es": "¿Cuánto pagas de alquiler al mes?"
+   }
+  ],
+  "mnemonic": "房 (casa) + 租 (alquiler): alquiler de casa."
+ },
+ {
+  "seq": 1197,
+  "es": "renunciar; abandonar",
+  "esAlt": [
+   "desistir",
+   "rendirse"
+  ],
+  "theme": "opiniones-abstracto",
+  "examples": [
+   {
+    "zh": "你不要放弃，再试一次。",
+    "es": "No te rindas, inténtalo otra vez."
+   },
+   {
+    "zh": "他放弃了这个机会。",
+    "es": "Renunció a esta oportunidad."
+   }
+  ],
+  "mnemonic": "放 (soltar) + 弃 (tirar): dejar ir."
+ },
+ {
+  "seq": 1198,
+  "es": "relajarse; aflojar",
+  "esAlt": [
+   "descansar",
+   "distenderse"
+  ],
+  "theme": "salud-cuerpo",
+  "examples": [
+   {
+    "zh": "考试结束了，我们放松一下。",
+    "es": "El examen ha terminado, relajémonos un poco."
+   },
+   {
+    "zh": "你别太紧张，放松点儿。",
+    "es": "No te pongas tan nervioso, relájate."
+   }
+  ],
+  "mnemonic": "放 (soltar) + 松 (flojo): soltar la tensión."
+ },
+ {
+  "seq": 1199,
+  "es": "gastar; coste; cuota",
+  "esAlt": [
+   "consumir",
+   "tasa"
+  ],
+  "theme": "dinero-compras",
+  "examples": [
+   {
+    "zh": "买这本书费了我很多钱。",
+    "es": "Comprar este libro me costó mucho dinero."
+   },
+   {
+    "zh": "学费和住宿费都很贵。",
+    "es": "La matrícula y el alojamiento son caros."
+   }
+  ],
+  "mnemonic": ""
+ },
+ {
+  "seq": 1200,
+  "es": "gasto; coste",
+  "esAlt": [
+   "desembolso"
+  ],
+  "theme": "dinero-compras",
+  "examples": [
+   {
+    "zh": "这次旅行的费用很高。",
+    "es": "El coste de este viaje es muy alto."
+   },
+   {
+    "zh": "请把费用写清楚。",
+    "es": "Por favor, detalla bien los gastos."
+   }
+  ],
+  "mnemonic": "费 (gasto) + 用 (usar): dinero que se usa."
+ },
+ {
+  "seq": 1201,
+  "es": "nota; puntuación",
+  "esAlt": [
+   "calificación",
+   "fracción"
+  ],
+  "theme": "educacion",
+  "examples": [
+   {
+    "zh": "他的数学分数很高。",
+    "es": "Su nota de matemáticas es muy alta."
+   },
+   {
+    "zh": "你想知道你的分数吗？",
+    "es": "¿Quieres saber tu puntuación?"
+   }
+  ],
+  "mnemonic": "分 (parte, punto) + 数 (número): número de puntos."
+ },
+ {
+  "seq": 1202,
+  "es": "dividirse en",
+  "esAlt": [
+   "repartirse en",
+   "subdividir"
+  ],
+  "theme": "gramatica-funcion",
+  "examples": [
+   {
+    "zh": "这本书分为三个部分。",
+    "es": "Este libro se divide en tres partes."
+   },
+   {
+    "zh": "一年分为四个季节。",
+    "es": "El año se divide en cuatro estaciones."
+   }
+  ],
+  "mnemonic": "分 (dividir) + 为 (en): dividir en."
+ },
+ {
+  "seq": 1203,
+  "es": "clasificador de periódicos, documentos y raciones; parte",
+  "esAlt": [
+   "ejemplar",
+   "porción"
+  ],
+  "theme": "gramatica-funcion",
+  "examples": [
+   {
+    "zh": "我买了一份报纸。",
+    "es": "Compré un periódico."
+   },
+   {
+    "zh": "这份工作很不错。",
+    "es": "Este trabajo está bastante bien."
+   }
+  ],
+  "mnemonic": "份 lleva 亻 (persona) + 分 (parte): la parte que toca a alguien."
+ },
+ {
+  "seq": 1204,
+  "es": "rico; abundante; enriquecer",
+  "esAlt": [
+   "variado",
+   "copioso"
+  ],
+  "theme": "opiniones-abstracto",
+  "examples": [
+   {
+    "zh": "这里的资源很丰富。",
+    "es": "Aquí los recursos son abundantes."
+   },
+   {
+    "zh": "他的经验非常丰富。",
+    "es": "Tiene una experiencia muy rica."
+   }
+  ],
+  "mnemonic": "丰 (abundante) + 富 (rico): abundante y rico."
+ },
+ {
+  "seq": 1205,
+  "es": "paisaje; escenario",
+  "esAlt": [
+   "vista",
+   "panorama"
+  ],
+  "theme": "naturaleza-medio-ambiente",
+  "examples": [
+   {
+    "zh": "这里的风景太美了。",
+    "es": "El paisaje de aquí es precioso."
+   },
+   {
+    "zh": "我喜欢看山里的风景。",
+    "es": "Me gusta ver los paisajes de montaña."
+   }
+  ],
+  "mnemonic": "风 (viento) + 景 (vista): viento y vistas."
+ },
+ {
+  "seq": 1206,
+  "es": "de lo contrario; si no",
+  "esAlt": [
+   "o si no",
+   "en caso contrario"
+  ],
+  "theme": "gramatica-funcion",
+  "examples": [
+   {
+    "zh": "快点儿，否则我们要迟到了。",
+    "es": "Date prisa, o llegaremos tarde."
+   },
+   {
+    "zh": "你要多休息，否则会生病。",
+    "es": "Tienes que descansar más, si no te pondrás enfermo."
+   }
+  ],
+  "mnemonic": "否 (no) + 则 (entonces): si no, entonces."
+ },
+ {
+  "seq": 1207,
+  "es": "clasificador de cuadros y paisajes; anchura",
+  "esAlt": [
+   "tela",
+   "pieza"
+  ],
+  "theme": "gramatica-funcion",
+  "examples": [
+   {
+    "zh": "墙上挂着一幅画。",
+    "es": "En la pared hay colgado un cuadro."
+   },
+   {
+    "zh": "这幅画是谁画的？",
+    "es": "¿Quién ha pintado este cuadro?"
+   }
+  ],
+  "mnemonic": "幅 lleva 巾 (tela): originalmente un ancho de tela."
+ },
+ {
+  "seq": 1208,
+  "es": "cumplir; corresponder con",
+  "esAlt": [
+   "ajustarse a",
+   "concordar"
+  ],
+  "theme": "opiniones-abstracto",
+  "examples": [
+   {
+    "zh": "这件事不符合规定。",
+    "es": "Este asunto no cumple con la normativa."
+   },
+   {
+    "zh": "他的话符合事实。",
+    "es": "Sus palabras se ajustan a los hechos."
+   }
+  ],
+  "mnemonic": "符 (talismán que debe casar) + 合 (unirse): encajar."
+ },
+ {
+  "seq": 1209,
+  "es": "pagar; entregar",
+  "esAlt": [
+   "abonar"
+  ],
+  "theme": "dinero-compras",
+  "examples": [
+   {
+    "zh": "你付钱了吗？",
+    "es": "¿Has pagado?"
+   },
+   {
+    "zh": "请先付款，再拿东西。",
+    "es": "Por favor, pague primero y luego recoja."
+   }
+  ],
+  "mnemonic": "付 lleva 亻 (persona) + 寸: dar algo a alguien."
+ },
+ {
+  "seq": 1210,
+  "es": "padres",
+  "esAlt": [
+   "progenitores"
+  ],
+  "theme": "familia",
+  "examples": [
+   {
+    "zh": "我的父母住在北京。",
+    "es": "Mis padres viven en Pekín."
+   },
+   {
+    "zh": "父母都很爱孩子。",
+    "es": "Los padres quieren mucho a sus hijos."
+   }
+  ],
+  "mnemonic": "父 (padre) + 母 (madre): padre y madre."
+ },
+ {
+  "seq": 1211,
+  "es": "padre e hija",
+  "esAlt": [
+   "papá e hija"
+  ],
+  "theme": "familia",
+  "examples": [
+   {
+    "zh": "他们父女感情很好。",
+    "es": "Padre e hija se llevan muy bien."
+   },
+   {
+    "zh": "这对父女一起去旅行。",
+    "es": "Estos padre e hija se van juntos de viaje."
+   }
+  ],
+  "mnemonic": "父 (padre) + 女 (hija): padre e hija."
+ },
+ {
+  "seq": 1212,
+  "es": "padre",
+  "esAlt": [
+   "papá"
+  ],
+  "theme": "familia",
+  "examples": [
+   {
+    "zh": "我的父亲是老师。",
+    "es": "Mi padre es profesor."
+   },
+   {
+    "zh": "父亲每天很早起床。",
+    "es": "Mi padre se levanta muy temprano todos los días."
+   }
+  ],
+  "mnemonic": "父 (padre) + 亲 (pariente): pariente varón."
+ },
+ {
+  "seq": 1213,
+  "es": "fotocopiar",
+  "esAlt": [
+   "sacar copias"
+  ],
+  "theme": "trabajo",
+  "examples": [
+   {
+    "zh": "请帮我复印这份文件。",
+    "es": "Por favor, fotocopia este documento."
+   },
+   {
+    "zh": "我要复印两份。",
+    "es": "Quiero sacar dos copias."
+   }
+  ],
+  "mnemonic": "复 (repetir) + 印 (imprimir): imprimir de nuevo."
+ },
+ {
+  "seq": 1214,
+  "es": "complicado; complejo",
+  "esAlt": [
+   "enrevesado"
+  ],
+  "theme": "opiniones-abstracto",
+  "examples": [
+   {
+    "zh": "这个问题很复杂。",
+    "es": "Este problema es muy complicado."
+   },
+   {
+    "zh": "他的想法太复杂了。",
+    "es": "Su idea es demasiado compleja."
+   }
+  ],
+  "mnemonic": "复 (repetido) + 杂 (mezclado): mezclado de muchas capas."
+ },
+ {
+  "seq": 1215,
+  "es": "encargarse de; ser responsable; responsable",
+  "esAlt": [
+   "responsabilizarse",
+   "concienzudo"
+  ],
+  "theme": "trabajo",
+  "examples": [
+   {
+    "zh": "他负责这个项目。",
+    "es": "Él es responsable de este proyecto."
+   },
+   {
+    "zh": "她工作很负责。",
+    "es": "Ella trabaja con mucha responsabilidad."
+   }
+  ],
+  "mnemonic": "负 (cargar) + 责 (responsabilidad): cargar con la responsabilidad."
+ },
+ {
+  "seq": 1216,
+  "es": "responsable; persona a cargo",
+  "esAlt": [
+   "encargado",
+   "jefe"
+  ],
+  "theme": "trabajo",
+  "examples": [
+   {
+    "zh": "请找一下负责人。",
+    "es": "Por favor, busque al responsable."
+   },
+   {
+    "zh": "这个活动的负责人是他。",
+    "es": "El responsable de esta actividad es él."
+   }
+  ],
+  "mnemonic": "负责 (ser responsable) + 人 (persona): persona responsable."
+ },
+ {
+  "seq": 1217,
+  "es": "padre e hijo",
+  "esAlt": [
+   "papá e hijo"
+  ],
+  "theme": "familia",
+  "examples": [
+   {
+    "zh": "他们父子一起去爬山。",
+    "es": "Padre e hijo van juntos a escalar la montaña."
+   },
+   {
+    "zh": "这对父子长得很像。",
+    "es": "Este padre e hijo se parecen mucho."
+   }
+  ],
+  "mnemonic": "父 (padre) + 子 (hijo): padre e hijo."
+ },
+ {
+  "seq": 1218,
+  "es": "cambiar; corregir",
+  "esAlt": [
+   "modificar",
+   "enmendar"
+  ],
+  "theme": "vida-diaria",
+  "examples": [
+   {
+    "zh": "请把错字改过来。",
+    "es": "Por favor, corrige las faltas."
+   },
+   {
+    "zh": "你应该改一改这个习惯。",
+    "es": "Deberías cambiar este hábito."
+   }
+  ],
+  "mnemonic": ""
+ },
+ {
+  "seq": 1219,
+  "es": "cambiar; cambio",
+  "esAlt": [
+   "transformar",
+   "modificar"
+  ],
+  "theme": "opiniones-abstracto",
+  "examples": [
+   {
+    "zh": "这件事改变了他的生活。",
+    "es": "Este asunto cambió su vida."
+   },
+   {
+    "zh": "我们的城市改变了很多。",
+    "es": "Nuestra ciudad ha cambiado mucho."
+   }
+  ],
+  "mnemonic": "改 (corregir) + 变 (variar): corregir y variar."
+ },
+ {
+  "seq": 1220,
+  "es": "seco",
+  "esAlt": [
+   "árido",
+   "enjuto"
+  ],
+  "theme": "vida-diaria",
+  "examples": [
+   {
+    "zh": "这件衣服已经干了。",
+    "es": "Esta ropa ya está seca."
+   },
+   {
+    "zh": "北方的天气很干。",
+    "es": "El clima del norte es muy seco."
+   }
+  ],
+  "mnemonic": ""
+ },
+ {
+  "seq": 1221,
+  "es": "brindar; ¡salud!",
+  "esAlt": [
+   "chocar las copas"
+  ],
+  "theme": "comida",
+  "examples": [
+   {
+    "zh": "来，我们干杯！",
+    "es": "¡Venga, brindemos!"
+   },
+   {
+    "zh": "为我们的友谊干杯！",
+    "es": "¡Brindemos por nuestra amistad!"
+   }
+  ],
+  "mnemonic": "干 (vaciar) + 杯 (copa): vaciar la copa."
+ },
+ {
+  "seq": 1222,
+  "es": "apresurarse; darse prisa para; alcanzar",
+  "esAlt": [
+   "ir corriendo a",
+   "dar alcance"
+  ],
+  "theme": "vida-diaria",
+  "examples": [
+   {
+    "zh": "我要赶火车。",
+    "es": "Tengo que coger el tren."
+   },
+   {
+    "zh": "他赶到学校的时候，已经晚了。",
+    "es": "Cuando llegó corriendo a la escuela, ya era tarde."
+   }
+  ],
+  "mnemonic": ""
+ },
+ {
+  "seq": 1223,
+  "es": "atreverse",
+  "esAlt": [
+   "osar"
+  ],
+  "theme": "emociones-caracter",
+  "examples": [
+   {
+    "zh": "你敢一个人走夜路吗？",
+    "es": "¿Te atreves a caminar sola de noche?"
+   },
+   {
+    "zh": "我不敢告诉他。",
+    "es": "No me atrevo a decírselo."
+   }
+  ],
+  "mnemonic": ""
+ },
+ {
+  "seq": 1224,
+  "es": "sentimiento; sensación (sufijo)",
+  "esAlt": [
+   "-idad",
+   "sensación de"
+  ],
+  "theme": "gramatica-funcion",
+  "examples": [
+   {
+    "zh": "他有很强的责任感。",
+    "es": "Tiene un fuerte sentido de la responsabilidad."
+   },
+   {
+    "zh": "这个房间给人一种安全感。",
+    "es": "Esta habitación da una sensación de seguridad."
+   }
+  ],
+  "mnemonic": ""
+ },
+ {
+  "seq": 1225,
+  "es": "conmover; emocionante",
+  "esAlt": [
+   "emocionar",
+   "tocar el corazón"
+  ],
+  "theme": "emociones-caracter",
+  "examples": [
+   {
+    "zh": "你的话让我很感动。",
+    "es": "Tus palabras me han conmovido mucho."
+   },
+   {
+    "zh": "这个故事感动了很多人。",
+    "es": "Esta historia conmovió a mucha gente."
+   }
+  ],
+  "mnemonic": "感 (sentir) + 动 (mover): mover el sentimiento."
+ },
+ {
+  "seq": 1226,
+  "es": "enseguida; rápidamente",
+  "esAlt": [
+   "sin demora"
+  ],
+  "theme": "gramatica-funcion",
+  "examples": [
+   {
+    "zh": "快下雨了，赶紧回家吧。",
+    "es": "Va a llover, vuelve a casa enseguida."
+   },
+   {
+    "zh": "你赶紧给他打个电话。",
+    "es": "Llámale cuanto antes."
+   }
+  ],
+  "mnemonic": "赶 (apresurarse) + 紧 (urgente): con urgencia."
+ },
+ {
+  "seq": 1227,
+  "es": "sensación; sentir; impresión",
+  "esAlt": [
+   "percibir"
+  ],
+  "theme": "opiniones-abstracto",
+  "examples": [
+   {
+    "zh": "我感觉有点儿冷。",
+    "es": "Siento un poco de frío."
+   },
+   {
+    "zh": "你对这个城市的感觉怎么样？",
+    "es": "¿Qué impresión te da esta ciudad?"
+   }
+  ],
+  "mnemonic": "感 (sentir) + 觉 (percibir): sentir y percibir."
+ },
+ {
+  "seq": 1228,
+  "es": "rápidamente; enseguida",
+  "esAlt": [
+   "pronto",
+   "deprisa"
+  ],
+  "theme": "gramatica-funcion",
+  "examples": [
+   {
+    "zh": "你赶快去吧，他在等你。",
+    "es": "Ve enseguida, él te está esperando."
+   },
+   {
+    "zh": "赶快吃饭，菜要凉了。",
+    "es": "Come ya, que la comida se enfría."
+   }
+  ],
+  "mnemonic": "赶 (apresurarse) + 快 (rápido): ir deprisa."
+ },
+ {
+  "seq": 1229,
+  "es": "sentimiento; afecto",
+  "esAlt": [
+   "cariño",
+   "emoción"
+  ],
+  "theme": "relaciones",
+  "examples": [
+   {
+    "zh": "他们两个人感情很好。",
+    "es": "Esos dos se quieren mucho."
+   },
+   {
+    "zh": "你对这份工作有感情吗？",
+    "es": "¿Le tienes cariño a este trabajo?"
+   }
+  ],
+  "mnemonic": "感 (sentir) + 情 (afecto): sentimientos."
+ },
+ {
+  "seq": 1230,
+  "es": "conmovedor; emotivo",
+  "esAlt": [
+   "que toca el corazón"
+  ],
+  "theme": "emociones-caracter",
+  "examples": [
+   {
+    "zh": "这部电影很感人。",
+    "es": "Esta película es muy conmovedora."
+   },
+   {
+    "zh": "他说了一段感人的话。",
+    "es": "Dijo unas palabras muy emotivas."
+   }
+  ],
+  "mnemonic": "感 (conmover) + 人 (persona): que conmueve a la gente."
+ },
+ {
+  "seq": 1231,
+  "es": "alcanzar; llegar a tiempo para",
+  "esAlt": [
+   "dar alcance",
+   "coger (a tiempo)"
+  ],
+  "theme": "vida-diaria",
+  "examples": [
+   {
+    "zh": "快点儿走，才能赶上火车。",
+    "es": "Vamos rápido, así podremos coger el tren."
+   },
+   {
+    "zh": "我跑了很久才赶上他。",
+    "es": "Corrí mucho rato hasta alcanzarlo."
+   }
+  ],
+  "mnemonic": "赶 (apresurarse) + 上 (subir): llegar a subir."
+ },
+ {
+  "seq": 1232,
+  "es": "sentir; experimentar; impresión",
+  "esAlt": [
+   "vivencia",
+   "percepción"
+  ],
+  "theme": "emociones-caracter",
+  "examples": [
+   {
+    "zh": "来中国以后，我感受到了很多不同。",
+    "es": "Desde que vine a China he notado muchas diferencias."
+   },
+   {
+    "zh": "你能说说你的感受吗？",
+    "es": "¿Puedes contar lo que sientes?"
+   }
+  ],
+  "mnemonic": "感 (sentir) + 受 (recibir): recibir una sensación."
+ },
+ {
+  "seq": 1233,
+  "es": "agradecer; dar las gracias",
+  "esAlt": [
+   "expresar gratitud"
+  ],
+  "theme": "relaciones",
+  "examples": [
+   {
+    "zh": "我非常感谢你的帮助。",
+    "es": "Te agradezco muchísimo tu ayuda."
+   },
+   {
+    "zh": "他向老师表示感谢。",
+    "es": "Expresó su agradecimiento al profesor."
+   }
+  ],
+  "mnemonic": "感 (sentir) + 谢 (agradecer): sentir gratitud."
+ },
+ {
+  "seq": 1234,
+  "es": "trabajar; hacer un trabajo manual",
+  "esAlt": [
+   "currar",
+   "hacer faenas"
+  ],
+  "theme": "trabajo",
+  "examples": [
+   {
+    "zh": "他在农村干活儿。",
+    "es": "Trabaja en el campo."
+   },
+   {
+    "zh": "大家一起干活儿，很快就完成了。",
+    "es": "Trabajando todos juntos, lo terminamos enseguida."
+   }
+  ],
+  "mnemonic": "干 (hacer) + 活 (trabajo): hacer faena."
+ },
+ {
+  "seq": 1235,
+  "es": "piano",
+  "esAlt": [
+   "instrumento de teclas"
+  ],
+  "theme": "cultura-ocio",
+  "examples": [
+   {
+    "zh": "她会弹钢琴。",
+    "es": "Ella sabe tocar el piano."
+   },
+   {
+    "zh": "我家有一架钢琴。",
+    "es": "En mi casa hay un piano."
+   }
+  ],
+  "mnemonic": "钢 (acero) + 琴 (instrumento de cuerda): instrumento con cuerdas de acero."
+ },
+ {
+  "seq": 1236,
+  "es": "precio alto",
+  "esAlt": [
+   "precio elevado"
+  ],
+  "theme": "dinero-compras",
+  "examples": [
+   {
+    "zh": "这个东西的高价让人吃惊。",
+    "es": "El alto precio de esto sorprende a la gente."
+   },
+   {
+    "zh": "他用高价买了这幅画。",
+    "es": "Compró este cuadro a un precio elevado."
+   }
+  ],
+  "mnemonic": "高 (alto) + 价 (precio): precio alto."
+ },
+ {
+  "seq": 1237,
+  "es": "gaokao; examen de acceso a la universidad",
+  "esAlt": [
+   "selectividad china"
+  ],
+  "theme": "educacion",
+  "examples": [
+   {
+    "zh": "明年他要参加高考。",
+    "es": "El año que viene va a presentarse al gaokao."
+   },
+   {
+    "zh": "高考前，学生们都很紧张。",
+    "es": "Antes del gaokao, los estudiantes están muy nerviosos."
+   }
+  ],
+  "mnemonic": "高 (superior) + 考 (examen): examen para pasar a la educación superior."
+ },
+ {
+  "seq": 1238,
+  "es": "alta velocidad; autopista",
+  "esAlt": [
+   "veloz"
+  ],
+  "theme": "viajes-transporte",
+  "examples": [
+   {
+    "zh": "高速火车很快。",
+    "es": "El tren de alta velocidad es muy rápido."
+   },
+   {
+    "zh": "我们开车上了高速。",
+    "es": "Cogimos la autopista en coche."
+   }
+  ],
+  "mnemonic": "高 (alto) + 速 (velocidad): alta velocidad."
+ },
+ {
+  "seq": 1239,
+  "es": "temperatura alta; calor intenso",
+  "esAlt": [
+   "calor",
+   "alta temperatura"
+  ],
+  "theme": "tiempo-clima",
+  "examples": [
+   {
+    "zh": "夏天高温的时候，不要在外面待太久。",
+    "es": "Cuando hace mucho calor en verano, no te quedes demasiado fuera."
+   },
+   {
+    "zh": "今天的高温是三十八度。",
+    "es": "La temperatura máxima de hoy es de treinta y ocho grados."
+   }
+  ],
+  "mnemonic": "高 (alto) + 温 (temperatura): temperatura alta."
+ },
+ {
+  "seq": 1240,
+  "es": "ser superior a",
+  "esAlt": [
+   "exceder",
+   "sobrepasar"
+  ],
+  "theme": "opiniones-abstracto",
+  "examples": [
+   {
+    "zh": "这里的价格高于其他地方。",
+    "es": "Los precios de aquí son superiores a los de otros sitios."
+   },
+   {
+    "zh": "他的身高高于一米八。",
+    "es": "Su estatura supera el metro ochenta."
+   }
+  ],
+  "mnemonic": "高 (alto) + 于 (que): más alto que."
+ },
+ {
+  "seq": 1241,
+  "es": "brazo",
+  "esAlt": [
+   "miembro superior"
+  ],
+  "theme": "salud-cuerpo",
+  "examples": [
+   {
+    "zh": "他的胳膊受伤了。",
+    "es": "Se ha lesionado el brazo."
+   },
+   {
+    "zh": "我的胳膊有点儿疼。",
+    "es": "Me duele un poco el brazo."
+   }
+  ],
+  "mnemonic": "胳 y 膊 llevan 月 (carne): partes del cuerpo."
+ },
+ {
+  "seq": 1242,
+  "es": "voz al cantar; canto",
+  "esAlt": [
+   "sonido de una canción"
+  ],
+  "theme": "cultura-ocio",
+  "examples": [
+   {
+    "zh": "我听见了美丽的歌声。",
+    "es": "Oí un canto hermoso."
+   },
+   {
+    "zh": "教室里传出孩子们的歌声。",
+    "es": "Del aula salían las voces de los niños cantando."
+   }
+  ],
+  "mnemonic": "歌 (canción) + 声 (voz): voz de la canción."
+ },
+ {
+  "seq": 1243,
+  "es": "cantante",
+  "esAlt": [
+   "artista"
+  ],
+  "theme": "cultura-ocio",
+  "examples": [
+   {
+    "zh": "她是一位有名的歌手。",
+    "es": "Ella es una cantante famosa."
+   },
+   {
+    "zh": "这个歌手唱得很好听。",
+    "es": "Este cantante canta muy bien."
+   }
+  ],
+  "mnemonic": "歌 (canción) + 手 (persona hábil): persona que canta."
+ },
+ {
+  "seq": 1244,
+  "es": "cada; todos",
+  "esAlt": [
+   "cada uno de"
+  ],
+  "theme": "gramatica-funcion",
+  "examples": [
+   {
+    "zh": "各国的学生都来了。",
+    "es": "Han venido estudiantes de todos los países."
+   },
+   {
+    "zh": "大家各有各的想法。",
+    "es": "Cada uno tiene sus propias ideas."
+   }
+  ],
+  "mnemonic": ""
+ },
+ {
+  "seq": 1245,
+  "es": "diversas regiones; en todo el país",
+  "esAlt": [
+   "distintos lugares"
+  ],
+  "theme": "sociedad",
+  "examples": [
+   {
+    "zh": "各地的游客都来这里。",
+    "es": "Turistas de distintos lugares vienen aquí."
+   },
+   {
+    "zh": "各地的天气不一样。",
+    "es": "El tiempo es distinto en cada región."
+   }
+  ],
+  "mnemonic": "各 (cada) + 地 (lugar): cada lugar."
+ },
+ {
+  "seq": 1246,
+  "es": "cada uno; todos",
+  "esAlt": [
+   "uno por uno",
+   "cada cual"
+  ],
+  "theme": "gramatica-funcion",
+  "examples": [
+   {
+    "zh": "各个学校都有这个活动。",
+    "es": "Todas las escuelas tienen esta actividad."
+   },
+   {
+    "zh": "我们要各个解决这些问题。",
+    "es": "Tenemos que resolver estos problemas uno por uno."
+   }
+  ],
+  "mnemonic": "各 (cada) + 个 (unidad): cada unidad."
+ },
+ {
+  "seq": 1247,
+  "es": "todos ustedes; estimados presentes",
+  "esAlt": [
+   "señoras y señores",
+   "amigos"
+  ],
+  "theme": "gramatica-funcion",
+  "examples": [
+   {
+    "zh": "各位，欢迎大家来到这里。",
+    "es": "Estimados presentes, bienvenidos a este lugar."
+   },
+   {
+    "zh": "请各位坐好。",
+    "es": "Por favor, siéntense todos."
+   }
+  ],
+  "mnemonic": "各 (cada) + 位 (persona, cortés): cada una de las personas."
+ },
+ {
+  "seq": 1248,
+  "es": "todo tipo de; diversos",
+  "esAlt": [
+   "toda clase de",
+   "variados"
+  ],
+  "theme": "gramatica-funcion",
+  "examples": [
+   {
+    "zh": "商店里有各种水果。",
+    "es": "En la tienda hay todo tipo de frutas."
+   },
+   {
+    "zh": "他遇到了各种问题。",
+    "es": "Se ha encontrado con todo tipo de problemas."
+   }
+  ],
+  "mnemonic": "各 (cada) + 种 (tipo): cada tipo."
+ },
+ {
+  "seq": 1249,
+  "es": "aún más; más",
+  "esAlt": [
+   "todavía más"
+  ],
+  "theme": "gramatica-funcion",
+  "examples": [
+   {
+    "zh": "今天比昨天更加冷。",
+    "es": "Hoy hace aún más frío que ayer."
+   },
+   {
+    "zh": "他变得更加努力了。",
+    "es": "Se ha vuelto aún más trabajador."
+   }
+  ],
+  "mnemonic": "更 (aún más) + 加 (añadir): sumar grado."
+ },
+ {
+  "seq": 1250,
+  "es": "fábrica",
+  "esAlt": [
+   "planta industrial"
+  ],
+  "theme": "trabajo",
+  "examples": [
+   {
+    "zh": "这家工厂有五百个工人。",
+    "es": "Esta fábrica tiene quinientos obreros."
+   },
+   {
+    "zh": "工厂生产汽车。",
+    "es": "La fábrica produce coches."
+   }
+  ],
+  "mnemonic": "工 (trabajo) + 厂 (fábrica): lugar de trabajo industrial."
+ },
+ {
+  "seq": 1251,
+  "es": "kung fu; habilidad; esfuerzo",
+  "esAlt": [
+   "arte marcial",
+   "maestría"
+  ],
+  "theme": "cultura-ocio",
+  "examples": [
+   {
+    "zh": "他会中国功夫。",
+    "es": "Sabe kung fu chino."
+   },
+   {
+    "zh": "学汉语要下功夫。",
+    "es": "Para aprender chino hay que esforzarse."
+   }
+  ],
+  "mnemonic": "功 (mérito, esfuerzo) + 夫 (hombre): trabajo y empeño."
+ },
+ {
+  "seq": 1252,
+  "es": "público; común",
+  "esAlt": [
+   "colectivo"
+  ],
+  "theme": "sociedad",
+  "examples": [
+   {
+    "zh": "公共汽车站在前面。",
+    "es": "La parada de autobús está delante."
+   },
+   {
+    "zh": "请不要在公共场所大声说话。",
+    "es": "Por favor, no hable alto en los lugares públicos."
+   }
+  ],
+  "mnemonic": "公 (público) + 共 (común): lo común y público."
+ },
+ {
+  "seq": 1253,
+  "es": "deberes; tarea",
+  "esAlt": [
+   "trabajo escolar"
+  ],
+  "theme": "educacion",
+  "examples": [
+   {
+    "zh": "我做完功课了。",
+    "es": "He terminado los deberes."
+   },
+   {
+    "zh": "你今天有很多功课吗？",
+    "es": "¿Hoy tienes muchos deberes?"
+   }
+  ],
+  "mnemonic": "功 (esfuerzo) + 课 (lección): trabajo de la lección."
+ },
+ {
+  "seq": 1254,
+  "es": "kilómetro",
+  "esAlt": [
+   "km"
+  ],
+  "theme": "gramatica-funcion",
+  "examples": [
+   {
+    "zh": "我家离学校两公里。",
+    "es": "Mi casa está a dos kilómetros de la escuela."
+   },
+   {
+    "zh": "这条路有五十公里长。",
+    "es": "Esta carretera tiene cincuenta kilómetros de largo."
+   }
+  ],
+  "mnemonic": "公 (público, métrico) + 里 (li, medida): medida de longitud."
+ },
+ {
+  "seq": 1255,
+  "es": "carretera; autovía",
+  "esAlt": [
+   "vía de carretera"
+  ],
+  "theme": "viajes-transporte",
+  "examples": [
+   {
+    "zh": "这条公路很长。",
+    "es": "Esta carretera es muy larga."
+   },
+   {
+    "zh": "公路上有很多车。",
+    "es": "En la carretera hay muchos coches."
+   }
+  ],
+  "mnemonic": "公 (público) + 路 (camino): camino público."
+ },
+ {
+  "seq": 1256,
+  "es": "obrero; trabajador",
+  "esAlt": [
+   "operario"
+  ],
+  "theme": "trabajo",
+  "examples": [
+   {
+    "zh": "他是一名工人。",
+    "es": "Es obrero."
+   },
+   {
+    "zh": "工人们都在工厂里。",
+    "es": "Los obreros están todos en la fábrica."
+   }
+  ],
+  "mnemonic": "工 (trabajo) + 人 (persona): persona que trabaja."
+ },
+ {
+  "seq": 1257,
+  "es": "sueldo; salario",
+  "esAlt": [
+   "paga"
+  ],
+  "theme": "dinero-compras",
+  "examples": [
+   {
+    "zh": "这个月的工资已经发了。",
+    "es": "El sueldo de este mes ya se ha pagado."
+   },
+   {
+    "zh": "他的工资不太高。",
+    "es": "Su salario no es muy alto."
+   }
+  ],
+  "mnemonic": "工 (trabajo) + 资 (recursos, pago): pago por trabajar."
+ },
+ {
+  "seq": 1258,
+  "es": "en total; juntos",
+  "esAlt": [
+   "conjuntamente"
+  ],
+  "theme": "gramatica-funcion",
+  "examples": [
+   {
+    "zh": "这些东西共五十块钱。",
+    "es": "Estas cosas cuestan cincuenta yuanes en total."
+   },
+   {
+    "zh": "我们班共有三十个学生。",
+    "es": "Nuestra clase tiene treinta estudiantes en total."
+   }
+  ],
+  "mnemonic": ""
+ },
+ {
+  "seq": 1259,
+  "es": "común; conjunto; conjuntamente",
+  "esAlt": [
+   "compartido"
+  ],
+  "theme": "opiniones-abstracto",
+  "examples": [
+   {
+    "zh": "我们有共同的爱好。",
+    "es": "Tenemos aficiones en común."
+   },
+   {
+    "zh": "大家共同努力，完成了任务。",
+    "es": "Todos juntos nos esforzamos y terminamos la tarea."
+   }
+  ],
+  "mnemonic": "共 (juntos) + 同 (igual): igual y juntos."
+ },
+ {
+  "seq": 1260,
+  "es": "bastar; ser suficiente; alcanzar",
+  "esAlt": [
+   "ser bastante"
+  ],
+  "theme": "gramatica-funcion",
+  "examples": [
+   {
+    "zh": "这些钱够不够？",
+    "es": "¿Es suficiente este dinero?"
+   },
+   {
+    "zh": "我够不着那本书。",
+    "es": "No alcanzo ese libro."
+   }
+  ],
+  "mnemonic": ""
+ },
+ {
+  "seq": 1261,
+  "es": "comprar; adquirir",
+  "esAlt": [
+   "adquirir"
+  ],
+  "theme": "dinero-compras",
+  "examples": [
+   {
+    "zh": "我想在网上购买火车票。",
+    "es": "Quiero comprar billetes de tren por internet."
+   },
+   {
+    "zh": "他购买了一台新电脑。",
+    "es": "Adquirió un ordenador nuevo."
+   }
+  ],
+  "mnemonic": "购 (comprar) + 买 (comprar): comprar."
+ },
+ {
+  "seq": 1262,
+  "es": "ir de compras",
+  "esAlt": [
+   "comprar",
+   "compras"
+  ],
+  "theme": "dinero-compras",
+  "examples": [
+   {
+    "zh": "周末我们去购物。",
+    "es": "El fin de semana vamos de compras."
+   },
+   {
+    "zh": "他喜欢网上购物。",
+    "es": "Le gusta comprar por internet."
+   }
+  ],
+  "mnemonic": "购 (comprar) + 物 (cosas): comprar cosas."
+ },
+ {
+  "seq": 1263,
+  "es": "calcular; estimar; suponer",
+  "esAlt": [
+   "presumir",
+   "pensar"
+  ],
+  "theme": "opiniones-abstracto",
+  "examples": [
+   {
+    "zh": "我估计他不会来了。",
+    "es": "Supongo que ya no va a venir."
+   },
+   {
+    "zh": "你估计要多少钱？",
+    "es": "¿Cuánto calculas que costará?"
+   }
+  ],
+  "mnemonic": "估 (estimar) + 计 (calcular): estimar y calcular."
+ },
+ {
+  "seq": 1264,
+  "es": "chica; joven",
+  "esAlt": [
+   "muchacha",
+   "señorita"
+  ],
+  "theme": "familia",
+  "examples": [
+   {
+    "zh": "那个姑娘很漂亮。",
+    "es": "Aquella chica es muy guapa."
+   },
+   {
+    "zh": "这个姑娘会说三种语言。",
+    "es": "Esta joven habla tres idiomas."
+   }
+  ],
+  "mnemonic": "姑 (tía paterna, mujer) + 娘 (madre, mujer): mujer joven."
+ },
+ {
+  "seq": 1265,
+  "es": "animar; alentar",
+  "esAlt": [
+   "estimular",
+   "dar ánimo"
+  ],
+  "theme": "relaciones",
+  "examples": [
+   {
+    "zh": "老师鼓励我继续学习。",
+    "es": "La profesora me animó a seguir estudiando."
+   },
+   {
+    "zh": "大家的话给了他很大的鼓励。",
+    "es": "Las palabras de todos le dieron mucho ánimo."
+   }
+  ],
+  "mnemonic": "鼓 (tambor) + 励 (esforzarse): tocar el tambor para animar."
+ },
+ {
+  "seq": 1266,
+  "es": "cliente",
+  "esAlt": [
+   "comprador"
+  ],
+  "theme": "dinero-compras",
+  "examples": [
+   {
+    "zh": "顾客对服务很满意。",
+    "es": "Los clientes están muy satisfechos con el servicio."
+   },
+   {
+    "zh": "这家店的顾客很多。",
+    "es": "Esta tienda tiene muchos clientes."
+   }
+  ],
+  "mnemonic": "顾 (atender) + 客 (invitado): invitado al que se atiende."
+ },
+ {
+  "seq": 1267,
+  "es": "a propósito; deliberadamente",
+  "esAlt": [
+   "adrede",
+   "intencionadamente"
+  ],
+  "theme": "gramatica-funcion",
+  "examples": [
+   {
+    "zh": "对不起，我不是故意的。",
+    "es": "Lo siento, no lo hice a propósito."
+   },
+   {
+    "zh": "他故意不说话。",
+    "es": "Se calla a propósito."
+   }
+  ],
+  "mnemonic": "故 (causa) + 意 (intención): con intención."
+ },
+ {
+  "seq": 1268,
+  "es": "colgar; suspender",
+  "esAlt": [
+   "poner colgado"
+  ],
+  "theme": "vida-diaria",
+  "examples": [
+   {
+    "zh": "墙上挂着一张地图。",
+    "es": "En la pared hay colgado un mapa."
+   },
+   {
+    "zh": "请把衣服挂在那里。",
+    "es": "Por favor, cuelga la ropa allí."
+   }
+  ],
+  "mnemonic": "挂 lleva 扌 (mano): colgar con la mano."
+ },
+ {
+  "seq": 1269,
+  "es": "clave; punto crucial; crucial",
+  "esAlt": [
+   "esencial",
+   "decisivo"
+  ],
+  "theme": "opiniones-abstracto",
+  "examples": [
+   {
+    "zh": "这是问题的关键。",
+    "es": "Esta es la clave del problema."
+   },
+   {
+    "zh": "这一步非常关键。",
+    "es": "Este paso es crucial."
+   }
+  ],
+  "mnemonic": "关 (cerrar, paso) + 键 (tecla): la tecla o punto decisivo."
+ },
+ {
+  "seq": 1270,
+  "es": "ver; presenciar",
+  "esAlt": [
+   "contemplar",
+   "seguir (un programa)"
+  ],
+  "theme": "cultura-ocio",
+  "examples": [
+   {
+    "zh": "很多人在家观看比赛。",
+    "es": "Mucha gente ve el partido en casa."
+   },
+   {
+    "zh": "欢迎大家观看今天的节目。",
+    "es": "Bienvenidos a ver el programa de hoy."
+   }
+  ],
+  "mnemonic": "观 (observar) + 看 (mirar): observar."
+ },
+ {
+  "seq": 1271,
+  "es": "espectador; público",
+  "esAlt": [
+   "audiencia"
+  ],
+  "theme": "cultura-ocio",
+  "examples": [
+   {
+    "zh": "观众们热烈地鼓掌。",
+    "es": "El público aplaudió con entusiasmo."
+   },
+   {
+    "zh": "这场比赛有两万名观众。",
+    "es": "Este partido tiene veinte mil espectadores."
+   }
+  ],
+  "mnemonic": "观 (ver) + 众 (multitud): multitud que ve."
+ },
+ {
+  "seq": 1272,
+  "es": "encargarse de; controlar; cuidar",
+  "esAlt": [
+   "importar",
+   "gobernar"
+  ],
+  "theme": "vida-diaria",
+  "examples": [
+   {
+    "zh": "你别管我，我自己来。",
+    "es": "No te preocupes por mí, yo lo hago solo."
+   },
+   {
+    "zh": "老师管得很严。",
+    "es": "El profesor es muy estricto."
+   }
+  ],
+  "mnemonic": "管 lleva 竹 (bambú): originalmente una caña o tubo; «controlar» es su uso figurado."
+ },
+ {
+  "seq": 1273,
+  "es": "administrar; gestionar; gestión",
+  "esAlt": [
+   "dirigir",
+   "supervisar"
+  ],
+  "theme": "trabajo",
+  "examples": [
+   {
+    "zh": "他负责管理这家商店。",
+    "es": "Él se encarga de gestionar esta tienda."
+   },
+   {
+    "zh": "学校对学生的管理很严格。",
+    "es": "La escuela es muy estricta en la gestión de los alumnos."
+   }
+  ],
+  "mnemonic": "管 (controlar) + 理 (ordenar): controlar y ordenar."
+ },
+ {
+  "seq": 1274,
+  "es": "luz; solo; brillante; desnudo",
+  "esAlt": [
+   "rayo",
+   "únicamente"
+  ],
+  "theme": "naturaleza-medio-ambiente",
+  "examples": [
+   {
+    "zh": "太阳光很强。",
+    "es": "La luz del sol es muy fuerte."
+   },
+   {
+    "zh": "他光说不做。",
+    "es": "Solo habla y no hace."
+   }
+  ],
+  "mnemonic": "光 muestra una persona (儿) con fuego (⺌) sobre la cabeza: luz."
+ },
+ {
+  "seq": 1275,
+  "es": "emisión radiofónica; radiodifusión; emitir",
+  "esAlt": [
+   "difundir",
+   "megafonía"
+  ],
+  "theme": "tecnologia-comunicacion",
+  "examples": [
+   {
+    "zh": "广播里在说天气预报。",
+    "es": "En la radio dan el pronóstico del tiempo."
+   },
+   {
+    "zh": "机场广播通知旅客上飞机。",
+    "es": "La megafonía del aeropuerto avisa a los pasajeros de que embarquen."
+   }
+  ],
+  "mnemonic": "广 (ancho) + 播 (difundir): difundir ampliamente."
+ },
+ {
+  "seq": 1276,
+  "es": "anuncio publicitario; publicidad",
+  "esAlt": [
+   "propaganda comercial"
+  ],
+  "theme": "dinero-compras",
+  "examples": [
+   {
+    "zh": "电视里有很多广告。",
+    "es": "En la televisión hay muchos anuncios."
+   },
+   {
+    "zh": "这个广告很有意思。",
+    "es": "Este anuncio es muy interesante."
+   }
+  ],
+  "mnemonic": "广 (amplio) + 告 (comunicar): comunicar ampliamente."
+ },
+ {
+  "seq": 1277,
+  "es": "pasear; callejear; ir de tiendas",
+  "esAlt": [
+   "dar una vuelta"
+  ],
+  "theme": "vida-diaria",
+  "examples": [
+   {
+    "zh": "我们去商场逛逛吧。",
+    "es": "Vamos a dar una vuelta por el centro comercial."
+   },
+   {
+    "zh": "他逛了一下午的街。",
+    "es": "Se pasó la tarde paseando por la calle."
+   }
+  ],
+  "mnemonic": "逛 lleva 辶 (caminar): pasear."
+ },
+ {
+  "seq": 1278,
+  "es": "estipular; norma; regla",
+  "esAlt": [
+   "establecer",
+   "reglamento"
+  ],
+  "theme": "sociedad",
+  "examples": [
+   {
+    "zh": "学校规定不能迟到。",
+    "es": "La escuela establece que no se puede llegar tarde."
+   },
+   {
+    "zh": "你必须遵守这个规定。",
+    "es": "Debes cumplir esta norma."
+   }
+  ],
+  "mnemonic": "规 (norma) + 定 (fijar): fijar una norma."
+ },
+ {
+  "seq": 1279,
+  "es": "nacionalidad",
+  "esAlt": [
+   "ciudadanía"
+  ],
+  "theme": "sociedad",
+  "examples": [
+   {
+    "zh": "请问你是什么国籍？",
+    "es": "Perdona, ¿qué nacionalidad tienes?"
+   },
+   {
+    "zh": "他的国籍是法国。",
+    "es": "Su nacionalidad es francesa."
+   }
+  ],
+  "mnemonic": "国 (país) + 籍 (registro): registro de país."
+ },
+ {
+  "seq": 1280,
+  "es": "internacional",
+  "esAlt": [
+   "mundial"
+  ],
+  "theme": "sociedad",
+  "examples": [
+   {
+    "zh": "这是一个国际会议。",
+    "es": "Esta es una conferencia internacional."
+   },
+   {
+    "zh": "北京是一个国际城市。",
+    "es": "Pekín es una ciudad internacional."
+   }
+  ],
+  "mnemonic": "国 (país) + 际 (entre): entre países."
+ },
+ {
+  "seq": 1281,
+  "es": "zumo de fruta; jugo",
+  "esAlt": [
+   "jugo"
+  ],
+  "theme": "comida",
+  "examples": [
+   {
+    "zh": "我要一杯果汁。",
+    "es": "Quiero un zumo de fruta."
+   },
+   {
+    "zh": "这个果汁很甜。",
+    "es": "Este zumo es muy dulce."
+   }
+  ],
+  "mnemonic": "果 (fruta) + 汁 (jugo): jugo de fruta."
+ },
+ {
+  "seq": 1282,
+  "es": "proceso; transcurso",
+  "esAlt": [
+   "trayecto",
+   "desarrollo"
+  ],
+  "theme": "opiniones-abstracto",
+  "examples": [
+   {
+    "zh": "他讲了事情的整个过程。",
+    "es": "Contó todo el proceso del asunto."
+   },
+   {
+    "zh": "学习的过程很重要。",
+    "es": "El proceso de aprender es importante."
+   }
+  ],
+  "mnemonic": "过 (pasar) + 程 (trayecto): el camino por el que se pasa."
+ },
+ {
+  "seq": 1283,
+  "es": "océano; mar",
+  "esAlt": [
+   "mar"
+  ],
+  "theme": "naturaleza-medio-ambiente",
+  "examples": [
+   {
+    "zh": "海洋里有很多鱼。",
+    "es": "En el océano hay muchos peces."
+   },
+   {
+    "zh": "我们要保护海洋。",
+    "es": "Debemos proteger los océanos."
+   }
+  ],
+  "mnemonic": "海 (mar) + 洋 (océano): mares y océanos."
+ },
+ {
+  "seq": 1284,
+  "es": "tímido; vergonzoso",
+  "esAlt": [
+   "cohibido",
+   "avergonzarse"
+  ],
+  "theme": "emociones-caracter",
+  "examples": [
+   {
+    "zh": "她在别人面前很害羞。",
+    "es": "Ella es muy tímida delante de otros."
+   },
+   {
+    "zh": "别害羞，大胆地说吧。",
+    "es": "No seas tímido, habla con confianza."
+   }
+  ],
+  "mnemonic": "害 (sentir, dañar) + 羞 (vergüenza): sentir vergüenza."
+ },
+ {
+  "seq": 1285,
+  "es": "vacaciones de invierno",
+  "esAlt": [
+   "descanso invernal"
+  ],
+  "theme": "educacion",
+  "examples": [
+   {
+    "zh": "寒假我们去北方旅行。",
+    "es": "En las vacaciones de invierno viajamos al norte."
+   },
+   {
+    "zh": "寒假有一个月。",
+    "es": "Las vacaciones de invierno duran un mes."
+   }
+  ],
+  "mnemonic": "寒 (frío) + 假 (vacaciones): vacaciones frías."
+ },
+ {
+  "seq": 1286,
+  "es": "muy frío; gélido",
+  "esAlt": [
+   "helado"
+  ],
+  "theme": "tiempo-clima",
+  "examples": [
+   {
+    "zh": "北方的冬天非常寒冷。",
+    "es": "El invierno del norte es muy frío."
+   },
+   {
+    "zh": "寒冷的天气让人不想出门。",
+    "es": "El tiempo gélido quita las ganas de salir."
+   }
+  ],
+  "mnemonic": "寒 (frío) + 冷 (frío): frío intenso."
+ },
+ {
+  "seq": 1287,
+  "es": "gritar; llamar",
+  "esAlt": [
+   "vocear"
+  ],
+  "theme": "vida-diaria",
+  "examples": [
+   {
+    "zh": "他在外面喊我的名字。",
+    "es": "Fuera está gritando mi nombre."
+   },
+   {
+    "zh": "请你去喊他吃饭。",
+    "es": "Ve a llamarlo para que venga a comer."
+   }
+  ],
+  "mnemonic": "喊 lleva 口 (boca): acción de la boca."
+ },
+ {
+  "seq": 1288,
+  "es": "sudor",
+  "esAlt": [
+   "transpiración"
+  ],
+  "theme": "salud-cuerpo",
+  "examples": [
+   {
+    "zh": "他跑得满头是汗。",
+    "es": "Corrió tanto que tiene la frente cubierta de sudor."
+   },
+   {
+    "zh": "天气太热，我出了一身汗。",
+    "es": "Hace tanto calor que he sudado por todo el cuerpo."
+   }
+  ],
+  "mnemonic": "汗 lleva 氵 (agua): líquido del cuerpo."
+ },
+ {
+  "seq": 1289,
+  "es": "vuelo (regular)",
+  "esAlt": [
+   "línea aérea",
+   "vuelo programado"
+  ],
+  "theme": "viajes-transporte",
+  "examples": [
+   {
+    "zh": "这个航班几点起飞？",
+    "es": "¿A qué hora despega este vuelo?"
+   },
+   {
+    "zh": "航班因为大雪取消了。",
+    "es": "El vuelo se canceló por la nevada."
+   }
+  ],
+  "mnemonic": "航 (navegar) + 班 (turno): turno de navegación."
+ },
+ {
+  "seq": 1290,
+  "es": "beneficio; ventaja",
+  "esAlt": [
+   "provecho"
+  ],
+  "theme": "opiniones-abstracto",
+  "examples": [
+   {
+    "zh": "多运动对身体有好处。",
+    "es": "Hacer más ejercicio es bueno para el cuerpo."
+   },
+   {
+    "zh": "这样做有什么好处？",
+    "es": "¿Qué ventaja tiene hacerlo así?"
+   }
+  ],
+  "mnemonic": "好 (bueno) + 处 (lugar/aspecto): lo bueno de algo."
+ },
+ {
+  "seq": 1291,
+  "es": "bien; como es debido",
+  "esAlt": [
+   "a conciencia",
+   "con cuidado"
+  ],
+  "theme": "gramatica-funcion",
+  "examples": [
+   {
+    "zh": "你要好好休息。",
+    "es": "Tienes que descansar bien."
+   },
+   {
+    "zh": "他们好好地谈了一次。",
+    "es": "Hablaron seriamente por una vez."
+   }
+  ],
+  "mnemonic": "好 (bueno) repetido: bien y con esmero."
+ },
+ {
+  "seq": 1292,
+  "es": "gracioso; divertido",
+  "esAlt": [
+   "risible",
+   "cómico"
+  ],
+  "theme": "emociones-caracter",
+  "examples": [
+   {
+    "zh": "这个故事真好笑。",
+    "es": "Esta historia es muy graciosa."
+   },
+   {
+    "zh": "他说的话很好笑。",
+    "es": "Lo que dice es muy gracioso."
+   }
+  ],
+  "mnemonic": "好 (fácil de) + 笑 (reír): que da risa."
+ },
+ {
+  "seq": 1293,
+  "es": "aprobado; apto; que cumple los requisitos",
+  "esAlt": [
+   "cumplir",
+   "calificado"
+  ],
+  "theme": "educacion",
+  "examples": [
+   {
+    "zh": "他的考试合格了。",
+    "es": "Aprobó el examen."
+   },
+   {
+    "zh": "这个产品不合格。",
+    "es": "Este producto no cumple los requisitos."
+   }
+  ],
+  "mnemonic": "合 (ajustarse) + 格 (norma): ajustarse a la norma."
+ },
+ {
+  "seq": 1294,
+  "es": "caja",
+  "esAlt": [
+   "estuche",
+   "cajita"
+  ],
+  "theme": "vida-diaria",
+  "examples": [
+   {
+    "zh": "桌子上有一个小盒子。",
+    "es": "Sobre la mesa hay una cajita."
+   },
+   {
+    "zh": "盒子里是一块蛋糕。",
+    "es": "En la caja hay un trozo de tarta."
+   }
+  ],
+  "mnemonic": "盒 (caja) + 子 (sufijo nominal): caja."
+ },
+ {
+  "seq": 1295,
+  "es": "sobre rojo (con dinero); gratificación",
+  "esAlt": [
+   "regalo en dinero",
+   "propina"
+  ],
+  "theme": "cultura-ocio",
+  "examples": [
+   {
+    "zh": "过年的时候，爷爷给我红包。",
+    "es": "En Año Nuevo el abuelo me da un sobre rojo."
+   },
+   {
+    "zh": "公司发了红包。",
+    "es": "La empresa repartió una gratificación."
+   }
+  ],
+  "mnemonic": "红 (rojo) + 包 (paquete): paquete rojo."
+ },
+ {
+  "seq": 1296,
+  "es": "grueso; espeso; generoso",
+  "esAlt": [
+   "profundo"
+  ],
+  "theme": "vida-diaria",
+  "examples": [
+   {
+    "zh": "这本书很厚。",
+    "es": "Este libro es muy grueso."
+   },
+   {
+    "zh": "冬天要穿厚衣服。",
+    "es": "En invierno hay que ponerse ropa gruesa."
+   }
+  ],
+  "mnemonic": ""
+ },
+ {
+  "seq": 1297,
+  "es": "arrepentirse; lamentar",
+  "esAlt": [
+   "sentir remordimiento"
+  ],
+  "theme": "emociones-caracter",
+  "examples": [
+   {
+    "zh": "我后悔没有早点儿告诉他。",
+    "es": "Me arrepiento de no habérselo dicho antes."
+   },
+   {
+    "zh": "做了决定就不要后悔。",
+    "es": "Una vez tomada la decisión, no te arrepientas."
+   }
+  ],
+  "mnemonic": "后 (después) + 悔 (arrepentirse): arrepentirse después."
+ },
+ {
+  "seq": 1298,
+  "es": "de repente; de pronto",
+  "esAlt": [
+   "súbitamente"
+  ],
+  "theme": "gramatica-funcion",
+  "examples": [
+   {
+    "zh": "天空忽然下起了雨。",
+    "es": "De repente se puso a llover."
+   },
+   {
+    "zh": "他忽然想起了一件事。",
+    "es": "De pronto se acordó de una cosa."
+   }
+  ],
+  "mnemonic": "忽 (de pronto) + 然 (así): así, de pronto."
+ },
+ {
+  "seq": 1299,
+  "es": "internet; red",
+  "esAlt": [
+   "la red"
+  ],
+  "theme": "tecnologia-comunicacion",
+  "examples": [
+   {
+    "zh": "互联网让生活更方便。",
+    "es": "Internet hace la vida más cómoda."
+   },
+   {
+    "zh": "他在互联网公司工作。",
+    "es": "Trabaja en una empresa de internet."
+   }
+  ],
+  "mnemonic": "互 (mutuo) + 联 (conectar) + 网 (red): red de interconexión."
+ },
+ {
+  "seq": 1300,
+  "es": "enfermera",
+  "esAlt": [
+   "personal de enfermería"
+  ],
+  "theme": "salud-cuerpo",
+  "examples": [
+   {
+    "zh": "护士给他量了体温。",
+    "es": "La enfermera le tomó la temperatura."
+   },
+   {
+    "zh": "她想当一名护士。",
+    "es": "Ella quiere ser enfermera."
+   }
+  ],
+  "mnemonic": "护 (cuidar) + 士 (profesional): profesional que cuida."
+ },
+ {
+  "seq": 1301,
+  "es": "mutuamente; unos a otros",
+  "esAlt": [
+   "recíprocamente"
+  ],
+  "theme": "gramatica-funcion",
+  "examples": [
+   {
+    "zh": "我们应该互相帮助。",
+    "es": "Debemos ayudarnos unos a otros."
+   },
+   {
+    "zh": "同学们互相学习。",
+    "es": "Los compañeros aprenden unos de otros."
+   }
+  ],
+  "mnemonic": "互 (mutuo) + 相 (entre sí): entre sí."
+ },
+ {
+  "seq": 1302,
+  "es": "obra de teatro (hablado)",
+  "esAlt": [
+   "teatro moderno"
+  ],
+  "theme": "cultura-ocio",
+  "examples": [
+   {
+    "zh": "我们去看话剧吧。",
+    "es": "Vamos a ver una obra de teatro."
+   },
+   {
+    "zh": "这部话剧很有名。",
+    "es": "Esta obra de teatro es muy famosa."
+   }
+  ],
+  "mnemonic": "话 (palabra) + 剧 (drama): drama hablado."
+ },
+ {
+  "seq": 1303,
+  "es": "dudar; sospechar",
+  "esAlt": [
+   "desconfiar"
+  ],
+  "theme": "opiniones-abstracto",
+  "examples": [
+   {
+    "zh": "我怀疑他没有说实话。",
+    "es": "Sospecho que no ha dicho la verdad."
+   },
+   {
+    "zh": "他怀疑自己听错了。",
+    "es": "Duda de haber oído mal."
+   }
+  ],
+  "mnemonic": "怀 (llevar en el pecho) + 疑 (duda): llevar una duda."
+ },
+ {
+  "seq": 1304,
+  "es": "inconveniente; perjuicio",
+  "esAlt": [
+   "desventaja",
+   "daño"
+  ],
+  "theme": "opiniones-abstracto",
+  "examples": [
+   {
+    "zh": "吸烟对身体有坏处。",
+    "es": "Fumar es perjudicial para el cuerpo."
+   },
+   {
+    "zh": "这样做也有一些坏处。",
+    "es": "Hacerlo así también tiene algunos inconvenientes."
+   }
+  ],
+  "mnemonic": "坏 (malo) + 处 (aspecto): lo malo de algo."
+ },
+ {
+  "seq": 1305,
+  "es": "protección ambiental; ecológico",
+  "esAlt": [
+   "ecológico",
+   "medioambiental"
+  ],
+  "theme": "naturaleza-medio-ambiente",
+  "examples": [
+   {
+    "zh": "我们要做环保的事。",
+    "es": "Tenemos que hacer cosas respetuosas con el medio ambiente."
+   },
+   {
+    "zh": "这个袋子很环保。",
+    "es": "Esta bolsa es muy ecológica."
+   }
+  ],
+  "mnemonic": "环 (entorno) + 保 (proteger): proteger el entorno."
+ },
+ {
+  "seq": 1306,
+  "es": "hacer transbordo; cambiar de transporte",
+  "esAlt": [
+   "trasbordar"
+  ],
+  "theme": "viajes-transporte",
+  "examples": [
+   {
+    "zh": "去机场要在这里换乘地铁。",
+    "es": "Para ir al aeropuerto hay que cambiar de metro aquí."
+   },
+   {
+    "zh": "我们在北京换乘了飞机。",
+    "es": "Hicimos transbordo de avión en Pekín."
+   }
+  ],
+  "mnemonic": "换 (cambiar) + 乘 (viajar en): cambiar de vehículo."
+ },
+ {
+  "seq": 1307,
+  "es": "responder; recuperarse",
+  "esAlt": [
+   "contestar (mensajes)",
+   "volver a"
+  ],
+  "theme": "tecnologia-comunicacion",
+  "examples": [
+   {
+    "zh": "请尽快回复我的邮件。",
+    "es": "Por favor, responde a mi correo cuanto antes."
+   },
+   {
+    "zh": "他的身体慢慢回复了。",
+    "es": "Su salud se ha ido recuperando poco a poco."
+   }
+  ],
+  "mnemonic": "回 (volver) + 复 (restablecer): volver a como estaba o responder."
+ },
+ {
+  "seq": 1308,
+  "es": "responder una carta; carta de respuesta",
+  "esAlt": [
+   "contestar por escrito"
+  ],
+  "theme": "tecnologia-comunicacion",
+  "examples": [
+   {
+    "zh": "我给他写了一封回信。",
+    "es": "Le escribí una carta de respuesta."
+   },
+   {
+    "zh": "他还没回信。",
+    "es": "Todavía no ha respondido."
+   }
+  ],
+  "mnemonic": "回 (volver) + 信 (carta): carta de vuelta."
+ },
+ {
+  "seq": 1309,
+  "es": "recordar; recuerdo",
+  "esAlt": [
+   "evocar",
+   "memoria"
+  ],
+  "theme": "emociones-caracter",
+  "examples": [
+   {
+    "zh": "我回忆起小时候的事。",
+    "es": "Recuerdo cosas de cuando era pequeño."
+   },
+   {
+    "zh": "这些回忆很美好。",
+    "es": "Estos recuerdos son muy hermosos."
+   }
+  ],
+  "mnemonic": "回 (volver) + 忆 (recordar): volver a recordar."
+ },
+ {
+  "seq": 1310,
+  "es": "miembro; socio",
+  "esAlt": [
+   "afiliado",
+   "cliente con tarjeta"
+  ],
+  "theme": "dinero-compras",
+  "examples": [
+   {
+    "zh": "我是这家商店的会员。",
+    "es": "Soy socio de esta tienda."
+   },
+   {
+    "zh": "会员可以打八折。",
+    "es": "Los socios tienen un veinte por ciento de descuento."
+   }
+  ],
+  "mnemonic": "会 (asociación) + 员 (miembro): miembro de una asociación."
+ },
+ {
+  "seq": 1311,
+  "es": "vivir; vivo; trabajo",
+  "esAlt": [
+   "con vida",
+   "faena"
+  ],
+  "theme": "vida-diaria",
+  "examples": [
+   {
+    "zh": "这条鱼还活着。",
+    "es": "Este pez aún está vivo."
+   },
+   {
+    "zh": "他干活很认真。",
+    "es": "Hace su trabajo con mucha seriedad."
+   }
+  ],
+  "mnemonic": "活 lleva 氵 (agua) + 舌: agua que da vida."
+ },
+ {
+  "seq": 1312,
+  "es": "actividad; hacer ejercicio",
+  "esAlt": [
+   "evento",
+   "moverse"
+  ],
+  "theme": "cultura-ocio",
+  "examples": [
+   {
+    "zh": "学校有很多活动。",
+    "es": "La escuela tiene muchas actividades."
+   },
+   {
+    "zh": "坐了很久，我们起来活动活动吧。",
+    "es": "Hemos estado sentados mucho tiempo, levantémonos a mover el cuerpo."
+   }
+  ],
+  "mnemonic": "活 (vivo) + 动 (mover): movimiento vivo."
+ },
+ {
+  "seq": 1313,
+  "es": "vivaz; animado",
+  "esAlt": [
+   "alegre",
+   "espabilado"
+  ],
+  "theme": "emociones-caracter",
+  "examples": [
+   {
+    "zh": "她是一个活泼的女孩。",
+    "es": "Es una chica muy vivaz."
+   },
+   {
+    "zh": "孩子们很活泼。",
+    "es": "Los niños son muy animados."
+   }
+  ],
+  "mnemonic": "活 (vivo) + 泼 (salpicar): lleno de vida."
+ },
+ {
+  "seq": 1314,
+  "es": "fuego; furioso",
+  "esAlt": [
+   "lumbre",
+   "urgente"
+  ],
+  "theme": "naturaleza-medio-ambiente",
+  "examples": [
+   {
+    "zh": "房子里着火了。",
+    "es": "Se ha prendido fuego en la casa."
+   },
+   {
+    "zh": "他今天火气很大。",
+    "es": "Hoy está de muy mal humor."
+   }
+  ],
+  "mnemonic": "火 es un pictograma de llamas."
+ },
+ {
+  "seq": 1315,
+  "es": "mercancía; productos",
+  "esAlt": [
+   "género"
+  ],
+  "theme": "dinero-compras",
+  "examples": [
+   {
+    "zh": "这家店的货很多。",
+    "es": "Esta tienda tiene mucha mercancía."
+   },
+   {
+    "zh": "新货明天就到。",
+    "es": "La nueva mercancía llega mañana."
+   }
+  ],
+  "mnemonic": "货 contiene 贝 (concha, dinero antiguo): lo que vale dinero."
+ },
+ {
+  "seq": 1316,
+  "es": "obtener; conseguir",
+  "esAlt": [
+   "recibir"
+  ],
+  "theme": "opiniones-abstracto",
+  "examples": [
+   {
+    "zh": "他获得了第一名。",
+    "es": "Obtuvo el primer puesto."
+   },
+   {
+    "zh": "你在这里可以获得很多信息。",
+    "es": "Aquí puedes conseguir mucha información."
+   }
+  ],
+  "mnemonic": "获 (conseguir) + 得 (obtener): conseguir."
+ },
+ {
+  "seq": 1317,
+  "es": "ganar un premio; ser premiado",
+  "esAlt": [
+   "recibir un galardón"
+  ],
+  "theme": "cultura-ocio",
+  "examples": [
+   {
+    "zh": "这部电影获奖了。",
+    "es": "Esta película ganó un premio."
+   },
+   {
+    "zh": "他获奖后很高兴。",
+    "es": "Estaba muy contento tras ganar el premio."
+   }
+  ],
+  "mnemonic": "获 (obtener) + 奖 (premio): obtener un premio."
+ },
+ {
+  "seq": 1318,
+  "es": "obtener; adquirir",
+  "esAlt": [
+   "conseguir",
+   "recabar"
+  ],
+  "theme": "tecnologia-comunicacion",
+  "examples": [
+   {
+    "zh": "你可以从网上获取信息。",
+    "es": "Puedes obtener información de internet."
+   },
+   {
+    "zh": "他获取了很多经验。",
+    "es": "Adquirió mucha experiencia."
+   }
+  ],
+  "mnemonic": "获 (conseguir) + 取 (tomar): conseguir y tomar."
+ },
+ {
+  "seq": 1319,
+  "es": "básico; fundamental; en lo esencial",
+  "esAlt": [
+   "elemental"
+  ],
+  "theme": "opiniones-abstracto",
+  "examples": [
+   {
+    "zh": "这些是基本的汉字。",
+    "es": "Estos son los caracteres básicos."
+   },
+   {
+    "zh": "工作基本完成了。",
+    "es": "El trabajo está prácticamente terminado."
+   }
+  ],
+  "mnemonic": "基 (base) + 本 (raíz): base y raíz."
+ },
+ {
+  "seq": 1320,
+  "es": "básicamente; en general",
+  "esAlt": [
+   "en lo fundamental"
+  ],
+  "theme": "gramatica-funcion",
+  "examples": [
+   {
+    "zh": "基本上我同意你的意见。",
+    "es": "En general estoy de acuerdo con tu opinión."
+   },
+   {
+    "zh": "这件事基本上已经解决了。",
+    "es": "Este asunto está básicamente resuelto."
+   }
+  ],
+  "mnemonic": "基本 (básico) + 上 (en el aspecto): en lo básico."
+ },
+ {
+  "seq": 1321,
+  "es": "base; fundamento",
+  "esAlt": [
+   "cimientos"
+  ],
+  "theme": "educacion",
+  "examples": [
+   {
+    "zh": "学汉语要先打好基础。",
+    "es": "Para aprender chino hay que sentar bien las bases."
+   },
+   {
+    "zh": "他的汉语基础很好。",
+    "es": "Tiene muy buenas bases de chino."
+   }
+  ],
+  "mnemonic": "基 (cimiento) + 础 (pilar): base de un edificio."
+ },
+ {
+  "seq": 1322,
+  "es": "emocionado; emocionar",
+  "esAlt": [
+   "exaltado",
+   "entusiasmado"
+  ],
+  "theme": "emociones-caracter",
+  "examples": [
+   {
+    "zh": "听到这个消息，她很激动。",
+    "es": "Al oír la noticia, ella se emocionó mucho."
+   },
+   {
+    "zh": "他激动得说不出话来。",
+    "es": "Estaba tan emocionado que no podía hablar."
+   }
+  ],
+  "mnemonic": "激 (excitar) + 动 (mover): mover las emociones."
+ },
+ {
+  "seq": 1323,
+  "es": "activo; positivo",
+  "esAlt": [
+   "proactivo",
+   "entusiasta"
+  ],
+  "theme": "emociones-caracter",
+  "examples": [
+   {
+    "zh": "他学习很积极。",
+    "es": "Es muy activo estudiando."
+   },
+   {
+    "zh": "我们要用积极的态度面对问题。",
+    "es": "Debemos afrontar los problemas con una actitud positiva."
+   }
+  ],
+  "mnemonic": "积 (acumular) + 极 (extremo): ir al máximo."
+ },
+ {
+  "seq": 1324,
+  "es": "acumular; acumulación",
+  "esAlt": [
+   "juntar",
+   "amasar"
+  ],
+  "theme": "opiniones-abstracto",
+  "examples": [
+   {
+    "zh": "他积累了很多经验。",
+    "es": "Ha acumulado mucha experiencia."
+   },
+   {
+    "zh": "学汉语要一点一点地积累。",
+    "es": "Para aprender chino hay que ir acumulando poco a poco."
+   }
+  ],
+  "mnemonic": "积 (acumular) + 累 (amontonar): acumular."
+ },
+ {
+  "seq": 1325,
+  "es": "oportuno; a tiempo",
+  "esAlt": [
+   "puntualmente"
+  ],
+  "theme": "opiniones-abstracto",
+  "examples": [
+   {
+    "zh": "医生及时来了。",
+    "es": "El médico llegó a tiempo."
+   },
+   {
+    "zh": "谢谢你及时告诉我。",
+    "es": "Gracias por avisarme a tiempo."
+   }
+  ],
+  "mnemonic": "及 (alcanzar) + 时 (tiempo): alcanzar el momento."
+ },
+ {
+  "seq": 1326,
+  "es": "aunque; incluso si",
+  "esAlt": [
+   "aun cuando"
+  ],
+  "theme": "gramatica-funcion",
+  "examples": [
+   {
+    "zh": "即使下雨，我们也要去。",
+    "es": "Aunque llueva, iremos."
+   },
+   {
+    "zh": "即使很累，他也不休息。",
+    "es": "Aun estando muy cansado, no descansa."
+   }
+  ],
+  "mnemonic": "即 (aun si) + 使 (hacer): suponiendo que."
+ },
+ {
+  "seq": 1327,
+  "es": "ya; puesto que; tanto... como...",
+  "esAlt": [
+   "ya que"
+  ],
+  "theme": "gramatica-funcion",
+  "examples": [
+   {
+    "zh": "他既聪明又努力。",
+    "es": "Es a la vez inteligente y trabajador."
+   },
+   {
+    "zh": "既已决定，就不要改了。",
+    "es": "Ya que está decidido, no lo cambies."
+   }
+  ],
+  "mnemonic": ""
+ },
+ {
+  "seq": 1328,
+  "es": "enviar por correo; mandar",
+  "esAlt": [
+   "remitir",
+   "postal"
+  ],
+  "theme": "tecnologia-comunicacion",
+  "examples": [
+   {
+    "zh": "我要寄一封信。",
+    "es": "Quiero enviar una carta."
+   },
+   {
+    "zh": "请把包裹寄到我家。",
+    "es": "Por favor, envía el paquete a mi casa."
+   }
+  ],
+  "mnemonic": "寄 lleva 宀 (techo): confiar algo a otro hogar."
+ },
+ {
+  "seq": 1329,
+  "es": "plan; planear",
+  "esAlt": [
+   "proyecto",
+   "programar"
+  ],
+  "theme": "opiniones-abstracto",
+  "examples": [
+   {
+    "zh": "你的暑假有什么计划？",
+    "es": "¿Qué planes tienes para las vacaciones de verano?"
+   },
+   {
+    "zh": "我们计划明年去中国。",
+    "es": "Planeamos ir a China el año que viene."
+   }
+  ],
+  "mnemonic": "计 (calcular) + 划 (trazar): calcular y trazar."
+ },
+ {
+  "seq": 1330,
+  "es": "puesto que; ya que",
+  "esAlt": [
+   "dado que"
+  ],
+  "theme": "gramatica-funcion",
+  "examples": [
+   {
+    "zh": "既然你不想去，那就算了。",
+    "es": "Ya que no quieres ir, déjalo."
+   },
+   {
+    "zh": "既然来了，就多玩几天吧。",
+    "es": "Ya que has venido, quédate unos días más."
+   }
+  ],
+  "mnemonic": "既 (ya que) + 然 (así): siendo así."
+ },
+ {
+  "seq": 1331,
+  "es": "técnica; tecnología",
+  "esAlt": [
+   "destreza",
+   "maña"
+  ],
+  "theme": "tecnologia-comunicacion",
+  "examples": [
+   {
+    "zh": "这项技术很先进。",
+    "es": "Esta tecnología es muy avanzada."
+   },
+   {
+    "zh": "他的开车技术很好。",
+    "es": "Conduce con muy buena técnica."
+   }
+  ],
+  "mnemonic": "技 (habilidad) + 术 (arte): habilidad y arte."
+ },
+ {
+  "seq": 1332,
+  "es": "continuar; seguir",
+  "esAlt": [
+   "prolongar",
+   "proseguir"
+  ],
+  "theme": "vida-diaria",
+  "examples": [
+   {
+    "zh": "请继续说。",
+    "es": "Por favor, sigue hablando."
+   },
+   {
+    "zh": "他想继续在这里工作。",
+    "es": "Quiere seguir trabajando aquí."
+   }
+  ],
+  "mnemonic": "继 (continuar) + 续 (seguir): seguir adelante."
+ },
+ {
+  "seq": 1333,
+  "es": "periodista; reportero",
+  "esAlt": [
+   "reportero"
+  ],
+  "theme": "trabajo",
+  "examples": [
+   {
+    "zh": "记者正在采访他。",
+    "es": "El periodista lo está entrevistando."
+   },
+   {
+    "zh": "她想当一名记者。",
+    "es": "Ella quiere ser periodista."
+   }
+  ],
+  "mnemonic": "记 (anotar) + 者 (persona): persona que anota."
+ },
+ {
+  "seq": 1334,
+  "es": "hacer horas extra",
+  "esAlt": [
+   "trabajar de más"
+  ],
+  "theme": "trabajo",
+  "examples": [
+   {
+    "zh": "我今天要加班。",
+    "es": "Hoy tengo que hacer horas extra."
+   },
+   {
+    "zh": "他们公司经常加班。",
+    "es": "En su empresa se hacen horas extra a menudo."
+   }
+  ],
+  "mnemonic": "加 (añadir) + 班 (turno): añadir un turno."
+ },
+ {
+  "seq": 1335,
+  "es": "mueble; muebles",
+  "esAlt": [
+   "mobiliario"
+  ],
+  "theme": "casa",
+  "examples": [
+   {
+    "zh": "这套家具很漂亮。",
+    "es": "Este juego de muebles es muy bonito."
+   },
+   {
+    "zh": "我们去买一些新家具。",
+    "es": "Vamos a comprar algunos muebles nuevos."
+   }
+  ],
+  "mnemonic": "家 (hogar) + 具 (utensilio): utensilios del hogar."
+ },
+ {
+  "seq": 1336,
+  "es": "acelerar; apresurar",
+  "esAlt": [
+   "aligerar"
+  ],
+  "theme": "opiniones-abstracto",
+  "examples": [
+   {
+    "zh": "我们要加快速度。",
+    "es": "Tenemos que acelerar el ritmo."
+   },
+   {
+    "zh": "公司加快了工作进度。",
+    "es": "La empresa aceleró el avance del trabajo."
+   }
+  ],
+  "mnemonic": "加 (añadir) + 快 (rápido): añadir rapidez."
+ },
+ {
+  "seq": 1337,
+  "es": "reforzar; fortalecer",
+  "esAlt": [
+   "intensificar"
+  ],
+  "theme": "opiniones-abstracto",
+  "examples": [
+   {
+    "zh": "我们要加强学习。",
+    "es": "Tenemos que reforzar el estudio."
+   },
+   {
+    "zh": "这两个国家加强了合作。",
+    "es": "Estos dos países han reforzado su cooperación."
+   }
+  ],
+  "mnemonic": "加 (añadir) + 强 (fuerte): hacer más fuerte."
+ },
+ {
+  "seq": 1338,
+  "es": "unirse a; entrar en; incorporarse",
+  "esAlt": [
+   "afiliarse",
+   "sumar"
+  ],
+  "theme": "sociedad",
+  "examples": [
+   {
+    "zh": "他加入了我们的队。",
+    "es": "Se unió a nuestro equipo."
+   },
+   {
+    "zh": "请加入一点儿盐。",
+    "es": "Añade un poco de sal, por favor."
+   }
+  ],
+  "mnemonic": "加 (añadir) + 入 (entrar): entrar sumándose."
+ },
+ {
+  "seq": 1339,
+  "es": "además; sumado a",
+  "esAlt": [
+   "y encima"
+  ],
+  "theme": "gramatica-funcion",
+  "examples": [
+   {
+    "zh": "天气很冷，加上下雨，我们不去了。",
+    "es": "Hace frío y, además, llueve; no vamos."
+   },
+   {
+    "zh": "他有经验，加上很努力，所以成功了。",
+    "es": "Tiene experiencia y, además, es muy trabajador, por eso tuvo éxito."
+   }
+  ],
+  "mnemonic": "加 (añadir) + 上 (encima): añadir encima."
+ },
+ {
+  "seq": 1340,
+  "es": "familia; hogar",
+  "esAlt": [
+   "núcleo familiar"
+  ],
+  "theme": "familia",
+  "examples": [
+   {
+    "zh": "我有一个幸福的家庭。",
+    "es": "Tengo una familia feliz."
+   },
+   {
+    "zh": "每个家庭都不一样。",
+    "es": "Cada familia es distinta."
+   }
+  ],
+  "mnemonic": "家 (hogar) + 庭 (patio): casa y patio."
+ },
+ {
+  "seq": 1341,
+  "es": "ciudad natal; pueblo natal",
+  "esAlt": [
+   "tierra natal"
+  ],
+  "theme": "familia",
+  "examples": [
+   {
+    "zh": "我很想念家乡。",
+    "es": "Echo mucho de menos mi tierra."
+   },
+   {
+    "zh": "他的家乡在南方。",
+    "es": "Su ciudad natal está en el sur."
+   }
+  ],
+  "mnemonic": "家 (hogar) + 乡 (campo): lugar de origen."
+ },
+ {
+  "seq": 1342,
+  "es": "¡ánimo!; repostar",
+  "esAlt": [
+   "echar gasolina"
+  ],
+  "theme": "deporte",
+  "examples": [
+   {
+    "zh": "加油，你一定能成功！",
+    "es": "¡Ánimo, seguro que lo logras!"
+   },
+   {
+    "zh": "我们去加油吧，车没油了。",
+    "es": "Vamos a echar gasolina, el coche se ha quedado sin."
+   }
+  ],
+  "mnemonic": "加 (añadir) + 油 (aceite/gasolina): echar combustible; en sentido figurado, animar."
+ },
+ {
+  "seq": 1343,
+  "es": "gasolinera",
+  "esAlt": [
+   "estación de servicio"
+  ],
+  "theme": "viajes-transporte",
+  "examples": [
+   {
+    "zh": "前面有一个加油站。",
+    "es": "Más adelante hay una gasolinera."
+   },
+   {
+    "zh": "这个加油站很大。",
+    "es": "Esta gasolinera es grande."
+   }
+  ],
+  "mnemonic": "加油 (echar gasolina) + 站 (estación): estación de combustible."
+ },
+ {
+  "seq": 1344,
+  "es": "padres de un alumno; progenitores",
+  "esAlt": [
+   "tutores",
+   "cabeza de familia"
+  ],
+  "theme": "educacion",
+  "examples": [
+   {
+    "zh": "老师今天见了家长。",
+    "es": "Hoy la profesora se reunió con los padres."
+   },
+   {
+    "zh": "家长们都很关心孩子的学习。",
+    "es": "Los padres se preocupan mucho por los estudios de sus hijos."
+   }
+  ],
+  "mnemonic": "家 (familia) + 长 (mayor): los mayores de la familia."
+ },
+ {
+  "seq": 1345,
+  "es": "falso; postizo",
+  "esAlt": [
+   "artificial",
+   "fingido"
+  ],
+  "theme": "opiniones-abstracto",
+  "examples": [
+   {
+    "zh": "这个包是假的。",
+    "es": "Este bolso es falso."
+   },
+   {
+    "zh": "他说的话是假的。",
+    "es": "Lo que dice es mentira."
+   }
+  ],
+  "mnemonic": ""
+ },
+ {
+  "seq": 1346,
+  "es": "precio",
+  "esAlt": [
+   "coste"
+  ],
+  "theme": "dinero-compras",
+  "examples": [
+   {
+    "zh": "这里的价格很便宜。",
+    "es": "Los precios de aquí son baratos."
+   },
+   {
+    "zh": "你知道这个东西的价格吗？",
+    "es": "¿Sabes el precio de esto?"
+   }
+  ],
+  "mnemonic": "价 (valor) + 格 (norma): valor fijado."
+ },
+ {
+  "seq": 1347,
+  "es": "precio",
+  "esAlt": [
+   "importe"
+  ],
+  "theme": "dinero-compras",
+  "examples": [
+   {
+    "zh": "这件衣服的价钱是多少？",
+    "es": "¿Cuál es el precio de esta prenda?"
+   },
+   {
+    "zh": "价钱太贵了，我不买。",
+    "es": "El precio es demasiado caro, no lo compro."
+   }
+  ],
+  "mnemonic": "价 (valor) + 钱 (dinero): valor en dinero."
+ },
+ {
+  "seq": 1348,
+  "es": "día festivo",
+  "esAlt": [
+   "vacaciones"
+  ],
+  "theme": "tiempo-clima",
+  "examples": [
+   {
+    "zh": "假日里，公园里人很多。",
+    "es": "En días festivos hay mucha gente en el parque."
+   },
+   {
+    "zh": "我们假日常去爬山。",
+    "es": "En los días libres solemos ir a escalar."
+   }
+  ],
+  "mnemonic": "假 (vacaciones) + 日 (día): día libre."
+ },
+ {
+  "seq": 1349,
+  "es": "restar; disminuir; reducir",
+  "esAlt": [
+   "quitar",
+   "rebajar"
+  ],
+  "theme": "vida-diaria",
+  "examples": [
+   {
+    "zh": "十减三等于七。",
+    "es": "Diez menos tres son siete."
+   },
+   {
+    "zh": "他最近减了五公斤。",
+    "es": "Últimamente ha bajado cinco kilos."
+   }
+  ],
+  "mnemonic": "减 lleva 氵 y 咸: originalmente, reducir el agua."
+ },
+ {
+  "seq": 1350,
+  "es": "aliviar; reducir",
+  "esAlt": [
+   "atenuar",
+   "aligerar"
+  ],
+  "theme": "salud-cuerpo",
+  "examples": [
+   {
+    "zh": "这个药可以减轻疼痛。",
+    "es": "Este medicamento puede aliviar el dolor."
+   },
+   {
+    "zh": "我想减轻他的负担。",
+    "es": "Quiero aligerar su carga."
+   }
+  ],
+  "mnemonic": "减 (reducir) + 轻 (ligero): reducir peso."
+ },
+ {
+  "seq": 1351,
+  "es": "disminuir; reducir",
+  "esAlt": [
+   "decrecer",
+   "recortar"
+  ],
+  "theme": "opiniones-abstracto",
+  "examples": [
+   {
+    "zh": "我们要减少用水。",
+    "es": "Tenemos que reducir el consumo de agua."
+   },
+   {
+    "zh": "最近下雨的天数减少了。",
+    "es": "Últimamente han disminuido los días de lluvia."
+   }
+  ],
+  "mnemonic": "减 (reducir) + 少 (poco): reducir a menos."
+ },
+ {
+  "seq": 1352,
+  "es": "hacer ejercicio; mantenerse en forma",
+  "esAlt": [
+   "entrenar",
+   "ponerse en forma"
+  ],
+  "theme": "deporte",
+  "examples": [
+   {
+    "zh": "他每天去健身。",
+    "es": "Va todos los días a hacer ejercicio."
+   },
+   {
+    "zh": "健身对身体很好。",
+    "es": "Hacer ejercicio es bueno para el cuerpo."
+   }
+  ],
+  "mnemonic": "健 (sano) + 身 (cuerpo): fortalecer el cuerpo."
+ },
+ {
+  "seq": 1353,
+  "es": "gimnasio",
+  "esAlt": [
+   "sala de fitness"
+  ],
+  "theme": "deporte",
+  "examples": [
+   {
+    "zh": "我们去健身房吧。",
+    "es": "Vamos al gimnasio."
+   },
+   {
+    "zh": "这家健身房有很多机器。",
+    "es": "Este gimnasio tiene muchas máquinas."
+   }
+  ],
+  "mnemonic": "健身 (ejercicio) + 房 (sala): sala de ejercicio."
+ },
+ {
+  "seq": 1354,
+  "es": "proponer; sugerencia",
+  "esAlt": [
+   "recomendar",
+   "aconsejar"
+  ],
+  "theme": "opiniones-abstracto",
+  "examples": [
+   {
+    "zh": "我建议你多休息。",
+    "es": "Te sugiero que descanses más."
+   },
+   {
+    "zh": "你有什么好建议吗？",
+    "es": "¿Tienes alguna buena sugerencia?"
+   }
+  ],
+  "mnemonic": "建 (establecer) + 议 (opinar): establecer una opinión."
+ },
+ {
+  "seq": 1355,
+  "es": "río (grande); Yangtsé",
+  "esAlt": [
+   "cauce",
+   "río"
+  ],
+  "theme": "naturaleza-medio-ambiente",
+  "examples": [
+   {
+    "zh": "这条江很宽。",
+    "es": "Este río es muy ancho."
+   },
+   {
+    "zh": "长江是中国最长的江。",
+    "es": "El Yangtsé es el río más largo de China."
+   }
+  ],
+  "mnemonic": "江 lleva 氵 (agua): un gran río."
+ },
+ {
+  "seq": 1356,
+  "es": "va a; (preposición) con ba",
+  "esAlt": [
+   "a punto de",
+   "llevar"
+  ],
+  "theme": "gramatica-funcion",
+  "examples": [
+   {
+    "zh": "他将去北京工作。",
+    "es": "Irá a trabajar a Pekín."
+   },
+   {
+    "zh": "会议将在明天举行。",
+    "es": "La reunión se celebrará mañana."
+   }
+  ],
+  "mnemonic": ""
+ },
+ {
+  "seq": 1357,
+  "es": "futuro; en el futuro",
+  "esAlt": [
+   "porvenir"
+  ],
+  "theme": "tiempo-clima",
+  "examples": [
+   {
+    "zh": "将来你想做什么？",
+    "es": "En el futuro, ¿qué quieres hacer?"
+   },
+   {
+    "zh": "我将来想当老师。",
+    "es": "De mayor quiero ser profesor."
+   }
+  ],
+  "mnemonic": "将 (ir a) + 来 (venir): lo que viene."
+ },
+ {
+  "seq": 1358,
+  "es": "estar a punto de; ir a",
+  "esAlt": [
+   "se dispone a"
+  ],
+  "theme": "gramatica-funcion",
+  "examples": [
+   {
+    "zh": "火车将要开了。",
+    "es": "El tren está a punto de salir."
+   },
+   {
+    "zh": "他将要毕业了。",
+    "es": "Está a punto de graduarse."
+   }
+  ],
+  "mnemonic": "将 (ir a) + 要 (querer): estar por ocurrir."
+ },
+ {
+  "seq": 1359,
+  "es": "premio; galardón",
+  "esAlt": [
+   "recompensa"
+  ],
+  "theme": "cultura-ocio",
+  "examples": [
+   {
+    "zh": "他得了一个大奖。",
+    "es": "Ganó un gran premio."
+   },
+   {
+    "zh": "这次比赛的奖很多。",
+    "es": "Este concurso tiene muchos premios."
+   }
+  ],
+  "mnemonic": "奖: premio; originalmente, animar con una recompensa."
+ },
+ {
+  "seq": 1360,
+  "es": "bonificación; premio en metálico",
+  "esAlt": [
+   "plus",
+   "gratificación"
+  ],
+  "theme": "dinero-compras",
+  "examples": [
+   {
+    "zh": "公司发了年终奖金。",
+    "es": "La empresa pagó la bonificación de fin de año."
+   },
+   {
+    "zh": "他得到了五千块奖金。",
+    "es": "Recibió cinco mil yuanes de premio."
+   }
+  ],
+  "mnemonic": "奖 (premio) + 金 (dinero): premio en dinero."
+ },
+ {
+  "seq": 1361,
+  "es": "beca",
+  "esAlt": [
+   "ayuda de estudios"
+  ],
+  "theme": "educacion",
+  "examples": [
+   {
+    "zh": "她拿到了奖学金。",
+    "es": "Ella ha conseguido una beca."
+   },
+   {
+    "zh": "这笔奖学金不少。",
+    "es": "Esta beca no es poca."
+   }
+  ],
+  "mnemonic": "奖 (premio) + 学 (estudio) + 金 (dinero): dinero de premio para estudiar."
+ },
+ {
+  "seq": 1362,
+  "es": "bajar; descender",
+  "esAlt": [
+   "caer",
+   "disminuir"
+  ],
+  "theme": "tiempo-clima",
+  "examples": [
+   {
+    "zh": "气温降到零度以下。",
+    "es": "La temperatura bajó por debajo de cero."
+   },
+   {
+    "zh": "飞机慢慢降下来了。",
+    "es": "El avión fue descendiendo poco a poco."
+   }
+  ],
+  "mnemonic": ""
+ },
+ {
+  "seq": 1363,
+  "es": "reducir; bajar",
+  "esAlt": [
+   "rebajar"
+  ],
+  "theme": "opiniones-abstracto",
+  "examples": [
+   {
+    "zh": "这样做可以降低成本。",
+    "es": "Hacerlo así puede reducir los costes."
+   },
+   {
+    "zh": "请把声音降低一点儿。",
+    "es": "Baja un poco la voz."
+   }
+  ],
+  "mnemonic": "降 (bajar) + 低 (bajo): bajar de nivel."
+ },
+ {
+  "seq": 1364,
+  "es": "bajar el precio; rebajar",
+  "esAlt": [
+   "abaratar"
+  ],
+  "theme": "dinero-compras",
+  "examples": [
+   {
+    "zh": "这个手机降价了。",
+    "es": "Este móvil ha bajado de precio."
+   },
+   {
+    "zh": "商店在降价卖衣服。",
+    "es": "La tienda vende la ropa con precios rebajados."
+   }
+  ],
+  "mnemonic": "降 (bajar) + 价 (precio): bajar precio."
+ },
+ {
+  "seq": 1365,
+  "es": "aterrizar; descender",
+  "esAlt": [
+   "posarse"
+  ],
+  "theme": "viajes-transporte",
+  "examples": [
+   {
+    "zh": "飞机降落在北京机场。",
+    "es": "El avión aterrizó en el aeropuerto de Pekín."
+   },
+   {
+    "zh": "飞机马上就要降落了。",
+    "es": "El avión está a punto de aterrizar."
+   }
+  ],
+  "mnemonic": "降 (bajar) + 落 (caer): bajar a tierra."
+ },
+ {
+  "seq": 1366,
+  "es": "bajar la temperatura; enfriarse",
+  "esAlt": [
+   "refrescar"
+  ],
+  "theme": "tiempo-clima",
+  "examples": [
+   {
+    "zh": "明天会降温。",
+    "es": "Mañana bajarán las temperaturas."
+   },
+   {
+    "zh": "天气降温了，多穿点儿衣服。",
+    "es": "Ha bajado la temperatura, abrígate más."
+   }
+  ],
+  "mnemonic": "降 (bajar) + 温 (temperatura): bajar la temperatura."
+ },
+ {
+  "seq": 1367,
+  "es": "entregar; pagar; hacer (amigos)",
+  "esAlt": [
+   "presentar",
+   "tratar"
+  ],
+  "theme": "vida-diaria",
+  "examples": [
+   {
+    "zh": "请把作业交给老师。",
+    "es": "Entrega la tarea al profesor."
+   },
+   {
+    "zh": "他在大学交了很多朋友。",
+    "es": "Hizo muchos amigos en la universidad."
+   }
+  ],
+  "mnemonic": ""
+ },
+ {
+  "seq": 1368,
+  "es": "orgulloso; arrogante",
+  "esAlt": [
+   "soberbio",
+   "engreído"
+  ],
+  "theme": "emociones-caracter",
+  "examples": [
+   {
+    "zh": "他是个骄傲的人。",
+    "es": "Es una persona arrogante."
+   },
+   {
+    "zh": "我为你感到骄傲。",
+    "es": "Estoy orgulloso de ti."
+   }
+  ],
+  "mnemonic": "骄 (altivo) + 傲 (soberbio): altanero."
+ },
+ {
+  "seq": 1369,
+  "es": "policía de tráfico",
+  "esAlt": [
+   "agente de tráfico"
+  ],
+  "theme": "trabajo",
+  "examples": [
+   {
+    "zh": "交警在路口指挥交通。",
+    "es": "El policía de tráfico dirige el tráfico en el cruce."
+   },
+   {
+    "zh": "交警让他停车。",
+    "es": "El policía de tráfico le hizo parar el coche."
+   }
+  ],
+  "mnemonic": "交通 (tráfico) + 警 (policía): policía del tráfico."
+ },
+ {
+  "seq": 1370,
+  "es": "intercambiar; comunicarse; intercambio",
+  "esAlt": [
+   "interactuar"
+  ],
+  "theme": "relaciones",
+  "examples": [
+   {
+    "zh": "我们应该多交流。",
+    "es": "Deberíamos comunicarnos más."
+   },
+   {
+    "zh": "他们进行了文化交流。",
+    "es": "Realizaron un intercambio cultural."
+   }
+  ],
+  "mnemonic": "交 (cruzar) + 流 (fluir): fluir entre dos."
+ },
+ {
+  "seq": 1371,
+  "es": "barrio periférico; afueras",
+  "esAlt": [
+   "suburbio",
+   "extrarradio"
+  ],
+  "theme": "sociedad",
+  "examples": [
+   {
+    "zh": "他住在郊区，上班要坐一个小时车。",
+    "es": "Vive en las afueras y tarda una hora en coche al trabajo."
+   },
+   {
+    "zh": "郊区的空气比市里好。",
+    "es": "El aire de las afueras es mejor que el del centro."
+   }
+  ],
+  "mnemonic": "郊 (afueras) + 区 (zona): zona de las afueras."
+ },
+ {
+  "seq": 1372,
+  "es": "tráfico; transporte",
+  "esAlt": [
+   "circulación",
+   "transportes"
+  ],
+  "theme": "viajes-transporte",
+  "examples": [
+   {
+    "zh": "这个城市的交通很方便。",
+    "es": "El transporte de esta ciudad es muy cómodo."
+   },
+   {
+    "zh": "早上的交通很拥挤。",
+    "es": "Por la mañana el tráfico está muy congestionado."
+   }
+  ],
+  "mnemonic": "交 (cruzar) + 通 (comunicar): cruce y comunicación de vías."
+ },
+ {
+  "seq": 1373,
+  "es": "entrenador; monitor",
+  "esAlt": [
+   "instructor",
+   "coach"
+  ],
+  "theme": "deporte",
+  "examples": [
+   {
+    "zh": "他是我们的足球教练。",
+    "es": "Él es nuestro entrenador de fútbol."
+   },
+   {
+    "zh": "教练让我们每天跑步。",
+    "es": "El entrenador nos manda correr todos los días."
+   }
+  ],
+  "mnemonic": "教 (enseñar) + 练 (practicar): quien enseña a practicar."
+ },
+ {
+  "seq": 1374,
+  "es": "profesor; docente",
+  "esAlt": [
+   "maestro"
+  ],
+  "theme": "trabajo",
+  "examples": [
+   {
+    "zh": "她是一名中学教师。",
+    "es": "Ella es profesora de secundaria."
+   },
+   {
+    "zh": "这所学校有很多教师。",
+    "es": "Esta escuela tiene muchos profesores."
+   }
+  ],
+  "mnemonic": "教 (enseñar) + 师 (maestro): maestro que enseña."
+ },
+ {
+  "seq": 1375,
+  "es": "catedrático; profesor universitario",
+  "esAlt": [
+   "profesor titular"
+  ],
+  "theme": "educacion",
+  "examples": [
+   {
+    "zh": "李教授给我们上课。",
+    "es": "El profesor Li nos da clase."
+   },
+   {
+    "zh": "他是大学教授。",
+    "es": "Es profesor universitario."
+   }
+  ],
+  "mnemonic": "教 (enseñar) + 授 (impartir): impartir enseñanza."
+ },
+ {
+  "seq": 1376,
+  "es": "enseñanza; docencia",
+  "esAlt": [
+   "instrucción"
+  ],
+  "theme": "educacion",
+  "examples": [
+   {
+    "zh": "老师的教学方法很好。",
+    "es": "El método de enseñanza de la profesora es muy bueno."
+   },
+   {
+    "zh": "这所学校的教学质量很高。",
+    "es": "La calidad docente de esta escuela es muy alta."
+   }
+  ],
+  "mnemonic": "教 (enseñar) + 学 (aprender): enseñar y aprender."
+ },
+ {
+  "seq": 1377,
+  "es": "educación; educar",
+  "esAlt": [
+   "instruir",
+   "formar"
+  ],
+  "theme": "educacion",
+  "examples": [
+   {
+    "zh": "父母要重视孩子的教育。",
+    "es": "Los padres deben dar importancia a la educación de sus hijos."
+   },
+   {
+    "zh": "老师教育我们要诚实。",
+    "es": "El profesor nos educa para ser honestos."
+   }
+  ],
+  "mnemonic": "教 (enseñar) + 育 (criar): enseñar y criar."
+ },
+ {
+  "seq": 1378,
+  "es": "llamarse; denominarse",
+  "esAlt": [
+   "se llama",
+   "recibir el nombre de"
+  ],
+  "theme": "gramatica-funcion",
+  "examples": [
+   {
+    "zh": "这种菜叫作什么？",
+    "es": "¿Cómo se llama este plato?"
+   },
+   {
+    "zh": "这个地方叫作小山村。",
+    "es": "Este lugar se llama el pueblo de la colina."
+   }
+  ],
+  "mnemonic": "叫 (llamar) + 作 (hacer): llamarse."
+ },
+ {
+  "seq": 1379,
+  "es": "calle; vía urbana",
+  "esAlt": [
+   "avenida",
+   "barrio (administrativo)"
+  ],
+  "theme": "sociedad",
+  "examples": [
+   {
+    "zh": "街道上有很多人。",
+    "es": "En la calle hay mucha gente."
+   },
+   {
+    "zh": "这条街道很干净。",
+    "es": "Esta calle está muy limpia."
+   }
+  ],
+  "mnemonic": "街 (calle) + 道 (camino): calle y camino."
+ },
+ {
+  "seq": 1380,
+  "es": "aceptar; recibir",
+  "esAlt": [
+   "admitir",
+   "acoger"
+  ],
+  "theme": "relaciones",
+  "examples": [
+   {
+    "zh": "我接受你的建议。",
+    "es": "Acepto tu sugerencia."
+   },
+   {
+    "zh": "他不能接受这个结果。",
+    "es": "Él no puede aceptar este resultado."
+   }
+  ],
+  "mnemonic": "接 (recibir) + 受 (aceptar): recibir y aceptar."
+ },
+ {
+  "seq": 1381,
+  "es": "a continuación; seguir",
+  "esAlt": [
+   "luego",
+   "proseguir"
+  ],
+  "theme": "gramatica-funcion",
+  "examples": [
+   {
+    "zh": "他先吃饭，接着看电视。",
+    "es": "Primero come y a continuación ve la televisión."
+   },
+   {
+    "zh": "你接着说吧。",
+    "es": "Sigue hablando."
+   }
+  ],
+  "mnemonic": "接 (conectar) + 着 (aspecto): enlazar con lo anterior."
+ },
+ {
+  "seq": 1382,
+  "es": "resultado; al final; consecuencia",
+  "esAlt": [
+   "desenlace",
+   "y entonces"
+  ],
+  "theme": "opiniones-abstracto",
+  "examples": [
+   {
+    "zh": "比赛的结果是二比一。",
+    "es": "El resultado del partido fue dos a uno."
+   },
+   {
+    "zh": "他很努力，结果成功了。",
+    "es": "Se esforzó mucho y al final tuvo éxito."
+   }
+  ],
+  "mnemonic": "结 (concluir, dar fruto) + 果 (fruto): el fruto final."
+ },
+ {
+  "seq": 1383,
+  "es": "días festivos",
+  "esAlt": [
+   "vacaciones y fiestas"
+  ],
+  "theme": "tiempo-clima",
+  "examples": [
+   {
+    "zh": "节假日的时候，景点人很多。",
+    "es": "En los días festivos, las atracciones están llenas de gente."
+   },
+   {
+    "zh": "节假日我们常回老家。",
+    "es": "En los días festivos solemos volver a nuestro pueblo."
+   }
+  ],
+  "mnemonic": "节 (fiesta) + 假 (vacaciones) + 日 (día): días de fiesta y descanso."
+ },
+ {
+  "seq": 1384,
+  "es": "ahorrar; economizar",
+  "esAlt": [
+   "economía (de recursos)"
+  ],
+  "theme": "naturaleza-medio-ambiente",
+  "examples": [
+   {
+    "zh": "我们要节约用水。",
+    "es": "Tenemos que ahorrar agua."
+   },
+   {
+    "zh": "节约时间就是节约生命。",
+    "es": "Ahorrar tiempo es ahorrar vida."
+   }
+  ],
+  "mnemonic": "节 (moderar) + 约 (restringir): moderar el gasto."
+ },
+ {
+  "seq": 1385,
+  "es": "pagar la cuenta",
+  "esAlt": [
+   "liquidar",
+   "cobrar"
+  ],
+  "theme": "comida",
+  "examples": [
+   {
+    "zh": "服务员，请结账。",
+    "es": "Camarero, la cuenta, por favor."
+   },
+   {
+    "zh": "我们在前台结账。",
+    "es": "Pagamos la cuenta en recepción."
+   }
+  ],
+  "mnemonic": "结 (cerrar) + 账 (cuenta): cerrar la cuenta."
+ },
+ {
+  "seq": 1386,
+  "es": "explicar; explicación",
+  "esAlt": [
+   "aclarar",
+   "justificar"
+  ],
+  "theme": "educacion",
+  "examples": [
+   {
+    "zh": "请你解释一下这个词。",
+    "es": "Por favor, explícame esta palabra."
+   },
+   {
+    "zh": "他没有解释为什么迟到。",
+    "es": "No explicó por qué llegó tarde."
+   }
+  ],
+  "mnemonic": "解 (desatar) + 释 (liberar): desatar dudas."
+ },
+ {
+  "seq": 1387,
+  "es": "de ahora en adelante; en el futuro",
+  "esAlt": [
+   "a partir de ahora"
+  ],
+  "theme": "tiempo-clima",
+  "examples": [
+   {
+    "zh": "今后我会更努力。",
+    "es": "De ahora en adelante me esforzaré más."
+   },
+   {
+    "zh": "今后有问题请告诉我。",
+    "es": "En el futuro, si tienes algún problema, dímelo."
+   }
+  ],
+  "mnemonic": "今 (ahora) + 后 (después): de ahora en adelante."
+ },
+ {
+  "seq": 1388,
+  "es": "solo; únicamente",
+  "esAlt": [
+   "apenas"
+  ],
+  "theme": "gramatica-funcion",
+  "examples": [
+   {
+    "zh": "仅此一次，下不为例。",
+    "es": "Solo esta vez, que no sirva de precedente."
+   },
+   {
+    "zh": "他仅有一个朋友。",
+    "es": "Solo tiene un amigo."
+   }
+  ],
+  "mnemonic": "仅 lleva 亻 (persona): solo una persona."
+ },
+ {
+  "seq": 1389,
+  "es": "aunque; a pesar de; sin reparo",
+  "esAlt": [
+   "no obstante",
+   "con toda libertad"
+  ],
+  "theme": "gramatica-funcion",
+  "examples": [
+   {
+    "zh": "尽管下雨，他还是来了。",
+    "es": "Aunque llovía, él vino de todos modos."
+   },
+   {
+    "zh": "有问题尽管问。",
+    "es": "Si tienes dudas, pregunta sin reparo."
+   }
+  ],
+  "mnemonic": "尽 (agotar) + 管 (importar): sin que importe."
+ },
+ {
+  "seq": 1390,
+  "es": "solamente; apenas",
+  "esAlt": [
+   "tan solo"
+  ],
+  "theme": "gramatica-funcion",
+  "examples": [
+   {
+    "zh": "他仅仅二十岁。",
+    "es": "Tiene solo veinte años."
+   },
+   {
+    "zh": "仅仅一天，他就学会了。",
+    "es": "En solo un día lo aprendió."
+   }
+  ],
+  "mnemonic": "仅 (solo) repetido: refuerza «solo»."
+ },
+ {
+  "seq": 1391,
+  "es": "nervioso; tenso; apretado",
+  "esAlt": [
+   "agobiado",
+   "ajustado"
+  ],
+  "theme": "emociones-caracter",
+  "examples": [
+   {
+    "zh": "考试以前我很紧张。",
+    "es": "Antes del examen estoy muy nervioso."
+   },
+   {
+    "zh": "最近的时间很紧张。",
+    "es": "Últimamente voy muy justo de tiempo."
+   }
+  ],
+  "mnemonic": "紧 (apretado) + 张 (estirar): cuerda tensa."
+ },
+ {
+  "seq": 1392,
+  "es": "entrar; ingresar",
+  "esAlt": [
+   "adentrarse"
+  ],
+  "theme": "vida-diaria",
+  "examples": [
+   {
+    "zh": "请进入教室。",
+    "es": "Por favor, entren en el aula."
+   },
+   {
+    "zh": "我们进入了新的一年。",
+    "es": "Hemos entrado en un nuevo año."
+   }
+  ],
+  "mnemonic": "进 (avanzar) + 入 (entrar): avanzar hacia dentro."
+ },
+ {
+  "seq": 1393,
+  "es": "realizar; llevar a cabo",
+  "esAlt": [
+   "efectuar",
+   "estar en curso"
+  ],
+  "theme": "gramatica-funcion",
+  "examples": [
+   {
+    "zh": "会议正在进行。",
+    "es": "La reunión está en curso."
+   },
+   {
+    "zh": "他们对这个问题进行了研究。",
+    "es": "Llevaron a cabo una investigación sobre este asunto."
+   }
+  ],
+  "mnemonic": "进 (avanzar) + 行 (proceder): avanzar en un proceso."
+ },
+ {
+  "seq": 1394,
+  "es": "prohibir; prohibición",
+  "esAlt": [
+   "vedar"
+  ],
+  "theme": "sociedad",
+  "examples": [
+   {
+    "zh": "这里禁止吸烟。",
+    "es": "Aquí está prohibido fumar."
+   },
+   {
+    "zh": "图书馆里禁止大声说话。",
+    "es": "En la biblioteca está prohibido hablar alto."
+   }
+  ],
+  "mnemonic": "禁 (prohibir) + 止 (detener): prohibir y detener."
+ },
+ {
+  "seq": 1395,
+  "es": "magnífico; brillante",
+  "esAlt": [
+   "espléndido",
+   "fantástico"
+  ],
+  "theme": "cultura-ocio",
+  "examples": [
+   {
+    "zh": "这场比赛真精彩！",
+    "es": "¡Este partido es fantástico!"
+   },
+   {
+    "zh": "他的表演很精彩。",
+    "es": "Su actuación es brillante."
+   }
+  ],
+  "mnemonic": "精 (fino) + 彩 (color): fino y colorido."
+ },
+ {
+  "seq": 1396,
+  "es": "economía; económico",
+  "esAlt": [
+   "finanzas",
+   "rentable"
+  ],
+  "theme": "sociedad",
+  "examples": [
+   {
+    "zh": "中国的经济发展很快。",
+    "es": "La economía de China se desarrolla rápido."
+   },
+   {
+    "zh": "他在大学学经济。",
+    "es": "Estudia economía en la universidad."
+   }
+  ],
+  "mnemonic": "经 (gestionar) + 济 (ayudar): administrar y ayudar a la sociedad."
+ },
+ {
+  "seq": 1397,
+  "es": "ópera de Pekín",
+  "esAlt": [
+   "ópera china"
+  ],
+  "theme": "cultura-ocio",
+  "examples": [
+   {
+    "zh": "爷爷很爱听京剧。",
+    "es": "Al abuelo le encanta escuchar ópera de Pekín."
+   },
+   {
+    "zh": "我们明天去看京剧。",
+    "es": "Mañana vamos a ver ópera de Pekín."
+   }
+  ],
+  "mnemonic": "京 (capital) + 剧 (teatro): teatro de la capital."
+ },
+ {
+  "seq": 1398,
+  "es": "experimentar; vivir; experiencia",
+  "esAlt": [
+   "pasar por",
+   "vivencia"
+  ],
+  "theme": "opiniones-abstracto",
+  "examples": [
+   {
+    "zh": "他经历了很多困难。",
+    "es": "Ha pasado por muchas dificultades."
+   },
+   {
+    "zh": "这是一次难忘的经历。",
+    "es": "Es una experiencia inolvidable."
+   }
+  ],
+  "mnemonic": "经 (pasar por) + 历 (recorrer): recorrer vivencias."
+ },
+ {
+  "seq": 1399,
+  "es": "experiencia",
+  "esAlt": [
+   "práctica",
+   "saber hacer"
+  ],
+  "theme": "trabajo",
+  "examples": [
+   {
+    "zh": "他有很多工作经验。",
+    "es": "Tiene mucha experiencia laboral."
+   },
+   {
+    "zh": "你可以说说你的经验吗？",
+    "es": "¿Puedes contar tu experiencia?"
+   }
+  ],
+  "mnemonic": "经 (pasar por) + 验 (comprobar): lo comprobado al vivirlo."
+ },
+ {
+  "seq": 1400,
+  "es": "policía; agente",
+  "esAlt": [
+   "agente de policía"
+  ],
+  "theme": "sociedad",
+  "examples": [
+   {
+    "zh": "警察在路口帮助老人。",
+    "es": "El policía ayuda a un anciano en el cruce."
+   },
+   {
+    "zh": "请你打电话给警察。",
+    "es": "Por favor, llama a la policía."
+   }
+  ],
+  "mnemonic": "警 (alertar) + 察 (observar): quien vigila."
+ },
+ {
+  "seq": 1401,
+  "es": "atracción turística; lugar de interés",
+  "esAlt": [
+   "sitio de interés"
+  ],
+  "theme": "viajes-transporte",
+  "examples": [
+   {
+    "zh": "这个城市有很多景点。",
+    "es": "Esta ciudad tiene muchos lugares de interés."
+   },
+   {
+    "zh": "我们今天去了三个景点。",
+    "es": "Hoy fuimos a tres atracciones turísticas."
+   }
+  ],
+  "mnemonic": "景 (paisaje) + 点 (punto): puntos de interés."
+ },
+ {
+  "seq": 1402,
+  "es": "zona turística; área paisajística",
+  "esAlt": [
+   "parque turístico"
+  ],
+  "theme": "viajes-transporte",
+  "examples": [
+   {
+    "zh": "这个景区很大。",
+    "es": "Esta zona turística es muy grande."
+   },
+   {
+    "zh": "景区里有很多游客。",
+    "es": "En la zona turística hay muchos turistas."
+   }
+  ],
+  "mnemonic": "景 (paisaje) + 区 (zona): zona de paisaje."
+ },
+ {
+  "seq": 1403,
+  "es": "paisaje; vista",
+  "esAlt": [
+   "escenario"
+  ],
+  "theme": "naturaleza-medio-ambiente",
+  "examples": [
+   {
+    "zh": "山上的景色非常美。",
+    "es": "El paisaje de la montaña es precioso."
+   },
+   {
+    "zh": "我喜欢欣赏这里的景色。",
+    "es": "Me gusta contemplar las vistas de este lugar."
+   }
+  ],
+  "mnemonic": "景 (vista) + 色 (aspecto): aspecto del paisaje."
+ },
+ {
+  "seq": 1404,
+  "es": "inesperadamente; sorprendentemente",
+  "esAlt": [
+   "¡mira que!",
+   "hasta el punto de"
+  ],
+  "theme": "gramatica-funcion",
+  "examples": [
+   {
+    "zh": "他竟然忘了自己的生日。",
+    "es": "Increíblemente, se olvidó de su propio cumpleaños."
+   },
+   {
+    "zh": "这么简单的事，他竟然不会。",
+    "es": "Con lo sencillo que es, resulta que no sabe."
+   }
+  ],
+  "mnemonic": "竟 (al final) + 然 (así): resulta que así."
+ },
+ {
+  "seq": 1405,
+  "es": "competir; competencia",
+  "esAlt": [
+   "rivalizar"
+  ],
+  "theme": "trabajo",
+  "examples": [
+   {
+    "zh": "公司之间的竞争很激烈。",
+    "es": "La competencia entre empresas es muy fuerte."
+   },
+   {
+    "zh": "他们竞争同一个工作。",
+    "es": "Compiten por el mismo puesto."
+   }
+  ],
+  "mnemonic": "竞 (competir) + 争 (disputar): competir y disputar."
+ },
+ {
+  "seq": 1406,
+  "es": "espejo",
+  "esAlt": [
+   "luna"
+  ],
+  "theme": "casa",
+  "examples": [
+   {
+    "zh": "她在镜子前化妆。",
+    "es": "Ella se maquilla frente al espejo."
+   },
+   {
+    "zh": "墙上有一面大镜子。",
+    "es": "En la pared hay un espejo grande."
+   }
+  ],
+  "mnemonic": "镜 (espejo, lleva 金 metal) + 子 (sufijo nominal): espejo de metal."
+ },
+ {
+  "seq": 1407,
+  "es": "en realidad; al fin y al cabo",
+  "esAlt": [
+   "a fin de cuentas",
+   "finalmente"
+  ],
+  "theme": "gramatica-funcion",
+  "examples": [
+   {
+    "zh": "你究竟想做什么？",
+    "es": "¿Qué es lo que quieres hacer exactamente?"
+   },
+   {
+    "zh": "究竟是谁做的？",
+    "es": "¿Quién lo hizo realmente?"
+   }
+  ],
+  "mnemonic": "究 (indagar) + 竟 (al final): indagar hasta el final."
+ },
+ {
+  "seq": 1408,
+  "es": "precisamente; simplemente",
+  "esAlt": [
+   "justamente",
+   "aunque"
+  ],
+  "theme": "gramatica-funcion",
+  "examples": [
+   {
+    "zh": "他就是我的老师。",
+    "es": "Él es precisamente mi profesor."
+   },
+   {
+    "zh": "你就是不听，我也要说。",
+    "es": "Aunque no escuches, lo voy a decir igualmente."
+   }
+  ],
+  "mnemonic": "就 (justo) + 是 (ser): precisamente es."
+ },
+ {
+  "seq": 1409,
+  "es": "levantar; elevar; citar",
+  "esAlt": [
+   "alzar",
+   "proponer"
+  ],
+  "theme": "vida-diaria",
+  "examples": [
+   {
+    "zh": "请举手回答问题。",
+    "es": "Por favor, levante la mano para responder."
+   },
+   {
+    "zh": "他举了一个例子。",
+    "es": "Puso un ejemplo."
+   }
+  ],
+  "mnemonic": ""
+ },
+ {
+  "seq": 1410,
+  "es": "organizar; celebrar",
+  "esAlt": [
+   "convocar",
+   "hacer (evento)"
+  ],
+  "theme": "cultura-ocio",
+  "examples": [
+   {
+    "zh": "学校举办了一次比赛。",
+    "es": "La escuela organizó un concurso."
+   },
+   {
+    "zh": "这个活动由我们公司举办。",
+    "es": "Esta actividad la organiza nuestra empresa."
+   }
+  ],
+  "mnemonic": "举 (levantar) + 办 (gestionar): sacar adelante un evento."
+ },
+ {
+  "seq": 1411,
+  "es": "poner un ejemplo",
+  "esAlt": [
+   "ejemplificar"
+  ],
+  "theme": "educacion",
+  "examples": [
+   {
+    "zh": "你能举例说明吗？",
+    "es": "¿Puedes explicarlo con un ejemplo?"
+   },
+   {
+    "zh": "老师常常举例子给我们听。",
+    "es": "El profesor nos pone ejemplos a menudo."
+   }
+  ],
+  "mnemonic": "举 (citar) + 例 (ejemplo): citar un ejemplo."
+ },
+ {
+  "seq": 1412,
+  "es": "celebrar; llevar a cabo",
+  "esAlt": [
+   "tener lugar",
+   "efectuar"
+  ],
+  "theme": "cultura-ocio",
+  "examples": [
+   {
+    "zh": "运动会将在周五举行。",
+    "es": "Los juegos deportivos se celebrarán el viernes."
+   },
+   {
+    "zh": "他们举行了一个小型聚会。",
+    "es": "Celebraron una pequeña reunión."
+   }
+  ],
+  "mnemonic": "举 (levantar) + 行 (realizar): llevar adelante un acto."
+ },
+ {
+  "seq": 1413,
+  "es": "reunirse; juntarse",
+  "esAlt": [
+   "congregarse"
+  ],
+  "theme": "relaciones",
+  "examples": [
+   {
+    "zh": "同学们今天聚在一起。",
+    "es": "Los compañeros se reúnen hoy."
+   },
+   {
+    "zh": "朋友们常常聚一聚。",
+    "es": "Los amigos suelen quedar de vez en cuando."
+   }
+  ],
+  "mnemonic": "聚 reúne varias personas en un lugar."
+ },
+ {
+  "seq": 1414,
+  "es": "comer juntos; comida de grupo",
+  "esAlt": [
+   "comida de equipo"
+  ],
+  "theme": "comida",
+  "examples": [
+   {
+    "zh": "我们今晚公司聚餐。",
+    "es": "Esta noche cenamos juntos los de la empresa."
+   },
+   {
+    "zh": "周末家人常常聚餐。",
+    "es": "Los fines de semana la familia suele comer junta."
+   }
+  ],
+  "mnemonic": "聚 (reunirse) + 餐 (comida): reunirse a comer."
+ },
+ {
+  "seq": 1415,
+  "es": "reunión; encuentro; reunirse",
+  "esAlt": [
+   "fiesta",
+   "quedada"
+  ],
+  "theme": "relaciones",
+  "examples": [
+   {
+    "zh": "周末有一个同学聚会。",
+    "es": "El fin de semana hay una reunión de compañeros."
+   },
+   {
+    "zh": "我们很久没有聚会了。",
+    "es": "Hace mucho que no nos reunimos."
+   }
+  ],
+  "mnemonic": "聚 (reunirse) + 会 (reunión): reunión."
+ },
+ {
+  "seq": 1416,
+  "es": "rechazar; negarse",
+  "esAlt": [
+   "declinar"
+  ],
+  "theme": "relaciones",
+  "examples": [
+   {
+    "zh": "他拒绝了我的邀请。",
+    "es": "Rechazó mi invitación."
+   },
+   {
+    "zh": "我不好意思拒绝他。",
+    "es": "Me da vergüenza decirle que no."
+   }
+  ],
+  "mnemonic": "拒 (resistir) + 绝 (cortar): cortar de raíz."
+ },
+ {
+  "seq": 1417,
+  "es": "distancia; estar a... de",
+  "esAlt": [
+   "lejanía",
+   "separarse de"
+  ],
+  "theme": "viajes-transporte",
+  "examples": [
+   {
+    "zh": "这里距离火车站很近。",
+    "es": "Aquí está muy cerca de la estación de tren."
+   },
+   {
+    "zh": "他们之间有一点儿距离。",
+    "es": "Hay un poco de distancia entre ellos."
+   }
+  ],
+  "mnemonic": "距 (distancia) + 离 (separar): separación."
+ },
+ {
+  "seq": 1418,
+  "es": "teatro (edificio)",
+  "esAlt": [
+   "sala de teatro"
+  ],
+  "theme": "cultura-ocio",
+  "examples": [
+   {
+    "zh": "他们在剧院里演出。",
+    "es": "Actúan en el teatro."
+   },
+   {
+    "zh": "这家剧院很大。",
+    "es": "Este teatro es grande."
+   }
+  ],
+  "mnemonic": "剧 (drama) + 院 (edificio): edificio de teatro."
+ },
+ {
+  "seq": 1419,
+  "es": "bromear; tomar el pelo",
+  "esAlt": [
+   "gastar una broma"
+  ],
+  "theme": "relaciones",
+  "examples": [
+   {
+    "zh": "别开玩笑了，我是认真的。",
+    "es": "No bromees, hablo en serio."
+   },
+   {
+    "zh": "他喜欢开玩笑。",
+    "es": "Le gusta bromear."
+   }
+  ],
+  "mnemonic": "开 (abrir) + 玩笑 (broma): abrir una broma."
+ },
+ {
+  "seq": 1420,
+  "es": "opinión; punto de vista",
+  "esAlt": [
+   "parecer",
+   "visión"
+  ],
+  "theme": "opiniones-abstracto",
+  "examples": [
+   {
+    "zh": "你对这件事有什么看法？",
+    "es": "¿Qué opinas de este asunto?"
+   },
+   {
+    "zh": "每个人的看法都不一样。",
+    "es": "Cada persona tiene un punto de vista diferente."
+   }
+  ],
+  "mnemonic": "看 (mirar) + 法 (manera): manera de mirar."
+ },
+ {
+  "seq": 1421,
+  "es": "asar; hornear; tostar",
+  "esAlt": [
+   "cocinar al horno"
+  ],
+  "theme": "comida",
+  "examples": [
+   {
+    "zh": "妈妈在烤蛋糕。",
+    "es": "Mamá está horneando una tarta."
+   },
+   {
+    "zh": "我们晚上烤肉吃。",
+    "es": "Por la noche asamos carne para comer."
+   }
+  ],
+  "mnemonic": "烤 lleva 火 (fuego): cocinar al fuego."
+ },
+ {
+  "seq": 1422,
+  "es": "considerar; pensar en",
+  "esAlt": [
+   "sopesar",
+   "tener en cuenta"
+  ],
+  "theme": "opiniones-abstracto",
+  "examples": [
+   {
+    "zh": "我需要考虑一下。",
+    "es": "Necesito pensarlo un poco."
+   },
+   {
+    "zh": "你要多考虑别人的感受。",
+    "es": "Debes pensar más en los sentimientos de los demás."
+   }
+  ],
+  "mnemonic": "考 (examinar) + 虑 (pensar): examinar con la mente."
+ },
+ {
+  "seq": 1423,
+  "es": "examinando; candidato (a un examen)",
+  "esAlt": [
+   "aspirante"
+  ],
+  "theme": "educacion",
+  "examples": [
+   {
+    "zh": "考生们都很紧张。",
+    "es": "Todos los examinandos están nerviosos."
+   },
+   {
+    "zh": "今年有很多考生。",
+    "es": "Este año hay muchos candidatos."
+   }
+  ],
+  "mnemonic": "考 (examen) + 生 (estudiante): estudiante que se examina."
+ },
+ {
+  "seq": 1424,
+  "es": "clasificador de árboles y plantas",
+  "esAlt": [
+   "unidad (planta)"
+  ],
+  "theme": "gramatica-funcion",
+  "examples": [
+   {
+    "zh": "院子里有一棵大树。",
+    "es": "En el patio hay un árbol grande."
+   },
+   {
+    "zh": "我种了三棵花。",
+    "es": "Planté tres flores."
+   }
+  ],
+  "mnemonic": "棵 lleva 木 (árbol): clasificador de árboles."
+ },
+ {
+  "seq": 1425,
+  "es": "ciencia y tecnología",
+  "esAlt": [
+   "tecnociencia"
+  ],
+  "theme": "tecnologia-comunicacion",
+  "examples": [
+   {
+    "zh": "科技让生活更方便。",
+    "es": "La ciencia y la tecnología hacen la vida más cómoda."
+   },
+   {
+    "zh": "他在一家科技公司工作。",
+    "es": "Trabaja en una empresa tecnológica."
+   }
+  ],
+  "mnemonic": "科 (ciencia) + 技 (técnica): ciencia y técnica."
+ },
+ {
+  "seq": 1426,
+  "es": "ciencia; científico",
+  "esAlt": [
+   "conocimiento científico"
+  ],
+  "theme": "educacion",
+  "examples": [
+   {
+    "zh": "他很爱学科学。",
+    "es": "Le gusta mucho estudiar ciencias."
+   },
+   {
+    "zh": "这个办法很科学。",
+    "es": "Este método es muy científico."
+   }
+  ],
+  "mnemonic": "科 (disciplina) + 学 (estudio): estudio de disciplinas."
+ },
+ {
+  "seq": 1427,
+  "es": "toser",
+  "esAlt": [
+   "carraspear"
+  ],
+  "theme": "salud-cuerpo",
+  "examples": [
+   {
+    "zh": "他咳了几声。",
+    "es": "Tosió unas cuantas veces."
+   },
+   {
+    "zh": "我感冒了，一直咳。",
+    "es": "Estoy resfriado y no paro de toser."
+   }
+  ],
+  "mnemonic": "咳 lleva 口 (boca): sonido de la boca."
+ },
+ {
+  "seq": 1428,
+  "es": "toser; tos",
+  "esAlt": [
+   "acceso de tos"
+  ],
+  "theme": "salud-cuerpo",
+  "examples": [
+   {
+    "zh": "我晚上咳嗽得厉害。",
+    "es": "Por la noche toso mucho."
+   },
+   {
+    "zh": "咳嗽的时候要用手捂住嘴。",
+    "es": "Al toser, hay que taparse la boca con la mano."
+   }
+  ],
+  "mnemonic": "咳 + 嗽 (ambos con 口 boca): toser."
+ },
+ {
+  "seq": 1429,
+  "es": "lástima; qué pena",
+  "esAlt": [
+   "desafortunadamente",
+   "pena"
+  ],
+  "theme": "emociones-caracter",
+  "examples": [
+   {
+    "zh": "这么好的机会，真可惜！",
+    "es": "¡Qué pena, una oportunidad tan buena!"
+   },
+   {
+    "zh": "可惜他不能来。",
+    "es": "Es una pena que él no pueda venir."
+   }
+  ],
+  "mnemonic": "可 (digno de) + 惜 (lamentar): digno de lamentarse."
+ },
+ {
+  "seq": 1430,
+  "es": "gramo; vencer",
+  "esAlt": [
+   "g"
+  ],
+  "theme": "gramatica-funcion",
+  "examples": [
+   {
+    "zh": "请给我二百克肉。",
+    "es": "Deme doscientos gramos de carne."
+   },
+   {
+    "zh": "这个苹果有三百克。",
+    "es": "Esta manzana pesa trescientos gramos."
+   }
+  ],
+  "mnemonic": "克 es la transcripción de «gramo»; también significa «vencer»."
+ },
+ {
+  "seq": 1431,
+  "es": "curso; asignatura",
+  "esAlt": [
+   "programa",
+   "materia"
+  ],
+  "theme": "educacion",
+  "examples": [
+   {
+    "zh": "这门课程很有意思。",
+    "es": "Este curso es muy interesante."
+   },
+   {
+    "zh": "我们的课程从九点开始。",
+    "es": "Nuestras clases empiezan a las nueve."
+   }
+  ],
+  "mnemonic": "课 (clase) + 程 (trayecto): recorrido de clases."
+ },
+ {
+  "seq": 1432,
+  "es": "educado; cortés; no hay de qué",
+  "esAlt": [
+   "formal",
+   "amable"
+  ],
+  "theme": "relaciones",
+  "examples": [
+   {
+    "zh": "不要客气，请坐。",
+    "es": "No hace falta tanta formalidad, siéntese."
+   },
+   {
+    "zh": "他对人很客气。",
+    "es": "Es muy cortés con la gente."
+   }
+  ],
+  "mnemonic": "客 (invitado) + 气 (aire/actitud): actitud de invitado."
+ },
+ {
+  "seq": 1433,
+  "es": "aula; clase",
+  "esAlt": [
+   "salón de clases"
+  ],
+  "theme": "educacion",
+  "examples": [
+   {
+    "zh": "课堂上不能说话。",
+    "es": "En clase no se puede hablar."
+   },
+   {
+    "zh": "老师在课堂上讲了很多。",
+    "es": "El profesor explicó mucho en clase."
+   }
+  ],
+  "mnemonic": "课 (lección) + 堂 (sala): sala de lecciones."
+ },
+ {
+  "seq": 1434,
+  "es": "salón; sala de estar",
+  "esAlt": [
+   "sala"
+  ],
+  "theme": "casa",
+  "examples": [
+   {
+    "zh": "客人在客厅里坐着。",
+    "es": "Los invitados están sentados en el salón."
+   },
+   {
+    "zh": "我们的客厅很大。",
+    "es": "Nuestro salón es muy grande."
+   }
+  ],
+  "mnemonic": "客 (invitado) + 厅 (sala): sala de invitados."
+ },
+ {
+  "seq": 1435,
+  "es": "seguro; afirmar; afirmativo",
+  "esAlt": [
+   "sin duda",
+   "confirmar"
+  ],
+  "theme": "opiniones-abstracto",
+  "examples": [
+   {
+    "zh": "他肯定会来的。",
+    "es": "Seguro que vendrá."
+   },
+   {
+    "zh": "老师肯定了他的想法。",
+    "es": "El profesor aprobó su idea."
+   }
+  ],
+  "mnemonic": "肯 (estar dispuesto) + 定 (fijar): asentir con firmeza."
+ },
+ {
+  "seq": 1436,
+  "es": "vacío; cielo; en vano",
+  "esAlt": [
+   "hueco"
+  ],
+  "theme": "vida-diaria",
+  "examples": [
+   {
+    "zh": "这个盒子是空的。",
+    "es": "Esta caja está vacía."
+   },
+   {
+    "zh": "我们白跑了一趟，空手而回。",
+    "es": "Hicimos el viaje en vano, volvimos con las manos vacías."
+   }
+  ],
+  "mnemonic": "空 lleva 穴 (agujero) + 工: un hueco."
+ },
+ {
+  "seq": 1437,
+  "es": "aire",
+  "esAlt": [
+   "atmósfera"
+  ],
+  "theme": "naturaleza-medio-ambiente",
+  "examples": [
+   {
+    "zh": "这里的空气很新鲜。",
+    "es": "El aire de aquí es muy fresco."
+   },
+   {
+    "zh": "大城市的空气不太好。",
+    "es": "En las grandes ciudades el aire no es muy bueno."
+   }
+  ],
+  "mnemonic": "空 (cielo) + 气 (aire): aire del cielo."
+ },
+ {
+  "seq": 1438,
+  "es": "me temo que; probablemente",
+  "esAlt": [
+   "seguramente",
+   "quizá"
+  ],
+  "theme": "gramatica-funcion",
+  "examples": [
+   {
+    "zh": "恐怕明天要下雨。",
+    "es": "Me temo que mañana lloverá."
+   },
+   {
+    "zh": "他恐怕不会同意。",
+    "es": "Me temo que no estará de acuerdo."
+   }
+  ],
+  "mnemonic": "恐 (temer) + 怕 (temer): temer."
+ },
+ {
+  "seq": 1439,
+  "es": "tiempo libre; hueco; vaciar",
+  "esAlt": [
+   "libre",
+   "disponible"
+  ],
+  "theme": "tiempo-clima",
+  "examples": [
+   {
+    "zh": "你明天有空吗？",
+    "es": "¿Tienes tiempo libre mañana?"
+   },
+   {
+    "zh": "这个座位是空着的。",
+    "es": "Este asiento está libre."
+   }
+  ],
+  "mnemonic": "空 lleva 穴 (agujero): un hueco; leído kòng, espacio o tiempo libre."
+ },
+ {
+  "seq": 1440,
+  "es": "lengua hablada; expresión oral",
+  "esAlt": [
+   "coloquial"
+  ],
+  "theme": "educacion",
+  "examples": [
+   {
+    "zh": "我想提高汉语口语。",
+    "es": "Quiero mejorar mi chino hablado."
+   },
+   {
+    "zh": "口语和书面语不太一样。",
+    "es": "La lengua hablada y la escrita no son iguales."
+   }
+  ],
+  "mnemonic": "口 (boca) + 语 (lengua): lengua de la boca."
+ },
+ {
+  "seq": 1441,
+  "es": "amargo; penoso",
+  "esAlt": [
+   "duro",
+   "sufrido"
+  ],
+  "theme": "comida",
+  "examples": [
+   {
+    "zh": "这个药太苦了。",
+    "es": "Esta medicina es demasiado amarga."
+   },
+   {
+    "zh": "他从小生活很苦。",
+    "es": "Desde pequeño ha tenido una vida muy dura."
+   }
+  ],
+  "mnemonic": "苦 lleva 艹 (hierba): una planta amarga."
+ },
+ {
+  "seq": 1442,
+  "es": "comida rápida",
+  "esAlt": [
+   "fast food"
+  ],
+  "theme": "comida",
+  "examples": [
+   {
+    "zh": "午饭我们吃快餐。",
+    "es": "Para el almuerzo comemos comida rápida."
+   },
+   {
+    "zh": "快餐店里人很多。",
+    "es": "En el restaurante de comida rápida hay mucha gente."
+   }
+  ],
+  "mnemonic": "快 (rápido) + 餐 (comida): comida rápida."
+ },
+ {
+  "seq": 1443,
+  "es": "mensajería exprés; envío urgente",
+  "esAlt": [
+   "paquetería"
+  ],
+  "theme": "dinero-compras",
+  "examples": [
+   {
+    "zh": "我的快递明天到。",
+    "es": "Mi paquete llega mañana."
+   },
+   {
+    "zh": "你收到快递了吗？",
+    "es": "¿Has recibido el paquete?"
+   }
+  ],
+  "mnemonic": "快 (rápido) + 递 (entregar): entrega rápida."
+ },
+ {
+  "seq": 1444,
+  "es": "rápido; veloz",
+  "esAlt": [
+   "ágil"
+  ],
+  "theme": "opiniones-abstracto",
+  "examples": [
+   {
+    "zh": "这个城市发展得很快速。",
+    "es": "Esta ciudad se desarrolla muy rápido."
+   },
+   {
+    "zh": "火车快速地开过去了。",
+    "es": "El tren pasó a toda velocidad."
+   }
+  ],
+  "mnemonic": "快 (rápido) + 速 (velocidad): rápido."
+ },
+ {
+  "seq": 1445,
+  "es": "sueño; cansado; atrapado",
+  "esAlt": [
+   "con sueño",
+   "acorralar"
+  ],
+  "theme": "salud-cuerpo",
+  "examples": [
+   {
+    "zh": "我很困，想睡觉。",
+    "es": "Tengo mucho sueño, quiero dormir."
+   },
+   {
+    "zh": "我们被大雪困在山里了。",
+    "es": "Nos quedamos atrapados en la montaña por la nieve."
+   }
+  ],
+  "mnemonic": "困 muestra un árbol 木 encerrado en 口: atrapado."
+ },
+ {
+  "seq": 1446,
+  "es": "difícil; dificultad",
+  "esAlt": [
+   "complicado",
+   "apuro"
+  ],
+  "theme": "opiniones-abstracto",
+  "examples": [
+   {
+    "zh": "他遇到了很大的困难。",
+    "es": "Se ha topado con una gran dificultad."
+   },
+   {
+    "zh": "学习汉语有点儿困难。",
+    "es": "Aprender chino es un poco difícil."
+   }
+  ],
+  "mnemonic": "困 (atrapado) + 难 (difícil): difícil y atascado."
+ },
+ {
+  "seq": 1447,
+  "es": "tirar; arrastrar; tocar (violín)",
+  "esAlt": [
+   "jalar"
+  ],
+  "theme": "vida-diaria",
+  "examples": [
+   {
+    "zh": "请你拉一下门。",
+    "es": "Por favor, tira de la puerta."
+   },
+   {
+    "zh": "他会拉小提琴。",
+    "es": "Sabe tocar el violín."
+   }
+  ],
+  "mnemonic": "拉 lleva 扌 (mano): tirar con la mano."
+ },
+ {
+  "seq": 1448,
+  "es": "basura; desechos",
+  "esAlt": [
+   "residuos"
+  ],
+  "theme": "casa",
+  "examples": [
+   {
+    "zh": "请把垃圾扔到垃圾桶里。",
+    "es": "Por favor, tira la basura al cubo."
+   },
+   {
+    "zh": "我们要分类处理垃圾。",
+    "es": "Debemos clasificar la basura."
+   }
+  ],
+  "mnemonic": "垃 y 圾 llevan 土 (tierra): suciedad."
+ },
+ {
+  "seq": 1449,
+  "es": "picante",
+  "esAlt": [
+   "que pica"
+  ],
+  "theme": "comida",
+  "examples": [
+   {
+    "zh": "这个菜太辣了。",
+    "es": "Este plato está demasiado picante."
+   },
+   {
+    "zh": "你吃辣的吗？",
+    "es": "¿Comes cosas picantes?"
+   }
+  ],
+  "mnemonic": "辣 lleva 辛 (picante) + 束: sabor que pica."
+ },
+ {
+  "seq": 1450,
+  "es": "no dar tiempo; ser demasiado tarde",
+  "esAlt": [
+   "no llegar a tiempo"
+  ],
+  "theme": "tiempo-clima",
+  "examples": [
+   {
+    "zh": "快点儿，来不及了！",
+    "es": "¡Date prisa, no vamos a llegar!"
+   },
+   {
+    "zh": "现在去已经来不及了。",
+    "es": "Ir ahora ya es tarde."
+   }
+  ],
+  "mnemonic": "来 (venir) + 不 (no) + 及 (alcanzar): no alcanzar a llegar."
+ },
+ {
+  "seq": 1451,
+  "es": "dar tiempo; llegar a tiempo",
+  "esAlt": [
+   "estar a tiempo"
+  ],
+  "theme": "tiempo-clima",
+  "examples": [
+   {
+    "zh": "现在走还来得及。",
+    "es": "Si salimos ahora, aún llegamos."
+   },
+   {
+    "zh": "你快点儿，来得及的。",
+    "es": "Date prisa, aún estamos a tiempo."
+   }
+  ],
+  "mnemonic": "来 (venir) + 得 (poder) + 及 (alcanzar): poder alcanzar."
+ },
+ {
+  "seq": 1452,
+  "es": "perezoso; vago",
+  "esAlt": [
+   "holgazán",
+   "flojo"
+  ],
+  "theme": "emociones-caracter",
+  "examples": [
+   {
+    "zh": "他太懒了，什么也不做。",
+    "es": "Es tan perezoso que no hace nada."
+   },
+   {
+    "zh": "别懒了，起床吧。",
+    "es": "No seas vago, levántate."
+   }
+  ],
+  "mnemonic": "懒 lleva 忄 (corazón/emoción): estado de ánimo sin ganas."
+ },
+ {
+  "seq": 1453,
+  "es": "desperdiciar; derrochar",
+  "esAlt": [
+   "malgastar"
+  ],
+  "theme": "dinero-compras",
+  "examples": [
+   {
+    "zh": "别浪费时间了。",
+    "es": "No pierdas más el tiempo."
+   },
+   {
+    "zh": "这样做太浪费了。",
+    "es": "Hacerlo así es un derroche."
+   }
+  ],
+  "mnemonic": "浪 (ola, al azar) + 费 (gastar): gastar sin control."
+ },
+ {
+  "seq": 1454,
+  "es": "romántico",
+  "esAlt": [
+   "sentimental"
+  ],
+  "theme": "emociones-caracter",
+  "examples": [
+   {
+    "zh": "她喜欢浪漫的电影。",
+    "es": "Le gustan las películas románticas."
+   },
+   {
+    "zh": "这个晚上真浪漫。",
+    "es": "Esta noche es muy romántica."
+   }
+  ],
+  "mnemonic": "浪漫 transcribe el francés «romantique»; los caracteres son fonéticos."
+ },
+ {
+  "seq": 1455,
+  "es": "tigre",
+  "esAlt": [
+   "felino"
+  ],
+  "theme": "naturaleza-medio-ambiente",
+  "examples": [
+   {
+    "zh": "老虎是很危险的动物。",
+    "es": "El tigre es un animal muy peligroso."
+   },
+   {
+    "zh": "动物园里有两只老虎。",
+    "es": "En el zoo hay dos tigres."
+   }
+  ],
+  "mnemonic": "老 (viejo, prefijo) + 虎 (tigre): tigre."
+ },
+ {
+  "seq": 1456,
+  "es": "pueblo natal; lugar de origen",
+  "esAlt": [
+   "tierra de origen"
+  ],
+  "theme": "familia",
+  "examples": [
+   {
+    "zh": "过年我们回老家。",
+    "es": "En Año Nuevo volvemos a nuestro pueblo."
+   },
+   {
+    "zh": "他的老家在河北。",
+    "es": "Su tierra natal está en Hebei."
+   }
+  ],
+  "mnemonic": "老 (viejo) + 家 (hogar): el hogar de antes."
+ },
+ {
+  "seq": 1457,
+  "es": "ancianidad; personas mayores",
+  "esAlt": [
+   "vejez",
+   "tercera edad"
+  ],
+  "theme": "familia",
+  "examples": [
+   {
+    "zh": "老年人需要多休息。",
+    "es": "Las personas mayores necesitan descansar más."
+   },
+   {
+    "zh": "他的老年生活很幸福。",
+    "es": "Su vida en la vejez es muy feliz."
+   }
+  ],
+  "mnemonic": "老 (viejo) + 年 (año): años de vejez."
+ },
+ {
+  "seq": 1458,
+  "es": "siempre; constantemente",
+  "esAlt": [
+   "todo el rato"
+  ],
+  "theme": "gramatica-funcion",
+  "examples": [
+   {
+    "zh": "他老是迟到。",
+    "es": "Siempre llega tarde."
+   },
+   {
+    "zh": "你怎么老是忘记带钥匙？",
+    "es": "¿Por qué siempre te olvidas de llevar las llaves?"
+   }
+  ],
+  "mnemonic": "老 (viejo/siempre) + 是 (ser): siempre es así."
+ },
+ {
+  "seq": 1459,
+  "es": "tranquilo; sereno",
+  "esAlt": [
+   "calmado"
+  ],
+  "theme": "emociones-caracter",
+  "examples": [
+   {
+    "zh": "遇到问题要冷静。",
+    "es": "Ante los problemas hay que mantener la calma."
+   },
+   {
+    "zh": "他很冷静地回答了问题。",
+    "es": "Respondió con mucha calma."
+   }
+  ],
+  "mnemonic": "冷 (frío) + 静 (quieto): cabeza fría."
+ },
+ {
+  "seq": 1460,
+  "es": "cortarse el pelo",
+  "esAlt": [
+   "ir a la peluquería"
+  ],
+  "theme": "vida-diaria",
+  "examples": [
+   {
+    "zh": "我今天要去理发。",
+    "es": "Hoy voy a cortarme el pelo."
+   },
+   {
+    "zh": "他理发理得很短。",
+    "es": "Se cortó el pelo muy corto."
+   }
+  ],
+  "mnemonic": "理 (arreglar) + 发 (cabello): arreglar el cabello."
+ },
+ {
+  "seq": 1461,
+  "es": "comprender; entender",
+  "esAlt": [
+   "empatizar"
+  ],
+  "theme": "relaciones",
+  "examples": [
+   {
+    "zh": "我完全理解你的想法。",
+    "es": "Entiendo perfectamente lo que piensas."
+   },
+   {
+    "zh": "请你理解一下我。",
+    "es": "Por favor, compréndeme."
+   }
+  ],
+  "mnemonic": "理 (razón) + 解 (desatar): desentrañar la razón."
+ },
+ {
+  "seq": 1462,
+  "es": "cortesía; educado",
+  "esAlt": [
+   "buenos modales"
+  ],
+  "theme": "relaciones",
+  "examples": [
+   {
+    "zh": "他对人很有礼貌。",
+    "es": "Es muy educado con la gente."
+   },
+   {
+    "zh": "见了老师要有礼貌。",
+    "es": "Hay que ser cortés al ver al profesor."
+   }
+  ],
+  "mnemonic": "礼 (cortesía) + 貌 (aspecto): aspecto de cortesía."
+ },
+ {
+  "seq": 1463,
+  "es": "ideal; sueño",
+  "esAlt": [
+   "perfecto",
+   "aspiración"
+  ],
+  "theme": "opiniones-abstracto",
+  "examples": [
+   {
+    "zh": "我的理想是当医生。",
+    "es": "Mi sueño es ser médico."
+   },
+   {
+    "zh": "这是一个理想的地方。",
+    "es": "Este es un lugar ideal."
+   }
+  ],
+  "mnemonic": "理 (razón) + 想 (pensar): lo que se piensa como ideal."
+ },
+ {
+  "seq": 1464,
+  "es": "increíble; terrible; fuerte",
+  "esAlt": [
+   "tremendo",
+   "genial"
+  ],
+  "theme": "opiniones-abstracto",
+  "examples": [
+   {
+    "zh": "他的汉语说得真厉害！",
+    "es": "¡Qué bien habla chino, es increíble!"
+   },
+   {
+    "zh": "今天太阳很厉害。",
+    "es": "Hoy el sol pega muy fuerte."
+   }
+  ],
+  "mnemonic": "厉 (severo) + 害 (dañar): fuerte y dañino; hoy, también «genial»."
+ },
+ {
+  "seq": 1465,
+  "es": "fuerza física",
+  "esAlt": [
+   "energía",
+   "vigor"
+  ],
+  "theme": "salud-cuerpo",
+  "examples": [
+   {
+    "zh": "他的力气很大。",
+    "es": "Tiene mucha fuerza."
+   },
+   {
+    "zh": "我没有力气走路了。",
+    "es": "Ya no tengo fuerzas para caminar."
+   }
+  ],
+  "mnemonic": "力 (fuerza) + 气 (aire/energía): energía física."
+ },
+ {
+  "seq": 1466,
+  "es": "por ejemplo",
+  "esAlt": [
+   "tal como"
+  ],
+  "theme": "gramatica-funcion",
+  "examples": [
+   {
+    "zh": "我喜欢水果，例如苹果和香蕉。",
+    "es": "Me gusta la fruta, por ejemplo manzanas y plátanos."
+   },
+   {
+    "zh": "他会很多语言，例如英语、法语。",
+    "es": "Habla muchos idiomas, por ejemplo inglés y francés."
+   }
+  ],
+  "mnemonic": "例 (ejemplo) + 如 (como): como ejemplo."
+ },
+ {
+  "seq": 1467,
+  "es": "ejemplo",
+  "esAlt": [
+   "caso",
+   "muestra"
+  ],
+  "theme": "educacion",
+  "examples": [
+   {
+    "zh": "请你举一个例子。",
+    "es": "Por favor, pon un ejemplo."
+   },
+   {
+    "zh": "这个例子很有意思。",
+    "es": "Este ejemplo es muy interesante."
+   }
+  ],
+  "mnemonic": "例 (ejemplo) + 子 (sufijo nominal): ejemplo."
+ },
+ {
+  "seq": 1468,
+  "es": "los dos; ambos",
+  "esAlt": [
+   "dos (coloquial)"
+  ],
+  "theme": "gramatica-funcion",
+  "examples": [
+   {
+    "zh": "他们俩是好朋友。",
+    "es": "Los dos son buenos amigos."
+   },
+   {
+    "zh": "你们俩都去吧。",
+    "es": "Id los dos."
+   }
+  ],
+  "mnemonic": "俩 lleva 亻 (persona) + 两 (dos): dos personas."
+ },
+ {
+  "seq": 1469,
+  "es": "incluso; unir",
+  "esAlt": [
+   "hasta",
+   "enlazar"
+  ],
+  "theme": "gramatica-funcion",
+  "examples": [
+   {
+    "zh": "他连饭都忘了吃。",
+    "es": "Se olvidó incluso de comer."
+   },
+   {
+    "zh": "这件事连老师都不知道。",
+    "es": "De esto ni siquiera el profesor está al tanto."
+   }
+  ],
+  "mnemonic": "连 (unir): «incluso» = unir hasta el extremo."
+ },
+ {
+  "seq": 1470,
+  "es": "contactar; relacionar; contacto",
+  "esAlt": [
+   "ponerse en contacto"
+  ],
+  "theme": "relaciones",
+  "examples": [
+   {
+    "zh": "我会联系你的。",
+    "es": "Me pondré en contacto contigo."
+   },
+   {
+    "zh": "他们一直保持联系。",
+    "es": "Siempre han mantenido el contacto."
+   }
+  ],
+  "mnemonic": "联 (unir) + 系 (vincular): unir y vincular."
+ },
+ {
+  "seq": 1471,
+  "es": "fresco; frío",
+  "esAlt": [
+   "frío (suave)"
+  ],
+  "theme": "tiempo-clima",
+  "examples": [
+   {
+    "zh": "今天的天气有点儿凉。",
+    "es": "Hoy el tiempo está un poco fresco."
+   },
+   {
+    "zh": "饭凉了，快吃吧。",
+    "es": "La comida se está enfriando, come ya."
+   }
+  ],
+  "mnemonic": "凉 lleva 冫 (hielo): frescor."
+ },
+ {
+  "seq": 1472,
+  "es": "medir",
+  "esAlt": [
+   "calcular",
+   "tomar medida"
+  ],
+  "theme": "vida-diaria",
+  "examples": [
+   {
+    "zh": "护士给我量体温。",
+    "es": "La enfermera me toma la temperatura."
+   },
+   {
+    "zh": "请你量一下这张桌子。",
+    "es": "Por favor, mide esta mesa."
+   }
+  ],
+  "mnemonic": "量 (liáng, verbo) = medir; con liàng es «cantidad»."
+ },
+ {
+  "seq": 1473,
+  "es": "dos (antes de clasificador); ambos",
+  "esAlt": [
+   "par",
+   "algunos"
+  ],
+  "theme": "gramatica-funcion",
+  "examples": [
+   {
+    "zh": "我有两个哥哥。",
+    "es": "Tengo dos hermanos mayores."
+   },
+   {
+    "zh": "桌子上有两本书。",
+    "es": "Sobre la mesa hay dos libros."
+   }
+  ],
+  "mnemonic": ""
+ },
+ {
+  "seq": 1474,
+  "es": "claro; brillante; luminoso",
+  "esAlt": [
+   "iluminado",
+   "encender"
+  ],
+  "theme": "naturaleza-medio-ambiente",
+  "examples": [
+   {
+    "zh": "天亮了，我们起床吧。",
+    "es": "Ya amanece, levantémonos."
+   },
+   {
+    "zh": "房间里的灯亮着。",
+    "es": "La luz de la habitación está encendida."
+   }
+  ],
+  "mnemonic": "亮 contiene 高 (alto) y 儿: algo alto que brilla."
+ },
+ {
+  "seq": 1475,
+  "es": "enumerar; fila; clasificador de trenes",
+  "esAlt": [
+   "hilera",
+   "listar"
+  ],
+  "theme": "gramatica-funcion",
+  "examples": [
+   {
+    "zh": "请把名单列出来。",
+    "es": "Por favor, haz una lista con los nombres."
+   },
+   {
+    "zh": "一列火车开过来了。",
+    "es": "Un tren se acerca."
+   }
+  ],
+  "mnemonic": "列 lleva 刂 (cuchillo): separar en filas."
+ },
+ {
+  "seq": 1476,
+  "es": "bajo cero",
+  "esAlt": [
+   "por debajo de cero"
+  ],
+  "theme": "tiempo-clima",
+  "examples": [
+   {
+    "zh": "今天的气温是零下五度。",
+    "es": "La temperatura de hoy es de cinco grados bajo cero."
+   },
+   {
+    "zh": "冬天这里常常零下十度。",
+    "es": "En invierno aquí suele haber diez grados bajo cero."
+   }
+  ],
+  "mnemonic": "零 (cero) + 下 (bajo): por debajo de cero."
+ },
+ {
+  "seq": 1477,
+  "es": "dinero de bolsillo; paga",
+  "esAlt": [
+   "propina semanal"
+  ],
+  "theme": "dinero-compras",
+  "examples": [
+   {
+    "zh": "爸爸每周给我零花钱。",
+    "es": "Mi padre me da paga cada semana."
+   },
+   {
+    "zh": "他把零花钱存起来了。",
+    "es": "Ahorró su dinero de bolsillo."
+   }
+  ],
+  "mnemonic": "零 (suelto) + 花 (gastar) + 钱 (dinero): dinero para gastos sueltos."
+ },
+ {
+  "seq": 1478,
+  "es": "cambio; monedas",
+  "esAlt": [
+   "dinero suelto"
+  ],
+  "theme": "dinero-compras",
+  "examples": [
+   {
+    "zh": "我没有零钱。",
+    "es": "No tengo cambio."
+   },
+   {
+    "zh": "请你给我找零钱。",
+    "es": "Por favor, dame el cambio."
+   }
+  ],
+  "mnemonic": "零 (suelto) + 钱 (dinero): dinero suelto."
+ },
+ {
+  "seq": 1479,
+  "es": "aperitivo; golosinas",
+  "esAlt": [
+   "snack",
+   "chuches"
+  ],
+  "theme": "comida",
+  "examples": [
+   {
+    "zh": "孩子们喜欢吃零食。",
+    "es": "A los niños les gusta comer chucherías."
+   },
+   {
+    "zh": "晚上不要吃太多零食。",
+    "es": "Por la noche no comas demasiados snacks."
+   }
+  ],
+  "mnemonic": "零 (suelto) + 食 (comida): comida suelta, entre horas."
+ },
+ {
+  "seq": 1480,
+  "es": "otro; aparte",
+  "esAlt": [
+   "distinto"
+  ],
+  "theme": "gramatica-funcion",
+  "examples": [
+   {
+    "zh": "这件事我们另外讨论。",
+    "es": "Este asunto lo hablaremos aparte."
+   },
+   {
+    "zh": "他另找了一个房子。",
+    "es": "Buscó otra casa aparte."
+   }
+  ],
+  "mnemonic": ""
+ },
+ {
+  "seq": 1481,
+  "es": "además; aparte; otro",
+  "esAlt": [
+   "por otro lado",
+   "otro distinto"
+  ],
+  "theme": "gramatica-funcion",
+  "examples": [
+   {
+    "zh": "他买了苹果，另外还买了香蕉。",
+    "es": "Compró manzanas y, además, también plátanos."
+   },
+   {
+    "zh": "我另外有一个问题。",
+    "es": "Tengo otra pregunta."
+   }
+  ],
+  "mnemonic": "另 (otro) + 外 (fuera): aparte de lo anterior."
+ },
+ {
+  "seq": 1482,
+  "es": "quedarse; dejar; conservar",
+  "esAlt": [
+   "retener",
+   "reservar"
+  ],
+  "theme": "vida-diaria",
+  "examples": [
+   {
+    "zh": "请留下你的电话。",
+    "es": "Por favor, deja tu teléfono."
+   },
+   {
+    "zh": "他留学两年了。",
+    "es": "Lleva dos años estudiando en el extranjero."
+   }
+  ],
+  "mnemonic": ""
+ },
+ {
+  "seq": 1483,
+  "es": "fluir; correr; circular",
+  "esAlt": [
+   "derramarse"
+  ],
+  "theme": "naturaleza-medio-ambiente",
+  "examples": [
+   {
+    "zh": "河水向东流。",
+    "es": "El agua del río fluye hacia el este."
+   },
+   {
+    "zh": "他流了很多汗。",
+    "es": "Sudó mucho."
+   }
+  ],
+  "mnemonic": "流 lleva 氵 (agua): fluir."
+ },
+ {
+  "seq": 1484,
+  "es": "fluido; fluidez",
+  "esAlt": [
+   "con soltura"
+  ],
+  "theme": "educacion",
+  "examples": [
+   {
+    "zh": "他说汉语很流利。",
+    "es": "Habla chino con mucha fluidez."
+   },
+   {
+    "zh": "她的英语非常流利。",
+    "es": "Su inglés es muy fluido."
+   }
+  ],
+  "mnemonic": "流 (fluir) + 利 (suave): que fluye sin trabas."
+ },
+ {
+  "seq": 1485,
+  "es": "dejar; quedarse",
+  "esAlt": [
+   "dejar atrás",
+   "retener"
+  ],
+  "theme": "vida-diaria",
+  "examples": [
+   {
+    "zh": "他把书留下了。",
+    "es": "Dejó el libro."
+   },
+   {
+    "zh": "你留下吃饭吧。",
+    "es": "Quédate a comer."
+   }
+  ],
+  "mnemonic": "留 (quedar) + 下 (abajo): dejar atrás."
+ },
+ {
+  "seq": 1486,
+  "es": "ponerse de moda; estar de moda; extenderse",
+  "esAlt": [
+   "popular",
+   "propagarse"
+  ],
+  "theme": "cultura-ocio",
+  "examples": [
+   {
+    "zh": "这种歌最近很流行。",
+    "es": "Este tipo de canciones está muy de moda últimamente."
+   },
+   {
+    "zh": "感冒在冬天很流行。",
+    "es": "Los resfriados se extienden mucho en invierno."
+   }
+  ],
+  "mnemonic": "流 (fluir) + 行 (ir): ir fluyendo, extenderse."
+ },
+ {
+  "seq": 1487,
+  "es": "pasar por; de paso",
+  "esAlt": [
+   "pasar cerca de"
+  ],
+  "theme": "viajes-transporte",
+  "examples": [
+   {
+    "zh": "我路过一家书店。",
+    "es": "Pasé por delante de una librería."
+   },
+   {
+    "zh": "如果你路过我家，请进来坐。",
+    "es": "Si pasas por mi casa, entra a sentarte."
+   }
+  ],
+  "mnemonic": "路 (camino) + 过 (pasar): pasar por el camino."
+ },
+ {
+  "seq": 1488,
+  "es": "hotel; hospedaje",
+  "esAlt": [
+   "albergue",
+   "pensión"
+  ],
+  "theme": "viajes-transporte",
+  "examples": [
+   {
+    "zh": "这家旅馆很干净。",
+    "es": "Este hotel está muy limpio."
+   },
+   {
+    "zh": "我们住在一家小旅馆里。",
+    "es": "Nos alojamos en una pequeña pensión."
+   }
+  ],
+  "mnemonic": "旅 (viaje) + 馆 (local): local para viajeros."
+ },
+ {
+  "seq": 1489,
+  "es": "viajero; turista",
+  "esAlt": [
+   "pasajero"
+  ],
+  "theme": "viajes-transporte",
+  "examples": [
+   {
+    "zh": "旅客请注意。",
+    "es": "Atención, señores viajeros."
+   },
+   {
+    "zh": "很多旅客在车站等车。",
+    "es": "Muchos viajeros esperan el tren en la estación."
+   }
+  ],
+  "mnemonic": "旅 (viaje) + 客 (visitante): visitante en viaje."
+ },
+ {
+  "seq": 1490,
+  "es": "viajar; viaje",
+  "esAlt": [
+   "hacer un viaje"
+  ],
+  "theme": "viajes-transporte",
+  "examples": [
+   {
+    "zh": "我喜欢旅行。",
+    "es": "Me gusta viajar."
+   },
+   {
+    "zh": "这次旅行让我很难忘。",
+    "es": "Este viaje me resultó inolvidable."
+   }
+  ],
+  "mnemonic": "旅 (viaje) + 行 (ir): ir de viaje."
+ },
+ {
+  "seq": 1491,
+  "es": "abogado",
+  "esAlt": [
+   "letrado"
+  ],
+  "theme": "trabajo",
+  "examples": [
+   {
+    "zh": "他是一名律师。",
+    "es": "Es abogado."
+   },
+   {
+    "zh": "我们请律师帮忙。",
+    "es": "Pedimos ayuda a un abogado."
+   }
+  ],
+  "mnemonic": "律 (ley) + 师 (profesional): experto en leyes."
+ },
+ {
+  "seq": 1492,
+  "es": "desordenado; confuso; sin criterio",
+  "esAlt": [
+   "caótico",
+   "revuelto"
+  ],
+  "theme": "opiniones-abstracto",
+  "examples": [
+   {
+    "zh": "他的房间很乱。",
+    "es": "Su habitación está muy desordenada."
+   },
+   {
+    "zh": "别乱说话。",
+    "es": "No hables sin pensar."
+   }
+  ],
+  "mnemonic": ""
+ },
+ {
+  "seq": 1493,
+  "es": "caer; ponerse (el sol); quedarse atrás",
+  "esAlt": [
+   "descender"
+  ],
+  "theme": "naturaleza-medio-ambiente",
+  "examples": [
+   {
+    "zh": "叶子落在地上。",
+    "es": "Las hojas caen al suelo."
+   },
+   {
+    "zh": "太阳落山了。",
+    "es": "El sol se ha puesto."
+   }
+  ],
+  "mnemonic": "落 lleva 艹 (hierba) + 洛: hojas que caen."
+ },
+ {
+  "seq": 1494,
+  "es": "molestia; complicado; molestar",
+  "esAlt": [
+   "fastidio",
+   "incómodo"
+  ],
+  "theme": "relaciones",
+  "examples": [
+   {
+    "zh": "对不起，麻烦你了。",
+    "es": "Perdona la molestia."
+   },
+   {
+    "zh": "这件事有点儿麻烦。",
+    "es": "Este asunto es un poco complicado."
+   }
+  ],
+  "mnemonic": "麻 (cáñamo, enredado) + 烦 (agobiar): enredo molesto."
+ },
+ {
+  "seq": 1495,
+  "es": "mantou; pan al vapor",
+  "esAlt": [
+   "bollo al vapor"
+  ],
+  "theme": "comida",
+  "examples": [
+   {
+    "zh": "早上我吃了一个馒头。",
+    "es": "Por la mañana comí un mantou."
+   },
+   {
+    "zh": "馒头很软，很好吃。",
+    "es": "El mantou es blando y muy rico."
+   }
+  ],
+  "mnemonic": "馒 y 头 (cabeza, redondo): un pan con forma redonda."
+ },
+ {
+  "seq": 1496,
+  "es": "lleno; completo",
+  "esAlt": [
+   "repleto",
+   "colmar"
+  ],
+  "theme": "vida-diaria",
+  "examples": [
+   {
+    "zh": "教室里坐满了学生。",
+    "es": "El aula está llena de estudiantes."
+   },
+   {
+    "zh": "杯子里的水满了。",
+    "es": "El vaso está lleno de agua."
+   }
+  ],
+  "mnemonic": "满 lleva 氵 (agua): lleno de agua."
+ },
+ {
+  "seq": 1497,
+  "es": "toalla",
+  "esAlt": [
+   "paño"
+  ],
+  "theme": "casa",
+  "examples": [
+   {
+    "zh": "请给我一条毛巾。",
+    "es": "Por favor, dame una toalla."
+   },
+   {
+    "zh": "我用毛巾擦脸。",
+    "es": "Me seco la cara con una toalla."
+   }
+  ],
+  "mnemonic": "毛 (pelo) + 巾 (paño): paño de tejido peludo."
+ },
+ {
+  "seq": 1498,
+  "es": "jersey; suéter de lana",
+  "esAlt": [
+   "suéter"
+  ],
+  "theme": "vida-diaria",
+  "examples": [
+   {
+    "zh": "冬天我喜欢穿毛衣。",
+    "es": "En invierno me gusta ponerme jersey."
+   },
+   {
+    "zh": "这件毛衣很暖和。",
+    "es": "Este jersey es muy cálido."
+   }
+  ],
+  "mnemonic": "毛 (lana) + 衣 (prenda): prenda de lana."
+ },
+ {
+  "seq": 1499,
+  "es": "sombrero; gorra",
+  "esAlt": [
+   "gorro"
+  ],
+  "theme": "vida-diaria",
+  "examples": [
+   {
+    "zh": "他戴着一顶红帽子。",
+    "es": "Lleva una gorra roja."
+   },
+   {
+    "zh": "这个帽子很好看。",
+    "es": "Esta gorra es muy bonita."
+   }
+  ],
+  "mnemonic": "帽 (gorro) + 子 (sufijo nominal): gorro."
+ },
+ {
+  "seq": 1500,
+  "es": "bonito; hermoso",
+  "esAlt": [
+   "bello",
+   "guapo"
+  ],
+  "theme": "emociones-caracter",
+  "examples": [
+   {
+    "zh": "这里的风景很美。",
+    "es": "El paisaje de aquí es muy bonito."
+   },
+   {
+    "zh": "她长得很美。",
+    "es": "Ella es muy hermosa."
+   }
+  ],
+  "mnemonic": "美 combina 羊 (oveja) y 大 (grande): lo que se consideraba bueno y apetecible."
+ }
+]

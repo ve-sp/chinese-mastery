@@ -1,0 +1,750 @@
+{
+ "note": "Itemized from the official HSK 3.0 syllabus, HSK（四级）语法 (printed pp.392-394). One entry per leaf row; the official document does not number grammar points, so the total is our itemization.",
+ "count": 93,
+ "items": [
+  {
+   "id": "g4-001",
+   "level": "4",
+   "category": "词类",
+   "subcategory": "动词",
+   "item": "能愿动词",
+   "official": "敢"
+  },
+  {
+   "id": "g4-002",
+   "level": "4",
+   "category": "词类",
+   "subcategory": "代词",
+   "item": "指示代词",
+   "official": "各、各位、各种、任何、此"
+  },
+  {
+   "id": "g4-003",
+   "level": "4",
+   "category": "词类",
+   "subcategory": "量词",
+   "item": "专用名量词",
+   "official": "打、袋、棵、台、幅"
+  },
+  {
+   "id": "g4-004",
+   "level": "4",
+   "category": "词类",
+   "subcategory": "量词",
+   "item": "借用名量词",
+   "official": "脸、手、盒、屋子、桌子"
+  },
+  {
+   "id": "g4-005",
+   "level": "4",
+   "category": "词类",
+   "subcategory": "量词",
+   "item": "动量词",
+   "official": "场、顿、趟"
+  },
+  {
+   "id": "g4-006",
+   "level": "4",
+   "category": "词类",
+   "subcategory": "副词",
+   "item": "程度副词",
+   "official": "十分、更加、稍、稍微、尤其、多么"
+  },
+  {
+   "id": "g4-007",
+   "level": "4",
+   "category": "词类",
+   "subcategory": "副词",
+   "item": "范围副词",
+   "official": "共、全、光、仅、仅仅、至少"
+  },
+  {
+   "id": "g4-008",
+   "level": "4",
+   "category": "词类",
+   "subcategory": "副词",
+   "item": "时间副词",
+   "official": "按时、从来、赶紧、赶快、已、忽然、将、将要、从、本来"
+  },
+  {
+   "id": "g4-009",
+   "level": "4",
+   "category": "词类",
+   "subcategory": "副词",
+   "item": "频率副词",
+   "official": "重新、往往、偶尔、再次、老"
+  },
+  {
+   "id": "g4-010",
+   "level": "4",
+   "category": "词类",
+   "subcategory": "副词",
+   "item": "方式副词",
+   "official": "故意、互相、相互"
+  },
+  {
+   "id": "g4-011",
+   "level": "4",
+   "category": "词类",
+   "subcategory": "副词",
+   "item": "关联副词",
+   "official": "却"
+  },
+  {
+   "id": "g4-012",
+   "level": "4",
+   "category": "词类",
+   "subcategory": "副词",
+   "item": "情态副词",
+   "official": "也许、恐怕"
+  },
+  {
+   "id": "g4-013",
+   "level": "4",
+   "category": "词类",
+   "subcategory": "副词",
+   "item": "语气副词",
+   "official": "才4、就5、并1、还4、竟然、究竟、正好、到底、难道、千万、确实、只好、差（一）点儿"
+  },
+  {
+   "id": "g4-014",
+   "level": "4",
+   "category": "词类",
+   "subcategory": "介词",
+   "item": "引出时间、处所",
+   "official": "自、当、由1、随着、等1"
+  },
+  {
+   "id": "g4-015",
+   "level": "4",
+   "category": "词类",
+   "subcategory": "介词",
+   "item": "引出施事、受事",
+   "official": "将、由2、叫、让"
+  },
+  {
+   "id": "g4-016",
+   "level": "4",
+   "category": "词类",
+   "subcategory": "介词",
+   "item": "引出原因",
+   "official": "由于1"
+  },
+  {
+   "id": "g4-017",
+   "level": "4",
+   "category": "词类",
+   "subcategory": "介词",
+   "item": "引出对象",
+   "official": "对于、与1"
+  },
+  {
+   "id": "g4-018",
+   "level": "4",
+   "category": "词类",
+   "subcategory": "介词",
+   "item": "引出凭借、依据",
+   "official": "作为、按、按照"
+  },
+  {
+   "id": "g4-019",
+   "level": "4",
+   "category": "词类",
+   "subcategory": "连词",
+   "item": "连接词或词组",
+   "official": "并2、而1、与2"
+  },
+  {
+   "id": "g4-020",
+   "level": "4",
+   "category": "词类",
+   "subcategory": "连词",
+   "item": "连接分句或句子",
+   "official": "此外、而2、既然、甚至、不过、并且、不光、不仅、另外、要是、因此、由于2、加上"
+  },
+  {
+   "id": "g4-021",
+   "level": "4",
+   "category": "词类",
+   "subcategory": "助词",
+   "item": "其他助词",
+   "official": "等2、者、之、就是"
+  },
+  {
+   "id": "g4-022",
+   "level": "4",
+   "category": "词类",
+   "subcategory": "叹词",
+   "item": "叹词",
+   "official": "啊、嗯"
+  },
+  {
+   "id": "g4-023",
+   "level": "4",
+   "category": "短语",
+   "subcategory": "结构类型",
+   "item": "结构类型",
+   "official": "数词+形容词+量词"
+  },
+  {
+   "id": "g4-024",
+   "level": "4",
+   "category": "短语",
+   "subcategory": "固定短语",
+   "item": "四字格",
+   "official": "一A一B"
+  },
+  {
+   "id": "g4-025",
+   "level": "4",
+   "category": "短语",
+   "subcategory": "固定短语",
+   "item": "四字格",
+   "official": "无A无B"
+  },
+  {
+   "id": "g4-026",
+   "level": "4",
+   "category": "短语",
+   "subcategory": "固定短语",
+   "item": "四字格",
+   "official": "有A有B"
+  },
+  {
+   "id": "g4-027",
+   "level": "4",
+   "category": "短语",
+   "subcategory": "固定短语",
+   "item": "其他",
+   "official": "来得及/来不及"
+  },
+  {
+   "id": "g4-028",
+   "level": "4",
+   "category": "短语",
+   "subcategory": "固定短语",
+   "item": "其他",
+   "official": "有的是"
+  },
+  {
+   "id": "g4-029",
+   "level": "4",
+   "category": "短语",
+   "subcategory": "固定短语",
+   "item": "其他",
+   "official": "说不定"
+  },
+  {
+   "id": "g4-030",
+   "level": "4",
+   "category": "短语",
+   "subcategory": "固定短语",
+   "item": "其他",
+   "official": "不怎么"
+  },
+  {
+   "id": "g4-031",
+   "level": "4",
+   "category": "短语",
+   "subcategory": "固定短语",
+   "item": "其他",
+   "official": "就是说/这就是说"
+  },
+  {
+   "id": "g4-032",
+   "level": "4",
+   "category": "固定格式",
+   "subcategory": "固定格式",
+   "item": "固定格式",
+   "official": "一+量词+比+一+量词"
+  },
+  {
+   "id": "g4-033",
+   "level": "4",
+   "category": "固定格式",
+   "subcategory": "固定格式",
+   "item": "固定格式",
+   "official": "在……方面"
+  },
+  {
+   "id": "g4-034",
+   "level": "4",
+   "category": "固定格式",
+   "subcategory": "固定格式",
+   "item": "固定格式",
+   "official": "够……的"
+  },
+  {
+   "id": "g4-035",
+   "level": "4",
+   "category": "固定格式",
+   "subcategory": "固定格式",
+   "item": "固定格式",
+   "official": "拿……来说"
+  },
+  {
+   "id": "g4-036",
+   "level": "4",
+   "category": "固定格式",
+   "subcategory": "固定格式",
+   "item": "固定格式",
+   "official": "再也不/没……"
+  },
+  {
+   "id": "g4-037",
+   "level": "4",
+   "category": "固定格式",
+   "subcategory": "固定格式",
+   "item": "固定格式",
+   "official": "怎么都/也+不/没……"
+  },
+  {
+   "id": "g4-038",
+   "level": "4",
+   "category": "固定格式",
+   "subcategory": "固定格式",
+   "item": "固定格式",
+   "official": "为了……而……"
+  },
+  {
+   "id": "g4-039",
+   "level": "4",
+   "category": "固定格式",
+   "subcategory": "固定格式",
+   "item": "固定格式",
+   "official": "动词+一X是一X"
+  },
+  {
+   "id": "g4-040",
+   "level": "4",
+   "category": "固定格式",
+   "subcategory": "固定格式",
+   "item": "固定格式",
+   "official": "（没）有什么（好）X的"
+  },
+  {
+   "id": "g4-041",
+   "level": "4",
+   "category": "固定格式",
+   "subcategory": "固定格式",
+   "item": "固定格式",
+   "official": "X是X，Y是Y"
+  },
+  {
+   "id": "g4-042",
+   "level": "4",
+   "category": "固定格式",
+   "subcategory": "固定格式",
+   "item": "固定格式",
+   "official": "X也得X，不X也得X"
+  },
+  {
+   "id": "g4-043",
+   "level": "4",
+   "category": "固定格式",
+   "subcategory": "固定格式",
+   "item": "固定格式",
+   "official": "X就是了"
+  },
+  {
+   "id": "g4-044",
+   "level": "4",
+   "category": "固定格式",
+   "subcategory": "固定格式",
+   "item": "固定格式",
+   "official": "还X呢"
+  },
+  {
+   "id": "g4-045",
+   "level": "4",
+   "category": "固定格式",
+   "subcategory": "固定格式",
+   "item": "固定格式",
+   "official": "你X你的吧"
+  },
+  {
+   "id": "g4-046",
+   "level": "4",
+   "category": "固定格式",
+   "subcategory": "固定格式",
+   "item": "固定格式",
+   "official": "让/叫你X你就X"
+  },
+  {
+   "id": "g4-047",
+   "level": "4",
+   "category": "固定格式",
+   "subcategory": "固定格式",
+   "item": "固定格式",
+   "official": "说什么/怎么（着）也得X"
+  },
+  {
+   "id": "g4-048",
+   "level": "4",
+   "category": "固定格式",
+   "subcategory": "固定格式",
+   "item": "固定格式",
+   "official": "X就X（点儿）吧"
+  },
+  {
+   "id": "g4-049",
+   "level": "4",
+   "category": "固定格式",
+   "subcategory": "固定格式",
+   "item": "固定格式",
+   "official": "X是X"
+  },
+  {
+   "id": "g4-050",
+   "level": "4",
+   "category": "句子成分",
+   "subcategory": "补语",
+   "item": "程度补语2",
+   "official": "形容词/心理动词+死了/厉害"
+  },
+  {
+   "id": "g4-051",
+   "level": "4",
+   "category": "句子成分",
+   "subcategory": "补语",
+   "item": "可能补语2",
+   "official": "动词+得/不+了"
+  },
+  {
+   "id": "g4-052",
+   "level": "4",
+   "category": "句子的类型",
+   "subcategory": "句类",
+   "item": "反问句2",
+   "official": "难道……吗？"
+  },
+  {
+   "id": "g4-053",
+   "level": "4",
+   "category": "句子的类型",
+   "subcategory": "句类",
+   "item": "反问句2",
+   "official": "由疑问代词构成的反问句"
+  },
+  {
+   "id": "g4-054",
+   "level": "4",
+   "category": "句子的类型",
+   "subcategory": "特殊句型",
+   "item": "“把”字句2",
+   "official": "主语+把+宾语+动词（+一/了）+动词"
+  },
+  {
+   "id": "g4-055",
+   "level": "4",
+   "category": "句子的类型",
+   "subcategory": "特殊句型",
+   "item": "“把”字句2",
+   "official": "主语+把+宾语+动词+了"
+  },
+  {
+   "id": "g4-056",
+   "level": "4",
+   "category": "句子的类型",
+   "subcategory": "特殊句型",
+   "item": "“把”字句2",
+   "official": "主语+把+宾语+动词+动量补语/时量补语"
+  },
+  {
+   "id": "g4-057",
+   "level": "4",
+   "category": "句子的类型",
+   "subcategory": "特殊句型",
+   "item": "“把”字句2",
+   "official": "主语+把+宾语+状语+动词"
+  },
+  {
+   "id": "g4-058",
+   "level": "4",
+   "category": "句子的类型",
+   "subcategory": "特殊句型",
+   "item": "被动句2",
+   "official": "主语+叫/让+宾语+动词+其他成分"
+  },
+  {
+   "id": "g4-059",
+   "level": "4",
+   "category": "句子的类型",
+   "subcategory": "特殊句型",
+   "item": "兼语句2",
+   "official": "表爱憎义：主语+表扬/批评+宾语1+动词+宾语2"
+  },
+  {
+   "id": "g4-060",
+   "level": "4",
+   "category": "句子的类型",
+   "subcategory": "特殊句型",
+   "item": "兼语句2",
+   "official": "表称谓或认定义：主语+收/选+宾语1+做/当/为+宾语2"
+  },
+  {
+   "id": "g4-061",
+   "level": "4",
+   "category": "句子的类型",
+   "subcategory": "特殊句型",
+   "item": "兼语句2",
+   "official": "表致使：主语+使/让+人称代词+动词短语"
+  },
+  {
+   "id": "g4-062",
+   "level": "4",
+   "category": "句子的类型",
+   "subcategory": "特殊句型",
+   "item": "比较句3",
+   "official": "A不如B（+形容词）"
+  },
+  {
+   "id": "g4-063",
+   "level": "4",
+   "category": "句子的类型",
+   "subcategory": "特殊句型",
+   "item": "比较句3",
+   "official": "跟……相比"
+  },
+  {
+   "id": "g4-064",
+   "level": "4",
+   "category": "句子的类型",
+   "subcategory": "特殊句型",
+   "item": "双重否定句",
+   "official": "用双重否定表示强调"
+  },
+  {
+   "id": "g4-065",
+   "level": "4",
+   "category": "复句",
+   "subcategory": "并列复句",
+   "item": "并列复句",
+   "official": "不是……，而是……"
+  },
+  {
+   "id": "g4-066",
+   "level": "4",
+   "category": "复句",
+   "subcategory": "并列复句",
+   "item": "并列复句",
+   "official": "既……，又/也……"
+  },
+  {
+   "id": "g4-067",
+   "level": "4",
+   "category": "复句",
+   "subcategory": "并列复句",
+   "item": "并列复句",
+   "official": "一方面……，另一方面……"
+  },
+  {
+   "id": "g4-068",
+   "level": "4",
+   "category": "复句",
+   "subcategory": "承接复句",
+   "item": "承接复句",
+   "official": "首先……，其次……"
+  },
+  {
+   "id": "g4-069",
+   "level": "4",
+   "category": "复句",
+   "subcategory": "承接复句",
+   "item": "承接复句",
+   "official": "首先……，然后……"
+  },
+  {
+   "id": "g4-070",
+   "level": "4",
+   "category": "复句",
+   "subcategory": "承接复句",
+   "item": "承接复句",
+   "official": "……，于是……"
+  },
+  {
+   "id": "g4-071",
+   "level": "4",
+   "category": "复句",
+   "subcategory": "递进复句",
+   "item": "递进复句",
+   "official": "……，甚至……"
+  },
+  {
+   "id": "g4-072",
+   "level": "4",
+   "category": "复句",
+   "subcategory": "递进复句",
+   "item": "递进复句",
+   "official": "不仅/不光……，还/而且……"
+  },
+  {
+   "id": "g4-073",
+   "level": "4",
+   "category": "复句",
+   "subcategory": "递进复句",
+   "item": "递进复句",
+   "official": "……，并且……"
+  },
+  {
+   "id": "g4-074",
+   "level": "4",
+   "category": "复句",
+   "subcategory": "递进复句",
+   "item": "递进复句",
+   "official": "连……也/都……，……更……"
+  },
+  {
+   "id": "g4-075",
+   "level": "4",
+   "category": "复句",
+   "subcategory": "选择复句",
+   "item": "选择复句",
+   "official": "不是……，就是……"
+  },
+  {
+   "id": "g4-076",
+   "level": "4",
+   "category": "复句",
+   "subcategory": "转折复句",
+   "item": "转折复句",
+   "official": "尽管……，但是/可是……"
+  },
+  {
+   "id": "g4-077",
+   "level": "4",
+   "category": "复句",
+   "subcategory": "转折复句",
+   "item": "转折复句",
+   "official": "……，然而……"
+  },
+  {
+   "id": "g4-078",
+   "level": "4",
+   "category": "复句",
+   "subcategory": "转折复句",
+   "item": "转折复句",
+   "official": "……，不过……"
+  },
+  {
+   "id": "g4-079",
+   "level": "4",
+   "category": "复句",
+   "subcategory": "转折复句",
+   "item": "转折复句",
+   "official": "……X是X，就是/不过……"
+  },
+  {
+   "id": "g4-080",
+   "level": "4",
+   "category": "复句",
+   "subcategory": "假设复句",
+   "item": "假设复句",
+   "official": "……，否则……"
+  },
+  {
+   "id": "g4-081",
+   "level": "4",
+   "category": "复句",
+   "subcategory": "假设复句",
+   "item": "假设复句",
+   "official": "要是……，就……"
+  },
+  {
+   "id": "g4-082",
+   "level": "4",
+   "category": "复句",
+   "subcategory": "假设复句",
+   "item": "假设复句",
+   "official": "要是……，（就）……，否则……"
+  },
+  {
+   "id": "g4-083",
+   "level": "4",
+   "category": "复句",
+   "subcategory": "条件复句",
+   "item": "条件复句",
+   "official": "不管……，都/也……"
+  },
+  {
+   "id": "g4-084",
+   "level": "4",
+   "category": "复句",
+   "subcategory": "条件复句",
+   "item": "条件复句",
+   "official": "无论……，都/也……"
+  },
+  {
+   "id": "g4-085",
+   "level": "4",
+   "category": "复句",
+   "subcategory": "因果复句",
+   "item": "因果复句",
+   "official": "既然……，就……"
+  },
+  {
+   "id": "g4-086",
+   "level": "4",
+   "category": "复句",
+   "subcategory": "因果复句",
+   "item": "因果复句",
+   "official": "（由于）……，因此……"
+  },
+  {
+   "id": "g4-087",
+   "level": "4",
+   "category": "复句",
+   "subcategory": "目的复句",
+   "item": "目的复句",
+   "official": "……，好……"
+  },
+  {
+   "id": "g4-088",
+   "level": "4",
+   "category": "复句",
+   "subcategory": "让步复句",
+   "item": "让步复句",
+   "official": "即使……，也……"
+  },
+  {
+   "id": "g4-089",
+   "level": "4",
+   "category": "复句",
+   "subcategory": "让步复句",
+   "item": "让步复句",
+   "official": "就是……，也……"
+  },
+  {
+   "id": "g4-090",
+   "level": "4",
+   "category": "复句",
+   "subcategory": "紧缩复句",
+   "item": "无标记",
+   "official": "不……也……"
+  },
+  {
+   "id": "g4-091",
+   "level": "4",
+   "category": "特殊表达法",
+   "subcategory": "数的表示法",
+   "item": "概数表示法3",
+   "official": "数词+来+量词"
+  },
+  {
+   "id": "g4-092",
+   "level": "4",
+   "category": "特殊表达法",
+   "subcategory": "数的表示法",
+   "item": "概数表示法3",
+   "official": "用“大约、左右、前后”表示概数"
+  },
+  {
+   "id": "g4-093",
+   "level": "4",
+   "category": "特殊表达法",
+   "subcategory": "数的表示法",
+   "item": "数的表示法",
+   "official": "小数、分数、百分数、倍数的表示法"
+  }
+ ]
+}

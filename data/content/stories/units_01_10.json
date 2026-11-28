@@ -1,0 +1,1651 @@
+[
+  {
+    "id": "s4-u01",
+    "level": "4",
+    "unit": 1,
+    "titleZh": "新同事小林",
+    "titleEs": "Xiao Lin, la nueva compañera",
+    "summaryEs": "El narrador describe a una nueva compañera de trabajo que al principio parece tímida, pero que resulta ser cuidadosa, paciente, divertida y valiente.",
+    "sentences": [
+      {
+        "zh": "上个月，我们公司来了一位新同事，名字叫林小雨。",
+        "es": "El mes pasado llegó a nuestra empresa una nueva compañera llamada Lin Xiaoyu."
+      },
+      {
+        "zh": "她是个二十六七岁的姑娘，个子稍高，戴着一副黑色的眼镜，样子十分安静。",
+        "es": "Es una chica de unos veintiséis o veintisiete años, algo alta, lleva unas gafas negras y tiene un aspecto muy tranquilo."
+      },
+      {
+        "zh": "第一次见面的时候，她有点儿害羞，说话声音很细，几乎不敢看别人的眼睛。",
+        "es": "La primera vez que nos vimos estaba algo cohibida, hablaba con una voz muy fina y casi no se atrevía a mirar a los demás a los ojos."
+      },
+      {
+        "zh": "我对她的第一印象是：这个姑娘太害羞了，可能不适合做需要跟很多人说话的工作。",
+        "es": "Mi primera impresión fue: esta chica es demasiado tímida, quizá no sirva para un trabajo en el que hay que hablar con mucha gente."
+      },
+      {
+        "zh": "可是没过多久，我就发现自己错了。",
+        "es": "Pero al poco tiempo descubrí que me había equivocado."
+      },
+      {
+        "zh": "小林工作十分细心，每份材料都要检查两三遍，从来不粗心。",
+        "es": "Xiao Lin trabaja con muchísimo cuidado: revisa cada documento dos o tres veces y nunca es descuidada."
+      },
+      {
+        "zh": "在这方面，我真不如她细心。",
+        "es": "En este aspecto, de verdad que no soy tan cuidadoso como ella."
+      },
+      {
+        "zh": "而且她特别有耐心，顾客把同样的问题问了五遍，她也从来不发脾气。",
+        "es": "Además es especialmente paciente: aunque un cliente le haga la misma pregunta cinco veces, nunca pierde los nervios."
+      },
+      {
+        "zh": "慢慢熟悉以后，大家发现她其实很活泼，也很幽默，尤其是吃午饭的时候，她讲的笑话总能让大家笑起来。",
+        "es": "Cuando la fuimos conociendo, descubrimos que en realidad es muy alegre y también muy graciosa; sobre todo a la hora de comer, sus chistes siempre nos hacen reír."
+      },
+      {
+        "zh": "有一次，经理在会上问谁敢去见一位脾气很不好的顾客，大家都不说话，只有小林站起来说：“我去试试吧。”",
+        "es": "Una vez, en una reunión, el jefe preguntó quién se atrevía a ir a ver a un cliente con muy mal carácter; nadie dijo nada y solo Xiao Lin se levantó y dijo: «Lo intentaré yo»."
+      },
+      {
+        "zh": "我心里想：“这个姑娘多么勇敢啊！”",
+        "es": "Pensé: «¡Qué valiente es esta chica!»."
+      },
+      {
+        "zh": "结果她不但把事情谈成了，还让那位顾客成了公司的老朋友。",
+        "es": "Al final no solo cerró el acuerdo, sino que además ese cliente se convirtió en un viejo amigo de la empresa."
+      },
+      {
+        "zh": "当然，她也有缺点，她的优点很多，可是有时候不够自信，总觉得自己做得不够好。",
+        "es": "Claro que también tiene defectos: tiene muchas virtudes, pero a veces le falta confianza en sí misma y siempre cree que no lo hace lo bastante bien."
+      },
+      {
+        "zh": "有一天她加班到晚上十点，我说：“你也够辛苦的，早点儿回家吧。”",
+        "es": "Un día se quedó trabajando hasta las diez de la noche y le dije: «Ya te has esforzado bastante, vete a casa pronto»."
+      },
+      {
+        "zh": "她笑着回答：“嗯，马上就好，我再稍微检查一下。”",
+        "es": "Ella respondió sonriendo: «Mm, ya casi está, solo voy a revisarlo un poquito más»."
+      },
+      {
+        "zh": "现在，小林已经是我们这里最受欢迎的人了。",
+        "es": "Ahora Xiao Lin ya es la persona más querida de la oficina."
+      },
+      {
+        "zh": "我觉得，认识一个人不能只看第一印象，了解得越多，你可能会更加喜欢他。",
+        "es": "Creo que para conocer a alguien no basta con la primera impresión: cuanto más lo conoces, quizá más te guste."
+      }
+    ],
+    "vocab": [
+      "姑娘",
+      "稍",
+      "眼镜",
+      "十分",
+      "害羞",
+      "印象",
+      "细心",
+      "粗心",
+      "不如",
+      "耐心",
+      "脾气",
+      "活泼",
+      "幽默",
+      "勇敢",
+      "自信"
+    ],
+    "grammar": [
+      "g4-022",
+      "g4-006",
+      "g4-034",
+      "g4-001",
+      "g4-062"
+    ],
+    "questions": [
+      {
+        "type": "choice",
+        "q": "第一次见面时，作者对小林的印象是什么？",
+        "options": [
+          "她太害羞了",
+          "她太骄傲了",
+          "她很粗心",
+          "她脾气不好"
+        ],
+        "answer": 0,
+        "explanation": "El texto dice: 这个姑娘太害羞了."
+      },
+      {
+        "type": "truefalse",
+        "q": "小林工作的时候常常很粗心。",
+        "answer": false,
+        "explanation": "Al contrario: 工作十分细心……从来不粗心."
+      },
+      {
+        "type": "ordering",
+        "q": "请按照故事的顺序排列下面的事情。",
+        "items": [
+          "小林来到公司",
+          "作者觉得小林太害羞",
+          "小林去见脾气很不好的顾客",
+          "小林加班到晚上十点"
+        ],
+        "explanation": "Es el orden en que aparecen los hechos en la historia."
+      },
+      {
+        "type": "blank",
+        "q": "在这方面，我真＿＿她细心。",
+        "answer": "不如",
+        "accept": [],
+        "explanation": "A不如B + adjetivo: A no es tan ... como B."
+      },
+      {
+        "type": "short",
+        "q": "作者为什么说小林很勇敢？",
+        "keywords": [
+          "敢",
+          "顾客"
+        ],
+        "sample": "因为别人都不敢去见那位脾气很不好的顾客，只有小林敢去。",
+        "explanation": "Nadie se atrevió a ir a ver al cliente difícil, solo ella."
+      },
+      {
+        "type": "choice",
+        "q": "“你也够辛苦的”是什么意思？",
+        "options": [
+          "你非常辛苦",
+          "你一点儿也不辛苦",
+          "你应该更辛苦",
+          "你辛苦得不够"
+        ],
+        "answer": 0,
+        "explanation": "够……的 expresa un grado alto: 'bastante / muy'."
+      }
+    ]
+  },
+  {
+    "id": "s4-u02",
+    "level": "4",
+    "unit": 2,
+    "titleZh": "我的第一次家庭聚餐",
+    "titleEs": "Mi primera cena en casa con amigos",
+    "summaryEs": "Alguien que casi nunca cocina invita a sus amigos a cenar en casa; la comida sale mal, pero la velada resulta divertida.",
+    "sentences": [
+      {
+        "zh": "上个星期六，我第一次请朋友们来家里聚餐。",
+        "es": "El sábado pasado invité por primera vez a mis amigos a cenar en casa."
+      },
+      {
+        "zh": "平时我很少做饭，早餐常常只吃几块饼干，午餐和晚餐就在公司楼下的餐厅或者快餐店随便吃一点儿。",
+        "es": "Normalmente casi no cocino: para desayunar suelo comer solo unas galletas, y la comida y la cena las tomo en cualquier cosa del restaurante o del local de comida rápida que hay bajo la oficina."
+      },
+      {
+        "zh": "可是这一次，我决定自己当厨师。",
+        "es": "Pero esta vez decidí ser yo el cocinero."
+      },
+      {
+        "zh": "我在网上找了几个菜的做法，又去超市买了西红柿、鸡蛋、一条鱼和两大袋水果。",
+        "es": "Busqué en internet cómo preparar varios platos y fui al supermercado a comprar tomates, huevos, un pescado y dos bolsas grandes de fruta."
+      },
+      {
+        "zh": "下午三点，我就进了厨房，拿起刀开始准备。",
+        "es": "A las tres de la tarde entré en la cocina, cogí el cuchillo y empecé a preparar."
+      },
+      {
+        "zh": "做鱼的时候，油太热了，我弄得一手油，厨房里到处都是烟。",
+        "es": "Al hacer el pescado, el aceite estaba demasiado caliente: acabé con las manos llenas de aceite y la cocina llena de humo."
+      },
+      {
+        "zh": "六点，朋友们都到了，一屋子人说说笑笑，十分热闹。",
+        "es": "A las seis llegaron todos y la casa se llenó de gente charlando y riendo; había mucho ambiente."
+      },
+      {
+        "zh": "小王带来了一瓶葡萄酒，小李带来了一盒巧克力，还有人买了果汁和汽水。",
+        "es": "Xiao Wang trajo una botella de vino, Xiao Li una caja de bombones y alguien más compró zumo y refrescos."
+      },
+      {
+        "zh": "很快，我做的几道菜就放满了一桌子。",
+        "es": "Enseguida los platos que había preparado ocuparon toda la mesa."
+      },
+      {
+        "zh": "大家先喝了一口汤，然后互相看了看，谁也没说话。",
+        "es": "Todos probaron primero un sorbo de sopa, se miraron unos a otros y nadie dijo nada."
+      },
+      {
+        "zh": "原来我放了两次盐，汤咸极了。",
+        "es": "Resulta que había echado sal dos veces y la sopa estaba saladísima."
+      },
+      {
+        "zh": "鱼闻起来很香，可是里面还是生的，一点儿也没熟。",
+        "es": "El pescado olía muy bien, pero por dentro seguía crudo, nada hecho."
+      },
+      {
+        "zh": "小李一脸认真地说：“要是你下次少放点儿盐，味道就一定不错。”",
+        "es": "Xiao Li dijo con cara muy seria: «Si la próxima vez echas menos sal, seguro que sabrá bien»."
+      },
+      {
+        "zh": "只有那盘西红柿鸡蛋还不错，酸酸甜甜的，很快就被吃光了。",
+        "es": "Solo el plato de tomate con huevo estaba bueno, agridulce, y se lo terminaron enseguida."
+      },
+      {
+        "zh": "最后桌上剩了很多菜，大家实在吃不了。",
+        "es": "Al final sobró mucha comida en la mesa; de verdad que no podían comérsela."
+      },
+      {
+        "zh": "小王笑着说：“别难过，我们去楼下那家餐厅吃烤鱼吧，我来结账！”",
+        "es": "Xiao Wang dijo riendo: «No te pongas triste, vamos al restaurante de abajo a comer pescado a la parrilla, ¡yo pago!»."
+      },
+      {
+        "zh": "那天晚上我做饭失败了，可是大家聊得很愉快。",
+        "es": "Aquella noche mi cena fue un fracaso, pero lo pasamos muy bien charlando."
+      },
+      {
+        "zh": "现在我每个周末都在厨房练习，希望下次聚餐时，朋友们能吃得了我做的每一道菜。",
+        "es": "Ahora practico en la cocina todos los fines de semana, con la esperanza de que en la próxima cena mis amigos puedan comerse todos los platos que prepare."
+      }
+    ],
+    "vocab": [
+      "聚餐",
+      "早餐",
+      "饼干",
+      "餐厅",
+      "厨师",
+      "做法",
+      "西红柿",
+      "厨房",
+      "刀",
+      "油",
+      "葡萄酒",
+      "巧克力",
+      "汤",
+      "盐",
+      "结账"
+    ],
+    "grammar": [
+      "g4-023",
+      "g4-004",
+      "g4-081",
+      "g4-051"
+    ],
+    "questions": [
+      {
+        "type": "choice",
+        "q": "那天的汤有什么问题？",
+        "options": [
+          "太咸了",
+          "太辣了",
+          "太酸了",
+          "太凉了"
+        ],
+        "answer": 0,
+        "explanation": "我放了两次盐，汤咸极了."
+      },
+      {
+        "type": "truefalse",
+        "q": "朋友们把作者做的菜全都吃完了。",
+        "answer": false,
+        "explanation": "剩了很多菜，大家实在吃不了."
+      },
+      {
+        "type": "ordering",
+        "q": "请按照故事的顺序排列下面的事情。",
+        "items": [
+          "作者在网上找菜的做法",
+          "作者在厨房做鱼",
+          "朋友们来到作者家",
+          "大家去楼下餐厅吃烤鱼"
+        ],
+        "explanation": "Orden cronológico del relato."
+      },
+      {
+        "type": "blank",
+        "q": "做鱼的时候，油太热了，我弄得一＿＿油，厨房里到处都是烟。",
+        "answer": "手",
+        "accept": [],
+        "explanation": "Clasificador prestado 一手: 'las manos llenas de'."
+      },
+      {
+        "type": "short",
+        "q": "小李给作者提了什么建议？",
+        "keywords": [
+          "少",
+          "盐"
+        ],
+        "sample": "他说要是下次少放点儿盐，味道就一定不错。",
+        "explanation": "要是……就……: si echa menos sal, sabrá bien."
+      },
+      {
+        "type": "choice",
+        "q": "哪个菜大家觉得还不错？",
+        "options": [
+          "西红柿鸡蛋",
+          "鱼",
+          "汤",
+          "烤鱼"
+        ],
+        "answer": 0,
+        "explanation": "只有那盘西红柿鸡蛋还不错."
+      }
+    ]
+  },
+  {
+    "id": "s4-u03",
+    "level": "4",
+    "unit": 3,
+    "titleZh": "妈妈爱上了网购",
+    "titleEs": "Mamá se enganchó a comprar por internet",
+    "summaryEs": "Una madre que solo compraba en tiendas físicas descubre las compras online, compra demasiado y aprende a ser más prudente.",
+    "sentences": [
+      {
+        "zh": "我妈妈以前只相信线下购物，她总是说：“东西要自己看过，才知道质量好不好。”",
+        "es": "Antes mi madre solo se fiaba de comprar en tiendas físicas; siempre decía: «Hay que ver las cosas con tus propios ojos para saber si son de buena calidad»."
+      },
+      {
+        "zh": "去年我教她在手机上网购，没想到她很快就爱上了这种购物方式。",
+        "es": "El año pasado le enseñé a comprar por internet con el móvil y, sin esperarlo, enseguida se enamoró de esta forma de comprar."
+      },
+      {
+        "zh": "现在她几乎每天都在网上逛，她说网上的商品一家比一家便宜，广告一个比一个好看。",
+        "es": "Ahora pasea por las tiendas online casi a diario; dice que en internet cada tienda es más barata que la anterior y cada anuncio más bonito que el otro."
+      },
+      {
+        "zh": "上个月，网上的商店全都在打折，她一下子买了二十来件东西。",
+        "es": "El mes pasado todas las tiendas online estaban de rebajas y compró de golpe unas veinte cosas."
+      },
+      {
+        "zh": "有一打袜子、两件毛衣、一双皮鞋，还有一台新洗衣机。",
+        "es": "Había una docena de calcetines, dos jerséis, un par de zapatos de piel y una lavadora nueva."
+      },
+      {
+        "zh": "她高兴地说：“线上的价格比商场里至少便宜一百块。”",
+        "es": "Decía contenta: «En internet los precios son al menos cien yuanes más baratos que en el centro comercial»."
+      },
+      {
+        "zh": "可是东西到了以后，问题也来了。",
+        "es": "Pero cuando llegaron las cosas, también llegaron los problemas."
+      },
+      {
+        "zh": "毛衣没有图片上那么厚，完全不适合冬天穿；皮鞋的质量也不好，穿了一次就破了。",
+        "es": "Los jerséis no eran tan gruesos como en la foto y no servían para nada en invierno; los zapatos tampoco eran de buena calidad y se rompieron al primer uso."
+      },
+      {
+        "zh": "妈妈很生气，觉得自己买到了假货。",
+        "es": "Mi madre se enfadó mucho; pensaba que le habían vendido falsificaciones."
+      },
+      {
+        "zh": "她给商店打了好几次电话，最后只好把毛衣和皮鞋寄了回去，袜子倒是还不错。",
+        "es": "Llamó varias veces a la tienda y al final no tuvo más remedio que devolver los jerséis y los zapatos; los calcetines, eso sí, estaban bien."
+      },
+      {
+        "zh": "后来，她又去商场逛了一次，看上了一幅画，价格仅仅八百元。",
+        "es": "Después fue otra vez al centro comercial y se encaprichó de un cuadro que costaba solo ochocientos yuanes."
+      },
+      {
+        "zh": "服务员说这是一个很有名的牌子，现在正在降价，这个低价仅有三天。",
+        "es": "La dependienta le dijo que era de una marca muy conocida y que estaba rebajado, y que ese precio bajo duraba solo tres días."
+      },
+      {
+        "zh": "我说：“妈，家里的画有的是，别买了。”",
+        "es": "Le dije: «Mamá, en casa tenemos cuadros de sobra, no lo compres»."
+      },
+      {
+        "zh": "妈妈想了想说：“贵就贵点儿吧，好东西值这个价钱。”",
+        "es": "Mi madre lo pensó y dijo: «Si es un poco caro, pues que lo sea; una cosa buena vale ese precio»."
+      },
+      {
+        "zh": "结果她不但用现金买了那幅画，还顺便买了一棵小树、两袋苹果和一盒饼干。",
+        "es": "Al final no solo pagó el cuadro en efectivo, sino que de paso compró un arbolito, dos bolsas de manzanas y una caja de galletas."
+      },
+      {
+        "zh": "回家算了算，她这个月共花了五千来块钱，光买衣服就花了一千多。",
+        "es": "Al hacer cuentas en casa vio que ese mes se había gastado en total unos cinco mil yuanes, y solo en ropa más de mil."
+      },
+      {
+        "zh": "最后她决定以后少网购，买东西前至少要先看看别的顾客怎么说。",
+        "es": "Al final decidió comprar menos por internet y, antes de comprar algo, mirar al menos qué dicen otros clientes."
+      }
+    ],
+    "vocab": [
+      "购物",
+      "质量",
+      "网购",
+      "逛",
+      "商品",
+      "广告",
+      "打折",
+      "毛衣",
+      "皮鞋",
+      "假",
+      "幅",
+      "仅仅",
+      "降价",
+      "现金",
+      "顺便"
+    ],
+    "grammar": [
+      "g4-003",
+      "g4-007",
+      "g4-091",
+      "g4-032",
+      "g4-028",
+      "g4-048"
+    ],
+    "questions": [
+      {
+        "type": "choice",
+        "q": "妈妈网购的毛衣有什么问题？",
+        "options": [
+          "没有图片上那么厚",
+          "颜色不对",
+          "太大了",
+          "价格太高"
+        ],
+        "answer": 0,
+        "explanation": "毛衣没有图片上那么厚，完全不适合冬天穿."
+      },
+      {
+        "type": "truefalse",
+        "q": "妈妈最后没有买那幅画。",
+        "answer": false,
+        "explanation": "她用现金买了那幅画."
+      },
+      {
+        "type": "ordering",
+        "q": "请按照故事的顺序排列下面的事情。",
+        "items": [
+          "作者教妈妈网购",
+          "妈妈在网上买了二十来件东西",
+          "妈妈去商场看上了一幅画",
+          "妈妈决定以后少网购"
+        ],
+        "explanation": "Orden de los hechos en la historia."
+      },
+      {
+        "type": "blank",
+        "q": "我说：“妈，家里的画＿＿，别买了。”",
+        "answer": "有的是",
+        "accept": [],
+        "explanation": "有的是: 'hay de sobra, hay muchísimos'."
+      },
+      {
+        "type": "short",
+        "q": "妈妈以后买东西前打算做什么？",
+        "keywords": [
+          "顾客",
+          "看看"
+        ],
+        "sample": "她打算至少先看看别的顾客怎么说。",
+        "explanation": "至少要先看看别的顾客怎么说."
+      },
+      {
+        "type": "choice",
+        "q": "妈妈这个月一共花了多少钱？",
+        "options": [
+          "五千来块钱",
+          "八百块钱",
+          "一千块钱",
+          "一百块钱"
+        ],
+        "answer": 0,
+        "explanation": "共花了五千来块钱: 'unos cinco mil'."
+      }
+    ]
+  },
+  {
+    "id": "s4-u04",
+    "level": "4",
+    "unit": 4,
+    "titleZh": "差点儿错过的航班",
+    "titleEs": "El vuelo que casi pierdo",
+    "summaryEs": "Un viajero se despierta tarde el día de un vuelo importante, sufre un atasco camino del aeropuerto y llega a su asiento en el último minuto.",
+    "sentences": [
+      {
+        "zh": "上个月，我要去上海参加一个重要的会议，航班是早上八点十分的。",
+        "es": "El mes pasado tenía que ir a Shanghái a una reunión importante; el vuelo salía a las ocho y diez de la mañana."
+      },
+      {
+        "zh": "本来我打算坐地铁去机场，可是那天早上我醒来的时候，已是六点左右了。",
+        "es": "En principio pensaba ir al aeropuerto en metro, pero aquella mañana, cuando me desperté, ya eran más o menos las seis."
+      },
+      {
+        "zh": "我从来没起得这么晚过，心里十分着急。",
+        "es": "Nunca me había levantado tan tarde y estaba muy nervioso."
+      },
+      {
+        "zh": "机场离我家大约四十公里，坐地铁至少要一个半小时，肯定来不及了。",
+        "es": "El aeropuerto está a unos cuarenta kilómetros de casa; en metro se tarda al menos hora y media, así que seguro que no llegaba a tiempo."
+      },
+      {
+        "zh": "我赶紧叫了一辆出租车，对司机说：“师傅，请您开快一点儿，否则我就赶不上飞机了。”",
+        "es": "Pedí rápidamente un taxi y le dije al conductor: «Por favor, vaya un poco más rápido; si no, perderé el avión»."
+      },
+      {
+        "zh": "司机说：“别担心，这个时间高速上车不多，说不定来得及。”",
+        "es": "El conductor dijo: «No se preocupe, a esta hora hay pocos coches en la autopista; a lo mejor llegamos a tiempo»."
+      },
+      {
+        "zh": "可是车开了二十分钟左右，前方忽然堵车了。",
+        "es": "Pero tras unos veinte minutos, de repente hubo un atasco más adelante."
+      },
+      {
+        "zh": "原来前面的十字路口有一辆大巴坏了，几个交警正在那儿忙着。",
+        "es": "Resulta que en el cruce de delante se había averiado un autobús y varios agentes de tráfico estaban allí trabajando."
+      },
+      {
+        "zh": "车速慢得跟走路一样，我看着时间，越来越着急。",
+        "es": "Los coches iban tan despacio como andando; yo miraba la hora cada vez más nervioso."
+      },
+      {
+        "zh": "我心里想：要是早点儿出门，就不会遇到这样的事了。",
+        "es": "Pensé: si hubiera salido antes, no me habría pasado esto."
+      },
+      {
+        "zh": "七点前后，我们终于到了机场。",
+        "es": "Hacia las siete llegamos por fin al aeropuerto."
+      },
+      {
+        "zh": "我付了车费，连“谢谢”都来不及说，就拿着包往里跑。",
+        "es": "Pagué el taxi y, sin tiempo ni para dar las gracias, salí corriendo hacia dentro con la bolsa."
+      },
+      {
+        "zh": "我首先跑去取了登机牌，然后排队过安检。",
+        "es": "Primero corrí a recoger la tarjeta de embarque y luego hice cola para pasar el control de seguridad."
+      },
+      {
+        "zh": "这时广播里说：“乘坐MU5101航班的旅客请注意，飞机将要开始登机。”",
+        "es": "En ese momento se oyó por megafonía: «Atención, pasajeros del vuelo MU5101: el embarque está a punto de comenzar»."
+      },
+      {
+        "zh": "我赶快跑到登机口，终于在最后一分钟坐到了自己的座位上。",
+        "es": "Corrí a toda prisa a la puerta de embarque y por fin, en el último minuto, me senté en mi asiento."
+      },
+      {
+        "zh": "旁边的乘客笑着说：“你真是赶上了，这个航班今天很准时。”",
+        "es": "El pasajero de al lado dijo riendo: «Por los pelos; este vuelo hoy sale muy puntual»."
+      },
+      {
+        "zh": "飞机按时起飞，将在十点左右降落在上海。",
+        "es": "El avión despegó a su hora y aterrizaría en Shanghái hacia las diez."
+      },
+      {
+        "zh": "坐在飞机上，我对自己说，以后出行前一定要提前准备好，再也不能让自己这么紧张了。",
+        "es": "Sentado en el avión me dije que, en adelante, antes de viajar lo prepararía todo con antelación y no volvería a ponerme tan nervioso."
+      }
+    ],
+    "vocab": [
+      "航班",
+      "本来",
+      "从来",
+      "大约",
+      "公里",
+      "来不及",
+      "赶紧",
+      "否则",
+      "前方",
+      "来得及",
+      "堵车",
+      "交警",
+      "首先",
+      "安检",
+      "按时"
+    ],
+    "grammar": [
+      "g4-008",
+      "g4-092",
+      "g4-027",
+      "g4-069",
+      "g4-029",
+      "g4-080"
+    ],
+    "questions": [
+      {
+        "type": "choice",
+        "q": "作者本来打算怎么去机场？",
+        "options": [
+          "坐地铁",
+          "坐出租车",
+          "坐大巴",
+          "开车"
+        ],
+        "answer": 0,
+        "explanation": "本来我打算坐地铁去机场."
+      },
+      {
+        "type": "truefalse",
+        "q": "去机场的路上一点儿也没堵车。",
+        "answer": false,
+        "explanation": "前方忽然堵车了."
+      },
+      {
+        "type": "ordering",
+        "q": "请按照故事的顺序排列下面的事情。",
+        "items": [
+          "作者六点左右醒来",
+          "作者叫了一辆出租车",
+          "前方十字路口堵车",
+          "作者排队过安检",
+          "作者坐到了自己的座位上"
+        ],
+        "explanation": "Orden cronológico del relato."
+      },
+      {
+        "type": "blank",
+        "q": "师傅，请您开快一点儿，＿＿我就赶不上飞机了。",
+        "answer": "否则",
+        "accept": [],
+        "explanation": "否则: 'si no, de lo contrario'."
+      },
+      {
+        "type": "short",
+        "q": "为什么前方会堵车？",
+        "keywords": [
+          "大巴",
+          "坏"
+        ],
+        "sample": "因为前面的十字路口有一辆大巴坏了。",
+        "explanation": "原来前面的十字路口有一辆大巴坏了."
+      },
+      {
+        "type": "choice",
+        "q": "作者大约几点到了机场？",
+        "options": [
+          "七点前后",
+          "六点左右",
+          "八点十分",
+          "十点左右"
+        ],
+        "answer": 0,
+        "explanation": "七点前后，我们终于到了机场."
+      }
+    ]
+  },
+  {
+    "id": "s4-u05",
+    "level": "4",
+    "unit": 5,
+    "titleZh": "一次难忘的假日",
+    "titleEs": "Unas vacaciones inolvidables",
+    "summaryEs": "Durante unas fiestas nacionales, el narrador evita los lugares turísticos masificados y viaja a una pequeña ciudad tranquila, donde incluso un día de lluvia se vuelve agradable.",
+    "sentences": [
+      {
+        "zh": "我平时工作很忙，往往一个月都休息不了几天。",
+        "es": "Normalmente tengo mucho trabajo y a menudo en todo un mes apenas descanso unos días."
+      },
+      {
+        "zh": "今年国庆节有七天假，我终于有空去度假了。",
+        "es": "Este año la Fiesta Nacional dio siete días libres y por fin tuve tiempo para irme de vacaciones."
+      },
+      {
+        "zh": "我本来计划去一个很有名的景区，可是朋友说：“节假日那儿到处都是人，有什么好玩的？”",
+        "es": "En principio pensaba ir a una zona turística muy famosa, pero un amigo me dijo: «En festivos aquello está lleno de gente, ¿qué tiene de divertido?»."
+      },
+      {
+        "zh": "于是我们订了一家小旅馆，去了南方的一个小城。",
+        "es": "Así que reservamos un pequeño hostal y fuimos a una ciudad pequeña del sur."
+      },
+      {
+        "zh": "那个地方有山有水，风景美极了。",
+        "es": "Aquel lugar tenía montañas y agua, y el paisaje era precioso."
+      },
+      {
+        "zh": "入住以后，我们放下背包，就外出游玩了。",
+        "es": "Después de registrarnos, dejamos las mochilas y salimos a pasear."
+      },
+      {
+        "zh": "旅馆的服务员很热情，给我们画了一张小地图，告诉我们哪些地方值得去。",
+        "es": "La recepcionista del hostal fue muy amable: nos dibujó un pequeño mapa y nos dijo qué lugares merecían la pena."
+      },
+      {
+        "zh": "白天，我们参观了几座老房子，听导游讲了很多有趣的故事。",
+        "es": "Durante el día visitamos varias casas antiguas y escuchamos al guía contar muchas historias interesantes."
+      },
+      {
+        "zh": "晚上，我们在河边吃了一顿美食，又去看了一场音乐会。",
+        "es": "Por la noche nos dimos un festín de comida local junto al río y luego fuimos a un concierto."
+      },
+      {
+        "zh": "夜晚的小城既安静又美丽，我们一边散步一边聊天，有说有笑，一点儿也不觉得无聊。",
+        "es": "De noche la ciudad era tranquila y bonita; paseábamos charlando, entre risas, sin aburrirnos en absoluto."
+      },
+      {
+        "zh": "第三天下起了大雨，我们只好在旅馆里待了一整天。",
+        "es": "El tercer día empezó a llover a cántaros y tuvimos que quedarnos todo el día en el hostal."
+      },
+      {
+        "zh": "朋友老是看着窗外说：“下雨是下雨，可是我们可以喝茶、看书，也挺好的。”",
+        "es": "Mi amigo no paraba de mirar por la ventana diciendo: «Sí, llueve, pero podemos tomar té y leer; tampoco está nada mal»."
+      },
+      {
+        "zh": "其实，偶尔这样什么都不做，也能让人十分放松。",
+        "es": "En realidad, de vez en cuando no hacer nada también te relaja muchísimo."
+      },
+      {
+        "zh": "雨停以后，我们重新安排了计划，又去了一趟山上的景点。",
+        "es": "Cuando paró de llover, rehicimos el plan y fuimos una vez más a un lugar de interés en la montaña."
+      },
+      {
+        "zh": "从山上看下去，到处都是美景，我拍了很多照片。",
+        "es": "Desde lo alto todo eran paisajes preciosos e hice muchísimas fotos."
+      },
+      {
+        "zh": "我们还在山上的小饭馆里吃了一顿午饭，饭菜不贵，味道也不错。",
+        "es": "También comimos en un pequeño restaurante de la montaña; no era caro y la comida estaba buena."
+      },
+      {
+        "zh": "这次旅行虽然只有几天，但是内容丰富，过得轻松愉快，给我留下了很多难忘的回忆。",
+        "es": "Aunque el viaje duró solo unos días, fue variado, relajado y agradable, y me dejó muchos recuerdos inolvidables."
+      },
+      {
+        "zh": "回来以后我对自己说，明年一定要再次来这里，这样的假日真值得。",
+        "es": "Al volver me dije que el año que viene tengo que regresar; unas vacaciones así merecen de verdad la pena."
+      }
+    ],
+    "vocab": [
+      "往往",
+      "度假",
+      "景区",
+      "节假日",
+      "订",
+      "旅馆",
+      "风景",
+      "入住",
+      "导游",
+      "顿",
+      "无聊",
+      "偶尔",
+      "重新",
+      "趟",
+      "难忘"
+    ],
+    "grammar": [
+      "g4-005",
+      "g4-009",
+      "g4-026",
+      "g4-066",
+      "g4-040",
+      "g4-049"
+    ],
+    "questions": [
+      {
+        "type": "choice",
+        "q": "作者为什么没有去那个很有名的景区？",
+        "options": [
+          "节假日那儿人太多",
+          "那儿太远了",
+          "旅馆太贵了",
+          "那儿风景不好"
+        ],
+        "answer": 0,
+        "explanation": "节假日去那儿有什么好玩的？到处都是人."
+      },
+      {
+        "type": "truefalse",
+        "q": "下雨那天，作者觉得非常无聊。",
+        "answer": false,
+        "explanation": "偶尔这样什么都不做，也能让人十分放松."
+      },
+      {
+        "type": "ordering",
+        "q": "请按照故事的顺序排列下面的事情。",
+        "items": [
+          "他们订了一家小旅馆",
+          "他们参观了老房子",
+          "他们在河边吃了一顿美食",
+          "他们在旅馆里待了一整天",
+          "他们去了山上的景点"
+        ],
+        "explanation": "Orden cronológico del viaje."
+      },
+      {
+        "type": "blank",
+        "q": "那个地方有山＿＿水，风景美极了。",
+        "answer": "有",
+        "accept": [],
+        "explanation": "Estructura 有A有B: 有山有水."
+      },
+      {
+        "type": "short",
+        "q": "作者回来以后打算做什么？",
+        "keywords": [
+          "明年",
+          "再次"
+        ],
+        "sample": "他打算明年再次来这里。",
+        "explanation": "明年一定要再次来这里."
+      },
+      {
+        "type": "choice",
+        "q": "夜晚的小城怎么样？",
+        "options": [
+          "既安静又美丽",
+          "又乱又不安全",
+          "人很多",
+          "很无聊"
+        ],
+        "answer": 0,
+        "explanation": "夜晚的小城既安静又美丽."
+      }
+    ]
+  },
+  {
+    "id": "s4-u06",
+    "level": "4",
+    "unit": 6,
+    "titleZh": "搬到郊区以后",
+    "titleEs": "Después de mudarme a las afueras",
+    "summaryEs": "La narradora se muda del centro a las afueras: la casa es más barata y tranquila, aunque tiene inconvenientes; poco a poco conoce a sus vecinos.",
+    "sentences": [
+      {
+        "zh": "去年秋天，我从市区搬到了郊区，租了一套带院子的房子。",
+        "es": "El otoño pasado me mudé del centro a las afueras y alquilé una casa con patio."
+      },
+      {
+        "zh": "跟市区相比，这里的房租便宜了一半，周围也安静多了。",
+        "es": "Comparado con el centro, aquí el alquiler es la mitad de caro y los alrededores son mucho más tranquilos."
+      },
+      {
+        "zh": "房子大是大，就是离公司有点儿远，每天上班要花一个多小时。",
+        "es": "La casa es grande, eso sí, pero está un poco lejos de la oficina: tardo más de una hora en llegar al trabajo."
+      },
+      {
+        "zh": "房东是一位六十多岁的老人，第一天就把各个房间的钥匙交给了我，还告诉我各种家具怎么用。",
+        "es": "El casero es un señor de más de sesenta años; el primer día me dio las llaves de todas las habitaciones y me explicó cómo usar cada mueble."
+      },
+      {
+        "zh": "不过，刚住进来的时候，我遇到了不少麻烦。",
+        "es": "Sin embargo, cuando acababa de instalarme, tuve bastantes problemas."
+      },
+      {
+        "zh": "先是厕所的灯不亮了，后来客厅的窗户也关不上了。",
+        "es": "Primero dejó de funcionar la luz del baño y después la ventana del salón ya no cerraba."
+      },
+      {
+        "zh": "我给房东打了电话，他马上请了一位师傅上门修理，而且没有收任何费用。",
+        "es": "Llamé al casero y enseguida mandó a un técnico a casa a arreglarlo, sin cobrarme nada."
+      },
+      {
+        "zh": "街道旁边有一个公共停车场，不过车位不多，晚上回来晚了往往找不到地方停车。",
+        "es": "Junto a la calle hay un aparcamiento público, pero tiene pocas plazas y si vuelvo tarde por la noche a menudo no encuentro sitio."
+      },
+      {
+        "zh": "我家门口挂着一个牌子，上面写着：“此处禁止停车。”",
+        "es": "En la puerta de mi casa cuelga un cartel que dice: «Prohibido aparcar aquí»."
+      },
+      {
+        "zh": "有一次我没注意，把车停在了门口，第二天一早就有人来敲门，请我把车开走。",
+        "es": "Una vez no me fijé y dejé el coche en la puerta; a la mañana siguiente, temprano, alguien llamó a la puerta para pedirme que lo quitara."
+      },
+      {
+        "zh": "刚来的时候，我不怎么认识邻居，也不怎么熟悉周围的环境。",
+        "es": "Al principio no conocía mucho a los vecinos ni el entorno."
+      },
+      {
+        "zh": "后来，街道办了一次邻居聚会，一位阿姨笑着说：“各位邻居，欢迎大家来参加！”",
+        "es": "Más tarde, el barrio organizó una reunión de vecinos y una señora dijo sonriendo: «¡Queridos vecinos, bienvenidos todos!»."
+      },
+      {
+        "zh": "在那次聚会上，我认识了住在对面的一家人，他们的儿子常常在院子里推着小车玩儿。",
+        "es": "En aquella reunión conocí a la familia que vive enfrente; su hijo suele jugar en el patio empujando un cochecito."
+      },
+      {
+        "zh": "现在下班以后，我常常在附近走一走，跟邻居们打个招呼。",
+        "es": "Ahora, al salir del trabajo, suelo dar un paseo por la zona y saludar a los vecinos."
+      },
+      {
+        "zh": "周末的时候，对面那家人还常常请我去他们家吃饭。",
+        "es": "Los fines de semana, la familia de enfrente a menudo me invita a comer a su casa."
+      },
+      {
+        "zh": "住在这里不便的地方是有，不过我已经越来越喜欢这个地方了。",
+        "es": "Vivir aquí tiene sus inconvenientes, pero cada vez me gusta más este lugar."
+      }
+    ],
+    "vocab": [
+      "市区",
+      "郊区",
+      "租",
+      "院子",
+      "相比",
+      "房租",
+      "房东",
+      "钥匙",
+      "家具",
+      "厕所",
+      "窗户",
+      "修理",
+      "任何",
+      "停车场",
+      "禁止"
+    ],
+    "grammar": [
+      "g4-002",
+      "g4-030",
+      "g4-063",
+      "g4-079",
+      "g4-078"
+    ],
+    "questions": [
+      {
+        "type": "choice",
+        "q": "跟市区相比，郊区的房子有什么好处？",
+        "options": [
+          "房租便宜，也安静",
+          "离公司近",
+          "车位很多",
+          "房子很新"
+        ],
+        "answer": 0,
+        "explanation": "房租便宜了一半，周围也安静多了."
+      },
+      {
+        "type": "truefalse",
+        "q": "师傅上门修理窗户，收了很多钱。",
+        "answer": false,
+        "explanation": "没有收任何费用."
+      },
+      {
+        "type": "ordering",
+        "q": "请按照故事的顺序排列下面的事情。",
+        "items": [
+          "作者搬到了郊区",
+          "房东把钥匙交给作者",
+          "师傅上门修理",
+          "作者参加了邻居聚会"
+        ],
+        "explanation": "Orden cronológico."
+      },
+      {
+        "type": "blank",
+        "q": "房子大是大，＿＿离公司有点儿远，每天上班要花一个多小时。",
+        "answer": "就是",
+        "accept": [],
+        "explanation": "X是X，就是……: concede algo y luego pone una pega."
+      },
+      {
+        "type": "short",
+        "q": "为什么有人第二天一早来敲门？",
+        "keywords": [
+          "门口",
+          "停车"
+        ],
+        "sample": "因为作者把车停在了门口，那里禁止停车。",
+        "explanation": "此处禁止停车."
+      },
+      {
+        "type": "choice",
+        "q": "刚来的时候，作者跟邻居的关系怎么样？",
+        "options": [
+          "不怎么认识他们",
+          "非常熟悉",
+          "常常见面",
+          "每天一起吃饭"
+        ],
+        "answer": 0,
+        "explanation": "我不怎么认识邻居."
+      }
+    ]
+  },
+  {
+    "id": "s4-u07",
+    "level": "4",
+    "unit": 7,
+    "titleZh": "一本旧日记",
+    "titleEs": "Un viejo diario",
+    "summaryEs": "Al ordenar su habitación, una mujer encuentra su diario de infancia y recuerda los años vividos con sus abuelos en el pueblo, y cómo cambió su relación con ellos al crecer.",
+    "sentences": [
+      {
+        "zh": "前几天收拾房间的时候，我找到了一本旧日记，那是我十岁时写的。",
+        "es": "Hace unos días, ordenando la habitación, encontré un viejo diario que escribí a los diez años."
+      },
+      {
+        "zh": "看着上面的字，我想起了很多童年的日子。",
+        "es": "Al ver la letra, recordé muchos días de mi infancia."
+      },
+      {
+        "zh": "当时，我父母都在城里工作，平常很忙，我就跟爷爷奶奶住在老家。",
+        "es": "Por aquel entonces mis padres trabajaban en la ciudad y solían estar muy ocupados, así que yo vivía con mis abuelos en el pueblo."
+      },
+      {
+        "zh": "爷爷是个很严格的人，他常说：“小孩子要从小养成好习惯。”",
+        "es": "Mi abuelo era muy estricto; solía decir: «Los niños tienen que adquirir buenos hábitos desde pequeños»."
+      },
+      {
+        "zh": "每天早晨六点，他就叫我起床，让我自己洗脸，把毛巾挂好，把牙膏放回原来的地方。",
+        "es": "Cada mañana a las seis me despertaba y me hacía lavarme la cara sola, colgar la toalla y dejar la pasta de dientes en su sitio."
+      },
+      {
+        "zh": "我要是问为什么，他就说：“叫你做你就做，别问那么多。”",
+        "es": "Si yo preguntaba por qué, me decía: «Si te digo que lo hagas, lo haces, y no preguntes tanto»."
+      },
+      {
+        "zh": "那时候我每天放学以后，不是帮奶奶干活儿，就是陪爷爷去河边散步。",
+        "es": "En aquella época, cada día después de clase, o ayudaba a mi abuela con las tareas o acompañaba a mi abuelo a pasear junto al río."
+      },
+      {
+        "zh": "日记里写着，有一次我把奶奶给我的零花钱花了，买了一大袋零食，还把奶奶的镜子弄坏了。",
+        "es": "En el diario pone que una vez me gasté el dinero de bolsillo que me había dado la abuela en una bolsa enorme de chucherías, y además le rompí el espejo."
+      },
+      {
+        "zh": "我害怕得哭了，奶奶却抱着我说：“没关系，人没事就好。”",
+        "es": "Lloré de miedo, pero la abuela me abrazó y dijo: «No pasa nada, lo importante es que tú estés bien»."
+      },
+      {
+        "zh": "自我上中学起，我就离开了老家，去城里跟父母一起生活。",
+        "es": "Desde que empecé la secundaria dejé el pueblo y me fui a vivir con mis padres a la ciudad."
+      },
+      {
+        "zh": "随着我慢慢长大，回老家的次数越来越少了。",
+        "es": "A medida que fui creciendo, cada vez volvía menos al pueblo."
+      },
+      {
+        "zh": "等到我大学毕业、开始工作以后，一年只能回去一两次。",
+        "es": "Cuando terminé la universidad y empecé a trabajar, solo podía volver una o dos veces al año."
+      },
+      {
+        "zh": "去年春节我回老家，爷爷已经八十多岁，进入老年了。",
+        "es": "El Año Nuevo chino pasado volví al pueblo; mi abuelo ya tenía más de ochenta años, ya era un anciano."
+      },
+      {
+        "zh": "我想帮他收拾院子，他却笑着说：“你忙你的吧，我自己来。”",
+        "es": "Quise ayudarle a ordenar el patio, pero él dijo sonriendo: «Tú a lo tuyo, ya lo hago yo»."
+      },
+      {
+        "zh": "当我看到他慢慢抬头看我的样子时，心里很难过。",
+        "es": "Cuando lo vi levantar despacio la cabeza para mirarme, sentí mucha pena."
+      },
+      {
+        "zh": "那天晚上，我们俩坐在一起回忆过去的事，一直聊到很晚。",
+        "es": "Aquella noche los dos nos sentamos juntos a recordar el pasado y estuvimos charlando hasta muy tarde."
+      },
+      {
+        "zh": "现在我也成了一个孩子的母亲，常常想，家庭给一个人的影响多么大啊。",
+        "es": "Ahora yo también soy madre y a menudo pienso en lo enorme que es la influencia de la familia en una persona."
+      },
+      {
+        "zh": "我把那本日记放进了包里，打算以后讲给女儿听。",
+        "es": "Metí aquel diario en el bolso; pienso contárselo algún día a mi hija."
+      }
+    ],
+    "vocab": [
+      "收拾",
+      "日记",
+      "童年",
+      "当时",
+      "父母",
+      "老家",
+      "养成",
+      "早晨",
+      "毛巾",
+      "牙膏",
+      "干活儿",
+      "零花钱",
+      "镜子",
+      "随着",
+      "回忆"
+    ],
+    "grammar": [
+      "g4-014",
+      "g4-055",
+      "g4-075",
+      "g4-045",
+      "g4-046"
+    ],
+    "questions": [
+      {
+        "type": "choice",
+        "q": "作者小时候为什么跟爷爷奶奶住在老家？",
+        "options": [
+          "父母在城里工作，很忙",
+          "父母在国外",
+          "她喜欢农村",
+          "城里的学校不好"
+        ],
+        "answer": 0,
+        "explanation": "我父母都在城里工作，平常很忙."
+      },
+      {
+        "type": "truefalse",
+        "q": "作者把镜子弄坏以后，奶奶非常生气。",
+        "answer": false,
+        "explanation": "奶奶却抱着我说：“没关系，人没事就好。”"
+      },
+      {
+        "type": "ordering",
+        "q": "请按照作者的经历排列下面的事情。",
+        "items": [
+          "作者跟爷爷奶奶住在老家",
+          "作者上中学，去城里生活",
+          "作者大学毕业，开始工作",
+          "作者春节回老家看爷爷"
+        ],
+        "explanation": "Orden cronológico de su vida."
+      },
+      {
+        "type": "blank",
+        "q": "那时候我每天放学以后，＿＿帮奶奶干活儿，就是陪爷爷去河边散步。",
+        "answer": "不是",
+        "accept": [],
+        "explanation": "不是……就是……: 'o ... o ...'."
+      },
+      {
+        "type": "short",
+        "q": "作者想帮爷爷收拾院子，爷爷怎么说？",
+        "keywords": [
+          "你忙你的吧"
+        ],
+        "sample": "爷爷笑着说：“你忙你的吧，我自己来。”",
+        "explanation": "Estructura 你X你的吧."
+      },
+      {
+        "type": "choice",
+        "q": "作者现在打算怎么处理那本日记？",
+        "options": [
+          "以后讲给女儿听",
+          "扔掉",
+          "送给爷爷",
+          "放回房间里"
+        ],
+        "answer": 0,
+        "explanation": "打算以后讲给女儿听."
+      }
+    ]
+  },
+  {
+    "id": "s4-u08",
+    "level": "4",
+    "unit": 8,
+    "titleZh": "一场病让我改变了生活",
+    "titleEs": "Una enfermedad que me cambió la vida",
+    "summaryEs": "Tras semanas trabajando sin descanso, el narrador cae enfermo; el médico le advierte y él cambia sus hábitos: deja de fumar, va al gimnasio y pasea a diario.",
+    "sentences": [
+      {
+        "zh": "去年冬天，我连着加了两个星期的班，每天只睡五六个小时。",
+        "es": "El invierno pasado estuve dos semanas seguidas haciendo horas extra y solo dormía cinco o seis horas al día."
+      },
+      {
+        "zh": "有一天早上醒来，我觉得全身没有力气，头痛得厉害，鼻子也很难受。",
+        "es": "Una mañana me desperté sin fuerzas en todo el cuerpo, con un dolor de cabeza terrible y la nariz fatal."
+      },
+      {
+        "zh": "我以为只是太困了，也许睡一觉就好，就躺在床上休息了一上午。",
+        "es": "Pensé que solo tenía mucho sueño y que quizá se me pasaría durmiendo, así que me quedé tumbado en la cama toda la mañana."
+      },
+      {
+        "zh": "可是到了下午，我开始不停地咳嗽，肚子也难受死了。",
+        "es": "Pero por la tarde empecé a toser sin parar y también me dolía muchísimo la tripa."
+      },
+      {
+        "zh": "同事来看我，说：“你恐怕是发烧了，还是赶紧去医院吧。”",
+        "es": "Un compañero vino a verme y dijo: «Me temo que tienes fiebre; será mejor que vayas al hospital ya»."
+      },
+      {
+        "zh": "到了医院，护士先把我的体温量了量，三十九度。",
+        "es": "En el hospital, la enfermera primero me tomó la temperatura: treinta y nueve grados."
+      },
+      {
+        "zh": "大夫把检查结果看了看，说情况不算太严重，但是必须及时打针、吃药。",
+        "es": "El médico echó un vistazo a los resultados y dijo que no era muy grave, pero que había que ponerme una inyección y medicación a tiempo."
+      },
+      {
+        "zh": "他还提醒我：“年轻人不能只知道工作，身体坏了，什么都没有了。”",
+        "es": "También me advirtió: «Los jóvenes no pueden pensar solo en trabajar; si la salud se estropea, te quedas sin nada»."
+      },
+      {
+        "zh": "打完针以后，我在家睡了整整一天，第二天体温才正常。",
+        "es": "Tras la inyección dormí en casa un día entero y hasta el día siguiente no se me normalizó la temperatura."
+      },
+      {
+        "zh": "从那以后，我决定改变自己的生活习惯。",
+        "es": "A partir de entonces decidí cambiar mis hábitos."
+      },
+      {
+        "zh": "首先，我再也不吸烟了，家里的烟全都送给了别人。",
+        "es": "Para empezar, dejé de fumar para siempre y regalé todo el tabaco que tenía en casa."
+      },
+      {
+        "zh": "然后，我办了一张健身房的会员卡，每周去三次。",
+        "es": "Después me hice socio de un gimnasio y voy tres veces por semana."
+      },
+      {
+        "zh": "刚开始的时候，跑二十分钟步就出一身汗，胳膊和腿都痛死了。",
+        "es": "Al principio, corriendo veinte minutos acababa empapado en sudor y me dolían muchísimo los brazos y las piernas."
+      },
+      {
+        "zh": "不过坚持了两个月以后，我的体重减了五公斤，皮肤也好了很多。",
+        "es": "Pero tras dos meses de constancia había perdido cinco kilos y mi piel había mejorado mucho."
+      },
+      {
+        "zh": "晚饭以后，我还常常跟家人一起去公园散步，每天走一万步左右。",
+        "es": "Después de cenar también suelo pasear por el parque con mi familia; camino unos diez mil pasos al día."
+      },
+      {
+        "zh": "上个月公司体检，大夫说我身体各方面都很正常。",
+        "es": "El mes pasado, en el chequeo médico de la empresa, el médico dijo que todo estaba normal."
+      },
+      {
+        "zh": "现在我知道了，运动的好处很多，睡得太少的坏处也很大。",
+        "es": "Ahora sé que el ejercicio tiene muchas ventajas y que dormir demasiado poco tiene grandes inconvenientes."
+      },
+      {
+        "zh": "想健康地活着，就要远离坏习惯，找到有效的方法照顾自己。",
+        "es": "Para vivir sano hay que alejarse de los malos hábitos y encontrar formas eficaces de cuidarse."
+      }
+    ],
+    "vocab": [
+      "醒",
+      "全身",
+      "力气",
+      "厉害",
+      "也许",
+      "咳嗽",
+      "恐怕",
+      "体温",
+      "大夫",
+      "严重",
+      "打针",
+      "健身房",
+      "体重",
+      "散步",
+      "远离"
+    ],
+    "grammar": [
+      "g4-012",
+      "g4-050",
+      "g4-054",
+      "g4-036"
+    ],
+    "questions": [
+      {
+        "type": "choice",
+        "q": "作者为什么会生病？",
+        "options": [
+          "他连着加班，睡得太少",
+          "他吃了不干净的东西",
+          "他运动得太多",
+          "他天天喝酒"
+        ],
+        "answer": 0,
+        "explanation": "连着加了两个星期的班，每天只睡五六个小时."
+      },
+      {
+        "type": "truefalse",
+        "q": "大夫说作者的病非常严重，必须住院。",
+        "answer": false,
+        "explanation": "情况不算太严重，但是必须及时打针、吃药."
+      },
+      {
+        "type": "ordering",
+        "q": "请按照故事的顺序排列下面的事情。",
+        "items": [
+          "作者早上醒来觉得全身没有力气",
+          "护士给作者量体温",
+          "作者不再吸烟",
+          "作者办了健身房的会员卡",
+          "公司体检时一切正常"
+        ],
+        "explanation": "Orden cronológico."
+      },
+      {
+        "type": "blank",
+        "q": "护士先把我的体温＿＿，三十九度。",
+        "answer": "量了量",
+        "accept": [],
+        "explanation": "把 + objeto + V了V: acción breve."
+      },
+      {
+        "type": "short",
+        "q": "作者在生活上有哪些改变？请说两个。",
+        "keywords": [
+          "吸烟",
+          "健身房"
+        ],
+        "sample": "他再也不吸烟了，还去健身房锻炼。",
+        "explanation": "再也不吸烟了；办了一张健身房的会员卡；每天散步."
+      },
+      {
+        "type": "choice",
+        "q": "“胳膊和腿都痛死了”是什么意思？",
+        "options": [
+          "胳膊和腿非常痛",
+          "胳膊和腿受伤了",
+          "胳膊和腿不痛了",
+          "胳膊和腿有一点儿痛"
+        ],
+        "answer": 0,
+        "explanation": "Adjetivo + 死了 indica un grado extremo."
+      }
+    ]
+  },
+  {
+    "id": "s4-u09",
+    "level": "4",
+    "unit": 9,
+    "titleZh": "办签证的故事",
+    "titleEs": "La historia de mi visado",
+    "summaryEs": "Una estudiante solicita un visado para estudiar en España: un documento con fecha incorrecta, la cartera robada en el metro y la ayuda de una amiga abogada hacen del trámite toda una aventura.",
+    "sentences": [
+      {
+        "zh": "今年夏天，我打算去西班牙读书，首先得办理学生签证。",
+        "es": "Este verano pienso ir a estudiar a España y lo primero es tramitar el visado de estudiante."
+      },
+      {
+        "zh": "我在网上查了使馆的要求，发现需要准备很多材料，比如护照、身份证、学校的证明和银行的证明。",
+        "es": "Consulté en internet los requisitos de la embajada y vi que hacía falta preparar muchos documentos: pasaporte, documento de identidad, el certificado de la universidad y el certificado del banco."
+      },
+      {
+        "zh": "我把申请表格仔细填写了两遍，又把所有材料检查了三遍，好确定没有任何问题。",
+        "es": "Rellené el formulario de solicitud con cuidado dos veces y revisé todos los documentos tres veces, para asegurarme de que no hubiera ningún problema."
+      },
+      {
+        "zh": "申请那天，我早上七点就到了使馆，没想到大厅里已经排了很长的队。",
+        "es": "El día de la solicitud llegué a la embajada a las siete de la mañana y, para mi sorpresa, en la sala ya había una cola larguísima."
+      },
+      {
+        "zh": "等了两个小时，才轮到我。",
+        "es": "Esperé dos horas hasta que por fin me tocó."
+      },
+      {
+        "zh": "工作人员把我的材料看了半天，说：“你的银行证明日期太早了，我们不能接受。”",
+        "es": "La funcionaria estuvo un buen rato mirando mis papeles y dijo: «La fecha de su certificado bancario es demasiado antigua; no podemos aceptarlo»."
+      },
+      {
+        "zh": "我竟然没注意到这个问题，心里十分着急，问她：“那我到底应该怎么办呢？”",
+        "es": "Increíblemente no me había dado cuenta de ese problema; muy nerviosa, le pregunté: «¿Y entonces qué debo hacer?»."
+      },
+      {
+        "zh": "她说：“你回去重新办一份，下周再来就是了。”",
+        "es": "Me dijo: «Vuelva, pida uno nuevo y venga la semana que viene, y ya está»."
+      },
+      {
+        "zh": "我没有办法，只好先回家。",
+        "es": "No tuve más remedio que volver a casa."
+      },
+      {
+        "zh": "更麻烦的是，在回家的地铁上，我的钱包叫人拿走了，身份证和银行卡全都不见了。",
+        "es": "Lo peor fue que, en el metro de vuelta, me robaron la cartera y desaparecieron el documento de identidad y las tarjetas."
+      },
+      {
+        "zh": "我差点儿哭出来，于是马上给警察打了电话。",
+        "es": "Estuve a punto de echarme a llorar, así que llamé enseguida a la policía."
+      },
+      {
+        "zh": "警察详细地问了情况，给我开了一张证明，好让我去办新的身份证。",
+        "es": "El policía me preguntó con detalle lo ocurrido y me hizo un justificante para que pudiera tramitar un nuevo documento de identidad."
+      },
+      {
+        "zh": "第二天，我正好遇到一位做律师的朋友。",
+        "es": "Al día siguiente me encontré justamente con una amiga que es abogada."
+      },
+      {
+        "zh": "她告诉我，这种事情并不难办，千万别着急。",
+        "es": "Me dijo que este tipo de cosas no son nada difíciles de resolver y que no me agobiara por nada del mundo."
+      },
+      {
+        "zh": "在她的帮助下，我很快办好了新的证件和银行证明。",
+        "es": "Con su ayuda, enseguida tuve listos el nuevo documento y el certificado bancario."
+      },
+      {
+        "zh": "一个星期以后，我再次来到使馆，这次一切都很顺利。",
+        "es": "Una semana después volví a la embajada y esta vez todo fue sobre ruedas."
+      },
+      {
+        "zh": "半个月后，我就收到了快递寄来的签证。",
+        "es": "Quince días más tarde recibí el visado por mensajería."
+      },
+      {
+        "zh": "现在想起来，那次办事的经历确实不容易，可也让我学到了很多。",
+        "es": "Ahora, al recordarlo, aquel trámite fue realmente complicado, pero también me enseñó mucho."
+      }
+    ],
+    "vocab": [
+      "办理",
+      "签证",
+      "使馆",
+      "材料",
+      "身份证",
+      "申请",
+      "表格",
+      "填写",
+      "大厅",
+      "竟然",
+      "到底",
+      "只好",
+      "差点儿",
+      "律师",
+      "千万"
+    ],
+    "grammar": [
+      "g4-013",
+      "g4-058",
+      "g4-056",
+      "g4-070",
+      "g4-087",
+      "g4-043"
+    ],
+    "questions": [
+      {
+        "type": "choice",
+        "q": "第一次去使馆时，作者的哪份材料有问题？",
+        "options": [
+          "银行证明",
+          "护照",
+          "申请表格",
+          "学校的证明"
+        ],
+        "answer": 0,
+        "explanation": "你的银行证明日期太早了."
+      },
+      {
+        "type": "truefalse",
+        "q": "作者的钱包是在使馆里丢的。",
+        "answer": false,
+        "explanation": "Fue en el metro: 在回家的地铁上，我的钱包叫人拿走了."
+      },
+      {
+        "type": "ordering",
+        "q": "请按照故事的顺序排列下面的事情。",
+        "items": [
+          "作者把材料检查了三遍",
+          "工作人员说银行证明不能接受",
+          "作者的钱包叫人拿走了",
+          "律师朋友帮助作者",
+          "作者收到了签证"
+        ],
+        "explanation": "Orden cronológico."
+      },
+      {
+        "type": "blank",
+        "q": "我差点儿哭出来，＿＿马上给警察打了电话。",
+        "answer": "于是",
+        "accept": [],
+        "explanation": "于是: 'así que, entonces'."
+      },
+      {
+        "type": "short",
+        "q": "作者为什么把材料检查了三遍？",
+        "keywords": [
+          "确定",
+          "问题"
+        ],
+        "sample": "她想确定材料没有任何问题。",
+        "explanation": "……，好确定没有任何问题 (好 indica finalidad)."
+      },
+      {
+        "type": "choice",
+        "q": "律师朋友对作者说了什么？",
+        "options": [
+          "这种事情并不难办，千万别着急",
+          "你得重新申请签证",
+          "你应该找警察",
+          "你最好别去西班牙了"
+        ],
+        "answer": 0,
+        "explanation": "这种事情并不难办，千万别着急."
+      }
+    ]
+  },
+  {
+    "id": "s4-u10",
+    "level": "4",
+    "unit": 10,
+    "titleZh": "一场误会",
+    "titleEs": "Un malentendido",
+    "summaryEs": "Dos viejos amigos están a punto de enfadarse porque uno no contesta a la invitación de cumpleaños del otro; todo resulta ser un malentendido que refuerza su amistad.",
+    "sentences": [
+      {
+        "zh": "小张和小刘是大学同学，毕业以后他们一直互相帮助，关系非常好。",
+        "es": "Xiao Zhang y Xiao Liu fueron compañeros de universidad y desde que se graduaron siempre se han ayudado mutuamente; se llevan muy bien."
+      },
+      {
+        "zh": "上个月，小张要过三十岁生日，他打算在家里办一个聚会，邀请了很多朋友。",
+        "es": "El mes pasado Xiao Zhang cumplía treinta años; pensaba hacer una fiesta en casa e invitó a muchos amigos."
+      },
+      {
+        "zh": "他给小刘发了一条消息，可是小刘一直没有回信。",
+        "es": "Le mandó un mensaje a Xiao Liu, pero este no le contestó."
+      },
+      {
+        "zh": "小张心里很不舒服，他想：“难道他是故意不回我的吗？”",
+        "es": "Xiao Zhang se sintió muy mal y pensó: «¿Acaso no me contesta a propósito?»."
+      },
+      {
+        "zh": "聚会那天，大家一起干杯，祝贺小张生日快乐，可是小张一直笑不出来。",
+        "es": "El día de la fiesta todos brindaron y le felicitaron el cumpleaños, pero Xiao Zhang no conseguía sonreír."
+      },
+      {
+        "zh": "第二天，小刘忽然来了，手里拿着一大把鲜花。",
+        "es": "Al día siguiente apareció de repente Xiao Liu con un gran ramo de flores en la mano."
+      },
+      {
+        "zh": "他一进门就向小张道歉：“实在抱歉，我上周换了新手机，没看到你的消息。”",
+        "es": "Nada más entrar se disculpó: «Lo siento muchísimo; la semana pasada cambié de móvil y no vi tu mensaje»."
+      },
+      {
+        "zh": "原来这只是一场误会。",
+        "es": "Resulta que todo había sido un malentendido."
+      },
+      {
+        "zh": "小张有点儿不好意思，说：“我还以为你不尊重我，不想来呢。”",
+        "es": "Xiao Zhang, algo avergonzado, dijo: «Y yo que pensaba que no me respetabas y que no querías venir»."
+      },
+      {
+        "zh": "小刘开玩笑说：“你还是我最好的朋友呢，怎么能这么想我？”",
+        "es": "Xiao Liu bromeó: «¡Y se supone que eres mi mejor amigo! ¿Cómo puedes pensar eso de mí?»."
+      },
+      {
+        "zh": "两个人都笑了起来。",
+        "es": "Los dos se echaron a reír a carcajadas."
+      },
+      {
+        "zh": "小刘又说：“不管多忙，你的生日我说什么也得来，今天我请你吃饭，你千万别跟我客气。”",
+        "es": "Xiao Liu añadió: «Por muy ocupado que esté, a tu cumpleaños tengo que venir sí o sí; hoy te invito a comer, y no hagas cumplidos»."
+      },
+      {
+        "zh": "那天中午，小刘带小张去了一家他们上大学时常去的小饭馆，点了几个小张最爱吃的菜。",
+        "es": "Aquel mediodía, Xiao Liu llevó a Xiao Zhang a un pequeño restaurante al que solían ir en la universidad y pidió varios de los platos favoritos de Xiao Zhang."
+      },
+      {
+        "zh": "吃饭的时候，他们又谈起了这件事。",
+        "es": "Durante la comida volvieron a hablar del asunto."
+      },
+      {
+        "zh": "小张说：“以后不管遇到什么问题，我们都应该直接说出来，不要随便猜。”",
+        "es": "Xiao Zhang dijo: «De ahora en adelante, pase lo que pase, debemos decirlo directamente y no ir haciendo suposiciones»."
+      },
+      {
+        "zh": "小刘点头答应了，还提醒他：“下次发了消息没人回，也可以打个电话嘛。”",
+        "es": "Xiao Liu asintió y le recordó: «La próxima vez que mandes un mensaje y nadie conteste, también puedes llamar, ¿eh?»."
+      },
+      {
+        "zh": "我觉得，朋友之间最重要的是相互理解、相互尊重。",
+        "es": "Creo que entre amigos lo más importante es la comprensión y el respeto mutuos."
+      },
+      {
+        "zh": "有时候，一句简单的“对不起”，就能让对方原谅你，让友谊变得更好。",
+        "es": "A veces, un simple «lo siento» basta para que el otro te perdone y la amistad mejore."
+      }
+    ],
+    "vocab": [
+      "互相",
+      "邀请",
+      "回信",
+      "难道",
+      "故意",
+      "干杯",
+      "祝贺",
+      "鲜花",
+      "道歉",
+      "抱歉",
+      "误会",
+      "尊重",
+      "开玩笑",
+      "不管",
+      "相互"
+    ],
+    "grammar": [
+      "g4-010",
+      "g4-083",
+      "g4-052",
+      "g4-044",
+      "g4-047"
+    ],
+    "questions": [
+      {
+        "type": "choice",
+        "q": "小刘为什么没有回小张的消息？",
+        "options": [
+          "他换了新手机，没看到消息",
+          "他故意不回",
+          "他生小张的气",
+          "他工作太忙"
+        ],
+        "answer": 0,
+        "explanation": "我上周换了新手机，没看到你的消息."
+      },
+      {
+        "type": "truefalse",
+        "q": "小刘参加了小张的生日聚会。",
+        "answer": false,
+        "explanation": "Llegó al día siguiente: 第二天，小刘忽然来了."
+      },
+      {
+        "type": "ordering",
+        "q": "请按照故事的顺序排列下面的事情。",
+        "items": [
+          "小张给小刘发消息",
+          "大家在聚会上干杯",
+          "小刘拿着鲜花来道歉",
+          "两个人一起吃饭"
+        ],
+        "explanation": "Orden cronológico."
+      },
+      {
+        "type": "blank",
+        "q": "小张心里很不舒服，他想：“＿＿他是故意不回我的吗？”",
+        "answer": "难道",
+        "accept": [],
+        "explanation": "难道……吗: pregunta retórica ('¿acaso...?')."
+      },
+      {
+        "type": "short",
+        "q": "吃饭的时候，小张认为以后遇到问题应该怎么做？",
+        "keywords": [
+          "直接",
+          "说出来"
+        ],
+        "sample": "他认为不管遇到什么问题，都应该直接说出来，不要随便猜。",
+        "explanation": "我们都应该直接说出来，不要随便猜."
+      },
+      {
+        "type": "choice",
+        "q": "“你的生日我说什么也得来”是什么意思？",
+        "options": [
+          "我一定要来",
+          "我可能不来",
+          "我不想来",
+          "我什么也不说"
+        ],
+        "answer": 0,
+        "explanation": "说什么也得X: 'tengo que X pase lo que pase'."
+      }
+    ]
+  }
+]

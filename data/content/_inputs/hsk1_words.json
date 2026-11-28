@@ -1,0 +1,2732 @@
+[
+{
+"seq": 1,
+"hanzi": "爱",
+"pinyin": "ài",
+"pos": [
+"动"
+],
+"en": "to love; to be fond of; to like; affection; to be inclined (to do sth); to tend to (happen)"
+},
+{
+"seq": 2,
+"hanzi": "八",
+"pinyin": "bā",
+"pos": [
+"数"
+],
+"en": "eight"
+},
+{
+"seq": 3,
+"hanzi": "爸爸",
+"pinyin": "bàba",
+"pos": [
+"名"
+],
+"en": "(coll.) father; dad; CL:位[wei4]"
+},
+{
+"seq": 4,
+"hanzi": "吧",
+"pinyin": "ba",
+"pos": [
+"助"
+],
+"en": "(modal particle indicating suggestion or surmise); ...right?; ...OK?; ...I presume."
+},
+{
+"seq": 5,
+"hanzi": "白天",
+"pinyin": "báitiān",
+"pos": [
+"名"
+],
+"en": "daytime; during the day; day; CL:個|个[ge4]"
+},
+{
+"seq": 6,
+"hanzi": "百",
+"pinyin": "bǎi",
+"pos": [
+"数"
+],
+"en": "surname Bai; hundred; numerous; all kinds of"
+},
+{
+"seq": 7,
+"hanzi": "半",
+"pinyin": "bàn",
+"pos": [
+"数",
+"（副）"
+],
+"en": "half; semi-; incomplete; (after a number) and a half"
+},
+{
+"seq": 8,
+"hanzi": "包子",
+"pinyin": "bāozi",
+"pos": [
+"名"
+],
+"en": "baozi; bao (steamed stuffed bun)"
+},
+{
+"seq": 9,
+"hanzi": "杯子",
+"pinyin": "bēizi",
+"pos": [
+"名"
+],
+"en": "cup; glass; CL:個|个[ge4],隻|只[zhi1]"
+},
+{
+"seq": 10,
+"hanzi": "本",
+"pinyin": "běn",
+"pos": [
+"量"
+],
+"en": "(bound form) root; stem; (bound form) origin; source; (bound form) one's own; this; (bound form) this; the current (year etc); (bound form) original; (bound form) inherent; originally; initially; capi"
+},
+{
+"seq": 11,
+"hanzi": "边",
+"pinyin": "biān",
+"pos": [
+"名",
+"后缀"
+],
+"en": "side; edge; margin; border; boundary; CL:個|个[ge4]; simultaneously"
+},
+{
+"seq": 12,
+"hanzi": "病",
+"pinyin": "bìng",
+"pos": [
+"名",
+"动"
+],
+"en": "illness; CL:場|场[chang2]; disease; to fall ill; defect"
+},
+{
+"seq": 13,
+"hanzi": "不",
+"pinyin": "bù",
+"pos": [
+"副"
+],
+"en": "no; not so; (bound form) not; un-"
+},
+{
+"seq": 14,
+"hanzi": "不客气",
+"pinyin": "bú kèqi",
+"pos": [],
+"en": "you're welcome; don't mention it; impolite; rude; blunt"
+},
+{
+"seq": 15,
+"hanzi": "不要",
+"pinyin": "búyào",
+"pos": [
+"副"
+],
+"en": "don't!; must not"
+},
+{
+"seq": 16,
+"hanzi": "菜",
+"pinyin": "cài",
+"pos": [
+"名"
+],
+"en": "vegetable; greens (CL:棵[ke1]); dish (of food) (CL:樣|样[yang4],道[dao4],盤|盘[pan2]); (of one's skills etc) weak; poor; (coll.) (one's) type"
+},
+{
+"seq": 17,
+"hanzi": "茶",
+"pinyin": "chá",
+"pos": [
+"名"
+],
+"en": "tea; tea plant; CL:杯[bei1],壺|壶[hu2]"
+},
+{
+"seq": 18,
+"hanzi": "唱",
+"pinyin": "chàng",
+"pos": [
+"动"
+],
+"en": "to sing; to call loudly; to chant"
+},
+{
+"seq": 19,
+"hanzi": "超市",
+"pinyin": "chāoshì",
+"pos": [
+"名"
+],
+"en": "supermarket (abbr. for 超級市場|超级市场[chao1 ji2 shi4 chang3]); CL:家[jia1]"
+},
+{
+"seq": 20,
+"hanzi": "车",
+"pinyin": "chē",
+"pos": [
+"名"
+],
+"en": "surname Che; car; vehicle; CL:輛|辆[liang4]; machine; to shape with a lathe; Kangxi radical 159"
+},
+{
+"seq": 21,
+"hanzi": "吃",
+"pinyin": "chī",
+"pos": [
+"动"
+],
+"en": "to eat; to consume; to eat at (a cafeteria etc); to eradicate; to destroy; to absorb; to suffer (shock, injury, defeat etc); variant of 吃[chi1]"
+},
+{
+"seq": 22,
+"hanzi": "出租车",
+"pinyin": "chūzūchē",
+"pos": [
+"名"
+],
+"en": "taxi; (Tw) rental car"
+},
+{
+"seq": 23,
+"hanzi": "穿",
+"pinyin": "chuān",
+"pos": [
+"动"
+],
+"en": "to bore through; to pierce; to perforate; to go through (e.g. a tunnel); to cross (e.g. a street); to thread; to string together; to wear; to put on (clothes, shoes etc.); verb complement indicating t"
+},
+{
+"seq": 24,
+"hanzi": "打电话",
+"pinyin": "dǎ diànhuà",
+"pos": [],
+"en": "to make a telephone call"
+},
+{
+"seq": 25,
+"hanzi": "大",
+"pinyin": "dà",
+"pos": [
+"形"
+],
+"en": "big; large; great; older (than another person); eldest (as in 大姐[da4 jie3]); greatly; freely; fully; (dialect) father; (dialect) uncle (father's brother)"
+},
+{
+"seq": 26,
+"hanzi": "大家",
+"pinyin": "dàjiā",
+"pos": [
+"代"
+],
+"en": "everyone; influential family; great expert"
+},
+{
+"seq": 27,
+"hanzi": "大学",
+"pinyin": "dàxué",
+"pos": [
+"名"
+],
+"en": "the Great Learning, one of the Four Books 四書|四书[Si4 shu1] in Confucianism; university; college; CL:所[suo3]"
+},
+{
+"seq": 28,
+"hanzi": "大学生",
+"pinyin": "dàxuéshēng",
+"pos": [
+"名"
+],
+"en": "university student; college student"
+},
+{
+"seq": 29,
+"hanzi": "到",
+"pinyin": "dào",
+"pos": [
+"动"
+],
+"en": "to reach; to arrive; to leave for; to go to; to (a place); until (a time); up to (a point); (verb complement indicating arriving at a place or reaching a point); considerate; thoughtful; thorough"
+},
+{
+"seq": 30,
+"hanzi": "的",
+"pinyin": "de",
+"pos": [
+"助"
+],
+"en": "of; ~'s (possessive particle); (used after an attribute when it modifies a noun); (used at the end of a declarative sentence for emphasis); (used after a noun, verb or adjective to form a nominal expr"
+},
+{
+"seq": 31,
+"hanzi": "第",
+"pinyin": "dì",
+"pos": [
+"前缀"
+],
+"en": "(prefix indicating ordinal number, as in 第六[di4 liu4] \"sixth\"); (literary) grades in which successful candidates in the imperial examinations were placed; (old) residence of a high official; (literary"
+},
+{
+"seq": 32,
+"hanzi": "弟弟",
+"pinyin": "dìdi",
+"pos": [
+"名"
+],
+"en": "younger brother; CL:個|个[ge4],位[wei4]"
+},
+{
+"seq": 33,
+"hanzi": "点",
+"pinyin": "diǎn",
+"pos": [
+"量",
+"（名）"
+],
+"en": "to touch briefly; to tap; to mark with a dot; to check off (on a list); to order (food etc); to select; to mention; to bring up (a topic or person); to hint at; to imply; to administer (eye medicine e"
+},
+{
+"seq": 34,
+"hanzi": "店",
+"pinyin": "diàn",
+"pos": [
+"名"
+],
+"en": "inn; old-style hotel (CL:家[jia1]); (bound form) shop; store"
+},
+{
+"seq": 35,
+"hanzi": "电话",
+"pinyin": "diànhuà",
+"pos": [
+"名"
+],
+"en": "telephone; CL:部[bu4]; phone call; CL:通[tong1]; phone number"
+},
+{
+"seq": 36,
+"hanzi": "电脑",
+"pinyin": "diànnǎo",
+"pos": [
+"名"
+],
+"en": "computer; CL:臺|台[tai2]"
+},
+{
+"seq": 37,
+"hanzi": "电视",
+"pinyin": "diànshì",
+"pos": [
+"名"
+],
+"en": "television; TV; CL:臺|台[tai2],部[bu4]"
+},
+{
+"seq": 38,
+"hanzi": "电影",
+"pinyin": "diànyǐng",
+"pos": [
+"名"
+],
+"en": "movie; film; CL:部[bu4]"
+},
+{
+"seq": 39,
+"hanzi": "电影院",
+"pinyin": "diànyǐngyuàn",
+"pos": [
+"名"
+],
+"en": "cinema; movie theater; CL:家[jia1],座[zuo4]"
+},
+{
+"seq": 40,
+"hanzi": "东西",
+"pinyin": "dōngxi",
+"pos": [
+"名"
+],
+"en": "thing; stuff; person; CL:個|个[ge4],件[jian4]"
+},
+{
+"seq": 41,
+"hanzi": "都",
+"pinyin": "dōu",
+"pos": [
+"副"
+],
+"en": "all; both; entirely; (used for emphasis) even; already; (not) at all"
+},
+{
+"seq": 42,
+"hanzi": "读",
+"pinyin": "dú",
+"pos": [
+"动"
+],
+"en": "to read out; to read aloud; to read; to attend (school); to study (a subject in school); to pronounce"
+},
+{
+"seq": 43,
+"hanzi": "读书",
+"pinyin": "dúshū",
+"pos": [
+"动"
+],
+"en": "to read a book; to study; to attend school"
+},
+{
+"seq": 44,
+"hanzi": "对",
+"pinyin": "duì",
+"pos": [
+"形",
+"介",
+"（动",
+"量）"
+],
+"en": "right; correct; towards; at; for; concerning; regarding; to treat (sb a certain way); to face; (bound form) opposite; facing; matching; to match together; to adjust; to fit; to suit; to answer; to rep"
+},
+{
+"seq": 45,
+"hanzi": "对不起",
+"pinyin": "duìbuqǐ",
+"pos": [
+"动"
+],
+"en": "I'm sorry; excuse me; I beg your pardon; to let (sb) down; to disappoint"
+},
+{
+"seq": 46,
+"hanzi": "多",
+"pinyin": "duō",
+"pos": [
+"形",
+"动",
+"代",
+"（数",
+"副）"
+],
+"en": "many; much; more; a lot of; too many; in excess; (after a numeral) ... odd; how (to what extent) (Taiwan pr. [duo2]); (bound form) multi-; poly-"
+},
+{
+"seq": 47,
+"hanzi": "多少",
+"pinyin": "duōshao",
+"pos": [
+"代"
+],
+"en": "how much?; how many?; (phone number, student ID etc) what number?"
+},
+{
+"seq": 48,
+"hanzi": "儿子",
+"pinyin": "érzi",
+"pos": [
+"名"
+],
+"en": "son"
+},
+{
+"seq": 49,
+"hanzi": "二",
+"pinyin": "èr",
+"pos": [
+"数"
+],
+"en": "two; 2; (Beijing dialect) stupid"
+},
+{
+"seq": 50,
+"hanzi": "饭",
+"pinyin": "fàn",
+"pos": [
+"名"
+],
+"en": "cooked rice; CL:碗[wan3]; meal; CL:頓|顿[dun4]; (loanword) fan; devotee"
+},
+{
+"seq": 51,
+"hanzi": "饭店",
+"pinyin": "fàndiàn",
+"pos": [
+"名"
+],
+"en": "restaurant; hotel; CL:家[jia1]"
+},
+{
+"seq": 52,
+"hanzi": "房间",
+"pinyin": "fángjiān",
+"pos": [
+"名"
+],
+"en": "room; CL:間|间[jian1]"
+},
+{
+"seq": 53,
+"hanzi": "非常",
+"pinyin": "fēicháng",
+"pos": [
+"副"
+],
+"en": "very; really; unusual; extraordinary"
+},
+{
+"seq": 54,
+"hanzi": "飞机",
+"pinyin": "fēijī",
+"pos": [
+"名"
+],
+"en": "airplane; CL:架[jia4]"
+},
+{
+"seq": 55,
+"hanzi": "分",
+"pinyin": "fēn",
+"pos": [
+"量",
+"（动",
+"名）"
+],
+"en": "to divide; to separate; to distribute; to allocate; to distinguish (good and bad); (bound form) branch of (an organization); sub- (as in 分局[fen1 ju2]); fraction; one tenth (of certain units); unit of "
+},
+{
+"seq": 56,
+"hanzi": "分钟",
+"pinyin": "fēnzhōng",
+"pos": [
+"量"
+],
+"en": "minute"
+},
+{
+"seq": 57,
+"hanzi": "高兴",
+"pinyin": "gāoxìng",
+"pos": [
+"形"
+],
+"en": "happy; glad; willing (to do sth); in a cheerful mood"
+},
+{
+"seq": 58,
+"hanzi": "歌",
+"pinyin": "gē",
+"pos": [
+"名"
+],
+"en": "song (CL:首[shou3],支[zhi1]); (bound form) to sing; variant of 歌[ge1]"
+},
+{
+"seq": 59,
+"hanzi": "哥哥",
+"pinyin": "gēge",
+"pos": [
+"名"
+],
+"en": "older brother; CL:個|个[ge4],位[wei4]"
+},
+{
+"seq": 60,
+"hanzi": "个",
+"pinyin": "gè",
+"pos": [
+"量"
+],
+"en": "(classifier used before a noun that has no specific classifier); (bound form) individual; variant of 個|个[ge4]"
+},
+{
+"seq": 61,
+"hanzi": "给",
+"pinyin": "gěi",
+"pos": [
+"动",
+"（介）"
+],
+"en": "to; for; for the benefit of; to give; to allow; to do sth (for sb); (grammatical equivalent of 被); (grammatical equivalent of 把); (sentence intensifier)"
+},
+{
+"seq": 62,
+"hanzi": "公司",
+"pinyin": "gōngsī",
+"pos": [
+"名"
+],
+"en": "company; firm; corporation; CL:家[jia1]"
+},
+{
+"seq": 63,
+"hanzi": "工作",
+"pinyin": "gōngzuò",
+"pos": [
+"动",
+"名"
+],
+"en": "to work; (of a machine) to operate; job; work; task; CL:個|个[ge4],份[fen4],項|项[xiang4]"
+},
+{
+"seq": 64,
+"hanzi": "狗",
+"pinyin": "gǒu",
+"pos": [
+"名"
+],
+"en": "dog; CL:隻|只[zhi1],條|条[tiao2]"
+},
+{
+"seq": 65,
+"hanzi": "贵",
+"pinyin": "guì",
+"pos": [
+"形"
+],
+"en": "short name for Guizhou 貴州|贵州[Gui4 zhou1]; expensive; (bound form) highly valued; precious; (bound form) noble; of high rank; (prefix) (honorific) your"
+},
+{
+"seq": 66,
+"hanzi": "国",
+"pinyin": "guó",
+"pos": [
+"名"
+],
+"en": "surname Guo; country; nation; state; (bound form) national"
+},
+{
+"seq": 67,
+"hanzi": "还",
+"pinyin": "hái",
+"pos": [
+"副"
+],
+"en": "still; still in progress; still more; yet; even more; in addition; fairly; passably (good); as early as; even; also; else"
+},
+{
+"seq": 68,
+"hanzi": "孩子",
+"pinyin": "háizi",
+"pos": [
+"名"
+],
+"en": "child"
+},
+{
+"seq": 69,
+"hanzi": "汉语",
+"pinyin": "Hànyǔ",
+"pos": [
+"名"
+],
+"en": "Chinese language"
+},
+{
+"seq": 70,
+"hanzi": "汉字",
+"pinyin": "Hànzì",
+"pos": [
+"名"
+],
+"en": "Chinese character(s)"
+},
+{
+"seq": 71,
+"hanzi": "好",
+"pinyin": "hǎo",
+"pos": [
+"形",
+"（副）",
+"（动）"
+],
+"en": "good; appropriate; proper; all right!; (before a verb) easy to; (before a verb) good to; (before an adjective for exclamatory effect) so; (verb complement indicating completion); (of two people) close"
+},
+{
+"seq": 72,
+"hanzi": "好吃",
+"pinyin": "hǎochī",
+"pos": [
+"形"
+],
+"en": "tasty; delicious"
+},
+{
+"seq": 73,
+"hanzi": "好看",
+"pinyin": "hǎokàn",
+"pos": [
+"形"
+],
+"en": "good-looking; nice-looking; (of a movie, book, TV show etc) good; in an embarrassing situation"
+},
+{
+"seq": 74,
+"hanzi": "好听",
+"pinyin": "hǎotīng",
+"pos": [
+"形"
+],
+"en": "pleasant to hear"
+},
+{
+"seq": 75,
+"hanzi": "好玩儿",
+"pinyin": "hǎowánr",
+"pos": [
+"形"
+],
+"en": "erhua variant of 好玩[hao3 wan2]"
+},
+{
+"seq": 76,
+"hanzi": "号",
+"pinyin": "hào",
+"pos": [
+"名",
+"量"
+],
+"en": "(literary) to call out; to command; (bound form) bugle; trumpet; (bound form) signal; bugle call (e.g. 起床號|起床号[qi3 chuang2 hao4]); (bound form) mark; sign; to mark; to label; to assign a number; (boun"
+},
+{
+"seq": 77,
+"hanzi": "喝",
+"pinyin": "hē",
+"pos": [
+"动"
+],
+"en": "to drink; variant of 嗬[he1]"
+},
+{
+"seq": 78,
+"hanzi": "和",
+"pinyin": "hé",
+"pos": [
+"介",
+"连"
+],
+"en": "old variant of 和[he2]; surname He; (joining two nouns) and; together with; with (Taiwan pr. [han4]); (math.) sum; to make peace; (sports) to draw; to tie; (bound form) harmonious; (bound form) Japan; "
+},
+{
+"seq": 79,
+"hanzi": "很",
+"pinyin": "hěn",
+"pos": [
+"副"
+],
+"en": "very; quite; (also, often used before an adjective without intensifying its meaning, i.e. as a meaningless syntactic element)"
+},
+{
+"seq": 80,
+"hanzi": "后",
+"pinyin": "hòu",
+"pos": [
+"名"
+],
+"en": "surname Hou; empress; queen; (archaic) monarch; ruler; back; behind; rear; afterwards; after; later; post-"
+},
+{
+"seq": 81,
+"hanzi": "回",
+"pinyin": "huí",
+"pos": [
+"动",
+"（量）"
+],
+"en": "Hui ethnic group (Chinese Muslims); to go back; to return; to turn back; to turn around; to reply; to answer; classifier for literary divisions (acts of a play, sections or chapters of a classic book)"
+},
+{
+"seq": 82,
+"hanzi": "会",
+"pinyin": "huì",
+"pos": [
+"动"
+],
+"en": "can; to have the skill; to know how to; to be likely to; to be sure to; to meet; to get together; meeting; gathering; (suffix) union; group; association; (bound form) a moment (Taiwan pr. [hui3])"
+},
+{
+"seq": 83,
+"hanzi": "火车",
+"pinyin": "huǒchē",
+"pos": [
+"名"
+],
+"en": "train; CL:列[lie4],節|节[jie2],班[ban1],趟[tang4]"
+},
+{
+"seq": 84,
+"hanzi": "鸡蛋",
+"pinyin": "jīdàn",
+"pos": [
+"名"
+],
+"en": "(chicken) egg; hen's egg; CL:個|个[ge4],打[da2]"
+},
+{
+"seq": 85,
+"hanzi": "几",
+"pinyin": "jǐ",
+"pos": [
+"代",
+"数"
+],
+"en": "how many; how much; several; a few"
+},
+{
+"seq": 86,
+"hanzi": "家",
+"pinyin": "jiā",
+"pos": [
+"名",
+"量",
+"（后缀）"
+],
+"en": "used in 傢伙|家伙[jia1 huo5] and 傢俱|家俱[jia1 ju4]; home; family; (polite) my (sister, uncle etc); classifier for families or businesses; refers to the philosophical schools of pre-Han China; noun suffix fo"
+},
+{
+"seq": 87,
+"hanzi": "家人",
+"pinyin": "jiārén",
+"pos": [
+"名"
+],
+"en": "family member; (old) servant"
+},
+{
+"seq": 88,
+"hanzi": "见",
+"pinyin": "jiàn",
+"pos": [
+"动"
+],
+"en": "to see; to meet; to appear (to be sth); to interview; opinion; view"
+},
+{
+"seq": 89,
+"hanzi": "件",
+"pinyin": "jiàn",
+"pos": [
+"量"
+],
+"en": "item; component; classifier for events, things, clothes etc"
+},
+{
+"seq": 90,
+"hanzi": "饺子",
+"pinyin": "jiǎozi",
+"pos": [
+"名"
+],
+"en": "dumpling; pot-sticker; CL:個|个[ge4],隻|只[zhi1]"
+},
+{
+"seq": 91,
+"hanzi": "叫",
+"pinyin": "jiào",
+"pos": [
+"动",
+"（介）"
+],
+"en": "to shout; to call; to order; to ask; to be called; by (indicates agent in the passive mood); variant of 叫[jiao4]"
+},
+{
+"seq": 92,
+"hanzi": "姐姐",
+"pinyin": "jiějie",
+"pos": [
+"名"
+],
+"en": "older sister; CL:個|个[ge4]"
+},
+{
+"seq": 93,
+"hanzi": "今年",
+"pinyin": "jīnnián",
+"pos": [
+"名"
+],
+"en": "this year"
+},
+{
+"seq": 94,
+"hanzi": "今天",
+"pinyin": "jīntiān",
+"pos": [
+"名"
+],
+"en": "today; the present time; now"
+},
+{
+"seq": 95,
+"hanzi": "九",
+"pinyin": "jiǔ",
+"pos": [
+"数"
+],
+"en": "nine; 9"
+},
+{
+"seq": 96,
+"hanzi": "觉得",
+"pinyin": "juéde",
+"pos": [
+"动"
+],
+"en": "to think that ...; to feel that ...; to feel (uncomfortable etc)"
+},
+{
+"seq": 97,
+"hanzi": "开",
+"pinyin": "kāi",
+"pos": [
+"动"
+],
+"en": "to open (transitive or intransitive); (of ships, vehicles, troops etc) to start; to turn on; to put in operation; to operate; to run; to boil; to write out (a prescription, check, invoice etc); (direc"
+},
+{
+"seq": 98,
+"hanzi": "开车",
+"pinyin": "kāichē",
+"pos": [
+"动"
+],
+"en": "to drive a car (or train etc); (slang) to post sexual content online; to make a sexual joke"
+},
+{
+"seq": 99,
+"hanzi": "看",
+"pinyin": "kàn",
+"pos": [
+"动"
+],
+"en": "to see; to look at; to read; to watch; to visit; to call on; to consider; to regard as; to look after; to treat (a patient or illness); to depend on; to feel (that); (after a verb) to give it a try; t"
+},
+{
+"seq": 100,
+"hanzi": "看病",
+"pinyin": "kànbìng",
+"pos": [
+"动"
+],
+"en": "to visit a doctor; to see a patient"
+},
+{
+"seq": 101,
+"hanzi": "看见",
+"pinyin": "kànjiàn",
+"pos": [
+"动"
+],
+"en": "to see; to catch sight of"
+},
+{
+"seq": 102,
+"hanzi": "可以",
+"pinyin": "kěyǐ",
+"pos": [
+"动",
+"形"
+],
+"en": "can; may; to be able to; possible; permissible; not bad; pretty good"
+},
+{
+"seq": 103,
+"hanzi": "课",
+"pinyin": "kè",
+"pos": [
+"名"
+],
+"en": "subject; course; CL:門|门[men2]; class; lesson; CL:堂[tang2],節|节[jie2]; to levy; tax; form of divination"
+},
+{
+"seq": 104,
+"hanzi": "口",
+"pinyin": "kǒu",
+"pos": [
+"名",
+"量"
+],
+"en": "mouth; classifier for things with mouths (people, domestic animals, cannons, wells etc); classifier for bites or mouthfuls"
+},
+{
+"seq": 105,
+"hanzi": "块",
+"pinyin": "kuài",
+"pos": [
+"量"
+],
+"en": "lump; chunk; piece; classifier for pieces of cloth, cake, soap etc; (coll.) classifier for money and currency units"
+},
+{
+"seq": 106,
+"hanzi": "来",
+"pinyin": "lái",
+"pos": [
+"动"
+],
+"en": "to come; (used as a substitute for a more specific verb); hither (directional complement for motion toward the speaker, as in 回來|回来[hui2 lai5]); ever since (as in 自古以來|自古以来[zi4 gu3 yi3 lai2]); for the"
+},
+{
+"seq": 107,
+"hanzi": "老师",
+"pinyin": "lǎoshī",
+"pos": [
+"名"
+],
+"en": "teacher"
+},
+{
+"seq": 108,
+"hanzi": "了",
+"pinyin": "le",
+"pos": [
+"助"
+],
+"en": "(completed action marker); (modal particle indicating change of state, situation now); (modal particle intensifying preceding clause)"
+},
+{
+"seq": 109,
+"hanzi": "冷",
+"pinyin": "lěng",
+"pos": [
+"形"
+],
+"en": "surname Leng; cold"
+},
+{
+"seq": 110,
+"hanzi": "里",
+"pinyin": "lǐ",
+"pos": [
+"名"
+],
+"en": "variant of 裡|里[li3]; lining; interior; inside; internal; also written 裏|里[li3]; surname Li; li, ancient measure of length, approx. 500 m; neighborhood; ancient administrative unit of 25 families; (Tw)"
+},
+{
+"seq": 111,
+"hanzi": "两",
+"pinyin": "liǎng",
+"pos": [
+"数"
+],
+"en": "two; both; some; a few; tael, unit of weight equal to 50 grams (modern) or 1⁄16 of a catty 斤[jin1] (old)"
+},
+{
+"seq": 112,
+"hanzi": "零",
+"pinyin": "líng",
+"pos": [
+"数"
+],
+"en": "zero; nought; zero sign; fractional; fragmentary; odd (of numbers); (placed between two numbers to indicate a smaller quantity followed by a larger one); fraction; (in mathematics) remainder (after di"
+},
+{
+"seq": 113,
+"hanzi": "六",
+"pinyin": "liù",
+"pos": [
+"数"
+],
+"en": "six; 6"
+},
+{
+"seq": 114,
+"hanzi": "妈妈",
+"pinyin": "māma",
+"pos": [
+"名"
+],
+"en": "mama; mommy; mother; CL:個|个[ge4],位[wei4]"
+},
+{
+"seq": 115,
+"hanzi": "吗",
+"pinyin": "ma",
+"pos": [
+"助"
+],
+"en": "(question particle for \"yes-no\" questions)"
+},
+{
+"seq": 116,
+"hanzi": "买",
+"pinyin": "mǎi",
+"pos": [
+"动"
+],
+"en": "to buy; to purchase"
+},
+{
+"seq": 117,
+"hanzi": "卖",
+"pinyin": "mài",
+"pos": [
+"动"
+],
+"en": "to sell; to betray; to spare no effort; to show off or flaunt"
+},
+{
+"seq": 118,
+"hanzi": "忙",
+"pinyin": "máng",
+"pos": [
+"形",
+"动"
+],
+"en": "busy; hurriedly; to hurry; to rush"
+},
+{
+"seq": 119,
+"hanzi": "猫",
+"pinyin": "māo",
+"pos": [
+"名"
+],
+"en": "cat (CL:隻|只[zhi1]); (dialect) to hide oneself; (loanword) (coll.) modem"
+},
+{
+"seq": 120,
+"hanzi": "没关系",
+"pinyin": "méi guānxi",
+"pos": [],
+"en": "it doesn't matter"
+},
+{
+"seq": 121,
+"hanzi": "没事",
+"pinyin": "méishì",
+"pos": [
+"动"
+],
+"en": "it's not important; it's nothing; never mind; to have nothing to do; to be free; to be all right (out of danger or trouble)"
+},
+{
+"seq": 122,
+"hanzi": "没有",
+"pinyin": "méiyǒu",
+"pos": [
+"动",
+"副"
+],
+"en": "haven't; hasn't; doesn't exist; to not have; to not be"
+},
+{
+"seq": 123,
+"hanzi": "妹妹",
+"pinyin": "mèimei",
+"pos": [
+"名"
+],
+"en": "younger sister; young woman; CL:個|个[ge4]"
+},
+{
+"seq": 124,
+"hanzi": "们",
+"pinyin": "men",
+"pos": [
+"后缀"
+],
+"en": "plural marker for pronouns, and nouns referring to individuals"
+},
+{
+"seq": 125,
+"hanzi": "米饭",
+"pinyin": "mǐfàn",
+"pos": [
+"名"
+],
+"en": "(cooked) rice"
+},
+{
+"seq": 126,
+"hanzi": "面包",
+"pinyin": "miànbāo",
+"pos": [
+"名"
+],
+"en": "bread; CL:片[pian4],塊|块[kuai4]"
+},
+{
+"seq": 127,
+"hanzi": "面条儿",
+"pinyin": "miàntiáor",
+"pos": [
+"名"
+],
+"en": "erhua variant of 麵條|面条[mian4 tiao2]"
+},
+{
+"seq": 128,
+"hanzi": "明年",
+"pinyin": "míngnián",
+"pos": [
+"名"
+],
+"en": "next year"
+},
+{
+"seq": 129,
+"hanzi": "明天",
+"pinyin": "míngtiān",
+"pos": [
+"名"
+],
+"en": "tomorrow"
+},
+{
+"seq": 130,
+"hanzi": "名字",
+"pinyin": "míngzi",
+"pos": [
+"名"
+],
+"en": "name (of a person or thing)"
+},
+{
+"seq": 131,
+"hanzi": "哪",
+"pinyin": "nǎ",
+"pos": [
+"代"
+],
+"en": "how; which"
+},
+{
+"seq": 132,
+"hanzi": "哪个",
+"pinyin": "nǎge",
+"pos": [
+"代"
+],
+"en": "which; who"
+},
+{
+"seq": 133,
+"hanzi": "哪里",
+"pinyin": "nǎlǐ",
+"pos": [
+"代"
+],
+"en": "where?; somewhere; anywhere; wherever; nowhere (negative answer to question); humble expression denying compliment; also written 哪裡|哪里"
+},
+{
+"seq": 134,
+"hanzi": "哪儿",
+"pinyin": "nǎr",
+"pos": [
+"代"
+],
+"en": "where?; wherever; anywhere; somewhere; (used in rhetorical questions) how can ...?; how could ...?"
+},
+{
+"seq": 135,
+"hanzi": "哪些",
+"pinyin": "nǎxiē",
+"pos": [
+"代"
+],
+"en": "which ones?; who?; what?"
+},
+{
+"seq": 136,
+"hanzi": "那",
+"pinyin": "nà",
+"pos": [
+"代",
+"（连）"
+],
+"en": "(specifier) that; the; those (colloquial pr. [nei4]); (pronoun) that (referring to persons, things or situations); then (in that case)"
+},
+{
+"seq": 137,
+"hanzi": "那边",
+"pinyin": "nàbiān",
+"pos": [
+"代"
+],
+"en": "over there; yonder"
+},
+{
+"seq": 138,
+"hanzi": "那个",
+"pinyin": "nàge",
+"pos": [
+"代"
+],
+"en": "that one; that thing; that (as opposed to this); (used before a verb or adjective for emphasis); (used to humorously or indirectly refer to sth embarrassing, funny etc, or when one can't think of the "
+},
+{
+"seq": 139,
+"hanzi": "那里",
+"pinyin": "nàlǐ",
+"pos": [
+"代"
+],
+"en": "there; that place"
+},
+{
+"seq": 140,
+"hanzi": "那儿",
+"pinyin": "nàr",
+"pos": [
+"代"
+],
+"en": "there"
+},
+{
+"seq": 141,
+"hanzi": "那些",
+"pinyin": "nàxiē",
+"pos": [
+"代"
+],
+"en": "those"
+},
+{
+"seq": 142,
+"hanzi": "男",
+"pinyin": "nán",
+"pos": [
+"形"
+],
+"en": "(bound form) male; baron, the lowest of the five ranks of nobility 五等爵位[wu3 deng3 jue2 wei4]"
+},
+{
+"seq": 143,
+"hanzi": "男朋友",
+"pinyin": "nánpéngyou",
+"pos": [
+"名"
+],
+"en": "boyfriend"
+},
+{
+"seq": 144,
+"hanzi": "呢",
+"pinyin": "ne",
+"pos": [
+"助"
+],
+"en": "(sentence-final particle) used in questions to link back to prior discourse or context (\"what about...?\", \"and...?\"); (sentence-final particle) indicating that a state or situation still holds; (disco"
+},
+{
+"seq": 145,
+"hanzi": "能",
+"pinyin": "néng",
+"pos": [
+"动"
+],
+"en": "surname Neng; can; to be able to; might possibly; ability; (physics) energy"
+},
+{
+"seq": 146,
+"hanzi": "你",
+"pinyin": "nǐ",
+"pos": [
+"代"
+],
+"en": "you (informal, as opposed to courteous 您[nin2]); you (Note: In Taiwan, 妳 is used to address females, but in mainland China, it is not commonly used. Instead, 你 is used to address both males and female"
+},
+{
+"seq": 147,
+"hanzi": "你好",
+"pinyin": "nǐ hǎo",
+"pos": [],
+"en": "hello; hi"
+},
+{
+"seq": 148,
+"hanzi": "你们",
+"pinyin": "nǐmen",
+"pos": [
+"代"
+],
+"en": "you (plural)"
+},
+{
+"seq": 149,
+"hanzi": "年",
+"pinyin": "nián",
+"pos": [
+"名",
+"量"
+],
+"en": "surname Nian; year; CL:個|个[ge4]; grain; harvest (old); variant of 年[nian2]"
+},
+{
+"seq": 150,
+"hanzi": "您",
+"pinyin": "nín",
+"pos": [
+"代"
+],
+"en": "you (courteous, as opposed to informal 你[ni3])"
+},
+{
+"seq": 151,
+"hanzi": "牛奶",
+"pinyin": "niúnǎi",
+"pos": [
+"名"
+],
+"en": "cow's milk; CL:瓶[ping2],杯[bei1]"
+},
+{
+"seq": 152,
+"hanzi": "女",
+"pinyin": "nǚ",
+"pos": [
+"形"
+],
+"en": "female; woman; daughter"
+},
+{
+"seq": 153,
+"hanzi": "女儿",
+"pinyin": "nǚ’ér",
+"pos": [
+"名"
+],
+"en": "daughter"
+},
+{
+"seq": 154,
+"hanzi": "女朋友",
+"pinyin": "nǚpéngyou",
+"pos": [
+"名"
+],
+"en": "girlfriend"
+},
+{
+"seq": 155,
+"hanzi": "女士",
+"pinyin": "nǚshì",
+"pos": [
+"名"
+],
+"en": "lady; madam; CL:個|个[ge4],位[wei4]; Miss; Ms"
+},
+{
+"seq": 156,
+"hanzi": "朋友",
+"pinyin": "péngyou",
+"pos": [
+"名"
+],
+"en": "friend; CL:個|个[ge4],位[wei4]"
+},
+{
+"seq": 157,
+"hanzi": "便宜",
+"pinyin": "piányi",
+"pos": [
+"形"
+],
+"en": "cheap; inexpensive; a petty advantage; to let sb off lightly"
+},
+{
+"seq": 158,
+"hanzi": "漂亮",
+"pinyin": "piàoliang",
+"pos": [
+"形"
+],
+"en": "pretty; beautiful"
+},
+{
+"seq": 159,
+"hanzi": "苹果",
+"pinyin": "píngguǒ",
+"pos": [
+"名"
+],
+"en": "Apple (American tech company); apple; CL:個|个[ge4],顆|颗[ke1]"
+},
+{
+"seq": 160,
+"hanzi": "七",
+"pinyin": "qī",
+"pos": [
+"数"
+],
+"en": "seven; 7"
+},
+{
+"seq": 161,
+"hanzi": "起床",
+"pinyin": "qǐchuáng",
+"pos": [
+"动"
+],
+"en": "to get out of bed; to get up"
+},
+{
+"seq": 162,
+"hanzi": "千",
+"pinyin": "qiān",
+"pos": [
+"数"
+],
+"en": "thousand; used in 鞦韆|秋千[qiu1 qian1]"
+},
+{
+"seq": 163,
+"hanzi": "前",
+"pinyin": "qián",
+"pos": [
+"名"
+],
+"en": "front; forward; ahead; first; top (followed by a number); future; ago; before; BC (e.g. 前293年); former; formerly"
+},
+{
+"seq": 164,
+"hanzi": "钱",
+"pinyin": "qián",
+"pos": [
+"名"
+],
+"en": "surname Qian; coin; money; CL:筆|笔[bi3]; unit of weight, one tenth of a tael 兩|两[liang3]"
+},
+{
+"seq": 165,
+"hanzi": "请",
+"pinyin": "qǐng",
+"pos": [
+"动"
+],
+"en": "to ask; to invite; please (do sth); to treat (to a meal etc); to request"
+},
+{
+"seq": 166,
+"hanzi": "请问",
+"pinyin": "qǐngwèn",
+"pos": [
+"动"
+],
+"en": "Excuse me, may I ask...?"
+},
+{
+"seq": 167,
+"hanzi": "去",
+"pinyin": "qù",
+"pos": [
+"动"
+],
+"en": "to go; to go to (a place); (of a time etc) last; just passed; to send; to remove; to get rid of; to reduce; to be apart from in space or time; to die (euphemism); to play (a part); (when used either b"
+},
+{
+"seq": 168,
+"hanzi": "去年",
+"pinyin": "qùnián",
+"pos": [
+"名"
+],
+"en": "last year"
+},
+{
+"seq": 169,
+"hanzi": "热",
+"pinyin": "rè",
+"pos": [
+"形"
+],
+"en": "to warm up; to heat up; hot (of weather); heat; fervent"
+},
+{
+"seq": 170,
+"hanzi": "人",
+"pinyin": "rén",
+"pos": [
+"名"
+],
+"en": "person; people; CL:個|个[ge4],位[wei4],名[ming2]"
+},
+{
+"seq": 171,
+"hanzi": "认识",
+"pinyin": "rènshi",
+"pos": [
+"动"
+],
+"en": "to know; to recognize; to be familiar with; to get acquainted with sb; knowledge; understanding; awareness; cognition"
+},
+{
+"seq": 172,
+"hanzi": "日",
+"pinyin": "rì",
+"pos": [
+"量",
+"（名）"
+],
+"en": "(bound form) sun; day; day of the month; (bound form) Japan (abbr. for 日本[Ri4 ben3]); (vulgar) to fuck; to have sex with"
+},
+{
+"seq": 173,
+"hanzi": "三",
+"pinyin": "sān",
+"pos": [
+"数"
+],
+"en": "surname San; three; 3"
+},
+{
+"seq": 174,
+"hanzi": "商店",
+"pinyin": "shāngdiàn",
+"pos": [
+"名"
+],
+"en": "store; shop; CL:家[jia1]"
+},
+{
+"seq": 175,
+"hanzi": "上",
+"pinyin": "shàng",
+"pos": [
+"名",
+"动"
+],
+"en": "(bound form) up; upper; above; previous; first (of multiple parts); to climb; to get onto; to go up; to attend (class or university); (directional complement) up; (noun suffix) on; above"
+},
+{
+"seq": 176,
+"hanzi": "上班",
+"pinyin": "shàngbān",
+"pos": [
+"动"
+],
+"en": "to go to work; to be on duty; to start work; to go to the office"
+},
+{
+"seq": 177,
+"hanzi": "上课",
+"pinyin": "shàngkè",
+"pos": [
+"动"
+],
+"en": "to go to class; to attend class; to go to teach a class"
+},
+{
+"seq": 178,
+"hanzi": "上午",
+"pinyin": "shàngwǔ",
+"pos": [
+"名"
+],
+"en": "morning"
+},
+{
+"seq": 179,
+"hanzi": "上学",
+"pinyin": "shàngxué",
+"pos": [
+"动"
+],
+"en": "to go to school; to attend school"
+},
+{
+"seq": 180,
+"hanzi": "少",
+"pinyin": "shǎo",
+"pos": [
+"形",
+"动"
+],
+"en": "few; less; to lack; to be missing; to stop (doing sth); seldom"
+},
+{
+"seq": 181,
+"hanzi": "谁",
+"pinyin": "shéi/shuí",
+"pos": [
+"代"
+],
+"en": ""
+},
+{
+"seq": 182,
+"hanzi": "什么",
+"pinyin": "shénme",
+"pos": [
+"代"
+],
+"en": "what?; something; anything"
+},
+{
+"seq": 183,
+"hanzi": "生病",
+"pinyin": "shēngbìng",
+"pos": [
+"动"
+],
+"en": "to fall ill"
+},
+{
+"seq": 184,
+"hanzi": "十",
+"pinyin": "shí",
+"pos": [
+"数"
+],
+"en": "ten; 10"
+},
+{
+"seq": 185,
+"hanzi": "时候",
+"pinyin": "shíhou",
+"pos": [
+"名"
+],
+"en": "time; length of time; moment; period"
+},
+{
+"seq": 186,
+"hanzi": "时间",
+"pinyin": "shíjiān",
+"pos": [
+"名"
+],
+"en": "(concept of) time; (duration of) time; (point in) time"
+},
+{
+"seq": 187,
+"hanzi": "事",
+"pinyin": "shì",
+"pos": [
+"名"
+],
+"en": "matter; thing; item; work; affair; CL:件[jian4],樁|桩[zhuang1],回[hui2]"
+},
+{
+"seq": 188,
+"hanzi": "是",
+"pinyin": "shì",
+"pos": [
+"动"
+],
+"en": "to be (followed by substantives only); correct; right; true; (respectful acknowledgement of a command) very well; (adverb for emphatic assertion); variant of 是[shi4]"
+},
+{
+"seq": 189,
+"hanzi": "手机",
+"pinyin": "shǒujī",
+"pos": [
+"名"
+],
+"en": "cell phone; mobile phone; CL:部[bu4],臺|台[tai2]"
+},
+{
+"seq": 190,
+"hanzi": "书",
+"pinyin": "shū",
+"pos": [
+"名"
+],
+"en": "abbr. for 書經|书经[Shu1 jing1]; book; letter; document; CL:本[ben3],冊|册[ce4],部[bu4]; to write"
+},
+{
+"seq": 191,
+"hanzi": "书店",
+"pinyin": "shūdiàn",
+"pos": [
+"名"
+],
+"en": "bookstore; CL:家[jia1]"
+},
+{
+"seq": 192,
+"hanzi": "水",
+"pinyin": "shuǐ",
+"pos": [
+"名"
+],
+"en": "surname Shui; Shui ethnic group; water; (after a name) ... River; to swim (used mostly in 會水|会水[hui4 shui3] and 水性[shui3 xing4]); (coll.) lacking in substance; shoddy; (bound form) additional cost; ex"
+},
+{
+"seq": 193,
+"hanzi": "水果",
+"pinyin": "shuǐguǒ",
+"pos": [
+"名"
+],
+"en": "fruit"
+},
+{
+"seq": 194,
+"hanzi": "睡",
+"pinyin": "shuì",
+"pos": [
+"动"
+],
+"en": "to sleep; to lie down"
+},
+{
+"seq": 195,
+"hanzi": "睡觉",
+"pinyin": "shuìjiào",
+"pos": [
+"动"
+],
+"en": "to go to bed; to sleep"
+},
+{
+"seq": 196,
+"hanzi": "说",
+"pinyin": "shuō",
+"pos": [
+"动"
+],
+"en": "to speak; to talk; to say; to explain; to comment; to scold; to tell off; (bound form) theory; doctrine; variant of 說|说[shuo1]"
+},
+{
+"seq": 197,
+"hanzi": "说话",
+"pinyin": "shuōhuà",
+"pos": [
+"动"
+],
+"en": "to speak; to say; to talk; to gossip; to tell stories; talk; word"
+},
+{
+"seq": 198,
+"hanzi": "四",
+"pinyin": "sì",
+"pos": [
+"数"
+],
+"en": "four; 4"
+},
+{
+"seq": 199,
+"hanzi": "岁",
+"pinyin": "suì",
+"pos": [
+"量"
+],
+"en": "variant of 歲|岁[sui4], year; years old; classifier for years (of age); year; year (of crop harvests)"
+},
+{
+"seq": 200,
+"hanzi": "他",
+"pinyin": "tā",
+"pos": [
+"代"
+],
+"en": "(third-person singular) (since the early 20th century, usu. male) he; him; his; (bound form) other; another; some other (as in 他日[ta1 ri4] and 他人[ta1 ren2])"
+},
+{
+"seq": 201,
+"hanzi": "它",
+"pinyin": "tā",
+"pos": [
+"代"
+],
+"en": "it; it (pronoun for an animal)"
+},
+{
+"seq": 202,
+"hanzi": "她",
+"pinyin": "tā",
+"pos": [
+"代"
+],
+"en": "she"
+},
+{
+"seq": 203,
+"hanzi": "他们",
+"pinyin": "tāmen",
+"pos": [
+"代"
+],
+"en": "they; them"
+},
+{
+"seq": 204,
+"hanzi": "它们",
+"pinyin": "tāmen",
+"pos": [
+"代"
+],
+"en": "they; them"
+},
+{
+"seq": 205,
+"hanzi": "她们",
+"pinyin": "tāmen",
+"pos": [
+"代"
+],
+"en": "they; them (females)"
+},
+{
+"seq": 206,
+"hanzi": "太",
+"pinyin": "tài",
+"pos": [
+"副"
+],
+"en": "highest; greatest; too (much); very; extremely"
+},
+{
+"seq": 207,
+"hanzi": "天",
+"pinyin": "tiān",
+"pos": [
+"名",
+"量"
+],
+"en": "day; sky; heaven"
+},
+{
+"seq": 208,
+"hanzi": "天气",
+"pinyin": "tiānqì",
+"pos": [
+"名"
+],
+"en": "weather"
+},
+{
+"seq": 209,
+"hanzi": "听",
+"pinyin": "tīng",
+"pos": [
+"动"
+],
+"en": "to listen to; to hear; to heed; to obey; a can (loanword from English \"tin\"); classifier for canned beverages; to let be; to allow (Taiwan pr. [ting4]); (literary) to administer; to deal with (Taiwan "
+},
+{
+"seq": 210,
+"hanzi": "听见",
+"pinyin": "tīngjiàn",
+"pos": [
+"动"
+],
+"en": "to hear"
+},
+{
+"seq": 211,
+"hanzi": "同学",
+"pinyin": "tóngxué",
+"pos": [
+"名"
+],
+"en": "to study at the same school; fellow student; classmate; CL:位[wei4],個|个[ge4]"
+},
+{
+"seq": 212,
+"hanzi": "外",
+"pinyin": "wài",
+"pos": [
+"名"
+],
+"en": "outside; in addition; foreign; external"
+},
+{
+"seq": 213,
+"hanzi": "外边",
+"pinyin": "wàibian",
+"pos": [
+"名"
+],
+"en": "outside; outer surface; abroad; place other than one's home"
+},
+{
+"seq": 214,
+"hanzi": "玩",
+"pinyin": "wán",
+"pos": [
+"动"
+],
+"en": "to play; to have fun; to trifle with; toy; sth used for amusement; curio or antique (Taiwan pr. [wan4]); to keep sth for entertainment; variant of 玩[wan2]; Taiwan pr. [wan4]"
+},
+{
+"seq": 215,
+"hanzi": "晚",
+"pinyin": "wǎn",
+"pos": [
+"形"
+],
+"en": "evening; night; late"
+},
+{
+"seq": 216,
+"hanzi": "晚饭",
+"pinyin": "wǎnfàn",
+"pos": [
+"名"
+],
+"en": "evening meal; dinner; supper; CL:份[fen4],頓|顿[dun4],次[ci4],餐[can1]"
+},
+{
+"seq": 217,
+"hanzi": "晚上",
+"pinyin": "wǎnshang",
+"pos": [
+"名"
+],
+"en": "evening; night; CL:個|个[ge4]; in the evening"
+},
+{
+"seq": 218,
+"hanzi": "喂",
+"pinyin": "wèi",
+"pos": [
+"叹"
+],
+"en": "hey; to feed (an animal, baby, invalid etc); variant of 餵|喂[wei4]; to feed"
+},
+{
+"seq": 219,
+"hanzi": "问",
+"pinyin": "wèn",
+"pos": [
+"动"
+],
+"en": "to ask; to inquire"
+},
+{
+"seq": 220,
+"hanzi": "问题",
+"pinyin": "wèntí",
+"pos": [
+"名"
+],
+"en": "question; problem; issue; topic; CL:個|个[ge4]"
+},
+{
+"seq": 221,
+"hanzi": "我",
+"pinyin": "wǒ",
+"pos": [
+"代"
+],
+"en": "I; me; my"
+},
+{
+"seq": 222,
+"hanzi": "我们",
+"pinyin": "wǒmen",
+"pos": [
+"代"
+],
+"en": "we; us; ourselves"
+},
+{
+"seq": 223,
+"hanzi": "五",
+"pinyin": "wǔ",
+"pos": [
+"数"
+],
+"en": "five; 5"
+},
+{
+"seq": 224,
+"hanzi": "午饭",
+"pinyin": "wǔfàn",
+"pos": [
+"名"
+],
+"en": "lunch; CL:份[fen4],頓|顿[dun4],次[ci4],餐[can1]"
+},
+{
+"seq": 225,
+"hanzi": "喜欢",
+"pinyin": "xǐhuan",
+"pos": [
+"动"
+],
+"en": "to like; to be fond of; to be happy; to be pleased; to tend to"
+},
+{
+"seq": 226,
+"hanzi": "下",
+"pinyin": "xià",
+"pos": [
+"名",
+"动",
+"量"
+],
+"en": "down; downwards; below; lower; later; next (week etc); second (of two parts); to decline; to go down; to arrive at (a decision, conclusion etc); measure word to show the frequency of an action"
+},
+{
+"seq": 227,
+"hanzi": "下雨",
+"pinyin": "xià yǔ",
+"pos": [],
+"en": "to rain"
+},
+{
+"seq": 228,
+"hanzi": "下班",
+"pinyin": "xiàbān",
+"pos": [
+"动"
+],
+"en": "to finish work; to get off work; next service (train, bus etc)"
+},
+{
+"seq": 229,
+"hanzi": "下课",
+"pinyin": "xiàkè",
+"pos": [
+"动"
+],
+"en": "to finish class; to get out of class; (fig.) (esp. of a sports coach) to be dismissed; to be fired"
+},
+{
+"seq": 230,
+"hanzi": "下午",
+"pinyin": "xiàwǔ",
+"pos": [
+"名"
+],
+"en": "afternoon; CL:個|个[ge4]; p.m."
+},
+{
+"seq": 231,
+"hanzi": "先生",
+"pinyin": "xiānsheng",
+"pos": [
+"名"
+],
+"en": "teacher; gentleman; sir; mister (Mr.); husband; (dialect) doctor; CL:位[wei4]"
+},
+{
+"seq": 232,
+"hanzi": "现在",
+"pinyin": "xiànzài",
+"pos": [
+"名"
+],
+"en": "now; at present; currently"
+},
+{
+"seq": 233,
+"hanzi": "想",
+"pinyin": "xiǎng",
+"pos": [
+"动"
+],
+"en": "to think (about); to think of; to devise; to think (that); to believe (that); to desire; to want (to); to miss (feel wistful about the absence of)"
+},
+{
+"seq": 234,
+"hanzi": "小",
+"pinyin": "xiǎo",
+"pos": [
+"形",
+"前缀"
+],
+"en": "small; tiny; few; young"
+},
+{
+"seq": 235,
+"hanzi": "小朋友",
+"pinyin": "xiǎopéngyǒu",
+"pos": [
+"名"
+],
+"en": "child; kid (used to refer to a child, or by an adult to address a child, or, in Taiwan, to refer to sb's own child)"
+},
+{
+"seq": 236,
+"hanzi": "小时",
+"pinyin": "xiǎoshí",
+"pos": [
+"名"
+],
+"en": "hour"
+},
+{
+"seq": 237,
+"hanzi": "小学",
+"pinyin": "xiǎoxué",
+"pos": [
+"名"
+],
+"en": "elementary school; primary school"
+},
+{
+"seq": 238,
+"hanzi": "小学生",
+"pinyin": "xiǎoxuéshēng",
+"pos": [
+"名"
+],
+"en": "primary school student; schoolchild; CL:個|个[ge4],名[ming2]; (fig.) beginner"
+},
+{
+"seq": 239,
+"hanzi": "些",
+"pinyin": "xiē",
+"pos": [
+"量"
+],
+"en": "classifier indicating a small amount or small number greater than 1: some, a few, several"
+},
+{
+"seq": 240,
+"hanzi": "写",
+"pinyin": "xiě",
+"pos": [
+"动"
+],
+"en": "to write"
+},
+{
+"seq": 241,
+"hanzi": "谢谢",
+"pinyin": "xièxie",
+"pos": [
+"动"
+],
+"en": "to thank; thanks; thank you"
+},
+{
+"seq": 242,
+"hanzi": "新",
+"pinyin": "xīn",
+"pos": [
+"形"
+],
+"en": "abbr. for Xinjiang 新疆[Xin1 jiang1]; abbr. for Singapore 新加坡[Xin1 jia1 po1]; surname Xin; new; newly; meso- (chemistry)"
+},
+{
+"seq": 243,
+"hanzi": "星期",
+"pinyin": "xīngqī",
+"pos": [
+"名"
+],
+"en": "week; CL:個|个[ge4]; day of the week; Sunday"
+},
+{
+"seq": 244,
+"hanzi": "星期日",
+"pinyin": "xīngqīrì",
+"pos": [
+"名"
+],
+"en": "Sunday"
+},
+{
+"seq": 245,
+"hanzi": "星期天",
+"pinyin": "xīngqītiān",
+"pos": [
+"名"
+],
+"en": "Sunday"
+},
+{
+"seq": 246,
+"hanzi": "休息",
+"pinyin": "xiūxi",
+"pos": [
+"动"
+],
+"en": "rest; to rest"
+},
+{
+"seq": 247,
+"hanzi": "学",
+"pinyin": "xué",
+"pos": [
+"动"
+],
+"en": "to learn; to study; to imitate; science; -ology"
+},
+{
+"seq": 248,
+"hanzi": "学生",
+"pinyin": "xuéshēng",
+"pos": [
+"名"
+],
+"en": "student; schoolchild"
+},
+{
+"seq": 249,
+"hanzi": "学习",
+"pinyin": "xuéxí",
+"pos": [
+"动"
+],
+"en": "to learn; to study"
+},
+{
+"seq": 250,
+"hanzi": "学校",
+"pinyin": "xuéxiào",
+"pos": [
+"名"
+],
+"en": "school; CL:所[suo3]"
+},
+{
+"seq": 251,
+"hanzi": "雪",
+"pinyin": "xuě",
+"pos": [
+"名"
+],
+"en": "surname Xue; snow; CL:場|场[chang2]; (literary) to wipe away (a humiliation etc)"
+},
+{
+"seq": 252,
+"hanzi": "要",
+"pinyin": "yào",
+"pos": [
+"动"
+],
+"en": "to want; to need; to ask for; will; shall; about to; need to; should; if (same as 要是[yao4 shi5]); (bound form) important"
+},
+{
+"seq": 253,
+"hanzi": "也",
+"pinyin": "yě",
+"pos": [
+"副"
+],
+"en": "surname Ye; also; too; as well; (not ...) either; (used after a verbal or nominal expression X to indicate that X is an extreme or unexpected case) even (X); (literary) particle having functions simil"
+},
+{
+"seq": 254,
+"hanzi": "一",
+"pinyin": "yī",
+"pos": [
+"数"
+],
+"en": "one; single; a (article); as soon as; entire; whole; all; throughout; \"one\" radical in Chinese characters (Kangxi radical 1); also pr. [yao1] for greater clarity when spelling out numbers digit by dig"
+},
+{
+"seq": 255,
+"hanzi": "衣服",
+"pinyin": "yīfu",
+"pos": [
+"名"
+],
+"en": "clothes; CL:件[jian4],套[tao4]"
+},
+{
+"seq": 256,
+"hanzi": "医生",
+"pinyin": "yīshēng",
+"pos": [
+"名"
+],
+"en": "doctor; medical practitioner"
+},
+{
+"seq": 257,
+"hanzi": "医院",
+"pinyin": "yīyuàn",
+"pos": [
+"名"
+],
+"en": "hospital; CL:所[suo3],家[jia1],座[zuo4]"
+},
+{
+"seq": 258,
+"hanzi": "一半",
+"pinyin": "yíbàn",
+"pos": [
+"数"
+],
+"en": "half"
+},
+{
+"seq": 259,
+"hanzi": "一下",
+"pinyin": "yíxià",
+"pos": [
+"数量",
+"（副）"
+],
+"en": "(after a verb) a bit; a little (indicating brief duration, or softening the tone, or suggesting giving sth a try); all at once; suddenly"
+},
+{
+"seq": 260,
+"hanzi": "椅子",
+"pinyin": "yǐzi",
+"pos": [
+"名"
+],
+"en": "chair; CL:把[ba3],張|张[zhang1]"
+},
+{
+"seq": 261,
+"hanzi": "一点儿",
+"pinyin": "yìdiǎnr",
+"pos": [
+"数量"
+],
+"en": "erhua variant of 一點|一点[yi1 dian3]"
+},
+{
+"seq": 262,
+"hanzi": "一些",
+"pinyin": "yìxiē",
+"pos": [
+"数量"
+],
+"en": "some; a few; a little; (following an adjective) slightly ...er"
+},
+{
+"seq": 263,
+"hanzi": "有",
+"pinyin": "yǒu",
+"pos": [
+"动"
+],
+"en": "to have; there is; (bound form) having; with; -ful; -ed; -al (as in 有意[you3 yi4] intentional)"
+},
+{
+"seq": 264,
+"hanzi": "有的",
+"pinyin": "yǒude",
+"pos": [
+"代"
+],
+"en": "(there are) some (who are...); some (exist)"
+},
+{
+"seq": 265,
+"hanzi": "有点儿",
+"pinyin": "yǒudiǎnr",
+"pos": [
+"副"
+],
+"en": "slightly; a little; somewhat"
+},
+{
+"seq": 266,
+"hanzi": "有些",
+"pinyin": "yǒuxiē",
+"pos": [
+"代",
+"（副）"
+],
+"en": "some; somewhat; rather; a bit"
+},
+{
+"seq": 267,
+"hanzi": "雨",
+"pinyin": "yǔ",
+"pos": [
+"名"
+],
+"en": "rain; CL:陣|阵[zhen4],場|场[chang2]"
+},
+{
+"seq": 268,
+"hanzi": "元",
+"pinyin": "yuán",
+"pos": [
+"量"
+],
+"en": "surname Yuan; Yuan dynasty (1279–1368); currency unit (esp. Chinese yuan); (bound form) first; original; primary; (bound form) basic; fundamental; (bound form) constituent; part; (prefix) meta-; (math"
+},
+{
+"seq": 269,
+"hanzi": "月",
+"pinyin": "yuè",
+"pos": [
+"名"
+],
+"en": "moon; month; monthly; CL:個|个[ge4],輪|轮[lun2]"
+},
+{
+"seq": 270,
+"hanzi": "再",
+"pinyin": "zài",
+"pos": [
+"副"
+],
+"en": "again; once more; re-; further; beyond this point of time; (before an adjective) more; then (after sth, and not until then); no matter how ... (followed by an adjective or verb, and then (usually) 也[y"
+},
+{
+"seq": 271,
+"hanzi": "在",
+"pinyin": "zài",
+"pos": [
+"动",
+"介",
+"副"
+],
+"en": "to exist; to be alive; (of sb or sth) to be (located) at; (used before a verb to indicate an action in progress)"
+},
+{
+"seq": 272,
+"hanzi": "再见",
+"pinyin": "zàijiàn",
+"pos": [
+"动"
+],
+"en": "goodbye; see you again later"
+},
+{
+"seq": 273,
+"hanzi": "早",
+"pinyin": "zǎo",
+"pos": [
+"形"
+],
+"en": "early; morning; Good morning!; long ago; prematurely"
+},
+{
+"seq": 274,
+"hanzi": "早饭",
+"pinyin": "zǎofàn",
+"pos": [
+"名"
+],
+"en": "breakfast; CL:份[fen4],頓|顿[dun4],次[ci4],餐[can1]"
+},
+{
+"seq": 275,
+"hanzi": "早上",
+"pinyin": "zǎoshang",
+"pos": [
+"名"
+],
+"en": "early morning; CL:個|个[ge4]"
+},
+{
+"seq": 276,
+"hanzi": "怎么",
+"pinyin": "zěnme",
+"pos": [
+"代"
+],
+"en": "how?; what?; why?; variant of 怎麼|怎么[zen3 me5]"
+},
+{
+"seq": 277,
+"hanzi": "怎么样",
+"pinyin": "zěnmeyàng",
+"pos": [
+"代"
+],
+"en": "how?; how about?; how was it?; how are things?"
+},
+{
+"seq": 278,
+"hanzi": "找",
+"pinyin": "zhǎo",
+"pos": [
+"动"
+],
+"en": "to try to find; to look for; to call on sb; to find; to seek; to return; to give change"
+},
+{
+"seq": 279,
+"hanzi": "这",
+"pinyin": "zhè",
+"pos": [
+"代"
+],
+"en": "(pronoun) this; these; (bound form) this; the (followed by a noun); (bound form) this; these (followed by a classifier) (in this sense, commonly pr. [zhei4], esp. in Beijing)"
+},
+{
+"seq": 280,
+"hanzi": "这边",
+"pinyin": "zhèbiān",
+"pos": [
+"代"
+],
+"en": "this side; here"
+},
+{
+"seq": 281,
+"hanzi": "这个",
+"pinyin": "zhège",
+"pos": [
+"代"
+],
+"en": "(pronoun) this; (adjective) this"
+},
+{
+"seq": 282,
+"hanzi": "这里",
+"pinyin": "zhèlǐ",
+"pos": [
+"代"
+],
+"en": "variant of 這裡|这里[zhe4 li3]; here"
+},
+{
+"seq": 283,
+"hanzi": "这儿",
+"pinyin": "zhèr",
+"pos": [
+"代"
+],
+"en": "here"
+},
+{
+"seq": 284,
+"hanzi": "这些",
+"pinyin": "zhèxiē",
+"pos": [
+"代"
+],
+"en": "these"
+},
+{
+"seq": 285,
+"hanzi": "真",
+"pinyin": "zhēn",
+"pos": [
+"副",
+"（形）"
+],
+"en": "really; truly; indeed; real; true; genuine"
+},
+{
+"seq": 286,
+"hanzi": "正在",
+"pinyin": "zhèngzài",
+"pos": [
+"副"
+],
+"en": "to be in the process of (doing sth); to be currently ...-ing"
+},
+{
+"seq": 287,
+"hanzi": "只",
+"pinyin": "zhī",
+"pos": [
+"量"
+],
+"en": "variant of 隻|只[zhi1]; grain that has begun to ripen; classifier for birds and certain animals, one of a pair, some utensils, vessels etc"
+},
+{
+"seq": 288,
+"hanzi": "知道",
+"pinyin": "zhīdào",
+"pos": [
+"动"
+],
+"en": "to know; to become aware of; also pr. [zhi1dao5]"
+},
+{
+"seq": 289,
+"hanzi": "中国",
+"pinyin": "Zhōngguó",
+"pos": [
+"名"
+],
+"en": "China"
+},
+{
+"seq": 290,
+"hanzi": "中文",
+"pinyin": "Zhōngwén",
+"pos": [
+"名"
+],
+"en": "Chinese language"
+},
+{
+"seq": 291,
+"hanzi": "中午",
+"pinyin": "zhōngwǔ",
+"pos": [
+"名"
+],
+"en": "noon; midday; CL:個|个[ge4]"
+},
+{
+"seq": 292,
+"hanzi": "中学",
+"pinyin": "zhōngxué",
+"pos": [
+"名"
+],
+"en": "middle school"
+},
+{
+"seq": 293,
+"hanzi": "中学生",
+"pinyin": "zhōngxuéshēng",
+"pos": [
+"名"
+],
+"en": "middle-school student; high school student"
+},
+{
+"seq": 294,
+"hanzi": "住",
+"pinyin": "zhù",
+"pos": [
+"动"
+],
+"en": "to live; to reside; to stay; to stop; to cease; (result complement indicating firmness or a stable achieved state)"
+},
+{
+"seq": 295,
+"hanzi": "桌子",
+"pinyin": "zhuōzi",
+"pos": [
+"名"
+],
+"en": "table; desk; CL:張|张[zhang1],套[tao4]"
+},
+{
+"seq": 296,
+"hanzi": "字",
+"pinyin": "zì",
+"pos": [
+"名"
+],
+"en": "letter; symbol; character; word; CL:個|个[ge4]; courtesy or style name traditionally given to males aged 20 in dynastic China"
+},
+{
+"seq": 297,
+"hanzi": "昨天",
+"pinyin": "zuótiān",
+"pos": [
+"名"
+],
+"en": "yesterday"
+},
+{
+"seq": 298,
+"hanzi": "坐",
+"pinyin": "zuò",
+"pos": [
+"动"
+],
+"en": "surname Zuo; to sit; to take a seat; to take (a bus, airplane etc); to bear fruit; variant of 座[zuo4]"
+},
+{
+"seq": 299,
+"hanzi": "做",
+"pinyin": "zuò",
+"pos": [
+"动"
+],
+"en": "to make; to produce; to write; to compose; to do; to engage in; to hold (a party etc); (of a person) to be (an intermediary, a good student etc); to become (husband and wife, friends etc); (of a thing"
+},
+{
+"seq": 300,
+"hanzi": "做饭",
+"pinyin": "zuò fàn",
+"pos": [],
+"en": "to prepare a meal; to cook"
+}
+]

@@ -1,0 +1,790 @@
+{
+ "note": "Itemized from the official HSK 3.0 syllabus, HSK（三级）语法. One entry per leaf row; numbered sub-patterns are separate entries. The 专用名量词 row is split in two because its unit words (公斤、斤、角、毛、刻、米) appear on a separate line of the official cell. The official document does not number grammar points, so the total is our itemization.",
+ "count": 98,
+ "items": [
+  {
+   "id": "g3-001",
+   "level": "3",
+   "category": "语素",
+   "subcategory": "前缀",
+   "item": "前缀",
+   "official": "老—"
+  },
+  {
+   "id": "g3-002",
+   "level": "3",
+   "category": "语素",
+   "subcategory": "后缀",
+   "item": "后缀",
+   "official": "—家、—子、—员"
+  },
+  {
+   "id": "g3-003",
+   "level": "3",
+   "category": "词类",
+   "subcategory": "名词",
+   "item": "方位名词",
+   "official": "东、南、西、北、北方、东方、南方、西方、中间"
+  },
+  {
+   "id": "g3-004",
+   "level": "3",
+   "category": "词类",
+   "subcategory": "动词",
+   "item": "能愿动词",
+   "official": "需要、该、应该、愿意、得"
+  },
+  {
+   "id": "g3-005",
+   "level": "3",
+   "category": "词类",
+   "subcategory": "动词",
+   "item": "离合词",
+   "official": "动宾式离合词：放假、见面、结婚、洗澡"
+  },
+  {
+   "id": "g3-006",
+   "level": "3",
+   "category": "词类",
+   "subcategory": "动词",
+   "item": "离合词",
+   "official": "动补式离合词：离开、完成、分开"
+  },
+  {
+   "id": "g3-007",
+   "level": "3",
+   "category": "词类",
+   "subcategory": "代词",
+   "item": "疑问代词",
+   "official": "怎样"
+  },
+  {
+   "id": "g3-008",
+   "level": "3",
+   "category": "词类",
+   "subcategory": "代词",
+   "item": "疑问代词的非疑问用法",
+   "official": "任指用法：疑问代词+都……"
+  },
+  {
+   "id": "g3-009",
+   "level": "3",
+   "category": "词类",
+   "subcategory": "代词",
+   "item": "疑问代词的非疑问用法",
+   "official": "任指用法：疑问代词+疑问代词"
+  },
+  {
+   "id": "g3-010",
+   "level": "3",
+   "category": "词类",
+   "subcategory": "代词",
+   "item": "疑问代词的非疑问用法",
+   "official": "不定指用法"
+  },
+  {
+   "id": "g3-011",
+   "level": "3",
+   "category": "词类",
+   "subcategory": "代词",
+   "item": "人称代词",
+   "official": "别人、咱们"
+  },
+  {
+   "id": "g3-012",
+   "level": "3",
+   "category": "词类",
+   "subcategory": "代词",
+   "item": "指示代词",
+   "official": "别的、其他"
+  },
+  {
+   "id": "g3-013",
+   "level": "3",
+   "category": "词类",
+   "subcategory": "量词",
+   "item": "专用名量词",
+   "official": "把、双、张、种、层、封、页、辆、节、所、班、段、头、句"
+  },
+  {
+   "id": "g3-014",
+   "level": "3",
+   "category": "词类",
+   "subcategory": "量词",
+   "item": "专用名量词",
+   "official": "公斤、斤、角、毛、刻、米"
+  },
+  {
+   "id": "g3-015",
+   "level": "3",
+   "category": "词类",
+   "subcategory": "量词",
+   "item": "借用名量词",
+   "official": "碗、盘"
+  },
+  {
+   "id": "g3-016",
+   "level": "3",
+   "category": "词类",
+   "subcategory": "量词",
+   "item": "动量词",
+   "official": "口、回、遍、声"
+  },
+  {
+   "id": "g3-017",
+   "level": "3",
+   "category": "词类",
+   "subcategory": "量词",
+   "item": "量词重叠",
+   "official": "个个、张张"
+  },
+  {
+   "id": "g3-018",
+   "level": "3",
+   "category": "词类",
+   "subcategory": "副词",
+   "item": "程度副词",
+   "official": "比较、还3、更、特别、挺、有些、越、极"
+  },
+  {
+   "id": "g3-019",
+   "level": "3",
+   "category": "词类",
+   "subcategory": "副词",
+   "item": "范围副词",
+   "official": "就3、一块儿、一共、只、到处、只是"
+  },
+  {
+   "id": "g3-020",
+   "level": "3",
+   "category": "词类",
+   "subcategory": "副词",
+   "item": "时间副词",
+   "official": "才1、马上、先、一会儿、刚、刚刚、一直"
+  },
+  {
+   "id": "g3-021",
+   "level": "3",
+   "category": "词类",
+   "subcategory": "副词",
+   "item": "频率副词",
+   "official": "总、总是、又、常常"
+  },
+  {
+   "id": "g3-022",
+   "level": "3",
+   "category": "词类",
+   "subcategory": "副词",
+   "item": "关联副词",
+   "official": "一边"
+  },
+  {
+   "id": "g3-023",
+   "level": "3",
+   "category": "词类",
+   "subcategory": "副词",
+   "item": "情态副词",
+   "official": "大概、必须、差不多、一定、好像、几乎"
+  },
+  {
+   "id": "g3-024",
+   "level": "3",
+   "category": "词类",
+   "subcategory": "副词",
+   "item": "语气副词",
+   "official": "当然、其实、终于、才2、才3、就4"
+  },
+  {
+   "id": "g3-025",
+   "level": "3",
+   "category": "词类",
+   "subcategory": "副词",
+   "item": "否定副词",
+   "official": "不必、不用"
+  },
+  {
+   "id": "g3-026",
+   "level": "3",
+   "category": "词类",
+   "subcategory": "介词",
+   "item": "引出对象",
+   "official": "为1、向1、关于"
+  },
+  {
+   "id": "g3-027",
+   "level": "3",
+   "category": "词类",
+   "subcategory": "介词",
+   "item": "引出方向、路径",
+   "official": "向2"
+  },
+  {
+   "id": "g3-028",
+   "level": "3",
+   "category": "词类",
+   "subcategory": "介词",
+   "item": "引出目的、原因",
+   "official": "为了、为2"
+  },
+  {
+   "id": "g3-029",
+   "level": "3",
+   "category": "词类",
+   "subcategory": "介词",
+   "item": "引出施事、受事",
+   "official": "把、被"
+  },
+  {
+   "id": "g3-030",
+   "level": "3",
+   "category": "词类",
+   "subcategory": "介词",
+   "item": "引出凭借、依据",
+   "official": "根据"
+  },
+  {
+   "id": "g3-031",
+   "level": "3",
+   "category": "词类",
+   "subcategory": "连词",
+   "item": "连接词或者短语",
+   "official": "或、或者"
+  },
+  {
+   "id": "g3-032",
+   "level": "3",
+   "category": "词类",
+   "subcategory": "连词",
+   "item": "连接分句或句子",
+   "official": "只有、只要、不但、而且、如果、可1、可是、然后"
+  },
+  {
+   "id": "g3-033",
+   "level": "3",
+   "category": "词类",
+   "subcategory": "助词",
+   "item": "其他助词",
+   "official": "的话"
+  },
+  {
+   "id": "g3-034",
+   "level": "3",
+   "category": "短语",
+   "subcategory": "结构类型",
+   "item": "其他结构类型",
+   "official": "同位短语"
+  },
+  {
+   "id": "g3-035",
+   "level": "3",
+   "category": "短语",
+   "subcategory": "结构类型",
+   "item": "其他结构类型",
+   "official": "动补短语2"
+  },
+  {
+   "id": "g3-036",
+   "level": "3",
+   "category": "短语",
+   "subcategory": "结构类型",
+   "item": "其他结构类型",
+   "official": "数量重叠：数词+量词+数词+量词"
+  },
+  {
+   "id": "g3-037",
+   "level": "3",
+   "category": "短语",
+   "subcategory": "固定短语",
+   "item": "四字格",
+   "official": "不A不B"
+  },
+  {
+   "id": "g3-038",
+   "level": "3",
+   "category": "短语",
+   "subcategory": "固定短语",
+   "item": "其他",
+   "official": "不一会儿"
+  },
+  {
+   "id": "g3-039",
+   "level": "3",
+   "category": "短语",
+   "subcategory": "固定短语",
+   "item": "其他",
+   "official": "看来"
+  },
+  {
+   "id": "g3-040",
+   "level": "3",
+   "category": "短语",
+   "subcategory": "固定短语",
+   "item": "其他",
+   "official": "在……看来"
+  },
+  {
+   "id": "g3-041",
+   "level": "3",
+   "category": "短语",
+   "subcategory": "固定短语",
+   "item": "其他",
+   "official": "越来越"
+  },
+  {
+   "id": "g3-042",
+   "level": "3",
+   "category": "短语",
+   "subcategory": "固定短语",
+   "item": "其他",
+   "official": "看起来"
+  },
+  {
+   "id": "g3-043",
+   "level": "3",
+   "category": "短语",
+   "subcategory": "固定短语",
+   "item": "其他",
+   "official": "看上去"
+  },
+  {
+   "id": "g3-044",
+   "level": "3",
+   "category": "短语",
+   "subcategory": "固定短语",
+   "item": "其他",
+   "official": "一般来说"
+  },
+  {
+   "id": "g3-045",
+   "level": "3",
+   "category": "短语",
+   "subcategory": "固定短语",
+   "item": "其他",
+   "official": "不怎么样"
+  },
+  {
+   "id": "g3-046",
+   "level": "3",
+   "category": "固定格式",
+   "subcategory": "固定格式",
+   "item": "固定格式",
+   "official": "除了……（以外），……还/也/都……"
+  },
+  {
+   "id": "g3-047",
+   "level": "3",
+   "category": "固定格式",
+   "subcategory": "固定格式",
+   "item": "固定格式",
+   "official": "从……起"
+  },
+  {
+   "id": "g3-048",
+   "level": "3",
+   "category": "固定格式",
+   "subcategory": "固定格式",
+   "item": "固定格式",
+   "official": "对……来说"
+  },
+  {
+   "id": "g3-049",
+   "level": "3",
+   "category": "固定格式",
+   "subcategory": "固定格式",
+   "item": "固定格式",
+   "official": "一……也/都+不/没……"
+  },
+  {
+   "id": "g3-050",
+   "level": "3",
+   "category": "固定格式",
+   "subcategory": "固定格式",
+   "item": "固定格式",
+   "official": "一点儿也不"
+  },
+  {
+   "id": "g3-051",
+   "level": "3",
+   "category": "固定格式",
+   "subcategory": "固定格式",
+   "item": "固定格式",
+   "official": "越……越……"
+  },
+  {
+   "id": "g3-052",
+   "level": "3",
+   "category": "固定格式",
+   "subcategory": "固定格式",
+   "item": "固定格式",
+   "official": "（在）……以前/以后/前/后"
+  },
+  {
+   "id": "g3-053",
+   "level": "3",
+   "category": "固定格式",
+   "subcategory": "固定格式",
+   "item": "固定格式",
+   "official": "X什么（啊）"
+  },
+  {
+   "id": "g3-054",
+   "level": "3",
+   "category": "固定格式",
+   "subcategory": "固定格式",
+   "item": "固定格式",
+   "official": "该……了"
+  },
+  {
+   "id": "g3-055",
+   "level": "3",
+   "category": "固定格式",
+   "subcategory": "固定格式",
+   "item": "固定格式",
+   "official": "在……上/下/中"
+  },
+  {
+   "id": "g3-056",
+   "level": "3",
+   "category": "句子成分",
+   "subcategory": "主语",
+   "item": "主语",
+   "official": "动词或动词性短语、形容词或形容词性短语作主语"
+  },
+  {
+   "id": "g3-057",
+   "level": "3",
+   "category": "句子成分",
+   "subcategory": "主语",
+   "item": "主语",
+   "official": "主谓短语作主语"
+  },
+  {
+   "id": "g3-058",
+   "level": "3",
+   "category": "句子成分",
+   "subcategory": "定语",
+   "item": "定语",
+   "official": "多项定语"
+  },
+  {
+   "id": "g3-059",
+   "level": "3",
+   "category": "句子成分",
+   "subcategory": "补语",
+   "item": "结果补语2",
+   "official": "动词+到/住/走/上"
+  },
+  {
+   "id": "g3-060",
+   "level": "3",
+   "category": "句子成分",
+   "subcategory": "补语",
+   "item": "趋向补语2",
+   "official": "趋向补语的引申用法：表示结果意义：动词+出/起/下"
+  },
+  {
+   "id": "g3-061",
+   "level": "3",
+   "category": "句子成分",
+   "subcategory": "补语",
+   "item": "趋向补语2",
+   "official": "趋向补语的引申用法：表示动作行为的开始：动词+上/起来"
+  },
+  {
+   "id": "g3-062",
+   "level": "3",
+   "category": "句子成分",
+   "subcategory": "补语",
+   "item": "趋向补语2",
+   "official": "趋向补语的引申用法：表示动作行为的持续：动词+下去/下来"
+  },
+  {
+   "id": "g3-063",
+   "level": "3",
+   "category": "句子成分",
+   "subcategory": "补语",
+   "item": "可能补语1",
+   "official": "动词+得/不+动词/形容词"
+  },
+  {
+   "id": "g3-064",
+   "level": "3",
+   "category": "句子成分",
+   "subcategory": "补语",
+   "item": "程度补语1",
+   "official": "形容词+得很"
+  },
+  {
+   "id": "g3-065",
+   "level": "3",
+   "category": "句子成分",
+   "subcategory": "补语",
+   "item": "程度补语1",
+   "official": "形容词/动词+极了/坏了"
+  },
+  {
+   "id": "g3-066",
+   "level": "3",
+   "category": "句子成分",
+   "subcategory": "补语",
+   "item": "数量补语3",
+   "official": "表示动作结束到某个时间点的间隔时间"
+  },
+  {
+   "id": "g3-067",
+   "level": "3",
+   "category": "句子的类型",
+   "subcategory": "句类",
+   "item": "疑问句",
+   "official": "“怎样+动词”的特指问句"
+  },
+  {
+   "id": "g3-068",
+   "level": "3",
+   "category": "句子的类型",
+   "subcategory": "句类",
+   "item": "反问句1",
+   "official": "用反问句表示强调：不是……吗？"
+  },
+  {
+   "id": "g3-069",
+   "level": "3",
+   "category": "句子的类型",
+   "subcategory": "特殊句型",
+   "item": "“把”字句1",
+   "official": "主语+把+宾语+动词+在/到+处所"
+  },
+  {
+   "id": "g3-070",
+   "level": "3",
+   "category": "句子的类型",
+   "subcategory": "特殊句型",
+   "item": "“把”字句1",
+   "official": "主语+把+宾语1+动词（+给）+宾语2"
+  },
+  {
+   "id": "g3-071",
+   "level": "3",
+   "category": "句子的类型",
+   "subcategory": "特殊句型",
+   "item": "“把”字句1",
+   "official": "主语+把+宾语+动词+结果补语/趋向补语/状态补语"
+  },
+  {
+   "id": "g3-072",
+   "level": "3",
+   "category": "句子的类型",
+   "subcategory": "特殊句型",
+   "item": "被动句1",
+   "official": "主语+被+宾语+动词+其他成分"
+  },
+  {
+   "id": "g3-073",
+   "level": "3",
+   "category": "句子的类型",
+   "subcategory": "特殊句型",
+   "item": "被动句1",
+   "official": "主语+被+动词+其他成分"
+  },
+  {
+   "id": "g3-074",
+   "level": "3",
+   "category": "句子的类型",
+   "subcategory": "特殊句型",
+   "item": "连动句2",
+   "official": "“着”表示动作的伴随：动词1+着+动词2"
+  },
+  {
+   "id": "g3-075",
+   "level": "3",
+   "category": "句子的类型",
+   "subcategory": "特殊句型",
+   "item": "比较句2",
+   "official": "A比B+更/还+形容词"
+  },
+  {
+   "id": "g3-076",
+   "level": "3",
+   "category": "句子的类型",
+   "subcategory": "特殊句型",
+   "item": "比较句2",
+   "official": "A跟B一样"
+  },
+  {
+   "id": "g3-077",
+   "level": "3",
+   "category": "句子的类型",
+   "subcategory": "特殊句型",
+   "item": "比较句2",
+   "official": "A跟B一样+形容词"
+  },
+  {
+   "id": "g3-078",
+   "level": "3",
+   "category": "句子的类型",
+   "subcategory": "特殊句型",
+   "item": "比较句2",
+   "official": "A不比B+形容词"
+  },
+  {
+   "id": "g3-079",
+   "level": "3",
+   "category": "句子的类型",
+   "subcategory": "特殊句型",
+   "item": "比较句2",
+   "official": "A比B+多/少/早/晚+动词+数量短语"
+  },
+  {
+   "id": "g3-080",
+   "level": "3",
+   "category": "句子的类型",
+   "subcategory": "特殊句型",
+   "item": "存现句3",
+   "official": "表示出现：处所词+动词+趋向补语/结果补语+动态助词（了）+数量短语+人/物"
+  },
+  {
+   "id": "g3-081",
+   "level": "3",
+   "category": "句子的类型",
+   "subcategory": "特殊句型",
+   "item": "存现句3",
+   "official": "表示消失：处所词+动词+结果补语+动态助词（了）+数量短语+人/物"
+  },
+  {
+   "id": "g3-082",
+   "level": "3",
+   "category": "句子的类型",
+   "subcategory": "特殊句型",
+   "item": "“是……的”句2",
+   "official": "强调说话人的看法或态度"
+  },
+  {
+   "id": "g3-083",
+   "level": "3",
+   "category": "句子的类型",
+   "subcategory": "特殊句型",
+   "item": "重动句",
+   "official": "主语+动词+宾语+动词+补语"
+  },
+  {
+   "id": "g3-084",
+   "level": "3",
+   "category": "复句",
+   "subcategory": "承接复句",
+   "item": "承接复句",
+   "official": "先……，再/然后……"
+  },
+  {
+   "id": "g3-085",
+   "level": "3",
+   "category": "复句",
+   "subcategory": "选择复句",
+   "item": "选择复句",
+   "official": "或者……，或者……"
+  },
+  {
+   "id": "g3-086",
+   "level": "3",
+   "category": "复句",
+   "subcategory": "并列复句",
+   "item": "并列复句",
+   "official": "一会儿……，一会儿……"
+  },
+  {
+   "id": "g3-087",
+   "level": "3",
+   "category": "复句",
+   "subcategory": "并列复句",
+   "item": "并列复句",
+   "official": "又……，又……"
+  },
+  {
+   "id": "g3-088",
+   "level": "3",
+   "category": "复句",
+   "subcategory": "并列复句",
+   "item": "并列复句",
+   "official": "一边……，一边……"
+  },
+  {
+   "id": "g3-089",
+   "level": "3",
+   "category": "复句",
+   "subcategory": "递进复句",
+   "item": "递进复句",
+   "official": "不但……，而且……"
+  },
+  {
+   "id": "g3-090",
+   "level": "3",
+   "category": "复句",
+   "subcategory": "转折复句",
+   "item": "转折复句",
+   "official": "虽然……，可是……"
+  },
+  {
+   "id": "g3-091",
+   "level": "3",
+   "category": "复句",
+   "subcategory": "假设复句",
+   "item": "假设复句",
+   "official": "如果……，就……"
+  },
+  {
+   "id": "g3-092",
+   "level": "3",
+   "category": "复句",
+   "subcategory": "假设复句",
+   "item": "假设复句",
+   "official": "……的话，就……"
+  },
+  {
+   "id": "g3-093",
+   "level": "3",
+   "category": "复句",
+   "subcategory": "条件复句",
+   "item": "条件复句",
+   "official": "只有……，才……"
+  },
+  {
+   "id": "g3-094",
+   "level": "3",
+   "category": "复句",
+   "subcategory": "条件复句",
+   "item": "条件复句",
+   "official": "只要……，就……"
+  },
+  {
+   "id": "g3-095",
+   "level": "3",
+   "category": "复句",
+   "subcategory": "目的复句",
+   "item": "目的复句",
+   "official": "为了……，……"
+  },
+  {
+   "id": "g3-096",
+   "level": "3",
+   "category": "复句",
+   "subcategory": "紧缩复句",
+   "item": "紧缩复句",
+   "official": "……了……（就）……"
+  },
+  {
+   "id": "g3-097",
+   "level": "3",
+   "category": "特殊表达法",
+   "subcategory": "数的表达法",
+   "item": "概数表达法2",
+   "official": "用“大概”表示概数"
+  },
+  {
+   "id": "g3-098",
+   "level": "3",
+   "category": "特殊表达法",
+   "subcategory": "数的表达法",
+   "item": "概数表达法2",
+   "official": "相邻数词连用表示概数"
+  }
+ ]
+}
